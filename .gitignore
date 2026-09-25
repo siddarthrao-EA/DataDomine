@@ -1,0 +1,22 @@
+# media never in Git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.m4a
+*.aac
+*.tif
+*.tiff
+media/
+# system files and secrets
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.env
+*.key
