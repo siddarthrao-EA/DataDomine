@@ -1,0 +1,3286 @@
+{
+  "episode_id": "dd-ep01",
+  "run_id": "20261001-131405-datadomine",
+  "model": "gemma4:26b",
+  "created": "2026-10-01T18:59:06",
+  "exact_tokens": 6806,
+  "thesis": "The author argues that the failure of many enterprise AI initiatives stems from a structural gap between the marketing label of 'autonomy' and the actual architectural implementation of decision-making boundaries.",
+  "sections": [
+    {
+      "title": "Understanding autonomy, its boundaries, and its impact on AI systems.",
+      "purpose": "Establishes the problem by citing various studies that show high failure rates for enterprise AI investments."
+    },
+    {
+      "title": "The word doing the heavy lifting",
+      "purpose": "Identifies the imprecise use of the term 'autonomous' in vendor marketing and explains the economic implications of this semantic gap."
+    },
+    {
+      "title": "Kant: what autonomy actually requires",
+      "purpose": "Uses Kantian philosophy to distinguish between epistemic agency (reasoning) and executive agency (acting)."
+    },
+    {
+      "title": "Mill: where autonomy has to be bounded",
+      "purpose": "Uses Mill's political economy to provide an ethical basis for when human intervention is necessary."
+    },
+    {
+      "title": "Knight: why the boundary is economically rational",
+      "purpose": "Uses Knight's economic distinction between risk and uncertainty to explain why human oversight is a rational architectural requirement."
+    },
+    {
+      "title": "The price of getting it wrong",
+      "purpose": "Connects the theoretical boundaries to the legal and financial requirements of the EU AI Act."
+    },
+    {
+      "title": "The Convergence",
+      "purpose": "Observes that Kant, Mill, and Knight independently arrived at the same boundary for decision-making, much like the EU AI Act."
+    },
+    {
+      "title": "Your most obvious and objective objections",
+      "purpose": "Addresses the counter-argument that this is merely standard risk management by emphasizing the need for architectural enforcement over mere policy."
+    },
+    {
+      "title": "A framework for the person signing the check",
+      "purpose": "Provides three specific questions for evaluating AI vendors based on the Kant-Mill-Knight framework."
+    },
+    {
+      "title": "A caveat",
+      "purpose": "Qualifies the argument by noting that while the framework may explain failures in production-level AI, it does not account for all general AI project failures."
+    },
+    {
+      "title": "Zillow Offers, 2021 — uncertainty priced as risk.",
+      "purpose": "Demonstrates the cost of treating Knightian uncertainty as calculable risk."
+    },
+    {
+      "title": "Knight Capital, 2012 — a signal with no structural gate.",
+      "purpose": "Demonstrates the cost of having an epistemic signal without a structurally enforced human checkpoint."
+    },
+    {
+      "title": "For those signing the check",
+      "purpose": "Summarizes the consequences of failing to make a deliberate architectural decision regarding autonomy."
+    },
+    {
+      "title": "A note from the author.",
+      "purpose": "Explains the purpose of the newsletter and outlines future content."
+    }
+  ],
+  "cases": [
+    {
+      "name": "Zillow Offers",
+      "tag": "real",
+      "section": "Zillow Offers, 2021 — uncertainty priced as risk."
+    },
+    {
+      "name": "Knight Capital",
+      "tag": "real",
+      "section": "Knight Capital, 2012 — a signal with no structural gate."
+    }
+  ],
+  "facts": [
+    {
+      "id": "F001",
+      "section": 1,
+      "kind": "date",
+      "statement": "The article was published on July 30, 2026.",
+      "quote": "Jul 30, 2026",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F002",
+      "section": 1,
+      "kind": "named_event",
+      "statement": "In 2025, researchers at MIT’s Project NANDA examined more than 300 enterprise generative AI initiatives.",
+      "quote": "In 2025, researchers at MIT’s Project NANDA examined more than 300 enterprise generative AI initiatives",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F003",
+      "section": 1,
+      "kind": "number",
+      "statement": "MIT’s Project NANDA interviewed 52 executives.",
+      "quote": "interviewed 52 executives",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F004",
+      "section": 1,
+      "kind": "number",
+      "statement": "MIT’s Project NANDA surveyed 153 senior leaders across industries.",
+      "quote": "and surveyed 153 senior leaders across industries.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F005",
+      "section": 1,
+      "kind": "quotation",
+      "statement": "MIT’s Project NANDA found that roughly 95 percent of enterprise generative AI pilots failed to produce measurable business value.",
+      "quote": "“roughly 95 percent of enterprise generative AI pilots failed to produce measurable business value”.¹",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        1
+      ],
+      "split": false
+    },
+    {
+      "id": "F006",
+      "section": 1,
+      "kind": "attribution",
+      "statement": "Boston Consulting Group conducted research in 2025.",
+      "quote": "Boston Consulting Group’s 2025 research",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        2
+      ],
+      "split": false
+    },
+    {
+      "id": "F007",
+      "section": 1,
+      "kind": "number",
+      "statement": "Around 60 percent of companies reported hardly any material value from their AI investments according to BCG.",
+      "quote": "puts the number of companies reporting “hardly any material value” from their AI investments at around 60 percent",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        2
+      ],
+      "split": false
+    },
+    {
+      "id": "F008",
+      "section": 1,
+      "kind": "number",
+      "statement": "74 percent of companies showed no tangible value from AI investments according to BCG.",
+      "quote": "with 74 percent showing no tangible value at all.²",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        2
+      ],
+      "split": false
+    },
+    {
+      "id": "F009",
+      "section": 1,
+      "kind": "attribution",
+      "statement": "RAND Corporation performed an analysis in 2025.",
+      "quote": "RAND Corporation’s 2025 analysis",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        3
+      ],
+      "split": false
+    },
+    {
+      "id": "F010",
+      "section": 1,
+      "kind": "number",
+      "statement": "RAND Corporation found that roughly 80 percent of enterprise AI projects fail to deliver promised business value.",
+      "quote": "found that roughly 80 percent of enterprise AI projects fail to deliver the business value promised for them.³",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        3
+      ],
+      "split": false
+    },
+    {
+      "id": "F011",
+      "section": 1,
+      "kind": "attribution",
+      "statement": "Gartner surveyed infrastructure and operations leaders in April 2026.",
+      "quote": "Gartner, surveying infrastructure and operations leaders in April 2026",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        4
+      ],
+      "split": false
+    },
+    {
+      "id": "F012",
+      "section": 1,
+      "kind": "number",
+      "statement": "Gartner found that only 28 percent of AI use cases fully succeed and meet ROI expectations.",
+      "quote": "found that only 28 percent of AI use cases fully succeed and meet their return-on-investment expectations.⁴",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        4
+      ],
+      "split": false
+    },
+    {
+      "id": "F013",
+      "section": 1,
+      "kind": "other",
+      "statement": "The word is autonomous.",
+      "quote": "The word is autonomous.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F014",
+      "section": 2,
+      "kind": "attribution",
+      "statement": "Every enterprise AI vendor’s pitch deck uses the word autonomous.",
+      "quote": "Every enterprise AI vendor’s pitch deck uses it.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F015",
+      "section": 2,
+      "kind": "quotation",
+      "statement": "Vendors use terms like “Autonomous agents.”, “Autonomous workflows.”, and “The Autonomous Enterprise.”",
+      "quote": "“Autonomous agents.” “Autonomous workflows.” “The Autonomous Enterprise.”",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F016",
+      "section": 2,
+      "kind": "other",
+      "statement": "The term appears in board decks, in RFPs, and in line items signed by CFOs.",
+      "quote": "It shows up in board decks, in RFPs, in the line item a CFO signs off on.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F017",
+      "section": 2,
+      "kind": "other",
+      "statement": "Systems can flag, score, recommend, draft, and rank.",
+      "quote": "it can flag, score, recommend, draft, and rank.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F018",
+      "section": 2,
+      "kind": "other",
+      "statement": "A human still approves, overrides, and signs.",
+      "quote": "A human still approves, still overrides, still signs.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F019",
+      "section": 3,
+      "kind": "attribution",
+      "statement": "Immanuel Kant wrote Groundwork of the Metaphysics of Morals in 1785.",
+      "quote": "Immanuel Kant’s Groundwork of the Metaphysics of Morals (1785) is where the modern philosophical concept of autonomy gets its rigorous definition",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F020",
+      "section": 3,
+      "kind": "other",
+      "statement": "For Kant, autonomy requires two components.",
+      "quote": "For Kant, autonomy is not simply “acting without being told what to do.” It has two components, and both have to be present.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F021",
+      "section": 3,
+      "kind": "quotation",
+      "statement": "The first component of autonomy is self-legislation through reason.",
+      "quote": "1. Self-legislation through reason.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F022",
+      "section": 3,
+      "kind": "other",
+      "statement": "Self-legislation through reason means the agent generates its own governing principle by reasoning about the situation rather than executing a pre-written rule.",
+      "quote": "The agent has to generate its own governing principle by reasoning about the situation, not simply execute a rule someone else wrote for it in advance.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F023",
+      "section": 3,
+      "kind": "quotation",
+      "statement": "The second component of autonomy is that the agent must act on that self-generated principle.",
+      "quote": "2. The agent has to actually act on that self-generated principle.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F024",
+      "section": 3,
+      "kind": "other",
+      "statement": "In Kant's sense, autonomy requires both judgment and committed action.",
+      "quote": "Judgment alone isn’t autonomy in Kant’s sense. Judgment plus committed action is.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F025",
+      "section": 3,
+      "kind": "other",
+      "statement": "A model that ingests a contract, reasons over ambiguous clauses, and produces a risk score with a confidence interval is performing reasoning under uncertainty.",
+      "quote": "A model that ingests a contract, reasons over ambiguous clauses, and produces a risk score with a confidence interval is doing real reasoning under uncertainty.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F026",
+      "section": 3,
+      "kind": "other",
+      "statement": "If a human must approve a risk score before an action occurs, the system stops one step short of Kant's second requirement.",
+      "quote": "However, if a human still has to click approve before that risk score becomes an action, before a contract gets flagged, a payment gets held, or a case gets escalated, then this system has stopped one step short of Kant’s second requirement.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F027",
+      "section": 4,
+      "kind": "attribution",
+      "statement": "John Stuart Mill wrote the Principles of Political Economy in 1848.",
+      "quote": "John Stuart Mill tells you where it has to stop. Mill’s account of the limits of intervention, in the Principles of Political Economy (1848), Book V, Chapter XI",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F028",
+      "section": 4,
+      "kind": "quotation",
+      "statement": "Mill's Chapter XI is titled “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.”",
+      "quote": "“Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.”",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        5
+      ],
+      "split": false
+    },
+    {
+      "id": "F029",
+      "section": 4,
+      "kind": "other",
+      "statement": "In Mill's case, the actor was the government.",
+      "quote": "The actor in Mill’s case was the government",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F030",
+      "section": 4,
+      "kind": "other",
+      "statement": "In the context of an enterprise, the actor could be a regulator or an internal risk function.",
+      "quote": "in ours, a regulator, or an internal risk function applies just as well.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F031",
+      "section": 4,
+      "kind": "attribution",
+      "statement": "Mill's answer is not simply \"never\" or \"whenever convenient.\"",
+      "quote": "Mill’s answer isn’t “never” and it isn’t “whenever convenient”",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F032",
+      "section": 4,
+      "kind": "other",
+      "statement": "Mill provides a boundary condition built around cases where the affected party cannot adequately judge or protect their own interest in the transaction.",
+      "quote": "but a genuinely worked-through boundary condition, built around cases where the person or party affected by a decision cannot adequately judge or protect their own interest in the transaction.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F033",
+      "section": 4,
+      "kind": "attribution",
+      "statement": "Mill recommends that a competent adult who is freely choosing is the best judge of their own interest.",
+      "quote": "Mill recommends that a competent adult, freely choosing, is the best judge of their own interest",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F034",
+      "section": 4,
+      "kind": "other",
+      "statement": "There are extraordinary situations where the presumption of self-judgment breaks down and intervention becomes the reasonable default.",
+      "quote": "but there are situations where this presumption breaks down, and in those extra-ordinary situations, intervention becomes the reasonable default rather than the exception.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F035",
+      "section": 5,
+      "kind": "attribution",
+      "statement": "Frank Knight wrote Risk, Uncertainty, and Profit in 1921.",
+      "quote": "Frank Knight’s Risk, Uncertainty, and Profit (1921) is a founding text of modern economic theory of the firm, and Part III of the book draws a distinction that turns out to matter enormously for how ~~you should~~ I would architect an “autonomous” system.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        6
+      ],
+      "split": false
+    },
+    {
+      "id": "F036",
+      "section": 5,
+      "kind": "other",
+      "statement": "Knight separates the concepts of risk and uncertainty.",
+      "quote": "Knight separates two things that we casually conflate under the single word “risk”:",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F037",
+      "section": 5,
+      "kind": "quotation",
+      "statement": "Knight defines risk as a situation with a knowable or estimable probability distribution over outcomes.",
+      "quote": "Risk, in Knight’s precise sense, is a situation with a knowable, or at least estimable, probability distribution over outcomes.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F038",
+      "section": 5,
+      "kind": "other",
+      "statement": "Because risk is measurable, it is insurable.",
+      "quote": "Because it’s measurable, it’s insurable.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": true
+    },
+    {
+      "id": "F039",
+      "section": 5,
+      "kind": "other",
+      "statement": "Because risk is insurable, it is priceable.",
+      "quote": "Because it’s insurable, it’s priceable.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": true
+    },
+    {
+      "id": "F040",
+      "section": 5,
+      "kind": "other",
+      "statement": "Because risk is priceable, it is automatable.",
+      "quote": "And because it’s priceable, it’s automatable.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": true
+    },
+    {
+      "id": "F041",
+      "section": 5,
+      "kind": "other",
+      "statement": "A risk decision can be handed to a statistical model, a confidence threshold, or an actuarial table.",
+      "quote": "You can hand a risk decision to a statistical model, a confidence threshold, an actuarial table, and the decision gets cheaper and more consistent, not riskier, by doing so.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F042",
+      "section": 5,
+      "kind": "other",
+      "statement": "Knight defines uncertainty as situations with no reliable probability distribution.",
+      "quote": "Uncertainty is what economists now call Knightian uncertainty and it describes situations with no reliable probability distribution.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F043",
+      "section": 5,
+      "kind": "other",
+      "statement": "Knightian uncertainty involves genuinely novel circumstances where assigning a clean probability misrepresents the lack of knowledge.",
+      "quote": "Genuinely novel circumstances where the very act of trying to assign a clean probability misrepresents how little is actually known.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F044",
+      "section": 5,
+      "kind": "attribution",
+      "statement": "Knight's central claim is that profit exists because someone must bear uncertainty.",
+      "quote": "Knight’s central claim is that profit itself exists because someone has to bear this second thing called uncertainty.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": true
+    },
+    {
+      "id": "F045",
+      "section": 5,
+      "kind": "other",
+      "statement": "If uncertainty could be priced like ordinary risk, competition would price the profit away.",
+      "quote": "If uncertainty could be priced like ordinary risk, competition would price the profit away but the fact that profit persists is evidence that some uncertainty resists being reduced to a number.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F046",
+      "section": 5,
+      "kind": "other",
+      "statement": "The persistence of profit is evidence that some uncertainty resists being reduced to a number.",
+      "quote": "but the fact that profit persists is evidence that some uncertainty resists being reduced to a number.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F047",
+      "section": 5,
+      "kind": "other",
+      "statement": "An AI system's confidence score or SHAP-style explainability output converts a decision into calculable risk.",
+      "quote": "A well-built AI system’s confidence score or SHAP-style explainability output actually is a system converting a decision into calculable risk, a number, a distribution, a threshold that a model can be confident about.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F048",
+      "section": 5,
+      "kind": "other",
+      "statement": "A judgment call with no clean precedent where the downside is large, hard to reverse, and falls on someone who didn't choose to bear it is an example of this.",
+      "quote": "A judgment call with no clean precedent, where the downside is large, hard to reverse, and falls on someone who didn’t choose to bear it.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F049",
+      "section": 5,
+      "kind": "quotation",
+      "statement": "The gate is the system correctly identifying where risk ends and uncertainty begins.",
+      "quote": "“The gate isn’t the system being cautious. It’s the system correctly identifying where risk ends and uncertainty begins.”",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F050",
+      "section": 6,
+      "kind": "other",
+      "statement": "Several countries are in the process of legislating AI governance frameworks into law.",
+      "quote": "Several countries are in the process of legislating AI governance frameworks into law",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F051",
+      "section": 6,
+      "kind": "other",
+      "statement": "The EU AI Act has been around the longest, though it is not yet fully enforced.",
+      "quote": "but the EU AI Act has been around the longest, though it is yet to be fully enforced.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F052",
+      "section": 6,
+      "kind": "attribution",
+      "statement": "Article 14 of the EU AI Act requires high-risk AI systems to be designed for effective human oversight.",
+      "quote": "Article 14 of the EU AI Act requires that high-risk AI systems be designed so that a person can effectively oversee them, understand the system’s capabilities and limitations, be able to intervene, be able to override a decision before it causes harm.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        7
+      ],
+      "split": false
+    },
+    {
+      "id": "F053",
+      "section": 6,
+      "kind": "other",
+      "statement": "Article 14 requires that a person can understand the system's capabilities and limitations.",
+      "quote": "understand the system’s capabilities and limitations",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        7
+      ],
+      "split": false
+    },
+    {
+      "id": "F054",
+      "section": 6,
+      "kind": "other",
+      "statement": "Article 14 requires that a person can intervene and override a decision before harm occurs.",
+      "quote": "be able to intervene, be able to override a decision before it causes harm.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        7
+      ],
+      "split": false
+    },
+    {
+      "id": "F055",
+      "section": 6,
+      "kind": "number",
+      "statement": "Under Article 99, breaches of high-risk provider and deployer obligations can carry fines of up to €15 million or 3 percent of total worldwide annual turnover, whichever is higher.",
+      "quote": "Under Article 99, breaches of high-risk provider and deployer obligations, including the human-oversight requirements Article 14 sets out, carry fines of up to €15 million or 3 percent of the violating company’s total worldwide annual turnover, whichever figure is higher.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        8
+      ],
+      "split": false
+    },
+    {
+      "id": "F056",
+      "section": 6,
+      "kind": "number",
+      "statement": "Violations of prohibited practices under Article 5 can carry fines of up to €35 million or 7 percent of global turnover.",
+      "quote": "Separately, violations of the Act’s outright-prohibited practices under Article 5 carry a substantially higher ceiling: up to €35 million or 7 percent of global turnover.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        9
+      ],
+      "split": false
+    },
+    {
+      "id": "F057",
+      "section": 6,
+      "kind": "number",
+      "statement": "For a company with roughly €500 million in annual global turnover, the 3 percent Article 14-adjacent tier could reach approximately €15 million.",
+      "quote": "For context on scale, a company with roughly €500 million in annual global turnover, the 3 percent Article 14-adjacent tier alone could reach ~€15 million, the fixed cap becomes the binding number below that revenue threshold, and the percentage becomes binding above it.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F058",
+      "section": 6,
+      "kind": "other",
+      "statement": "Actual penalties are set by national authorities within the statutory maximums.",
+      "quote": "Actual penalties are set by national authorities within these ceilings",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        10
+      ],
+      "split": false
+    },
+    {
+      "id": "F059",
+      "section": 6,
+      "kind": "other",
+      "statement": "Enforcement history under the EU AI Act is still thin.",
+      "quote": "enforcement history under the Act is still thin",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        10
+      ],
+      "split": false
+    },
+    {
+      "id": "F060",
+      "section": 6,
+      "kind": "other",
+      "statement": "The high-risk provisions in Annex III have been deferred to a December 2027 application date.",
+      "quote": "because the relevant high-risk provisions (Annex III) have now been deferred to a December 2027 application date under the EU’s Digital Omnibus process, as of this writing.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        10
+      ],
+      "split": false
+    },
+    {
+      "id": "F061",
+      "section": 6,
+      "kind": "other",
+      "statement": "Primary and secondary sources on Article 14's drafting discuss risk to health, safety, and fundamental rights, and human agency.",
+      "quote": "Every primary and secondary source I reviewed on Article 14’s drafting discusses it in terms of risk to health, safety, and fundamental rights, and human agency, none mention Knight, uncertainty economics, or anything resembling his specific vocabulary.",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "id": "F062",
+      "section": 7,
+      "kind": "attribution",
+      "statement": "The author found no evidence that the EU AI Act drafters read Frank Knight.",
+      "quote": "I have found no evidence (I looked specifically for it) that the drafters of the EU AI Act read Frank Knight",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "id": "F063",
+      "section": 7,
+      "kind": "attribution",
+      "statement": "Every primary and secondary source reviewed on Article 14's drafting discusses risk to health, safety, fundamental rights, and human agency.",
+      "quote": "Every primary and secondary source I reviewed on Article 14’s drafting discusses it in terms of risk to health, safety, and fundamental rights, and human agency",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "id": "F064",
+      "section": 7,
+      "kind": "other",
+      "statement": "None of the reviewed sources on Article 14 mention Knight, uncertainty economics, or his specific vocabulary.",
+      "quote": "none mention Knight, uncertainty economics, or anything resembling his specific vocabulary.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "id": "F065",
+      "section": 7,
+      "kind": "attribution",
+      "statement": "Mill, working in political economy in 1848, identifies the ethical case for intervention where an actor cannot be trusted to judge or protect their own interest.",
+      "quote": "Mill, working in political economy in 1848, identifies the ethical case for intervention where an actor cannot be trusted to judge or protect their own interest.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "id": "F066",
+      "section": 7,
+      "kind": "attribution",
+      "statement": "Knight, working in economic theory in 1921, identifies the economic case for the boundary where a decision stops being priceable.",
+      "quote": "Knight, working in economic theory in 1921, identifies the economic case for the same boundary, the point where a decision stops being priceable.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "id": "F067",
+      "section": 7,
+      "kind": "attribution",
+      "statement": "The EU AI Act, in 2024, requires human oversight at the point where a high-risk decision could cause harm despite other safeguards.",
+      "quote": "The EU AI Act, in 2024, without citing either of them, requires human oversight at functionally the same point, where a high-risk decision could cause harm that persists despite every other safeguard the Act requires.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "id": "F068",
+      "section": 8,
+      "kind": "other",
+      "statement": "The objection is that this is just risk management with a philosophy argument attached.",
+      "quote": "The objection:\n\n“This is just risk management with a philosophy argument attached.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F069",
+      "section": 8,
+      "kind": "other",
+      "statement": "Enterprises have been distinguishing insurable risk from uninsurable exposure since before Knight wrote his work.",
+      "quote": "Enterprises have been distinguishing insurable risk from uninsurable exposure since long before Knight wrote it down",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F070",
+      "section": 8,
+      "kind": "other",
+      "statement": "Calling it Kantian does not change the compliance checklist.",
+      "quote": "and calling it Kantian doesn’t change the compliance checklist.”",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F071",
+      "section": 8,
+      "kind": "other",
+      "statement": "Actuaries, underwriters, and enterprise risk officers have operationalized a distinction similar to the risk/uncertainty distinction for as long as insurance markets have existed.",
+      "quote": "Actuaries, underwriters, and enterprise risk officers have operationalized something like the risk/uncertainty distinction for as long as insurance markets have existed, usually without citing Knight by name and often without needing to.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F072",
+      "section": 8,
+      "kind": "other",
+      "statement": "A human underwriter distinguishes risk from uncertainty in their head, applies it case by case, and can explain decisions.",
+      "quote": "A human underwriter who correctly distinguishes risk from uncertainty carries that judgment in their head, applies it case by case, and can explain a specific decision if asked.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F073",
+      "section": 10,
+      "kind": "other",
+      "statement": "The studies mentioned do not measure the cost of misdrawing the autonomy boundary.",
+      "quote": "These studies do not measure “the cost of misdrawing the autonomy boundary.”",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced (paragraph)",
+      "sources": [
+        12,
+        13
+      ],
+      "split": false
+    },
+    {
+      "id": "F074",
+      "section": 10,
+      "kind": "other",
+      "statement": "The studies measure overall AI project failure.",
+      "quote": "They measure overall AI project failure",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced",
+      "sources": [
+        12,
+        13
+      ],
+      "split": false
+    },
+    {
+      "id": "F075",
+      "section": 10,
+      "kind": "other",
+      "statement": "Commonly cited root causes for AI project failure include poor data quality, weak organizational change management, unclear ownership, and infrastructure gaps.",
+      "quote": "the most commonly cited root causes in the underlying research range from poor data quality, weak organizational change management, unclear ownership, to infrastructure gaps",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced",
+      "sources": [
+        12,
+        13
+      ],
+      "split": true
+    },
+    {
+      "id": "F076",
+      "section": 10,
+      "kind": "other",
+      "statement": "Poor data quality, weak organizational change management, unclear ownership, and infrastructure gaps are often ranked above governance-architecture questions.",
+      "quote": "all showing up as leading factors, often ranked above governance-architecture questions specifically.",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced",
+      "sources": [
+        12,
+        13
+      ],
+      "split": false
+    },
+    {
+      "id": "F077",
+      "section": 11,
+      "kind": "named_event",
+      "statement": "Zillow's 'Zestimate' algorithm was built on a large historical dataset of comparable sales.",
+      "quote": "Zillow’s “Zestimate” algorithm, built on a large historical dataset of comparable sales, had functioned for years as a reasonably reliable valuation tool and a genuinely risk-type problem, with a real historical base rate to draw on.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F078",
+      "section": 11,
+      "kind": "other",
+      "statement": "The Zestimate algorithm functioned for years as a reasonably reliable valuation tool and a risk-type problem.",
+      "quote": "Zillow’s “Zestimate” algorithm, built on a large historical dataset of comparable sales, had functioned for years as a reasonably reliable valuation tool and a genuinely risk-type problem, with a real historical base rate to draw on.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F079",
+      "section": 11,
+      "kind": "named_event",
+      "statement": "In 2018, Zillow extended the Zestimate model to generate automatic cash offers to buy homes at scale.",
+      "quote": "In 2018 Zillow extended that same model into a much harder decision, using it to generate automatic cash offers to buy homes at scale, forecasting resale value three to six months forward, through extraordinary volatility of the housing market.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F080",
+      "section": 11,
+      "kind": "other",
+      "statement": "The model used for cash offers forecasted resale value three to six months forward.",
+      "quote": "In 2018 Zillow extended that same model into a much harder decision, using it to generate automatic cash offers to buy homes at scale, forecasting resale value three to six months forward, through extraordinary volatility of the housing market.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F081",
+      "section": 11,
+      "kind": "other",
+      "statement": "The housing market experienced extraordinary volatility during this period.",
+      "quote": "In 2018 Zillow extended that same model into a much harder decision, using it to generate automatic cash offers to buy homes at scale, forecasting resale value three to six months forward, through extraordinary volatility of the housing market.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F082",
+      "section": 11,
+      "kind": "number",
+      "statement": "By November 2021, Zillow disclosed a approximately $304 million inventory write-down for Q3.",
+      "quote": "By November 2021, the company disclosed a ~$304 million inventory write-down for Q3 alone",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "id": "F083",
+      "section": 11,
+      "kind": "attribution",
+      "statement": "Bloomberg reported total expected write-downs of up to approximately $569 million.",
+      "quote": "with Bloomberg reporting total expected write-downs of up to ~$569 million as the unit wound down",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "id": "F084",
+      "section": 11,
+      "kind": "number",
+      "statement": "Zillow had a approximately 25% reduction in company-wide headcount.",
+      "quote": "alongside a ~25% reduction in company-wide headcount.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "id": "F085",
+      "section": 11,
+      "kind": "quotation",
+      "statement": "CEO Rich Barton stated that the unpredictability in forecasting home prices far exceeds what they anticipated.",
+      "quote": "“the unpredictability in forecasting home prices far exceeds what we anticipated.”",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        15
+      ],
+      "split": false
+    },
+    {
+      "id": "F086",
+      "section": 12,
+      "kind": "other",
+      "statement": "Knight Capital and the economist Frank Knight are unrelated.",
+      "quote": "(Knight Capital and Frank Knight the economist are unrelated)",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F087",
+      "section": 12,
+      "kind": "date",
+      "statement": "A software deployment error at Knight Capital Group occurred on August 1, 2012.",
+      "quote": "On August 1, 2012, a software deployment error at Knight Capital Group caused its automated trading system to flood the market with unintended orders for roughly 45 minutes before the position could be fully stopped.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        16
+      ],
+      "split": false
+    },
+    {
+      "id": "F088",
+      "section": 12,
+      "kind": "other",
+      "statement": "The error caused the automated trading system to flood the market with unintended orders for roughly 45 minutes.",
+      "quote": "On August 1, 2012, a software deployment error at Knight Capital Group caused its automated trading system to flood the market with unintended orders for roughly 45 minutes before the position could be fully stopped.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        16
+      ],
+      "split": true
+    },
+    {
+      "id": "F089",
+      "section": 12,
+      "kind": "number",
+      "statement": "Knight Capital recorded a pre-tax trading loss of approximately $440 million by the time the error was unwound.",
+      "quote": "By the time it was unwound, Knight recorded a pre-tax trading loss of approximately $440 million, more than its prior quarter’s total revenue, forcing it to secure roughly $400 million in emergency financing within days to avoid collapse, and leading to its acquisition within months.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        16
+      ],
+      "split": false
+    },
+    {
+      "id": "F090",
+      "section": 12,
+      "kind": "number",
+      "statement": "The loss was more than the company's prior quarter's total revenue.",
+      "quote": "By the time it was unwound, Knight recorded a pre-tax trading loss of approximately $440 million, more than its prior quarter’s total revenue, forcing it to secure roughly $400 million in emergency financing within days to avoid collapse, and leading to its acquisition within months.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        16
+      ],
+      "split": false
+    },
+    {
+      "id": "F091",
+      "section": 12,
+      "kind": "number",
+      "statement": "Knight Capital secured roughly $400 million in emergency financing within days to avoid collapse.",
+      "quote": "By the time it was unwound, Knight recorded a pre-tax trading loss of approximately $440 million, more than its prior quarter’s total revenue, forcing it to secure roughly $400 million in emergency financing within days to avoid collapse, and leading to its acquisition within months.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        16
+      ],
+      "split": false
+    },
+    {
+      "id": "F092",
+      "section": 12,
+      "kind": "other",
+      "statement": "Knight Capital was acquired within months of the error.",
+      "quote": "By the time it was unwound, Knight recorded a pre-tax trading loss of approximately $440 million, more than its prior quarter’s total revenue, forcing it to secure roughly $400 million in emergency financing within days to avoid collapse, and leading to its acquisition within months.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        16
+      ],
+      "split": false
+    },
+    {
+      "id": "F093",
+      "section": 12,
+      "kind": "attribution",
+      "statement": "The SEC fined Knight Capital $12 million in October 2013.",
+      "quote": "In October 2013, the SEC fined Knight Capital $12 million for violating market-access control requirements and the SEC’s own findings noted that Knight’s systems had generated automated alerts flagging problems before the market even opened that morning, but those warnings were never escalated to a point where a human could halt the deployment before it went live.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        17
+      ],
+      "split": false
+    },
+    {
+      "id": "F094",
+      "section": 12,
+      "kind": "other",
+      "statement": "The fine was for violating market-access control requirements.",
+      "quote": "In October 2013, the SEC fined Knight Capital $12 million for violating market-access control requirements and the SEC’s own findings noted that Knight’s systems had generated automated alerts flagging problems before the market even opened that morning, but those warnings were never escalated to a point where a human could halt the deployment before it went live.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        17
+      ],
+      "split": false
+    },
+    {
+      "id": "F095",
+      "section": 12,
+      "kind": "other",
+      "statement": "The SEC's findings noted that Knight's systems generated automated alerts flagging problems before the market opened that morning.",
+      "quote": "In October 2013, the SEC fined Knight Capital $12 million for violating market-access control requirements and the SEC’s own findings noted that Knight’s systems had generated automated alerts flagging problems before the market even opened that morning, but those warnings were never escalated to a point where a human could halt the deployment before it went live.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        17
+      ],
+      "split": false
+    },
+    {
+      "id": "F096",
+      "section": 12,
+      "kind": "other",
+      "statement": "The automated warnings were never escalated to a point where a human could halt the deployment before it went live.",
+      "quote": "In October 2013, the SEC fined Knight Capital $12 million for violating market-access control requirements and the SEC’s own findings noted that Knight’s systems had generated automated alerts flagging problems before the market even opened that morning, but those warnings were never escalated to a point where a human could halt the deployment before it went live.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        17
+      ],
+      "split": false
+    },
+    {
+      "id": "F097",
+      "section": 13,
+      "kind": "other",
+      "statement": "The person discovering the cost could be a regulator applying an Article 99 fine.",
+      "quote": "That’s true whether the “someone” is a regulator applying an Article 99 fine, an auditor asking for a decision trail that was never built to answer their specific question, or a board asking why a six-figure AI program produced a working demo and no measurable return.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F098",
+      "section": 13,
+      "kind": "other",
+      "statement": "The person discovering the cost could be an auditor asking for a decision trail that was never built for their question.",
+      "quote": "That’s true whether the “someone” is a regulator applying an Article 99 fine, an auditor asking for a decision trail that was never built to answer their specific question, or a board asking why a six-figure AI program produced a working demo and no measurable return.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "id": "F099",
+      "section": 13,
+      "kind": "other",
+      "statement": "The person discovering the cost could be a board asking why a six-figure AI program produced a working demo but no measurable return.",
+      "quote": "That’s true whether the “someone” is a regulator applying an Article 99 fine, an auditor asking for a decision trail that was never built to answer their specific question, or a board asking why a six-figure AI program produced a working demo and no measurable return.",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    }
+  ],
+  "analysis": [
+    {
+      "id": "A001",
+      "section": 1,
+      "statement": "The finding that 95 percent of pilots failed is not a fringe result.",
+      "quote": "That is not a fringe result.",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A002",
+      "section": 1,
+      "statement": "The disagreement between these numbers is informative.",
+      "quote": "That disagreement is itself informative",
+      "uses": [
+        "F005",
+        "F007",
+        "F008",
+        "F010",
+        "F012"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A003",
+      "section": 1,
+      "statement": "The disagreement means the failure is structural rather than a single measurable bug.",
+      "quote": "it means the failure isn’t a single measurable bug, it’s structural.",
+      "uses": [
+        "F005",
+        "F007",
+        "F008",
+        "F010",
+        "F012"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A004",
+      "section": 1,
+      "statement": "A specific structural cause exists that has little to do with model quality and everything to do with an undefined word.",
+      "quote": "A specific structural cause sits underneath a meaningful share of it and it has almost nothing to do with model quality, and everything to do with a word nobody has bothered to define precisely before spending money on it.",
+      "uses": [
+        "F005",
+        "F007",
+        "F008",
+        "F010",
+        "F012"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A005",
+      "section": 2,
+      "statement": "If asked what a system can decide without a human, the honest answer shows the claim of autonomy collapses.",
+      "quote": "And in the vast majority of cases, if you ask what the system can decide without a human, the honest answer collapses the claim: it can flag, score, recommend, draft, and rank.",
+      "uses": [
+        "F014"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A006",
+      "section": 2,
+      "statement": "The lack of true autonomy is not necessarily an engineering failure and may be a deliberate design choice.",
+      "quote": "That’s not a failure of engineering, in fact, it might even be good engineering, deliberately built that way.",
+      "uses": [
+        "F017",
+        "F018"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A007",
+      "section": 2,
+      "statement": "The word “autonomous” is being used to describe well-instrumented automation.",
+      "quote": "But it means the word “autonomous” is being used to describe something closer to well-instrumented automation, and the gap between the label and the reality is not cosmetic.",
+      "uses": [
+        "F014",
+        "F017",
+        "F018"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A008",
+      "section": 2,
+      "statement": "Budget holders are paying to close the gap between the label and the reality without knowing it.",
+      "quote": "It’s the gap a budget holder is paying to close, without knowing they’re paying for it.",
+      "uses": [
+        "c8"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A009",
+      "section": 2,
+      "statement": "The gap between the label and reality has economic significance beyond semantics.",
+      "quote": "This gap significantly matters economically rather than just semantically.",
+      "uses": [
+        "c8"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A010",
+      "section": 2,
+      "statement": "Approving an AI budget implicitly involves pricing how many labor-hours are replaced and how much residual risk remains with a human.",
+      "quote": "If you’re the person who approves an AI budget, you are implicitly pricing two different things every time you sign off on an “autonomous” system: 1. how many labor-hours does this replace, 2. how much residual risk does this leave with a human.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A011",
+      "section": 2,
+      "statement": "Incorrectly defining autonomy leads to incorrect pricing of labor replacement and residual risk.",
+      "quote": "Get the definition of autonomy wrong, and you get both numbers wrong.",
+      "uses": [
+        "c11"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A012",
+      "section": 2,
+      "statement": "One error is overpaying for automation that is marketed as autonomy.",
+      "quote": "You will either overpay for automation dressed up as autonomy (paying for a promise the architecture never intended to keep),",
+      "uses": [
+        "c12"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A013",
+      "section": 2,
+      "statement": "Another error is underpricing the liability of a system making unapproved judgment calls.",
+      "quote": "or you’ll underprice the liability sitting behind a system that’s making judgment calls nobody actually signed off on catching.",
+      "uses": [
+        "c12"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A014",
+      "section": 2,
+      "statement": "Both errors are architecture failures with associated costs that do not appear on pitch decks.",
+      "quote": "Both are architecture failures with dollar amounts attached. Neither shows up on the pitch deck.",
+      "uses": [
+        "c13",
+        "c14"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A015",
+      "section": 3,
+      "statement": "Kant's definition of autonomy is stricter than what most product marketing implies.",
+      "quote": "and it’s a stricter bar than most product marketing implies.",
+      "uses": [
+        "F019"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A016",
+      "section": 3,
+      "statement": "Casual usage often drops the requirement of committed action.",
+      "quote": "This is the part that gets dropped in casual usage.",
+      "uses": [
+        "F024"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A017",
+      "section": 3,
+      "statement": "Mapping Kant's requirements onto modern AI systems provides useful insights.",
+      "quote": "Map that onto a modern AI system and something useful happens.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A018",
+      "section": 3,
+      "statement": "Reasoning under uncertainty is not simple if-this-then-that automation, but it meets the first Kantian bar.",
+      "quote": "This is not “automation” in the simple if-this-then-that sense, but it clears the first bar.",
+      "uses": [
+        "F025"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A019",
+      "section": 3,
+      "statement": "Such a system has epistemic agency but lacks executive agency because it cannot commit to acting on its judgment.",
+      "quote": "It has epistemic agency, it can form a judgment but does not have executive agency, it cannot commit to acting on that judgment.",
+      "uses": [
+        "F026"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A020",
+      "section": 3,
+      "statement": "The distinction between epistemic and executive agency is more precise than asking if the work is done by AI or a human.",
+      "quote": "I found this distinction to be more precise and useful than “is this AI or is it a human doing the work”.",
+      "uses": [
+        "c13"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A021",
+      "section": 3,
+      "statement": "The author objects to labeling recommendation engines as autonomous without qualification.",
+      "quote": "This is the reason I push back on anyone who labels a well-built recommendation engine “autonomous” without qualification.",
+      "uses": [
+        "c13"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A022",
+      "section": 3,
+      "statement": "The author's objection is to the label, not the system itself.",
+      "quote": "I’m not criticizing the system, I’m objecting to the label, and the label is what carries the price.",
+      "uses": [
+        "c15"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A023",
+      "section": 4,
+      "statement": "Mill's work addresses the question of when it is legitimate for an actor to intervene in an enterprise's autonomous decision-making.",
+      "quote": "This is Mill working through, at length, and with real nuance, exactly the question any AI governance framework has to answer: “when is it legitimate for an actor to intervene in an enterprise’s autonomous decision-making?”.",
+      "uses": [
+        "F027"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A024",
+      "section": 4,
+      "statement": "Mill's logic provides the ethical and political layer for human-oversight requirements.",
+      "quote": "That’s the ethical and political layer underneath a human-oversight requirement.",
+      "uses": [
+        "F032",
+        "F034"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A025",
+      "section": 4,
+      "statement": "Mill's boundary condition maps precisely onto the EU AI Act.",
+      "quote": "And it happens to map with real precision onto a regulation that exists right now, the EU AI Act, but more on that later.",
+      "uses": [
+        "F032",
+        "F034"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A026",
+      "section": 5,
+      "statement": "The distinction in Knight's book is highly relevant to how an autonomous system should be architected.",
+      "quote": "Part III of the book draws a distinction that turns out to matter enormously for how ~~you should~~ I would architect an “autonomous” system.",
+      "uses": [
+        "F035"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A027",
+      "section": 5,
+      "statement": "Handing a risk decision to these tools makes the decision cheaper and more consistent rather than riskier.",
+      "quote": "You can hand a risk decision to a statistical model, a confidence threshold, an actuarial table, and the decision gets cheaper and more consistent, not riskier, by doing so.",
+      "uses": [
+        "F041"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A028",
+      "section": 5,
+      "statement": "A well-designed human-oversight gate should trigger when a decision is no longer reducible to a score and becomes something a model cannot responsibly price.",
+      "quote": "And a well-designed human-oversight gate fires precisely at the point where a decision stops being reducible to that kind of score and becomes something no model can responsibly price.",
+      "uses": [
+        "F047"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A029",
+      "section": 5,
+      "statement": "The design of a human-oversight gate is an expression of Knight's distinction in software.",
+      "quote": "That is not a coincidence of good design. It’s Knight’s distinction, expressed in software.",
+      "uses": [
+        "c16"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A030",
+      "section": 5,
+      "statement": "Knight's line explains why profit and legal liability exist.",
+      "quote": "The same line Knight used, a century ago, to explain why profit and legal liability exist as concepts at all.",
+      "uses": [
+        "F049"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A031",
+      "section": 5,
+      "statement": "A firm is pricing correctly when it automates the risk side and keeps a human accountable for the uncertainty side.",
+      "quote": "A firm that automates the risk side and keeps a human accountable for the uncertainty side isn’t hedging, it’s pricing correctly.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A032",
+      "section": 6,
+      "statement": "The author found no evidence that the EU AI Act drafters read Frank Knight or consciously built Article 14 on his risk/uncertainty distinction.",
+      "quote": "I have found no evidence (I looked specifically for it) that the drafters of the EU AI Act read Frank Knight, or that Article 14’s human-oversight requirement was consciously built on his risk/uncertainty distinction.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": [
+        "14"
+      ]
+    },
+    {
+      "id": "A033",
+      "section": 6,
+      "statement": "The convergence of Mill, Knight, and the EU AI Act suggests the boundary is a structural feature of decision-making under genuine uncertainty.",
+      "quote": "That’s either an enormous coincidence, or it’s evidence that this boundary is a structural feature of decision-making under genuine uncertainty, one that keeps reappearing, independently discovered, whenever someone thinks carefully enough about where judgment has to remain human.",
+      "uses": [
+        "F050",
+        "F051",
+        "F052",
+        "c35",
+        "c36",
+        "c42"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A034",
+      "section": 7,
+      "statement": "Three people from different disciplines, separated by 73 and 103 years, independently arrived at the same boundary.",
+      "quote": "What I found interesting is that three people, working in three different disciplines, separated by 73 and then another 103 years, independently arrived at the same boundary.",
+      "uses": [
+        "F062",
+        "F063",
+        "F064"
+      ],
+      "quote_found": true,
+      "untraced_numbers": [
+        "103",
+        "73"
+      ]
+    },
+    {
+      "id": "A035",
+      "section": 7,
+      "statement": "The convergence of these three independent findings suggests the boundary is a structural feature of decision-making under genuine uncertainty.",
+      "quote": "That’s either an enormous coincidence, or it’s evidence that this boundary is a structural feature of decision-making under genuine uncertainty, one that keeps reappearing, independently discovered, whenever someone thinks carefully enough about where judgment has to remain human.",
+      "uses": [
+        "c4",
+        "F065",
+        "F066",
+        "F067"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A036",
+      "section": 8,
+      "statement": "The author considers the objection to be a fair challenge that deserves an answer.",
+      "quote": "That’s a fair challenge, and it deserves a real answer.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A037",
+      "section": 8,
+      "statement": "The author is not attempting to create a new risk-management framework or claiming to have discovered a new practice.",
+      "quote": "I’m not attempting to devise a new risk-management framework and I’m not claiming to have discovered a new practice.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A038",
+      "section": 8,
+      "statement": "If an organization has a mature risk function that separates automatable exposure from judgment-requiring exposure, they are already doing the right thing, potentially using different vocabulary.",
+      "quote": "If your organization already has a mature risk function that correctly separates automatable exposure from judgment-requiring exposure, you’re already doing the right thing, maybe with a different vocabulary.",
+      "uses": [
+        "F036"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A039",
+      "section": 8,
+      "statement": "The objection misses a real point regarding the vocabulary gap in AI procurement and deployment.",
+      "quote": "But, your objection misses something real, specifically in the AI procurement and its resulting deployment context: the vocabulary gap is not cosmetic when you’re buying a system, not a policy.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A040",
+      "section": 8,
+      "statement": "An AI system must either have the risk/uncertainty distinction built into its architecture as a structural boundary or it does not.",
+      "quote": "An AI system however, either has that distinction built into its architecture as a structural boundary that a bad actor or a rushed deploy can’t quietly erode, or it doesn’t.",
+      "uses": [
+        "F036"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A041",
+      "section": 8,
+      "statement": "A vendor's sales team understanding Knight's distinction will not help if the software does not encode it.",
+      "quote": "No amount of a vendor’s sales team understanding Knight’s distinction personally, will help you if the software they’re selling doesn’t encode it anywhere.",
+      "uses": [
+        "F036"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A042",
+      "section": 8,
+      "statement": "A written risk policy to escalate uncertain cases can be bypassed by engineers using retry loops or batch jobs that do not know the policy.",
+      "quote": "This is precisely the difference a well-built “mandatory parameter” pattern makes over a policy document: a written risk policy that says “escalate uncertain cases to a human” can be silently bypassed by the next engineer who ships a retry loop, or a batch job that doesn’t know the policy exists.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A043",
+      "section": 8,
+      "statement": "A boundary enforced in the execution path through a structural requirement for human approval cannot be bypassed by oversight and requires deliberate re-architecting to change.",
+      "quote": "A boundary enforced in the execution path, a write that is structurally unreachable without a recorded human approval, not a checkbox a future developer could accidentally remove, cannot be bypassed by an oversight, it has to be deliberately re-architected, which leaves a paper trail of its own.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A044",
+      "section": 8,
+      "statement": "The distinction between a rule and a fact about system capability is an economic and critical architectural decision in AI strategy.",
+      "quote": "That’s not a philosophical distinction, it is economic and it’s a critical architectural decision in your AI strategy. It’s also the difference between a rule and a fact about what the system can materially do",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A045",
+      "section": 8,
+      "statement": "Kant, Mill, and Knight provide a vocabulary to ask vendors if a decision stops being priceable and if a human is structurally required to act past that point.",
+      "quote": "Kant, Mill, and Knight don’t hand you a technique that risk management didn’t already have. What they hand you is a precise enough vocabulary to ask a vendor, in a procurement conversation, a question most RFPs never ask explicitly. Not “do you have human oversight” (every vendor says yes), but “Show me the specific point in your architecture, where a decision stops being priceable, and show me that a human, not a policy document, is structurally required to act past that point.”",
+      "uses": [
+        "F019",
+        "F027",
+        "F035",
+        "F039",
+        "F042"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A046",
+      "section": 9,
+      "statement": "The Kant-Mill-Knight stack can be converted into a usable framework for evaluating vendor claims or internal architectures.",
+      "quote": "When you consider the Kant-Mill-Knight stack seriously, it converts into something usable at the point where you’re actually evaluating a vendor’s “autonomous” claim, or your own team’s proposed architecture.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A047",
+      "section": 9,
+      "statement": "The framework consists of three specific questions to be asked in order.",
+      "quote": "Three questions, in order:",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A048",
+      "section": 9,
+      "statement": "The first question is whether the system reasons under genuine uncertainty or executes a fixed rule.",
+      "quote": "1. Does the system reason under genuine uncertainty, or execute a fixed rule?",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A049",
+      "section": 9,
+      "statement": "If a vendor's AI decision is actually a rules engine with a machine-learning label, it is automation rather than autonomy.",
+      "quote": "If a vendor’s “AI decision” is really a rules engine with a machine-learning label on it, you’re not buying autonomy at any price, you’re buying automation",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A050",
+      "section": 9,
+      "statement": "Automation should be priced and evaluated as automation.",
+      "quote": "you’re buying automation, and it should be priced and evaluated as automation",
+      "uses": [
+        "c4"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A051",
+      "section": 9,
+      "statement": "Automation is usually far cheaper than what 'AI-powered' pricing implies.",
+      "quote": "which is usually far cheaper than what “AI-powered” pricing implies.",
+      "uses": [
+        "c4"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A052",
+      "section": 9,
+      "statement": "The second question is whether the system acts or if a human commits the action.",
+      "quote": "2. If it reasons, does it also act? Or does a human commit the action?",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A053",
+      "section": 9,
+      "statement": "This is the Kantian test.",
+      "quote": "This is the Kantian test.",
+      "uses": [
+        "F020",
+        "F021",
+        "F023"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A054",
+      "section": 9,
+      "statement": "A system that produces judgment but requires human sign-off before action has epistemic value but has not delivered the labor-cost reduction implied by 'autonomous'.",
+      "quote": "A system that produces a judgment but requires human sign-off before that judgment becomes an action has real epistemic value, but it has not delivered the labor-cost reduction an “autonomous” line item usually implies, because the human’s time is still fully consumed at the point of commitment.",
+      "uses": [
+        "F025",
+        "F026"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A055",
+      "section": 9,
+      "statement": "In such systems, savings are found in judgment-formation speed rather than headcount.",
+      "quote": "Budget accordingly, the savings are in judgment-formation speed, not headcount.",
+      "uses": [
+        "c9"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A056",
+      "section": 9,
+      "statement": "The third question is whether the human-oversight boundary is drawn at the risk/uncertainty line or elsewhere.",
+      "quote": "3. Is the human-oversight boundary drawn at the risk/uncertainty line, or somewhere else?",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A057",
+      "section": 9,
+      "statement": "This is the Knight test.",
+      "quote": "This is the Knight test, and it’s the one that actually protects you financially in both directions.",
+      "uses": [
+        "F036"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A058",
+      "section": 9,
+      "statement": "A boundary drawn too conservatively gates decisions that are priceable risk, which inflates costs by paying for unnecessary human-review hours.",
+      "quote": "A boundary drawn too conservatively is gating decisions that are genuinely just priceable risk, meaning you’re paying for human-review hours you didn’t need to buy, quietly inflating your cost per decision without buying down any real liability.",
+      "uses": [
+        "F037",
+        "F039"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A059",
+      "section": 9,
+      "statement": "A boundary drawn too loosely allows uncertain, hard-to-reverse decisions to execute without a human backstop, leaving liability unpriced and unowned on the balance sheet.",
+      "quote": "A boundary drawn too loosely, letting genuinely uncertain, hard-to-reverse decisions execute without a human backstop, doesn’t eliminate that uncertainty. It just makes it unpriced and unowned, sitting on the balance sheet as unrecognized liability until the day it isn’t.",
+      "uses": [
+        "F042",
+        "F043"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A060",
+      "section": 9,
+      "statement": "Both mistakes cost real money but do not appear as line items until it is too late to be cost-effective.",
+      "quote": "Either mistake costs real money. Neither shows up as a line item until it’s too late to be cost-effective.",
+      "uses": [
+        "c13",
+        "c14"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A061",
+      "section": 9,
+      "statement": "The third question is the most important to spend procurement time on because vendors are least likely to have a crisp answer to it.",
+      "quote": "That third question is the one worth spending the most procurement time on, because it’s the one vendors are least likely to have a crisp answer to.",
+      "uses": [
+        "c12"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A062",
+      "section": 9,
+      "statement": "It is worth writing specific language into the RFP so that vague answers become conspicuous.",
+      "quote": "In practice, it’s worth writing into the RFP itself, in language specific enough that a vague answer becomes conspicuous.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A063",
+      "section": 9,
+      "statement": "For each decision category, the RFP should state if the decision is treated as statistically priceable risk or uncertainty requiring human judgment.",
+      "quote": "For each decision category this system makes, state whether the decision is being treated as statistically priceable risk or as uncertainty requiring human judgment",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A064",
+      "section": 9,
+      "statement": "The RFP should identify the specific point in the codebase or execution graph where that distinction is enforced, rather than just a policy document.",
+      "quote": "and identify the specific point in the codebase or execution graph, not the policy document, where that distinction is enforced.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A065",
+      "section": 9,
+      "statement": "Most vendors will either provide a real answer or reveal the distinction was never deliberately made.",
+      "quote": "Most vendors, asked that plainly, will either give you a real answer, or reveal that the distinction was never made deliberately in the first place.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A066",
+      "section": 9,
+      "statement": "Both outcomes of the RFP question are useful and cost nothing to ask for.",
+      "quote": "Both outcomes are useful information, and neither one costs you anything to ask for.",
+      "uses": [
+        "c20"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A067",
+      "section": 10,
+      "statement": "The author's framework for the autonomy boundary is a plausible structural explanation for a portion of AI pilot failures.",
+      "quote": "I think the framework above is a plausible structural explanation for a real chunk of it. Plausible, not proven.",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A068",
+      "section": 10,
+      "statement": "The boundary-drawing issue does not fully explain the 95 percent failure rate of AI pilots.",
+      "quote": "That boundary-drawing does not fully explain ~95 percent of pilot failure, because I don’t have a study that isolates that variable.",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A069",
+      "section": 10,
+      "statement": "Among AI initiatives that reach production and have working models, a meaningful share fails because the human-oversight boundary was placed by convention or compliance theater rather than real risk/uncertainty analysis.",
+      "quote": "among the AI initiatives that do reach production and do have working models, a meaningful share of the ones that stall, get rolled back, or generate unplanned liability afterward, fail specifically because the human-oversight boundary was placed by convention or compliance theater rather than by a real risk/uncertainty analysis",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A070",
+      "section": 10,
+      "statement": "This failure mode involves either wasting review hours on safe-to-automate decisions or shipping uncertainty-bearing decisions without an accountable human.",
+      "quote": "either burning review-hours on decisions that were safe to automate, or quietly shipping uncertainty-bearing decisions without an accountable human behind them.",
+      "uses": [
+        "c7"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A071",
+      "section": 10,
+      "statement": "The author has not found a study that proves or contradicts the suggested correlation.",
+      "quote": "I haven’t found the study that proves or contradicts the correlation I’m suggesting.",
+      "uses": [
+        "c7"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A072",
+      "section": 10,
+      "statement": "The pattern across real engagements, the architectural logic, and the regulatory penalty structure suggest the author's claim is suggestive rather than dispositive.",
+      "quote": "What exists is the pattern across real engagements, the architectural logic laid out above, and the fact that the regulatory penalty structure treats this exact boundary as consequential enough to attach nine-figure exposure to. That’s suggestive, not dispositive.",
+      "uses": [
+        "c7"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A073",
+      "section": 11,
+      "statement": "The Zestimate algorithm was a risk-type problem because it had a real historical base rate to draw on.",
+      "quote": "Zillow’s “Zestimate” algorithm, built on a large historical dataset of comparable sales, had functioned for years as a reasonably reliable valuation tool and a genuinely risk-type problem, with a real historical base rate to draw on.",
+      "uses": [
+        "F077"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A074",
+      "section": 11,
+      "statement": "The forward-looking forecast under those conditions was Knightian uncertainty, not risk.",
+      "quote": "That forward-looking forecast, under those conditions, was Knightian uncertainty, not risk.",
+      "uses": [
+        "F079",
+        "F080",
+        "F081"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A075",
+      "section": 11,
+      "statement": "Zillow's failure was caused by treating uncertainty as if it were risk at scale.",
+      "quote": "That is a plain description of a system that kept treating uncertainty as if it were risk, at scale, until the gap became a nine-figure write-down.",
+      "uses": [
+        "F082",
+        "F083"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A076",
+      "section": 12,
+      "statement": "The Knight Capital case represents a Kantian failure mode where an epistemic signal exists but a structural checkpoint for human intervention is missing.",
+      "quote": "This is precisely the Kantian failure mode from earlier in this piece: the epistemic signal existed. The executive checkpoint — a structural point where that signal was required to stop real capital from moving — did not.",
+      "uses": [
+        "F095",
+        "F096"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A077",
+      "section": 12,
+      "statement": "The two cases of Zillow and Knight Capital demonstrate both halves of the author's framework.",
+      "quote": "Put side by side, the two cases cover both halves of the framework I’m arguing for:",
+      "uses": [
+        "F082",
+        "F083",
+        "F084",
+        "F085",
+        "F089"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A078",
+      "section": 13,
+      "statement": "Skipping the architectural decision regarding the end of autonomy does not eliminate its cost.",
+      "quote": "Skipping the architecture decision about where autonomy ends doesn’t eliminate the cost of that decision.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A079",
+      "section": 13,
+      "statement": "If the decision is not made, the cost becomes unpriced and unowned until it is discovered.",
+      "quote": "It just makes the cost unpriced, and unowned, but only until the day someone finds out, the hard way, whose problem it actually was.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A080",
+      "section": 14,
+      "statement": "The newsletter aims to explore Architecture as Strategy for those seeking to be Autonomous Enterprises.",
+      "quote": "This newsletter exists to work through Architecture as Strategy for those seeking to be Autonomous Enterprises, one real architecture decision at a time.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A081",
+      "section": 14,
+      "statement": "Specific design choices determine if a system earns the labels 'autonomous' or 'intelligent'.",
+      "quote": "Specific, nameable design choice that determines whether a given system is actually earning the word “autonomous,” or “intelligent”",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A082",
+      "section": 14,
+      "statement": "Specific design choices determine if those labels are correctly priced.",
+      "quote": "and whether that word is correctly priced into what you’re paying for it.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A083",
+      "section": 14,
+      "statement": "Future pieces will cover real regulatory requirements and real design patterns.",
+      "quote": "Future pieces will walk through real regulatory requirements, real design patterns,",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "id": "A084",
+      "section": 14,
+      "statement": "Future pieces will discuss the limits of underlying research where useful.",
+      "quote": "and where useful, the honest limits of what the underlying research can and can’t tell us.",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    }
+  ],
+  "consistency": {
+    "relations": [
+      {
+        "quote": "roughly 95 percent of enterprise generative AI pilots failed to produce measurable business value",
+        "expression": "95 / 100",
+        "stated": 0.95,
+        "quote_found": true,
+        "computed": 0.95,
+        "matches": true
+      },
+      {
+        "quote": "Boston Consulting Group’s 2025 research puts the number of companies reporting “hardly any material value” from their AI investments at around 60 percent, with 74 percent showing no tangible value at all.",
+        "expression": "60 / 100",
+        "stated": 0.6,
+        "quote_found": true,
+        "computed": 0.6,
+        "matches": true
+      },
+      {
+        "quote": "Boston Consulting Group’s 2025 research puts the number of companies reporting “hardly any material value” from their AI investments at around 60 percent, with 74 percent showing no tangible value at all.",
+        "expression": "74 / 100",
+        "stated": 0.74,
+        "quote_found": true,
+        "computed": 0.74,
+        "matches": true
+      },
+      {
+        "quote": "RAND Corporation’s 2025 analysis found that roughly 80 percent of enterprise AI projects fail to deliver the business value promised for them.",
+        "expression": "80 / 100",
+        "stated": 0.8,
+        "quote_found": true,
+        "computed": 0.8,
+        "matches": true
+      },
+      {
+        "quote": "Gartner, surveying infrastructure and operations leaders in April 2026, found that only 28 percent of AI use cases fully succeed and meet their return-on-investment expectations.",
+        "expression": "28 / 100",
+        "stated": 0.28,
+        "quote_found": true,
+        "computed": 0.28,
+        "matches": true
+      },
+      {
+        "quote": "wrote 63 and 73 years apart",
+        "expression": "73 - 63",
+        "stated": 10,
+        "quote_found": true,
+        "computed": 10,
+        "matches": true
+      },
+      {
+        "quote": "three thinkers who never spoke to each other, and wrote 63 and 73 years apart, and yet, independently arrive at the same boundary.",
+        "expression": "1785",
+        "stated": null,
+        "quote_found": true,
+        "computed": 1785
+      },
+      {
+        "quote": "Mill, working in political economy in 1848, identifies the ethical case for intervention where an actor cannot be trusted to judge or protect their own interest. Knight, working in economic theory in 1921, identifies the economic case for the same boundary, the point where a decision stops being priceable. The EU AI Act, in 2024, without citing either of them, requires human oversight at functionally the same point, where a high-risk decision could cause harm that persists despite every other safeguard the Act requires.",
+        "expression": "1921 - 1848",
+        "stated": 73,
+        "quote_found": true,
+        "computed": 73,
+        "matches": true
+      },
+      {
+        "quote": "three people, working in three different disciplines, separated by 73 and then another 103 years, independently arrived at the same boundary.",
+        "expression": "103",
+        "stated": 103,
+        "quote_found": true,
+        "computed": 103,
+        "matches": true
+      },
+      {
+        "quote": "three people, working in three different disciplines, separated by 73 and then another 103 years, independently arrived at the same boundary.",
+        "expression": "1848 + 73",
+        "stated": 1921,
+        "quote_found": true,
+        "computed": 1921,
+        "matches": true
+      },
+      {
+        "quote": "three people, working in three different disciplines, separated by 73 and then another 103 years, independently arrived at the same boundary.",
+        "expression": "1921 + 103",
+        "stated": 2024,
+        "quote_found": true,
+        "computed": 2024,
+        "matches": true
+      },
+      {
+        "quote": "breaches of high-risk provider and deployer obligations, including the human-oversight requirements Article 14 sets out, carry fines of up to €15 million or 3 percent of the violating company’s total worldwide annual turnover, whichever figure is higher.",
+        "expression": "0.03",
+        "stated": 0.03,
+        "quote_found": true,
+        "computed": 0.03,
+        "matches": true
+      },
+      {
+        "quote": "violations of the Act’s outright-prohibited practices under Article 5 carry a substantially higher ceiling: up to €35 million or 7 percent of global turnover.",
+        "expression": "0.07",
+        "stated": 0.07,
+        "quote_found": true,
+        "computed": 0.07,
+        "matches": true
+      },
+      {
+        "quote": "For context on scale, a company with roughly €500 million in annual global turnover, the 3 percent Article 14-adjacent tier alone could reach ~€15 million, the fixed cap becomes the binding number below that revenue threshold, and the percentage becomes binding above it.",
+        "expression": "500000000 * 0.03",
+        "stated": 15000000,
+        "quote_found": true,
+        "computed": 15000000.0,
+        "matches": true
+      },
+      {
+        "quote": "three people, working in three different disciplines, separated by 73 and then another 103 years, independently arrived at the same boundary. Mill, working in political economy in 1848, identifies the ethical case for intervention where an actor cannot be trusted to judge or protect their own interest. Knight, working in economic theory in 1921, identifies the economic case for the same boundary, the point where a decision stops being priceable. The EU AI Act, in 2024, without citing either of them, requires human oversight at functionally the same point, where a high-risk decision could cause harm that persists despite every other safeguard the Act requires.",
+        "expression": "176",
+        "stated": 176,
+        "quote_found": true,
+        "computed": 176,
+        "matches": true
+      },
+      {
+        "quote": "Zillow’s “Zestimate” algorithm, built on a large historical dataset of comparable sales, had functioned for years as a reasonably reliable valuation tool and a genuinely risk-type problem, with a real historical base rate to draw on. In 2018 Zillow extended that same model into a much harder decision, using it to generate automatic cash offers to buy homes at scale, forecasting resale value three to six months forward, through extraordinary volatility of the housing market.",
+        "expression": "2021 - 2018",
+        "stated": 3,
+        "quote_found": true,
+        "computed": 3,
+        "matches": true
+      },
+      {
+        "quote": "By November 2021, the company disclosed a ~$304 million inventory write-down for Q3 alone, with Bloomberg reporting total expected write-downs of up to ~$569 million as the unit wound down, alongside a ~25% reduction in company-wide headcount.",
+        "expression": "25 / 100",
+        "stated": 0.25,
+        "quote_found": true,
+        "computed": 0.25,
+        "matches": true
+      },
+      {
+        "quote": "By November 2021, the company disclosed a ~$304 million inventory write-down for Q3 alone, with Bloomberg reporting total expected write-downs of up to ~$569 million as the unit wound down, alongside a ~25% reduction in company-wide headcount.",
+        "expression": "569 - 304",
+        "stated": 265,
+        "quote_found": true,
+        "computed": 265,
+        "matches": true
+      }
+    ],
+    "doubts": [
+      {
+        "quote": "three people, working in three different disciplines, separated by 73 and then another 103 years, independently arrived at the same boundary.",
+        "doubt": "Check if the math between 1848, 1921, and 2024 matches the stated intervals of 73 and 103 years."
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "image5.jpg",
+      "figure": null,
+      "caption": null,
+      "width": 40,
+      "height": 40,
+      "kind": "decorative",
+      "decided_by": "rule (small, no caption)",
+      "reading": null
+    },
+    {
+      "file": "image1.png",
+      "figure": null,
+      "caption": null,
+      "width": 976,
+      "height": 72,
+      "kind": "decorative",
+      "decided_by": "rule (small, no caption)",
+      "reading": null
+    },
+    {
+      "file": "image7.jpg",
+      "figure": 1,
+      "caption": "Figure 1 — four independent studies, 2025–2026. Different samples and different definitions of “success”, so the figures are approximate and not directly comparable.",
+      "width": 1456,
+      "height": 692,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "FIVE STUDIES, 2025-2026",
+          "Independent research, not one number — that disagreement is the point —",
+          "~95%",
+          "no measurable business value",
+          "MIT PROJECT NANDA",
+          "2025 · n=300+ initiatives",
+          "52 exec interviews",
+          "~60%",
+          "\"hardly any material value\"",
+          "BOSTON CONSULTING GROUP",
+          "2025 · n=1,250 executives",
+          "self-reported",
+          "~74%",
+          "no tangible value at all",
+          "BOSTON CONSULTING GROUP",
+          "2025 · same survey, broader cut",
+          "~80%",
+          "fail to deliver promised value",
+          "RAND CORPORATION",
+          "2025 · enterprise AI project outcomes",
+          "28%",
+          "fully succeed, meet ROI target",
+          "GARTNER",
+          "Apr 2026 · n=782",
+          "IT Ops leaders"
+        ],
+        "marks": [
+          {
+            "mark": "dark blue box",
+            "where": "first column",
+            "meaning": "contains MIT PROJECT NANDA study data"
+          },
+          {
+            "mark": "dark blue box",
+            "where": "second column",
+            "meaning": "contains Boston Consulting Group (self-reported) study data"
+          },
+          {
+            "mark": "dark blue box",
+            "where": "third column",
+            "meaning": "contains Boston Consulting Group (broader cut) study data"
+          },
+          {
+            "mark": "dark blue box",
+            "where": "fourth column",
+            "meaning": "contains RAND Corporation study data"
+          },
+          {
+            "mark": "teal box",
+            "where": "fifth column",
+            "meaning": "contains Gartner study data"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram presents five different studies from 2025-2026 showing varying percentages of AI success or value, ranging from 28% to ~95% failure/lack of value."
+      }
+    },
+    {
+      "file": "image4.png",
+      "figure": 2,
+      "caption": "Figure 2 — what autonomy requires, per Kant’s two conditions. Most systems marketed as “autonomous” clear the first and stop at the second.",
+      "width": 1400,
+      "height": 820,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "FIGURE 1 — THE KANT TEST",
+          "What autonomy actually requires: two conditions, not one",
+          "CONDITION 1",
+          "Epistemic agency",
+          "Reasoning under genuine uncertainty to form a judgment",
+          "CONDITION 2",
+          "Executive agency",
+          "Committing to ACT on that judgment, without a human gate",
+          "MOST \"AUTONOMOUS AI\" STOPS HERE",
+          "epistemic agency without executive agency",
+          "Kant, Groundwork of the Metaphysics of Morals (1785)"
+        ],
+        "marks": [
+          {
+            "mark": "green box",
+            "where": "CONDITION 1",
+            "meaning": "encapsulates the first condition"
+          },
+          {
+            "mark": "green checkmark icon",
+            "where": "CONDITION 1",
+            "meaning": "indicates the first condition is met"
+          },
+          {
+            "mark": "plus sign",
+            "where": "between CONDITION 1 and CONDITION 2",
+            "meaning": "indicates the two conditions must be combined"
+          },
+          {
+            "mark": "red box",
+            "where": "CONDITION 2",
+            "meaning": "encapsulates the second condition"
+          },
+          {
+            "mark": "red cross icon",
+            "where": "CONDITION 2",
+            "meaning": "indicates the second condition is not met by most systems"
+          },
+          {
+            "mark": "orange box",
+            "where": "bottom center",
+            "meaning": "encapsulates the state where most \"autonomous AI\" stops"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram illustrates 'The Kant Test' for autonomy, showing that it requires both Epistemic agency and Executive agency, noting that most 'autonomous AI' possesses the former but lacks the latter."
+      }
+    },
+    {
+      "file": "image3.png",
+      "figure": 3,
+      "caption": "Figure 3 — the risk/uncertainty boundary as a system context diagram. Where this line sits is the architecture decision this piece is about.",
+      "width": 1400,
+      "height": 900,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "FIGURE 2 — SYSTEM CONTEXT",
+          "The Autonomous Enterprise boundary",
+          "Budget holder",
+          "funds",
+          "RISK ZONE — AUTOMATED",
+          "Knowable probability distribution",
+          "Priceable, insurable, automatable",
+          "confidence",
+          "score",
+          "→ decision executes, no human gate",
+          "THE GATE",
+          "UNCERTAINTY ZONE — GATED",
+          "No reliable probability distribution",
+          "Judgment required, human-owned",
+          "hitl_id required",
+          "Human overseer",
+          "enforces boundary",
+          "Art. 14, up to €15M / 3%",
+          "Regulator"
+        ],
+        "marks": [
+          {
+            "mark": "stick figure",
+            "where": "Budget holder",
+            "meaning": "Represents the Budget holder"
+          },
+          {
+            "mark": "teal box",
+            "where": "RISK ZONE — AUTOMATED",
+            "meaning": "Defines the area of the Risk Zone"
+          },
+          {
+            "mark": "white boxes",
+            "where": "confidence, score",
+            "meaning": "Sub-elements within the Risk Zone"
+          },
+          {
+            "mark": "orange vertical line",
+            "where": "THE GATE",
+            "meaning": "Represents the boundary between the Risk Zone and Uncertainty Zone"
+          },
+          {
+            "mark": "red box",
+            "where": "UNCERTAINTY ZONE — GATED",
+            "meaning": "Defines the area of the Uncertainty Zone"
+          },
+          {
+            "mark": "female symbol",
+            "where": "Human overseer",
+            "meaning": "Represents the Human overseer"
+          },
+          {
+            "mark": "stick figure",
+            "where": "Regulator",
+            "meaning": "Represents the Regulator"
+          }
+        ],
+        "connections": [
+          {
+            "from": "Budget holder",
+            "to": "RISK ZONE — AUTOMATED",
+            "label": "funds"
+          },
+          {
+            "from": "Regulator",
+            "to": "THE GATE",
+            "label": "enforces boundary Art. 14, up to €15M / 3%"
+          }
+        ],
+        "summary": "The diagram illustrates the risk/uncertainty boundary as a system context diagram, separating an automated Risk Zone from a gated Uncertainty Zone with a regulator enforcing the boundary."
+      }
+    },
+    {
+      "file": "image6.jpg",
+      "figure": 4,
+      "caption": "Figure 4 — AI system’s confidence score or SHAP-style explainability output.",
+      "width": 1456,
+      "height": 796,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "A STANDARD SHAP WATERFALL OUTPUT",
+          "Contract risk score — illustrative example, not a real deployment",
+          "E[f(x)] = 0.42",
+          "average model output",
+          "indemnity_cap_absent",
+          "= true",
+          "+0.18",
+          "ambiguous_termination_clause",
+          "score = 0.73",
+          "+0.11",
+          "counterparty_history_clean",
+          "= true",
+          "-0.07",
+          "payment_terms_deviation",
+          "= 15 days",
+          "+0.06",
+          "standard_jurisdiction_clause",
+          "= true",
+          "-0.03",
+          "f(x) = 0.81",
+          "HIGH RISK — FLAG",
+          "pushes risk score up",
+          "pushes risk score down"
+        ],
+        "marks": [
+          {
+            "mark": "orange bar",
+            "where": "indemnity_cap_absent",
+            "meaning": "pushes risk score up"
+          },
+          {
+            "mark": "orange bar",
+            "where": "ambiguous_termination_clause",
+            "meaning": "pushes risk score up"
+          },
+          {
+            "mark": "blue bar",
+            "where": "counterparty_history_clean",
+            "meaning": "pushes risk score down"
+          },
+          {
+            "mark": "orange bar",
+            "where": "payment_terms_deviation",
+            "meaning": "pushes risk score up"
+          },
+          {
+            "mark": "blue bar",
+            "where": "standard_jurisdiction_clause",
+            "meaning": "pushes risk score down"
+          },
+          {
+            "mark": "orange square",
+            "where": "legend",
+            "meaning": "pushes risk score up"
+          },
+          {
+            "mark": "blue square",
+            "where": "legend",
+            "meaning": "pushes risk score down"
+          }
+        ],
+        "connections": [],
+        "summary": "The image is a standard SHAP waterfall output diagram illustrating how different features contribute to a contract risk score."
+      }
+    },
+    {
+      "file": "image2.png",
+      "figure": 5,
+      "caption": "Figure 5 — three disciplines, 176 years apart, no shared citation between them, arriving at the same line.",
+      "width": 1400,
+      "height": 700,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "FIGURE 3 — INDEPENDENT CONVERGENCE",
+          "The same boundary, drawn three times, three disciplines, no shared citation",
+          "1848 — MILL",
+          "Principles of Political Economy,",
+          "Book V, Ch. XI — where enterprise",
+          "political economy",
+          "1921 — KNIGHT",
+          "Risk, Uncertainty, and Profit,",
+          "Part III — where pricing breaks down",
+          "economic theory",
+          "2024 — EU AI ACT",
+          "Article 14 — where a human must",
+          "remain the accountable overseer",
+          "binding regulation",
+          "\"Nobody wrote Knight into the Act. Look at where Article 14 draws its line.\"",
+          "Convergence, not lineage — no source found linking the three directly",
+          "Sources: Mill (1848), Knight (1921), Regulation (EU) 2024/1689 Art. 14"
+        ],
+        "marks": [
+          {
+            "mark": "three rectangular boxes",
+            "where": "top section containing text for Mill, Knight, and EU AI ACT",
+            "meaning": "grouping information for each of the three time periods/disciplines"
+          },
+          {
+            "mark": "horizontal line with three vertical dashed lines and orange circles",
+            "where": "middle section",
+            "meaning": "a timeline representing the progression from 1848 to 2024"
+          },
+          {
+            "mark": "vertical dashed lines",
+            "where": "extending from the orange circles on the timeline to the boxes above",
+            "meaning": "connecting specific points in time to their respective entries"
+          },
+          {
+            "mark": "vertical dashed lines",
+            "where": "extending from the boxes down to the timeline",
+            "meaning": "connecting the disciplines to the timeline"
+          },
+          {
+            "mark": "orange circles",
+            "where": "on the horizontal timeline",
+            "meaning": "specific points in time"
+          },
+          {
+            "mark": "horizontal orange line",
+            "where": "bottom of the diagram",
+            "meaning": "a base line for the timeline"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram illustrates the concept of independent convergence by showing three different disciplines from 1848, 1921, and 2024 arriving at the same boundary without a shared citation."
+      }
+    },
+    {
+      "file": "image8.jpg",
+      "figure": 6,
+      "caption": "Figure 6 — figures are approximate and methodologies differ; treat this as a directional pattern across independent sources, not one precise number, and check each cited report’s own methodology section before quoting any of these figures further downstream. These studies do not measure “the cost of misdrawing the autonomy boundary.” They measure overall AI project failure, and the most commonly cited root causes in the underlying research range from poor data quality, weak organizational change management, unclear ownership, to infrastructure gaps, all showing up as leading factors, often ranked above governance-architecture questions specifically.",
+      "width": 1456,
+      "height": 832,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "FIGURE 4 – AI PROJECT FAILURE, ACROSS FOUR INDEPENDENT STUDIES",
+          "Numbers don't agree precisely because definitions of \"success\" differ — that disagreement is itself the point",
+          "MIT NANDA (2025) GenAI pilots, no measurable value",
+          "n=300+ initiatives",
+          "~95%",
+          "RAND (2025) AI projects failing to deliver value",
+          "enterprise AI projects",
+          "~80.3%",
+          "BCG (2025) Companies with no tangible AI value",
+          "n=1,250 executives",
+          "~74%",
+          "Gartner (Apr 2026) AI use cases NOT meeting ROI",
+          "n=782 leaders",
+          "~72%",
+          "0",
+          "20",
+          "40",
+          "60",
+          "80",
+          "100",
+          "percent (approximate, methodologies differ across studies)"
+        ],
+        "marks": [
+          {
+            "mark": "horizontal bar",
+            "where": "MIT NANDA (2025) row",
+            "meaning": "represents ~95% value"
+          },
+          {
+            "mark": "horizontal bar",
+            "where": "RAND (2025) row",
+            "meaning": "represents ~80.3% value"
+          },
+          {
+            "mark": "horizontal bar",
+            "where": "BCG (2025) row",
+            "meaning": "represents ~74% value"
+          },
+          {
+            "mark": "horizontal bar",
+            "where": "Gartner (Apr 2026) row",
+            "meaning": "represents ~72% value"
+          },
+          {
+            "mark": "vertical grid lines",
+            "where": "background",
+            "meaning": "indicates scale increments for the x-axis"
+          },
+          {
+            "mark": "ticks",
+            "where": "x-axis",
+            "meaning": "marks specific percentage points"
+          }
+        ],
+        "connections": [],
+        "summary": "A horizontal bar chart comparing AI project failure rates across four different studies: MIT NANDA (~95%), RAND (~80.3%), BCG (~74%), and Gartner (~72%)."
+      }
+    }
+  ],
+  "flags": [
+    "F001: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F002: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F003: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F004: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F013: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F014: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F015: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F016: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F017: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F018: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F019: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F020: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F021: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F022: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F023: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F024: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F025: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F026: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F027: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F029: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F030: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F031: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F032: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F033: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F034: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F036: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F037: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F038: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F038: a fact with a cause-and-effect word — split into fact + analysis.",
+    "F039: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F039: a fact with a cause-and-effect word — split into fact + analysis.",
+    "F040: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F040: a fact with a cause-and-effect word — split into fact + analysis.",
+    "F041: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F042: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F043: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F044: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F044: a fact with a cause-and-effect word — split into fact + analysis.",
+    "F045: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F046: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F047: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F048: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F049: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F050: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F051: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F057: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F061: quote found, but not in the section it was listed under.",
+    "F062: sourced only at paragraph level (sources [11]) — please confirm.",
+    "F065: sourced only at paragraph level (sources [11]) — please confirm.",
+    "F066: sourced only at paragraph level (sources [11]) — please confirm.",
+    "F068: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F069: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F070: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F071: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F072: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F073: quote found, but not in the section it was listed under.",
+    "F073: sourced only at paragraph level (sources [12, 13]) — please confirm.",
+    "F074: quote found, but not in the section it was listed under.",
+    "F075: quote found, but not in the section it was listed under.",
+    "F075: a fact with a cause-and-effect word — split into fact + analysis.",
+    "F076: quote found, but not in the section it was listed under.",
+    "F077: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F078: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F079: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F080: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F081: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F086: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F087: sourced only at paragraph level (sources [16]) — please confirm.",
+    "F088: sourced only at paragraph level (sources [16]) — please confirm.",
+    "F088: a fact with a cause-and-effect word — split into fact + analysis.",
+    "F097: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F098: unsourced fact — add a source, mark as own analysis, or cut.",
+    "F099: unsourced fact — add a source, mark as own analysis, or cut.",
+    "A008: links to facts that don't exist (c8).",
+    "A009: links to facts that don't exist (c8).",
+    "A011: links to facts that don't exist (c11).",
+    "A012: links to facts that don't exist (c12).",
+    "A013: links to facts that don't exist (c12).",
+    "A014: links to facts that don't exist (c13, c14).",
+    "A020: links to facts that don't exist (c13).",
+    "A021: links to facts that don't exist (c13).",
+    "A022: links to facts that don't exist (c15).",
+    "A023: quote not found word for word in the article — check it.",
+    "A029: links to facts that don't exist (c16).",
+    "A032: number(s) 14 don't trace to a linked fact.",
+    "A033: links to facts that don't exist (c35, c36, c42).",
+    "A034: number(s) 103, 73 don't trace to a linked fact.",
+    "A035: links to facts that don't exist (c4).",
+    "A050: links to facts that don't exist (c4).",
+    "A051: links to facts that don't exist (c4).",
+    "A055: links to facts that don't exist (c9).",
+    "A060: links to facts that don't exist (c13, c14).",
+    "A061: links to facts that don't exist (c12).",
+    "A066: links to facts that don't exist (c20).",
+    "A068: quote not found word for word in the article — check it.",
+    "A070: links to facts that don't exist (c7).",
+    "A071: links to facts that don't exist (c7).",
+    "A072: links to facts that don't exist (c7).",
+    "Doubt — verify: Check if the math between 1848, 1921, and 2024 matches the stated intervals of 73 and 103 years. (\"three people, working in three different disciplines, separated by 73 and then a\")"
+  ],
+  "model_calls": {
+    "skeleton": {
+      "attempts": [
+        {
+          "seconds": 1237.1,
+          "load_s": 25.8,
+          "prompt_tokens": 6806,
+          "prompt_s": 795.5,
+          "answer_tokens": 798,
+          "answer_s": 415.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-01": {
+      "attempts": [
+        {
+          "seconds": 946.2,
+          "load_s": 0.0,
+          "prompt_tokens": 6839,
+          "prompt_s": 202.2,
+          "answer_tokens": 1595,
+          "answer_s": 743.7,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-02": {
+      "attempts": [
+        {
+          "seconds": 969.3,
+          "load_s": 0.0,
+          "prompt_tokens": 7121,
+          "prompt_s": 246.3,
+          "answer_tokens": 1484,
+          "answer_s": 722.7,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-03": {
+      "attempts": [
+        {
+          "seconds": 993.8,
+          "load_s": 0.0,
+          "prompt_tokens": 7227,
+          "prompt_s": 217.1,
+          "answer_tokens": 1594,
+          "answer_s": 776.4,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-04": {
+      "attempts": [
+        {
+          "seconds": 777.2,
+          "load_s": 0.0,
+          "prompt_tokens": 7431,
+          "prompt_s": 231.4,
+          "answer_tokens": 1103,
+          "answer_s": 545.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-05": {
+      "attempts": [
+        {
+          "seconds": 1309.4,
+          "load_s": 0.0,
+          "prompt_tokens": 7631,
+          "prompt_s": 237.9,
+          "answer_tokens": 2144,
+          "answer_s": 1071.1,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-06": {
+      "attempts": [
+        {
+          "seconds": 1214.7,
+          "load_s": 0.0,
+          "prompt_tokens": 7964,
+          "prompt_s": 421.3,
+          "answer_tokens": 1574,
+          "answer_s": 793.1,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-07": {
+      "attempts": [
+        {
+          "seconds": 969.7,
+          "load_s": 0.0,
+          "prompt_tokens": 8298,
+          "prompt_s": 486.0,
+          "answer_tokens": 952,
+          "answer_s": 483.3,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-08": {
+      "attempts": [
+        {
+          "seconds": 1528.3,
+          "load_s": 0.0,
+          "prompt_tokens": 8495,
+          "prompt_s": 526.5,
+          "answer_tokens": 1823,
+          "answer_s": 1001.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-09": {
+      "attempts": [
+        {
+          "seconds": 1772.4,
+          "load_s": 0.0,
+          "prompt_tokens": 8626,
+          "prompt_s": 559.0,
+          "answer_tokens": 2221,
+          "answer_s": 1213.0,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-10": {
+      "attempts": [
+        {
+          "seconds": 1135.4,
+          "load_s": 0.0,
+          "prompt_tokens": 8620,
+          "prompt_s": 555.8,
+          "answer_tokens": 1067,
+          "answer_s": 579.3,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-11": {
+      "attempts": [
+        {
+          "seconds": 1274.8,
+          "load_s": 0.0,
+          "prompt_tokens": 8728,
+          "prompt_s": 574.6,
+          "answer_tokens": 1344,
+          "answer_s": 699.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-12": {
+      "attempts": [
+        {
+          "seconds": 1519.1,
+          "load_s": 0.0,
+          "prompt_tokens": 8950,
+          "prompt_s": 618.9,
+          "answer_tokens": 1715,
+          "answer_s": 899.9,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-13": {
+      "attempts": [
+        {
+          "seconds": 996.6,
+          "load_s": 0.0,
+          "prompt_tokens": 9198,
+          "prompt_s": 671.9,
+          "answer_tokens": 601,
+          "answer_s": 324.3,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-14": {
+      "attempts": [
+        {
+          "seconds": 877.2,
+          "load_s": 0.0,
+          "prompt_tokens": 9281,
+          "prompt_s": 681.8,
+          "answer_tokens": 342,
+          "answer_s": 194.9,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "consistency": {
+      "attempts": [
+        {
+          "seconds": 980.8,
+          "load_s": 0.0,
+          "prompt_tokens": 6699,
+          "prompt_s": 174.8,
+          "answer_tokens": 1677,
+          "answer_s": 805.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image7.jpg": {
+      "attempts": [
+        {
+          "seconds": 365.2,
+          "load_s": 0.0,
+          "prompt_tokens": 771,
+          "prompt_s": 180.1,
+          "answer_tokens": 531,
+          "answer_s": 183.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image4.png": {
+      "attempts": [
+        {
+          "seconds": 309.5,
+          "load_s": 0.0,
+          "prompt_tokens": 646,
+          "prompt_s": 156.5,
+          "answer_tokens": 459,
+          "answer_s": 152.4,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image3.png": {
+      "attempts": [
+        {
+          "seconds": 378.1,
+          "load_s": 0.0,
+          "prompt_tokens": 736,
+          "prompt_s": 171.8,
+          "answer_tokens": 608,
+          "answer_s": 205.7,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image6.jpg": {
+      "attempts": [
+        {
+          "seconds": 368.8,
+          "load_s": 0.0,
+          "prompt_tokens": 836,
+          "prompt_s": 190.0,
+          "answer_tokens": 548,
+          "answer_s": 177.9,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image2.png": {
+      "attempts": [
+        {
+          "seconds": 381.2,
+          "load_s": 0.0,
+          "prompt_tokens": 698,
+          "prompt_s": 165.1,
+          "answer_tokens": 596,
+          "answer_s": 215.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image8.jpg": {
+      "attempts": [
+        {
+          "seconds": 385.8,
+          "load_s": 0.0,
+          "prompt_tokens": 851,
+          "prompt_s": 192.6,
+          "answer_tokens": 574,
+          "answer_s": 192.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    }
+  },
+  "model_seconds": 20691
+}
