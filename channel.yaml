@@ -1,0 +1,9 @@
+# DataDomine — channel settings read by the Content Factory engine (Rev 5).
+channel: datadomine
+prefix: dd                      # episode IDs: dd-ep01, dd-ep02, ...
+retired_episodes: []            # abandoned episode numbers, never reused
+
+intake:
+  require_sources: true         # no sources at all -> the run stops
+  usual_words: [5000, 6000]     # article body outside this range -> warning
+  min_image_width: 1920         # narrower images -> warning (full-screen needs 1920 px)
