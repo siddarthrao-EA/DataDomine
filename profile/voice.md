@@ -1,6 +1,6 @@
 # DataDomine: voice profile v1.1
 
-v1.0 locked 2026-10-01; v1.1 adds the Identity line and the Treatment section (2026-10-01). Revisit after the first video, once the narration has been heard.
+v1.0 locked 2026-10-01; v1.1 (same day) adds the Identity line, the Treatment section, the title rule and per-sentence visual intents. Revisit after the first video, once the narration has been heard.
 Read by every DataDomine text stage: script, blog, posts, titles, thumbnail text.
 Sources: Rev 3 §11.1 (v0.2), Rev 5 §7, Siddarth's review (2026-10-01), techniques studied from Johnny Harris (How I Write, 2025), restated in our own words.
 
@@ -37,7 +37,7 @@ Always written in the third person ("The Principal must decide..."), never addre
 - **Provenance:** every factual beat is either a sourced fact or labelled as analysis. Never blur the two.
 - **Cases (compression rule):** if the article has two or more distinct cases, use two. A sole case becomes the spine of the video.
 - **Frameworks:** enumerated frameworks are written so they can become an on-screen graphic: numbered, short items, parallel wording.
-- **Titles:** stacked numeric fragments (for example "95%. 80%. 28%."), no episode numbers.
+- **Titles:** stacked numeric fragments, then the promise as a how or why question (for example "95%. 80%. 28%. Why 'autonomous' AI keeps failing"). Under 100 characters; no episode numbers.
 - **Tone:** clinical. Dry understatement is allowed rarely, at most about one aside per section.
 - **Certainty:** words like "always", "never" and "proves" only when the evidence warrants them.
 - **Sponsor:** a 60-second `[SPONSOR SLOT]` at a natural break about 40 to 55% through, after the diagnosis. The script must read cleanly with or without it. Not counted in the word budget.
@@ -79,6 +79,7 @@ The structure and techniques of a Johnny Harris explainer, carried into an imper
 
 - Narration points at what is on screen, impersonally: "The regulator's order is on screen. One paragraph matters more than the rest." Never "look at this" or "let me show you".
 - Every sentence or two pairs with something the viewer sees: a document, a number, a diagram, a timeline. Two kinds of beat: evidence beats (the screen proves the sentence) and tone beats (the screen sets the mood). Evidence beats carry a source tag.
+- The script is written with its visuals: every sentence carries a short visual intent (evidence or tone, and what the viewer should see). The storyboard turns those intents into templates.
 
 ### Keeping attention
 
@@ -110,6 +111,7 @@ The structure and techniques of a Johnny Harris explainer, carried into an imper
 - LinkedIn: decision-makers; consequence and decision framing.
 - X: practitioners; one precise insight; 280 characters or fewer, including the link.
 - Blog: 800 to 1,200 words; its own source list (only the sources it uses).
+- Blog callout label: "Finding · Source" (for example "Finding · Forsgren, Humble & Kim, 2018"). The site's older em-dash label is not reused.
 
 ## Language rules
 
