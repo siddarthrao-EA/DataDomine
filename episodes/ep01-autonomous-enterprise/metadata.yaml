@@ -8,8 +8,12 @@ history:
 - time: '2026-10-01T12:42:32'
   event: Intake started
   run: 20261001-124231-datadomine
+- time: '2026-10-01T13:14:06'
+  event: Intake redone (--replace)
+  run: 20261001-131405-datadomine
+  source_sha256: 650c2ca328a4f543db632e75faa0eabe983fb2c3a0992b382d912b7285c670a5
 approvals: []
 source_name: autonomous-enterprise.docx
 source_sha256: 650c2ca328a4f543db632e75faa0eabe983fb2c3a0992b382d912b7285c670a5
 stage: intake-done
-updated: '2026-10-01T12:42:32'
+updated: '2026-10-01T13:14:07'
