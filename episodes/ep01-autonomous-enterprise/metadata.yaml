@@ -1,0 +1,15 @@
+id: dd-ep01
+channel: datadomine
+episode: 1
+folder: ep01-autonomous-enterprise
+created: '2026-10-01T12:42:32'
+created_by_run: 20261001-124231-datadomine
+history:
+- time: '2026-10-01T12:42:32'
+  event: Intake started
+  run: 20261001-124231-datadomine
+approvals: []
+source_name: autonomous-enterprise.docx
+source_sha256: 650c2ca328a4f543db632e75faa0eabe983fb2c3a0992b382d912b7285c670a5
+stage: intake-done
+updated: '2026-10-01T12:42:32'

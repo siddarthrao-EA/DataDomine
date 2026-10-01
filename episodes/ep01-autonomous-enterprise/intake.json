@@ -1,0 +1,402 @@
+{
+  "episode_id": "dd-ep01",
+  "run_id": "20261001-124231-datadomine",
+  "created": "2026-10-01T12:42:32",
+  "source_name": "autonomous-enterprise.docx",
+  "source_sha256": "650c2ca328a4f543db632e75faa0eabe983fb2c3a0992b382d912b7285c670a5",
+  "words_total": 4519,
+  "words_body": 4103,
+  "token_estimate": 6553,
+  "headings": [
+    "(image heading)",
+    "An Autonomous Enterprise",
+    "Understanding autonomy, its boundaries, and its impact on AI systems.",
+    "The word doing the heavy lifting",
+    "Kant: what autonomy actually requires",
+    "Mill: where autonomy has to be bounded",
+    "Knight: why the boundary is economically rational",
+    "The price of getting it wrong",
+    "The Convergence",
+    "Your most obvious and objective objections",
+    "A framework for the person signing the check",
+    "A caveat",
+    "This has happened before. Two real failures.",
+    "Zillow Offers, 2021 — uncertainty priced as risk.",
+    "Knight Capital, 2012 — a signal with no structural gate.",
+    "For those signing the check",
+    "A note from the author."
+  ],
+  "source_format": "superscript + numbered list",
+  "sources": [
+    {
+      "n": 1,
+      "text": "MIT Project NANDA, The GenAI Divide: State of AI in Business 2025 (2025) — based on 52 executive interviews, 153 senior-leader surveys, and analysis of 300+ public AI initiatives.",
+      "urls": [
+        "https://www.gartner.com/peer-community/post/mits-nanda-report-state-ai-business-report-2025-finds-95-enterprise-ai-initiatives-have-delivered-zero-roi-buy-strategies"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Boston Consulting Group, Build for the Future / The Widening AI Value Gap (2025), survey of 1,250 senior executives.",
+      "urls": [
+        "https://media-publications.bcg.com/The-Widening-AI-Value-Gap-October-2025.pdf"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "RAND Corporation, enterprise AI project outcomes analysis (2025).",
+      "urls": [
+        "https://www.rand.org/pubs/research_reports/RRA2680-1.html"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Gartner, survey of 782 infrastructure and operations leaders (April 2026).",
+      "urls": [
+        "https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-says-artificial-intelligence-projects-in-infrastructure-and-operations-stall-ahead-of-meaningful-roi-returns"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "John Stuart Mill, Principles of Political Economy (1848), Book V, Chapter XI, “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.” Full text: Online Library of Liberty / Econlib (public domain).",
+      "urls": [
+        "https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton Mifflin, 1921), Part III. Full text: Online Library of Liberty / Econlib (public domain).",
+      "urls": [
+        "https://oll.libertyfund.org/titles/knight-risk-uncertainty-and-profit"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human Oversight.”",
+      "urls": [
+        "https://artificialintelligenceact.eu/article/14/"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Regulation (EU) 2024/1689, Article 99(4) — administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher, for breaches including high-risk provider/deployer obligations.",
+      "urls": [
+        "https://artificialintelligenceact.eu/article/99/"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Regulation (EU) 2024/1689, Article 99(3) — administrative fines of up to €35,000,000 or 7% of total worldwide annual turnover, whichever is higher, for violations of the Article 5 prohibited-practices list.",
+      "urls": [
+        "https://artificialintelligenceact.eu/article/99/"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "The application date for Annex III high-risk obligations was deferred from 2 August 2026 to 2 December 2027 by the Digital Omnibus on AI, Regulation (EU) 2026/1744, published in the Official Journal on 24 July 2026 and in force from 27 July 2026.",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Regulation (EU) 2024/1689, Article 14(2).",
+      "urls": [
+        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Gartner, predictions on generative and agentic AI project abandonment (2024–2026 forecasts).",
+      "urls": [
+        "https://www.gartner.com/en/articles/genai-project-failure"
+      ]
+    },
+    {
+      "n": 13,
+      "text": "BCG’s “10-20-70” framework attributing AI success primarily to people/process/culture rather than algorithms.",
+      "urls": [
+        "https://www.bcg.com/featured-insights/the-leaders-guide-to-transforming-with-ai"
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021); Bloomberg, “Zillow Shuts Down Home-Flipping Business After Racking Up Losses” (November 2, 2021) — reporting write-downs of up to ~$569 million and a ~25% workforce reduction.",
+      "urls": [
+        "https://www.bloomberg.com/news/articles/2021-11-02/zillow-shuts-down-home-flipping-business-after-racking-up-losses"
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Rich Barton (Zillow Group CEO), public statement accompanying the Q3 2021 earnings disclosure, as reported by Bloomberg and CNN Business (November 2021).",
+      "urls": [
+        "https://investors.zillowgroup.com/news-and-events/news/news-details/2021/Zillow-Group-Reports-Third-Quarter-2021-Financial-Results--Shares-Plan-to-Wind-Down-Zillow-Offers-Operations/default.aspx"
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Knight Capital Group, public trading loss disclosure (August 2, 2012); contemporaneous reporting including The New York Times DealBook and CBS News on the ~$440 million loss and ~$400 million emergency financing.",
+      "urls": [
+        "https://archive.nytimes.com/dealbook.nytimes.com/2012/08/02/knight-capital-says-trading-mishap-cost-it-440-million/"
+      ]
+    },
+    {
+      "n": 17,
+      "text": "U.S. Securities and Exchange Commission, administrative proceeding against Knight Capital Americas LLC (October 16, 2013) — $12 million fine for violations of Rule 15c3-5 (market access controls).",
+      "urls": [
+        "https://www.sec.gov/newsroom/press-releases/2013-222"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "numbers": [
+        1
+      ],
+      "paragraph": 7,
+      "context": "“roughly 95 percent of enterprise generative AI pilots failed to produce measurable business value”."
+    },
+    {
+      "numbers": [
+        2
+      ],
+      "paragraph": 9,
+      "context": "nies reporting “hardly any material value” from their AI investments at around 60 percent, with 74 percent showing no tangible value at all."
+    },
+    {
+      "numbers": [
+        3
+      ],
+      "paragraph": 10,
+      "context": "ND Corporation’s 2025 analysis found that roughly 80 percent of enterprise AI projects fail to deliver the business value promised for them."
+    },
+    {
+      "numbers": [
+        4
+      ],
+      "paragraph": 11,
+      "context": "operations leaders in April 2026, found that only 28 percent of AI use cases fully succeed and meet their return-on-investment expectations."
+    },
+    {
+      "numbers": [
+        5
+      ],
+      "paragraph": 38,
+      "context": "“Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.”"
+    },
+    {
+      "numbers": [
+        6
+      ],
+      "paragraph": 47,
+      "context": "art III of the book draws a distinction that turns out to matter enormously for how ~~you should~~ I would architect an “autonomous” system."
+    },
+    {
+      "numbers": [
+        7
+      ],
+      "paragraph": 59,
+      "context": "rsee them, understand the system’s capabilities and limitations, be able to intervene, be able to override a decision before it causes harm."
+    },
+    {
+      "numbers": [
+        8
+      ],
+      "paragraph": 60,
+      "context": "s out, carry fines of up to €15 million or 3 percent of the violating company’s total worldwide annual turnover, whichever figure is higher."
+    },
+    {
+      "numbers": [
+        9
+      ],
+      "paragraph": 61,
+      "context": "Act’s outright-prohibited practices under Article 5 carry a substantially higher ceiling: up to €35 million or 7 percent of global turnover."
+    },
+    {
+      "numbers": [
+        10
+      ],
+      "paragraph": 63,
+      "context": "rovisions (Annex III) have now been deferred to a December 2027 application date under the EU’s Digital Omnibus process, as of this writing."
+    },
+    {
+      "numbers": [
+        11
+      ],
+      "paragraph": 65,
+      "context": "afety, and fundamental rights, and human agency, none mention Knight, uncertainty economics, or anything resembling his specific vocabulary."
+    },
+    {
+      "numbers": [
+        11
+      ],
+      "paragraph": 66,
+      "context": "ht at functionally the same point, where a high-risk decision could cause harm that persists despite every other safeguard the Act requires."
+    },
+    {
+      "numbers": [
+        12,
+        13
+      ],
+      "paragraph": 94,
+      "context": "ear ownership, to infrastructure gaps, all showing up as leading factors, often ranked above governance-architecture questions specifically."
+    },
+    {
+      "numbers": [
+        14
+      ],
+      "paragraph": 104,
+      "context": "rg reporting total expected write-downs of up to ~$569 million as the unit wound down, alongside a ~25% reduction in company-wide headcount."
+    },
+    {
+      "numbers": [
+        15
+      ],
+      "paragraph": 105,
+      "context": "“the unpredictability in forecasting home prices far exceeds what we anticipated.”"
+    },
+    {
+      "numbers": [
+        16
+      ],
+      "paragraph": 109,
+      "context": "orcing it to secure roughly $400 million in emergency financing within days to avoid collapse, and leading to its acquisition within months."
+    },
+    {
+      "numbers": [
+        17
+      ],
+      "paragraph": 110,
+      "context": "et even opened that morning, but those warnings were never escalated to a point where a human could halt the deployment before it went live."
+    }
+  ],
+  "images": [
+    {
+      "file": "image5.jpg",
+      "alt": "The Autonomous Enterprise",
+      "block": 0,
+      "figure": null,
+      "caption": null,
+      "width": 40,
+      "height": 40,
+      "bytes": 1215
+    },
+    {
+      "file": "image1.png",
+      "alt": "The Autonomous Enterprise",
+      "block": 1,
+      "figure": null,
+      "caption": null,
+      "width": 976,
+      "height": 72,
+      "bytes": 48306
+    },
+    {
+      "file": "image7.jpg",
+      "alt": "",
+      "block": 12,
+      "figure": 1,
+      "caption": "Figure 1 — four independent studies, 2025–2026. Different samples and different definitions of “success”, so the figures are approximate and not directly comparable.",
+      "width": 1456,
+      "height": 692,
+      "bytes": 83247
+    },
+    {
+      "file": "image4.png",
+      "alt": "",
+      "block": 26,
+      "figure": 2,
+      "caption": "Figure 2 — what autonomy requires, per Kant’s two conditions. Most systems marketed as “autonomous” clear the first and stop at the second.",
+      "width": 1400,
+      "height": 820,
+      "bytes": 31390
+    },
+    {
+      "file": "image3.png",
+      "alt": "",
+      "block": 43,
+      "figure": 3,
+      "caption": "Figure 3 — the risk/uncertainty boundary as a system context diagram. Where this line sits is the architecture decision this piece is about.",
+      "width": 1400,
+      "height": 900,
+      "bytes": 33453
+    },
+    {
+      "file": "image6.jpg",
+      "alt": "",
+      "block": 51,
+      "figure": 4,
+      "caption": "Figure 4 — AI system’s confidence score or SHAP-style explainability output.",
+      "width": 1456,
+      "height": 796,
+      "bytes": 96017
+    },
+    {
+      "file": "image2.png",
+      "alt": "",
+      "block": 68,
+      "figure": 5,
+      "caption": "Figure 5 — three disciplines, 176 years apart, no shared citation between them, arriving at the same line.",
+      "width": 1400,
+      "height": 700,
+      "bytes": 61784
+    },
+    {
+      "file": "image8.jpg",
+      "alt": "",
+      "block": 93,
+      "figure": 6,
+      "caption": "Figure 6 — figures are approximate and methodologies differ; treat this as a directional pattern across independent sources, not one precise number, and check each cited report’s own methodology section before quoting any of these figures further downstream. These studies do not measure “the cost of misdrawing the autonomy boundary.” They measure overall AI project failure, and the most commonly cited root causes in the underlying research range from poor data quality, weak organizational change management, unclear ownership, to infrastructure gaps, all showing up as leading factors, often ranked above governance-architecture questions specifically.",
+      "width": 1456,
+      "height": 832,
+      "bytes": 86872
+    }
+  ],
+  "figure_refs": [],
+  "warnings": [
+    {
+      "piece": "images",
+      "text": "image5.jpg is 40 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "image5.jpg (40×40) has no \"Figure N\" caption — decorative?"
+    },
+    {
+      "piece": "images",
+      "text": "image1.png is 976 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "image1.png (976×72) has no \"Figure N\" caption — decorative?"
+    },
+    {
+      "piece": "images",
+      "text": "Figure 1 (image7.jpg) is 1456 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 2 (image4.png) is 1400 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 3 (image3.png) is 1400 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 4 (image6.jpg) is 1456 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 5 (image2.png) is 1400 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 6 (image8.jpg) is 1456 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "receipt",
+      "text": "Article body is 4,103 words; this channel's articles are usually 5,000–6,000."
+    }
+  ]
+}
