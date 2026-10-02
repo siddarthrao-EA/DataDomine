@@ -15,3 +15,14 @@ script:
   promise_within_words: 105     # about 45 seconds
   max_sentence_words: 30        # longer sentences are flagged (one breath)
   section_tolerance: 0.25       # each section within 25% of its budget
+
+spinoffs:
+  posts_per_platform: 4         # idea posts per platform (the video post is extra)
+  linkedin_words: [120, 200]
+  linkedin_video_words: [60, 150]
+  linkedin_link: end            # end | first_comment
+  link_line: "The full essay: {url}"
+  x_max_chars: 280              # the post leaves room for a link inside this limit
+  hashtags: false
+  blog_words: [800, 1200]
+  blog_tag: Architecture
