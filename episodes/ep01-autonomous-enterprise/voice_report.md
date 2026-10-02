@@ -1,15 +1,14 @@
 # Voice: dd-ep01
 
-- **Narration:** 11:56 (717 s), 96 sentences, 1,458 spoken words
+- **Narration:** 12:08 (728 s), 96 sentences, 1,458 spoken words
 - **Voice:** bm_fable (kokoro), speed 0.91
 - **Pace:** 129 words per minute while speaking (target 140)
-- **Sponsor slot at:** 6:05
+- **Sponsor slot at:** 6:10
 - **File:** `factory/media/datadomine/ep01-autonomous-enterprise/voice/narration.wav` on the HP (48 kHz, -16 LUFS); sentence files beside it
 
-## Flags (6)
+## Flags (5)
 
 - S06-10: heard differently (83% match): "million euros" heard as "eurosm"; "million euros" heard as "eurosm"
-- S07-08: heard differently (83% match): "304" heard as "3 hundred 4"; "write" heard as "right"
 - Section 1 (The Failure Rate): pace is 120 words per minute; the target is 140 (within 10%)
 - Section 4 (The Economic Boundary): pace is 122 words per minute; the target is 140 (within 10%)
 - Section 7 (Case Study: Zillow): pace is 123 words per minute; the target is 140 (within 10%)
@@ -20,14 +19,14 @@
 | # | Section | Starts | Ends | Sentences | Words | Pace |
 |---|---|---|---|---|---|---|
 | 1 | The Failure Rate | 0:00 | 1:06 | 8 | 127 | 120 |
-| 2 | The Autonomy Gap | 1:07 | 2:39 | 14 | 189 | 129 |
-| 3 | The Philosophical Boundary | 2:40 | 4:10 | 11 | 199 | 138 |
-| 4 | The Economic Boundary | 4:11 | 6:05 | 17 | 221 | 122 |
-| 6 | The Regulatory Convergence | 6:07 | 7:34 | 12 | 185 | 132 |
-| 7 | Case Study: Zillow | 7:35 | 8:59 | 10 | 165 | 123 |
-| 8 | Case Study: Knight Capital | 9:00 | 10:17 | 11 | 156 | 127 |
-| 9 | The Autonomy Framework | 10:18 | 11:09 | 7 | 120 | 147 |
-| 10 | The Closing Movement | 11:10 | 11:56 | 6 | 96 | 130 |
+| 2 | The Autonomy Gap | 1:08 | 2:41 | 14 | 189 | 129 |
+| 3 | The Philosophical Boundary | 2:43 | 4:13 | 11 | 199 | 138 |
+| 4 | The Economic Boundary | 4:16 | 6:10 | 17 | 221 | 122 |
+| 6 | The Regulatory Convergence | 6:12 | 7:40 | 12 | 185 | 132 |
+| 7 | Case Study: Zillow | 7:42 | 9:06 | 10 | 165 | 123 |
+| 8 | Case Study: Knight Capital | 9:09 | 10:26 | 11 | 156 | 127 |
+| 9 | The Autonomy Framework | 10:28 | 11:19 | 7 | 120 | 147 |
+| 10 | The Closing Movement | 11:22 | 12:08 | 6 | 96 | 130 |
 
 ## Written and spoken (21 sentences changed for speaking)
 
@@ -119,27 +118,27 @@ spoken: The next episode will cover real regulatory requirements and real design
 
 A difference here is either the voice saying a word wrongly (add it under `say:` in `profile/pronunciation.yaml`) or the recogniser mishearing a word that was said correctly (add it under `accept:`). Listen to the sentence file to tell which.
 
-**S06-10** (83%) at 7:12: "million euros" heard as "eurosm"; "million euros" heard as "eurosm"
+**S06-10** (83%) at 7:18: "million euros" heard as "eurosm"; "million euros" heard as "eurosm"
 
-**S07-08** (83%) at 8:28: "304" heard as "3 hundred 4"; "write" heard as "right"
+**S08-10** (89%) at 10:13: "error" heard as "era"
 
-**S08-10** (89%) at 10:04: "error" heard as "era"
+**S08-01** (92%) at 9:09: "knight" heard as "night"
 
-**S08-01** (92%) at 9:00: "knight" heard as "night"
+**S04-17** (92%) at 6:02: "a firm" heard as "affirm"
 
-**S04-17** (92%) at 5:58: "a firm" heard as "affirm"
+**S02-13** (92%) at 2:27: "judgement" heard as "judgment"
 
-**S02-13** (92%) at 2:25: "judgement" heard as "judgment"
+**S10-03** (92%) at 11:42: "judgement" heard as "judgment"
 
-**S10-03** (92%) at 11:31: "judgement" heard as "judgment"
+**S07-04** (93%) at 8:10: "cash" heard as "cache"
 
-**S07-04** (93%) at 8:03: "cash" heard as "cache"
+**S04-10** (94%) at 5:11: "knightian" heard as "nyssian"
 
-**S04-10** (94%) at 5:06: "knightian" heard as "nyssian"
+**S07-08** (94%) at 8:35: "write" heard as "right"
 
-**S08-03** (94%) at 9:15: "knight's" heard as "night"
+**S08-03** (94%) at 9:24: "knight's" heard as "night"
 
-**S08-07** (95%) at 9:42: "error" heard as "era"
+**S08-07** (95%) at 9:50: "error" heard as "era"
 
-**S06-03** (96%) at 6:17: "laisser" heard as "laissez"
+**S06-03** (96%) at 6:23: "laisser" heard as "laissez"
 
