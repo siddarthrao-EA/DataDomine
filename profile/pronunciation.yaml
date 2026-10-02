@@ -1,0 +1,12 @@
+# DataDomine: pronunciation file, read by the Voice stage. Grows from review flags.
+#
+# say:     words the voice says wrongly. Left: the word as written. Right: a respelling to speak.
+#          Applies only to the text the voice reads; the written script is never changed.
+# accept:  words the voice says correctly but the recogniser mishears, so the check stops flagging them.
+#          heard: what the recogniser writes. means: the word that was actually said.
+
+say: {}
+
+accept:
+  - heard: "nice and"         # measured 2026-10-02: the recogniser's mishearing of "Knightian"
+    means: Knightian

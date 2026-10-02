@@ -26,3 +26,16 @@ spinoffs:
   hashtags: false
   blog_words: [800, 1200]
   blog_tag: Architecture
+
+voice:
+  engine: kokoro                # stand-in voice; the clone replaces this later
+  voice: bm_fable               # British male
+  lang: b                       # b = British English
+  speed: 0.91                   # 154 words per minute measured at 1.0; this gives about 140
+  wpm: 140
+  gap_sentence_s: 0.35
+  gap_section_s: 1.0
+  gap_sponsor_s: 1.5
+  listen_model: small.en
+  check_min_match: 0.85         # below this, a sentence is flagged as heard differently
+  loudness_lufs: -16
