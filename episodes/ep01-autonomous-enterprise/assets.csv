@@ -1,0 +1,9 @@
+asset_id,beat,kind,description,source_link,licence,credit,status
+A01,B022,document capture,Groundwork of the Metaphysics of Morals,,,,to supply
+A02,B030,image,Frank Knight,,,,to supply
+A03,B043,document capture,Principles of Political Economy,https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed,,,capture automatically
+A04,B045,document capture,EU AI Act,https://artificialintelligenceact.eu/article/14/,,,capture automatically
+A05,B064,document capture,SEC Findings,https://www.sec.gov/newsroom/press-releases/2013-222,,,capture automatically
+A06,B070,document capture,SEC Fine Notice,https://www.sec.gov/newsroom/press-releases/2013-222,,,capture automatically
+A07,B077,document capture,Procurement Contract,,,,to supply
+A08,B080,document capture,MIT Project NANDA study,https://www.gartner.com/peer-community/post/mits-nanda-report-state-ai-business-report-2025-finds-95-enterprise-ai-initiatives-have-delivered-zero-roi-buy-strategies,,,capture automatically
