@@ -1,0 +1,30 @@
+# DataDomine: the look of the video, read by the Visuals stage. Source: theme/cab-article.html (the website).
+# Templates are shared engine code; everything that makes them look like DataDomine is in this file.
+
+colours:
+  base: "#F8F6F1"        # Arch White: the light base
+  ink: "#0D1117"         # Deep Ink: text, and the dark bands (chapter cards, key findings)
+  accent: "#D97706"      # Amber: the only accent
+  secondary: "#64748B"   # Slate
+
+fonts:
+  serif: IBM Plex Serif  # headings, numbers, quotations
+  sans: Inter            # body text and labels
+
+brand:
+  name: DataDomine
+  promise: "Production-Ready. By Design."
+  url: datadomine.com
+
+provenance_tag: drawn    # drawn = part of each clip | off = no tag (separate overlay clips: not built)
+
+video:
+  width: 1920
+  height: 1080
+  fps: 30
+
+inserts:                 # cards that sit outside the narration; Assembly holds or trims them
+  intro_s: 4
+  sponsor_card_s: 5
+  source_card_s: 8
+  end_screen_s: 8
