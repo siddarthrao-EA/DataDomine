@@ -1,0 +1,791 @@
+1
+00:00:04,000 --> 00:00:10,824
+2025: Researchers at MIT's Project
+NANDA examined more than 300 enterprise
+
+2
+00:00:10,864 --> 00:00:13,235
+generative AI initiatives.
+
+3
+00:00:13,625 --> 00:00:19,300
+They found that roughly 95 percent of
+these pilots failed to produce measurable
+
+4
+00:00:19,340 --> 00:00:20,385
+business value.
+
+5
+00:00:20,775 --> 00:00:27,585
+95 percent. 80 percent. 28 percent.
+Why 'autonomous' AI keeps failing.
+
+6
+00:00:27,975 --> 00:00:33,066
+The failure is not caused by poor data
+quality, weak organisational change
+
+7
+00:00:33,106 --> 00:00:36,810
+management, unclear ownership,
+or infrastructure gaps.
+
+8
+00:00:37,200 --> 00:00:42,183
+The failure is structural, stemming from
+a gap between the marketing of autonomy
+
+9
+00:00:42,223 --> 00:00:45,510
+and the reality of architectural
+decision boundaries.
+
+10
+00:00:45,900 --> 00:00:50,535
+The scale of this issue is
+visible across multiple studies.
+
+11
+00:00:50,925 --> 00:00:56,494
+In 2025, the RAND Corporation found that
+roughly 80 percent of enterprise AI
+
+12
+00:00:56,534 --> 00:01:00,110
+projects fail to deliver
+promised business value.
+
+13
+00:01:00,500 --> 00:01:07,089
+By April 2026, Gartner reported that
+only 28 percent of AI use cases fully
+
+14
+00:01:07,129 --> 00:01:10,135
+succeed and meet ROI expectations.
+
+15
+00:01:12,675 --> 00:01:17,810
+The failure is not a lack of capability,
+but a failure of definition.
+
+16
+00:01:18,200 --> 00:01:23,585
+Every enterprise AI vendor pitch
+deck uses the word autonomous.
+
+17
+00:01:23,975 --> 00:01:29,227
+The terminology is pervasive, appearing
+in sales pitches for autonomous agents,
+
+18
+00:01:29,267 --> 00:01:32,710
+autonomous workflows, and
+the autonomous enterprise.
+
+19
+00:01:33,100 --> 00:01:38,310
+This label moves from marketing
+materials into board decks, into RFPs,
+
+20
+00:01:38,350 --> 00:01:41,235
+and into the line items signed by CFOs.
+
+21
+00:01:41,625 --> 00:01:47,510
+However, the technical reality is often
+just well-instrumented automation.
+
+22
+00:01:47,900 --> 00:01:53,135
+These systems can flag, score,
+recommend, draft, and rank data.
+
+23
+00:01:53,525 --> 00:01:58,785
+But a human still approves, overrides,
+and signs the final decision.
+
+24
+00:01:59,175 --> 00:02:03,382
+If the Architect asks what a
+system can decide without a human,
+
+25
+00:02:03,422 --> 00:02:06,685
+the answer shows the claim
+of autonomy collapses.
+
+26
+00:02:07,075 --> 00:02:12,497
+The gap between the label and the
+reality has economic significance beyond
+
+27
+00:02:12,537 --> 00:02:13,497
+semantics.
+
+28
+00:02:13,625 --> 00:02:18,445
+Budget holders are paying to close the
+gap between the label and the reality
+
+29
+00:02:18,485 --> 00:02:19,660
+without knowing it.
+
+30
+00:02:20,050 --> 00:02:25,085
+This gap creates two distinct
+architectural and economic errors.
+
+31
+00:02:25,475 --> 00:02:30,860
+The first is overpaying for automation
+that is marketed as autonomy.
+
+32
+00:02:31,250 --> 00:02:37,047
+The second is underpricing the liability
+of a system making unapproved judgement
+
+33
+00:02:37,087 --> 00:02:37,835
+calls.
+
+34
+00:02:37,875 --> 00:02:43,065
+To understand why these errors occur,
+the distinction between a recommendation
+
+35
+00:02:43,105 --> 00:02:45,210
+and a decision must be examined.
+
+36
+00:02:47,750 --> 00:02:53,360
+The distinction between a recommendation
+and a decision is not merely semantic.
+
+37
+00:02:53,750 --> 00:02:58,691
+In 1785, Immanuel Kant wrote the
+Groundwork of the Metaphysics of Morals,
+
+38
+00:02:58,731 --> 00:03:04,082
+establishing a framework for autonomy
+that is stricter than most modern product
+
+39
+00:03:04,122 --> 00:03:05,310
+marketing implies.
+
+40
+00:03:05,700 --> 00:03:10,160
+For Kant, autonomy requires
+two specific components.
+
+41
+00:03:10,550 --> 00:03:15,060
+The first component is self-
+legislation through reason.
+
+42
+00:03:15,450 --> 00:03:20,705
+This means the agent generates its own
+governing principle by reasoning about a
+
+43
+00:03:20,745 --> 00:03:24,660
+situation, rather than simply
+executing a pre-written rule.
+
+44
+00:03:25,050 --> 00:03:29,183
+A model that ingests a contract,
+reasons over ambiguous clauses,
+
+45
+00:03:29,223 --> 00:03:34,334
+and produces a risk score with a
+confidence interval is performing this
+
+46
+00:03:34,374 --> 00:03:36,160
+reasoning under uncertainty.
+
+47
+00:03:36,550 --> 00:03:41,787
+Such a system possesses epistemic
+agency, which is the ability to generate
+
+48
+00:03:41,827 --> 00:03:44,710
+knowledge, but it lacks executive agency.
+
+49
+00:03:45,100 --> 00:03:50,799
+The second Kantian component is that the
+agent must act on that self-generated
+
+50
+00:03:50,839 --> 00:03:51,799
+principle.
+
+51
+00:03:51,925 --> 00:03:55,812
+If a human must approve a risk
+score before an action occurs,
+
+52
+00:03:55,852 --> 00:03:59,160
+the system stops one step
+short of this requirement.
+
+53
+00:03:59,550 --> 00:04:05,060
+Mapping these requirements onto modern AI
+systems provides a more precise way to
+
+54
+00:04:05,100 --> 00:04:10,055
+evaluate autonomy than simply asking
+if the work is done by a human or a
+
+55
+00:04:10,095 --> 00:04:10,960
+machine.
+
+56
+00:04:11,000 --> 00:04:16,032
+The gap between reasoning and acting
+is not just a philosophical problem:
+
+57
+00:04:16,072 --> 00:04:17,560
+it is an economic one.
+
+58
+00:04:20,100 --> 00:04:25,785
+In 1921, Frank Knight published
+Risk, Uncertainty, and Profit.
+
+59
+00:04:26,175 --> 00:04:31,590
+Knight separates the concepts of risk
+and uncertainty into two distinct
+
+60
+00:04:31,630 --> 00:04:32,590
+categories.
+
+61
+00:04:32,825 --> 00:04:38,955
+Risk describes a situation with a knowable
+or estimable probability distribution
+
+62
+00:04:38,995 --> 00:04:40,035
+over outcomes.
+
+63
+00:04:40,425 --> 00:04:44,210
+Because risk is measurable,
+it is insurable.
+
+64
+00:04:44,600 --> 00:04:48,360
+Because risk is insurable,
+it is priceable.
+
+65
+00:04:48,750 --> 00:04:52,610
+Because risk is priceable,
+it is automatable.
+
+66
+00:04:53,000 --> 00:04:58,463
+A risk decision can be handed to a
+statistical model, a confidence threshold,
+
+67
+00:04:58,503 --> 00:05:00,035
+or an actuarial table.
+
+68
+00:05:00,425 --> 00:05:06,340
+An AI system's confidence score or
+explainability output converts a decision
+
+69
+00:05:06,380 --> 00:05:07,985
+into calculable risk.
+
+70
+00:05:08,375 --> 00:05:13,943
+Uncertainty, however, involves
+situations with no reliable probability
+
+71
+00:05:13,983 --> 00:05:14,985
+distribution.
+
+72
+00:05:15,375 --> 00:05:20,830
+Knightian uncertainty involves genuinely
+novel circumstances where assigning a
+
+73
+00:05:20,870 --> 00:05:24,635
+clean probability misrepresents
+the lack of knowledge.
+
+74
+00:05:25,025 --> 00:05:30,128
+Knight's central claim is that profit
+exists because someone must bear
+
+75
+00:05:30,168 --> 00:05:31,128
+uncertainty.
+
+76
+00:05:31,400 --> 00:05:36,798
+If uncertainty could be priced like
+ordinary risk, competition would price the
+
+77
+00:05:36,838 --> 00:05:37,798
+profit away.
+
+78
+00:05:38,025 --> 00:05:43,146
+The persistence of profit is evidence
+that some uncertainty resists being
+
+79
+00:05:43,186 --> 00:05:44,560
+reduced to a number.
+
+80
+00:05:44,950 --> 00:05:50,041
+This distinction is highly relevant
+to how an autonomous system should be
+
+81
+00:05:50,081 --> 00:05:51,041
+architected.
+
+82
+00:05:51,275 --> 00:05:56,808
+The design of a human-oversight gate is
+an expression of Knight's distinction in
+
+83
+00:05:56,848 --> 00:05:57,785
+software.
+
+84
+00:05:57,825 --> 00:06:02,737
+A well-designed gate should trigger when
+a decision is no longer reducible to a
+
+85
+00:06:02,777 --> 00:06:06,560
+score and becomes something a
+model cannot responsibly price.
+
+86
+00:06:06,950 --> 00:06:11,755
+A firm prices correctly when it automates
+the risk side and keeps a human
+
+87
+00:06:11,795 --> 00:06:19,210
+accountable for the uncertainty side.
+
+88
+00:06:21,750 --> 00:06:25,785
+The boundary for intervention
+is not a new concept.
+
+89
+00:06:26,175 --> 00:06:32,085
+In 1848, John Stuart Mill wrote the
+Principles of Political Economy.
+
+90
+00:06:32,475 --> 00:06:36,764
+In Chapter XI, titled 'Of the Grounds
+and Limits of the Laisser-Faire or
+
+91
+00:06:36,804 --> 00:06:41,514
+Non-Interference Principle', Mill
+addressed when an actor should intervene
+
+92
+00:06:41,554 --> 00:06:42,514
+transaction.
+
+93
+00:06:42,625 --> 00:06:47,056
+Mill argued that while a competent
+adult is the best judge of their own
+
+94
+00:06:47,096 --> 00:06:51,842
+interest, intervention is the default
+when a party cannot adequately protect
+
+95
+00:06:51,882 --> 00:06:52,842
+themselves.
+
+96
+00:06:52,925 --> 00:06:56,685
+This logic maps onto modern regulation.
+
+97
+00:06:57,075 --> 00:07:03,262
+The EU AI Act requires high-risk AI
+systems to be designed for effective human
+
+98
+00:07:03,302 --> 00:07:04,262
+oversight.
+
+99
+00:07:04,450 --> 00:07:10,249
+Under Article 14, a person must understand
+the system's capabilities and be able
+
+100
+00:07:10,289 --> 00:07:12,585
+to intervene before harm occurs.
+
+101
+00:07:12,975 --> 00:07:16,485
+The cost of ignoring
+this boundary is high.
+
+102
+00:07:16,875 --> 00:07:22,731
+Breaches of these obligations can carry
+fines of up to €15 million or 3 percent
+
+103
+00:07:22,771 --> 00:07:26,910
+of total worldwide annual
+turnover, whichever is higher.
+
+104
+00:07:27,300 --> 00:07:34,005
+For a company with €500 million in annual
+global turnover, that 3 percent tier
+
+105
+00:07:34,045 --> 00:07:35,735
+reaches €15 million.
+
+106
+00:07:36,125 --> 00:07:41,360
+Three thinkers, separated by decades,
+arrived at the same boundary.
+
+107
+00:07:41,750 --> 00:07:46,357
+This convergence suggests the
+boundary is a structural feature of
+
+108
+00:07:46,397 --> 00:07:49,360
+decision-making under genuine uncertainty.
+
+109
+00:07:51,900 --> 00:07:57,860
+Zillow provides a concrete example of the
+cost of miscalculating this boundary.
+
+110
+00:07:58,250 --> 00:08:03,705
+For years, the Zestimate algorithm
+functioned as a reasonably reliable
+
+111
+00:08:03,745 --> 00:08:09,062
+tool, treating house prices as a risk-
+type problem based on a large historical
+
+112
+00:08:09,102 --> 00:08:10,985
+dataset of comparable sales.
+
+113
+00:08:11,375 --> 00:08:17,371
+In 2018, the company extended this model
+to generate automatic cash offers to
+
+114
+00:08:17,411 --> 00:08:18,860
+buy homes at scale.
+
+115
+00:08:19,250 --> 00:08:24,699
+The model for these cash offers forecasted
+resale value three to six months
+
+116
+00:08:24,739 --> 00:08:25,635
+forward.
+
+117
+00:08:25,675 --> 00:08:31,243
+However, the housing market experienced
+extraordinary volatility during this
+
+118
+00:08:31,283 --> 00:08:32,110
+period.
+
+119
+00:08:32,150 --> 00:08:37,691
+The forward-looking forecast under these
+conditions was Knightian uncertainty,
+
+120
+00:08:37,731 --> 00:08:38,685
+not risk.
+
+121
+00:08:38,725 --> 00:08:44,485
+Zillow's failure was caused by treating
+uncertainty as if it were risk at scale.
+
+122
+00:08:44,875 --> 00:08:51,953
+By November 2021, Zillow disclosed an
+approximately $304 million inventory
+
+123
+00:08:51,993 --> 00:08:53,685
+write-down for Q3.
+
+124
+00:08:54,075 --> 00:09:00,727
+Bloomberg reported total expected
+write-downs of up to approximately $569
+
+125
+00:09:00,767 --> 00:09:01,727
+million.
+
+126
+00:09:01,850 --> 00:09:06,660
+The consequences for the business were
+severe: a 25 percent reduction in
+
+127
+00:09:06,700 --> 00:09:11,713
+headcount and a statement from CEO Rich
+Barton that the unpredictability in
+
+128
+00:09:11,753 --> 00:09:15,485
+forecasting home prices far
+exceeded their anticipation.
+
+129
+00:09:18,025 --> 00:09:24,435
+On August 1, 2012, Knight Capital Group
+experienced a software deployment error.
+
+130
+00:09:24,825 --> 00:09:30,530
+The error caused an automated trading
+system to flood the market with unintended
+
+131
+00:09:30,570 --> 00:09:32,685
+orders for roughly 45 minutes.
+
+132
+00:09:33,075 --> 00:09:38,594
+The SEC found that Knight's systems
+generated automated alerts flagging
+
+133
+00:09:38,634 --> 00:09:41,235
+before the market opened that morning.
+
+134
+00:09:41,625 --> 00:09:47,260
+No human escalated these warnings to
+halt the deployment before it went live.
+
+135
+00:09:47,650 --> 00:09:52,729
+This is a Kantian failure mode: an
+epistemic signal exists, but a structural
+
+136
+00:09:52,769 --> 00:09:55,760
+checkpoint for human
+intervention is missing.
+
+137
+00:09:56,150 --> 00:09:59,385
+The financial impact was immediate.
+
+138
+00:09:59,775 --> 00:10:05,947
+Knight Capital recorded a pre-tax trading
+loss of approximately $440 million by
+
+139
+00:10:05,987 --> 00:10:08,385
+the time the error was unwound.
+
+140
+00:10:08,775 --> 00:10:14,110
+This loss was more than the company's
+total revenue from the prior quarter.
+
+141
+00:10:14,500 --> 00:10:20,906
+To avoid collapse, the firm secured
+roughly $400 million in emergency
+
+142
+00:10:20,946 --> 00:10:21,906
+within days.
+
+143
+00:10:22,275 --> 00:10:26,160
+The company was acquired
+within months of the error.
+
+144
+00:10:26,550 --> 00:10:32,354
+In October 2013, the SEC fined Knight
+Capital $12 million for violating
+
+145
+00:10:32,394 --> 00:10:35,235
+market-access control requirements.
+
+146
+00:10:37,775 --> 00:10:43,017
+The Kant, Mill, and Knight frameworks
+provide a method for evaluating vendor
+
+147
+00:10:43,057 --> 00:10:45,310
+claims or internal architectures.
+
+148
+00:10:45,700 --> 00:10:50,960
+The framework consists of three specific
+questions to be asked in order.
+
+149
+00:10:51,350 --> 00:10:56,696
+The first question is whether the system
+reasons under genuine uncertainty or
+
+150
+00:10:56,736 --> 00:10:58,235
+executes a fixed rule.
+
+151
+00:10:58,625 --> 00:11:03,845
+If a vendor's AI decision is actually
+a rules engine with a machine-learning
+
+152
+00:11:03,885 --> 00:11:06,960
+label, it is automation
+rather than autonomy.
+
+153
+00:11:07,350 --> 00:11:12,960
+The second question is whether the system
+acts or if a human commits the action.
+
+154
+00:11:13,350 --> 00:11:18,096
+The third question is whether the human-
+oversight boundary is drawn at the
+
+155
+00:11:18,136 --> 00:11:20,360
+risk/uncertainty line or elsewhere.
+
+156
+00:11:20,750 --> 00:11:25,452
+This third question is the most important
+to spend procurement time on because
+
+157
+00:11:25,492 --> 00:11:28,735
+vendors are least likely to
+have a crisp answer to it.
+
+158
+00:11:31,275 --> 00:11:38,300
+In 2025, researchers at MIT's Project
+NANDA examined more than 300 enterprise
+
+159
+00:11:38,340 --> 00:11:40,685
+generative AI initiatives.
+
+160
+00:11:41,075 --> 00:11:45,590
+The finding that 95 percent of these
+pilots failed to produce measurable
+
+161
+00:11:45,630 --> 00:11:50,398
+business value suggests that the failure
+to price the autonomy boundary is a
+
+162
+00:11:50,438 --> 00:11:51,410
+structural risk.
+
+163
+00:11:51,800 --> 00:11:57,414
+The Architect must decide where the
+system's agency ends and human judgement
+
+164
+00:11:57,454 --> 00:11:58,285
+begins.
+
+165
+00:11:58,325 --> 00:12:03,835
+The Engineer must build the specific
+mechanisms that enforce that boundary.
+
+166
+00:12:04,225 --> 00:12:09,546
+The Principal must decide if the cost of
+that boundary is correctly priced into
+
+167
+00:12:09,586 --> 00:12:10,835
+the business model.
+
+168
+00:12:11,225 --> 00:12:16,521
+The next episode will cover real
+regulatory requirements and real design
+
+169
+00:12:16,561 --> 00:12:17,521
+patterns in.
