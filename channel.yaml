@@ -39,3 +39,7 @@ voice:
   listen_model: small.en
   check_min_match: 0.85         # below this, a sentence is flagged as heard differently
   loudness_lufs: -16
+
+assembly:
+  mac_package_dir: "/Users/raakshus./Movies/Factory"   # the Resolve package is copied to <this>/<episode>/
+  caption_line_chars: 42
