@@ -1,144 +1,62 @@
 # Voice: dd-ep01
 
-- **Narration:** 12:08 (728 s), 96 sentences, 1,458 spoken words
+- **Narration:** 10:36 (636 s), 84 sentences, 1,327 spoken words
 - **Voice:** bm_fable (kokoro), speed 0.91
-- **Pace:** 129 words per minute while speaking (target 140)
-- **Sponsor slot at:** 6:10
+- **Pace:** 134 words per minute while speaking (target 140)
+- **Sponsor slot at:** 4:10
 - **File:** `factory/media/datadomine/ep01-autonomous-enterprise/voice/narration.wav` on the HP (48 kHz, -16 LUFS); sentence files beside it
 
-## Flags (5)
+## Flags (1)
 
-- S06-10: heard differently (83% match): "million euros" heard as "eurosm"; "million euros" heard as "eurosm"
-- Section 1 (The Failure Rate): pace is 120 words per minute; the target is 140 (within 10%)
-- Section 4 (The Economic Boundary): pace is 122 words per minute; the target is 140 (within 10%)
-- Section 7 (Case Study: Zillow): pace is 123 words per minute; the target is 140 (within 10%)
 - Stand-in voice (bm_fable): this narration is for timing and review, not for publishing.
 
 ## Sections
 
 | # | Section | Starts | Ends | Sentences | Words | Pace |
 |---|---|---|---|---|---|---|
-| 1 | The Failure Rate | 0:00 | 1:06 | 8 | 127 | 120 |
-| 2 | The Autonomy Gap | 1:08 | 2:41 | 14 | 189 | 129 |
-| 3 | The Philosophical Boundary | 2:43 | 4:13 | 11 | 199 | 138 |
-| 4 | The Economic Boundary | 4:16 | 6:10 | 17 | 221 | 122 |
-| 6 | The Regulatory Convergence | 6:12 | 7:40 | 12 | 185 | 132 |
-| 7 | Case Study: Zillow | 7:42 | 9:06 | 10 | 165 | 123 |
-| 8 | Case Study: Knight Capital | 9:09 | 10:26 | 11 | 156 | 127 |
-| 9 | The Autonomy Framework | 10:28 | 11:19 | 7 | 120 | 147 |
-| 10 | The Closing Movement | 11:22 | 12:08 | 6 | 96 | 130 |
+| 1 | The Autonomy Gap | 0:00 | 1:08 | 9 | 140 | 128 |
+| 2 | The Marketing Illusion | 1:10 | 2:17 | 11 | 138 | 132 |
+| 3 | The Philosophical Framework | 2:19 | 4:10 | 15 | 237 | 135 |
+| 4 | The Economic Framework | 4:12 | 5:58 | 15 | 217 | 129 |
+| 5 | The Regulatory Reality | 6:01 | 7:50 | 12 | 238 | 136 |
+| 6 | The Procurement Framework | 7:52 | 9:31 | 13 | 211 | 134 |
+| 7 | The Conclusion | 9:33 | 10:36 | 9 | 146 | 147 |
 
-## Written and spoken (21 sentences changed for speaking)
+## Written and spoken (6 sentences changed for speaking)
 
-**S01-03**  
-written: 95 percent. 80 percent. 28 percent. Why 'autonomous' AI keeps failing.  
-spoken: 95 percent. 80 percent. 28 percent. Why autonomous AI keeps failing.
+**S01-01**  
+written: In 2021, Zillow disclosed a $304 million inventory write-down following the failure of its automated home-buying model.  
+spoken: In 2021, Zillow disclosed a 304 million dollar inventory write-down following the failure of its automated home-buying model.
 
-**S01-04**  
-written: The failure is not caused by poor data quality, weak organisational change management, unclear ownership, or infrastructure gaps. [visual: list of these four items on screen]  
-spoken: The failure is not caused by poor data quality, weak organisational change management, unclear ownership, or infrastructure gaps.
+**S03-13**  
+written: John Stuart Mill addressed when it is legitimate for an actor to intervene in autonomous decision-making in Book V, Chapter XI of the Principles of Political Economy.  
+spoken: John Stuart Mill addressed when it is legitimate for an actor to intervene in autonomous decision-making in Book 5, Chapter 11 of the Principles of Political Economy.
 
-**S02-08**  
-written: If the Architect asks what a system can decide without a human, the answer shows the claim of autonomy collapses. [visual: an Architect looking at a system diagram]  
-spoken: If the Architect asks what a system can decide without a human, the answer shows the claim of autonomy collapses.
+**S05-07**  
+written: The high-risk provisions in Annex III have been deferred to a December 2027 application date under the EU's Digital Omnibus process.  
+spoken: The high-risk provisions in Annex 3 have been deferred to a December 2027 application date under the EU's Digital Omnibus process.
 
-**S03-11**  
-written: The gap between reasoning and acting is not just a philosophical problem: it is an economic one. [visual: a split screen showing a philosopher and a balance sheet]  
-spoken: The gap between reasoning and acting is not just a philosophical problem: it is an economic one.
+**S05-09**  
+written: Breaches of obligations for high-risk providers and deployers can result in fines of up to €15 million or 3 percent of total worldwide annual turnover, whichever is higher.  
+spoken: Breaches of obligations for high-risk providers and deployers can result in fines of up to 15 million euros or 3 percent of total worldwide annual turnover, whichever is higher.
 
-**S04-17**  
-written: A firm prices correctly when it automates the risk side and keeps a human accountable for the uncertainty side. [visual: a diagram showing a line separating risk and uncertainty]  
-spoken: A firm prices correctly when it automates the risk side and keeps a human accountable for the uncertainty side.
+**S05-10**  
+written: Violations of prohibited practices under Article 5 carry even heavier penalties, reaching up to €35 million or 7 percent of global turnover.  
+spoken: Violations of prohibited practices under Article 5 carry even heavier penalties, reaching up to 35 million euros or 7 percent of global turnover.
 
-**S06-03**  
-written: In Chapter XI, titled 'Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle', Mill addressed when an actor should intervene in a transaction.  
-spoken: In Chapter 11, titled Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle, Mill addressed when an actor should intervene in a transaction.
-
-**S06-09**  
-written: Breaches of these obligations can carry fines of up to €15 million or 3 percent of total worldwide annual turnover, whichever is higher.  
-spoken: Breaches of these obligations can carry fines of up to 15 million euros or 3 percent of total worldwide annual turnover, whichever is higher.
-
-**S06-10**  
-written: For a company with €500 million in annual global turnover, that 3 percent tier reaches €15 million. [visual: calculation showing 3 percent of €500 million = €15 million]  
-spoken: For a company with 500 million euros in annual global turnover, that 3 percent tier reaches 15 million euros.
-
-**S07-08**  
-written: By November 2021, Zillow disclosed an approximately $304 million inventory write-down for Q3.  
-spoken: By November 2021, Zillow disclosed an approximately 304 million dollar inventory write-down for the third quarter.
-
-**S07-09**  
-written: Bloomberg reported total expected write-downs of up to approximately $569 million.  
-spoken: Bloomberg reported total expected write-downs of up to approximately 569 million dollars.
-
-**S07-10**  
-written: The consequences for the business were severe: a 25 percent reduction in headcount and a statement from CEO Rich Barton that the unpredictability in forecasting home prices far exceeded their anticipation. [visual: news headline about Zillow headcount reduction]  
-spoken: The consequences for the business were severe: a 25 percent reduction in headcount and a statement from CEO Rich Barton that the unpredictability in forecasting home prices far exceeded their anticipation.
-
-**S08-03**  
-written: The SEC found that Knight's systems generated automated alerts flagging problems before the market opened that morning. [visual: SEC document highlighting the alert section]  
-spoken: The SEC found that Knight's systems generated automated alerts flagging problems before the market opened that morning.
-
-**S08-04**  
-written: No human escalated these warnings to halt the deployment before it went live. [visual: a timeline of the morning's alerts]  
-spoken: No human escalated these warnings to halt the deployment before it went live.
-
-**S08-05**  
-written: This is a Kantian failure mode: an epistemic signal exists, but a structural checkpoint for human intervention is missing. [visual: diagram of the broken feedback loop]  
-spoken: This is a Kantian failure mode: an epistemic signal exists, but a structural checkpoint for human intervention is missing.
-
-**S08-07**  
-written: Knight Capital recorded a pre-tax trading loss of approximately $440 million by the time the error was unwound.  
-spoken: Knight Capital recorded a pre-tax trading loss of approximately 440 million dollars by the time the error was unwound.
-
-**S08-09**  
-written: To avoid collapse, the firm secured roughly $400 million in emergency financing within days.  
-spoken: To avoid collapse, the firm secured roughly 400 million dollars in emergency financing within days.
-
-**S08-11**  
-written: In October 2013, the SEC fined Knight Capital $12 million for violating market-access control requirements.  
-spoken: In October 2013, the SEC fined Knight Capital 12 million dollars for violating market-access control requirements.
-
-**S09-01**  
-written: The Kant, Mill, and Knight frameworks provide a method for evaluating vendor claims or internal architectures. [visual: the three names appearing on screen]  
-spoken: The Kant, Mill, and Knight frameworks provide a method for evaluating vendor claims or internal architectures.
-
-**S09-06**  
+**S06-08**  
 written: The third question is whether the human-oversight boundary is drawn at the risk/uncertainty line or elsewhere.  
 spoken: The third question is whether the human-oversight boundary is drawn at the risk uncertainty line or elsewhere.
 
-**S10-02**  
-written: The finding that 95 percent of these pilots failed to produce measurable business value suggests that the failure to price the autonomy boundary is a structural risk. [visual: MIT Project NANDA study title]  
-spoken: The finding that 95 percent of these pilots failed to produce measurable business value suggests that the failure to price the autonomy boundary is a structural risk.
-
-**S10-06**  
-written: The next episode will cover real regulatory requirements and real design patterns in [NEXT EPISODE].  
-spoken: The next episode will cover real regulatory requirements and real design patterns in.
-
-## What the recogniser heard (12 sentences not word for word)
+## What the recogniser heard (4 sentences not word for word)
 
 A difference here is either the voice saying a word wrongly (add it under `say:` in `profile/pronunciation.yaml`) or the recogniser mishearing a word that was said correctly (add it under `accept:`). Listen to the sentence file to tell which.
 
-**S06-10** (83%) at 7:18: "million euros" heard as "eurosm"; "million euros" heard as "eurosm"
+**S02-08** (90%) at 1:54: "labeling" heard as "labelling"
 
-**S08-10** (89%) at 10:13: "error" heard as "era"
+**S04-06** (92%) at 4:44: "knightian" heard as "nyssen"
 
-**S08-01** (92%) at 9:09: "knight" heard as "night"
+**S06-09** (93%) at 8:50: "too" heard as "two"; "too" heard as "two"
 
-**S04-17** (92%) at 6:02: "a firm" heard as "affirm"
-
-**S02-13** (92%) at 2:27: "judgement" heard as "judgment"
-
-**S10-03** (92%) at 11:42: "judgement" heard as "judgment"
-
-**S07-04** (93%) at 8:10: "cash" heard as "cache"
-
-**S04-10** (94%) at 5:11: "knightian" heard as "nyssian"
-
-**S07-08** (94%) at 8:35: "write" heard as "right"
-
-**S08-03** (94%) at 9:24: "knight's" heard as "night"
-
-**S08-07** (95%) at 9:50: "error" heard as "era"
-
-**S06-03** (96%) at 6:23: "laisser" heard as "laissez"
+**S06-01** (94%) at 7:52: "kant" heard as "cant"
 
