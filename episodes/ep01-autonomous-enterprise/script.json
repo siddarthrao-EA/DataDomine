@@ -1,294 +1,164 @@
 {
   "episode_id": "dd-ep01",
-  "run_id": "20261002-033539-datadomine",
-  "created": "2026-10-02T07:54:06",
-  "thesis": "The failure of enterprise AI initiatives stems from a structural gap between the marketing label of 'autonomy' and the actual architectural implementation of decision-making boundaries.",
-  "promise": "95%. 80%. 28%. Why 'autonomous' AI keeps failing.",
+  "run_id": "20261006-131136-datadomine",
+  "created": "2026-10-06T21:26:09",
+  "thesis": "The failure of enterprise AI initiatives often stems from a structural gap between the marketing label of autonomy and the architectural reality of where human oversight must reside.",
+  "title": "95%. 80%. 28%. Why 'autonomous' AI keeps failing",
+  "promise": "This video will establish why the gap between the promise of autonomous AI and its architectural reality creates massive financial and regulatory risks.",
+  "order_reason": "",
   "hooks": [
     {
-      "id": "hook_1",
-      "event_date": "2018",
-      "event": "Zillow extended its Zestimate model to generate automatic cash offers to buy homes at scale.",
-      "consequence": "The company faced a $304 million inventory write-down in Q3 and a 25 percent reduction in headcount.",
-      "ruled_out": "The failure was not caused by a lack of historical data or a broken algorithm.",
-      "bridge": "The crisis was actually caused by treating Knightian uncertainty as if it were calculable risk.",
+      "id": "H001",
+      "event_date": "1 August 2012",
+      "event": "Knight Capital deployed a software error that flooded the market with unintended orders.",
+      "opening": "On 1 August 2012, Knight Capital deployed a software error that flooded the market with unintended orders.",
+      "consequence": "The company recorded a pre-tax trading loss of approximately $440 million and was acquired within months.",
+      "ruled_out": "It was not merely a single measurable bug.",
+      "bridge": "The same structural gap between automated action and human oversight defines the current crisis in enterprise AI.",
       "facts": [
-        "F079",
-        "F080",
-        "F081",
-        "F082",
-        "F083",
-        "F084",
-        "F085",
-        "F074",
-        "F075"
+        "F061",
+        "F062",
+        "F063",
+        "F066"
       ]
     },
     {
-      "id": "hook_2",
-      "event_date": "August 1, 2012",
-      "event": "A software deployment error occurred at Knight Capital Group.",
-      "consequence": "The company recorded a $440 million pre-tax trading loss and was acquired within months.",
-      "ruled_out": "The loss was not caused by a lack of automated alerts or system monitoring.",
-      "bridge": "The failure occurred because the system lacked a structural checkpoint for human intervention.",
+      "id": "H002",
+      "event_date": "2021",
+      "event": "Zillow disclosed a $304 million inventory write-down following the failure of its automated home-buying model.",
+      "opening": "In 2021, Zillow disclosed a $304 million inventory write-down following the failure of its automated home-buying model.",
+      "consequence": "The company saw a 25 percent reduction in company-wide headcount.",
+      "ruled_out": "The failure was not only a lack of model quality.",
+      "bridge": "Today, vendors use the same promise of autonomy to mask similar architectural risks.",
       "facts": [
-        "F087",
-        "F088",
-        "F089",
-        "F090",
-        "F091",
-        "F092",
-        "F093",
-        "F095",
-        "F096"
+        "F050",
+        "F056",
+        "F058"
       ]
     },
     {
-      "id": "hook_3",
-      "event_date": "2025",
-      "event": "Researchers at MIT's Project NANDA examined more than 300 enterprise generative AI initiatives.",
-      "consequence": "They found that roughly 95 percent of these pilots failed to produce measurable business value.",
-      "ruled_out": "The failure is not merely a result of poor data quality or weak organisational change management.",
-      "bridge": "The failure is structural, stemming from a gap between the marketing of autonomy and the reality of architectural decision boundaries.",
+      "id": "H003",
+      "event_date": "2024",
+      "event": "The EU introduced the AI Act to regulate high-risk systems.",
+      "opening": "In 2024, the EU introduced the AI Act to regulate high-risk systems.",
+      "consequence": "Breaches of obligations can result in fines of up to €35 million or 7 percent of global turnover.",
+      "ruled_out": "The regulation is not merely a response to technical errors, but to the loss of human agency.",
+      "bridge": "As enterprises rush to adopt 'autonomous' agents, the boundary between priceable risk and unpriceable uncertainty has never been more critical.",
       "facts": [
-        "F002",
-        "F003",
-        "F004",
-        "F005",
-        "F006",
-        "F007",
-        "F008",
-        "F009",
-        "F010",
-        "F011",
-        "F012",
-        "F074",
-        "F075",
-        "F076"
+        "F034",
+        "F038",
+        "F048"
       ]
     }
   ],
-  "chosen_hook": "hook_3",
-  "why": "It uses the most comprehensive set of industry failure statistics to establish the scale of the problem immediately.",
+  "chosen_hook": "H002",
+  "why": "The Zillow case directly illustrates the economic consequence of treating uncertainty as risk, which is the central theme of the video.",
   "sections": [
     {
       "n": 1,
-      "name": "The Failure Rate",
+      "name": "The Autonomy Gap",
+      "chapter": "The autonomy gap",
       "kind": "hook",
-      "purpose": "Establish the scale of AI pilot failure using recent research.",
+      "purpose": "Introduce the problem through the Zillow case and the statistical reality of AI failure.",
       "words": 150,
       "analysis": [
-        "A001",
         "A002",
         "A003",
-        "A004"
+        "A004",
+        "A005",
+        "A006",
+        "A011",
+        "A012",
+        "A013"
       ],
       "facts": [
-        "F002",
-        "F003",
-        "F004",
+        "F050",
+        "F056",
+        "F058",
+        "F060",
         "F005",
-        "F006",
         "F007",
         "F008",
-        "F009",
         "F010",
-        "F011",
         "F012"
       ]
     },
     {
       "n": 2,
-      "name": "The Autonomy Gap",
+      "name": "The Marketing Illusion",
+      "chapter": "The marketing illusion",
       "kind": "body",
-      "purpose": "Diagnose the semantic confusion between automation and autonomy.",
-      "words": 250,
+      "purpose": "Explain how the term 'autonomous' is misused in enterprise procurement.",
+      "words": 180,
       "analysis": [
-        "A005",
-        "A006",
         "A007",
         "A008",
         "A009",
         "A010",
         "A011",
-        "A012",
-        "A013",
         "A014",
-        "A021",
-        "A022"
+        "A015",
+        "A016",
+        "A017",
+        "A018",
+        "A030",
+        "A031"
       ],
       "facts": [
         "F013",
         "F014",
         "F015",
-        "F016",
-        "F017",
-        "F018"
+        "F016"
       ]
     },
     {
       "n": 3,
-      "name": "The Philosophical Boundary",
-      "kind": "body",
-      "purpose": "Introduce Kant's framework to distinguish reasoning from action.",
+      "name": "The Philosophical Framework",
+      "chapter": "Defining autonomy",
+      "kind": "framework",
+      "purpose": "Use Kant and Mill to define the ethical and agency-based requirements of autonomy.",
       "words": 250,
       "analysis": [
-        "A015",
-        "A016",
-        "A017",
-        "A018",
         "A019",
-        "A020"
+        "A020",
+        "A021",
+        "A022",
+        "A023",
+        "A024",
+        "A025",
+        "A027",
+        "A028",
+        "A029",
+        "A032",
+        "A033",
+        "A034",
+        "A035",
+        "A036",
+        "A037"
       ],
       "facts": [
         "F019",
         "F020",
         "F021",
-        "F022",
         "F023",
-        "F024",
-        "F025",
-        "F026"
+        "F025"
       ]
     },
     {
       "n": 4,
-      "name": "The Economic Boundary",
-      "kind": "body",
-      "purpose": "Introduce Knight's distinction between risk and uncertainty.",
+      "name": "The Economic Framework",
+      "chapter": "Risk vs uncertainty",
+      "kind": "framework",
+      "purpose": "Use Knight to provide the economic boundary for decision-making.",
       "words": 250,
       "analysis": [
         "A026",
-        "A027",
-        "A028",
-        "A029",
-        "A030",
-        "A031"
-      ],
-      "facts": [
-        "F035",
-        "F036",
-        "F037",
-        "F038",
-        "F039",
-        "F040",
-        "F041",
-        "F042",
-        "F043",
-        "F044",
-        "F045",
-        "F046",
-        "F047"
-      ]
-    },
-    {
-      "n": 5,
-      "name": "Sponsor Slot",
-      "kind": "body",
-      "purpose": "Sponsor break.",
-      "words": 0,
-      "analysis": [],
-      "facts": []
-    },
-    {
-      "n": 6,
-      "name": "The Regulatory Convergence",
-      "kind": "body",
-      "purpose": "Show how Mill, Knight, and the EU AI Act converge on a single boundary.",
-      "words": 200,
-      "analysis": [
-        "A023",
-        "A024",
-        "A025",
-        "A032",
-        "A033",
-        "A034",
-        "A035"
-      ],
-      "facts": [
-        "F027",
-        "F028",
-        "F029",
-        "F030",
-        "F031",
-        "F032",
-        "F033",
-        "F034",
-        "F050",
-        "F051",
-        "F052",
-        "F053",
-        "F054",
-        "F055",
-        "F056",
-        "F057",
-        "F058",
-        "F059",
-        "F060",
-        "F061",
-        "F063",
-        "F067"
-      ]
-    },
-    {
-      "n": 7,
-      "name": "Case Study: Zillow",
-      "kind": "case",
-      "purpose": "Demonstrate the cost of treating uncertainty as risk.",
-      "words": 150,
-      "analysis": [
-        "A074",
-        "A075"
-      ],
-      "facts": [
-        "F077",
-        "F078",
-        "F079",
-        "F080",
-        "F081",
-        "F082",
-        "F083",
-        "F084",
-        "F085"
-      ]
-    },
-    {
-      "n": 8,
-      "name": "Case Study: Knight Capital",
-      "kind": "case",
-      "purpose": "Demonstrate the cost of missing a Kantian oversight checkpoint.",
-      "words": 150,
-      "analysis": [
-        "A076"
-      ],
-      "facts": [
-        "F086",
-        "F087",
-        "F088",
-        "F089",
-        "F090",
-        "F091",
-        "F092",
-        "F093",
-        "F094",
-        "F095",
-        "F096"
-      ]
-    },
-    {
-      "n": 9,
-      "name": "The Autonomy Framework",
-      "kind": "framework",
-      "purpose": "Provide a three-question framework for evaluating AI architecture.",
-      "words": 150,
-      "analysis": [
+        "A039",
         "A040",
         "A041",
         "A042",
         "A043",
         "A044",
-        "A045",
-        "A046",
         "A047",
         "A048",
         "A049",
@@ -306,27 +176,53 @@
         "A061",
         "A062",
         "A063",
-        "A064",
-        "A065",
-        "A066"
+        "A064"
       ],
       "facts": [
-        "F036"
+        "F026",
+        "F027",
+        "F028",
+        "F029",
+        "F030",
+        "F031",
+        "F032"
       ]
     },
     {
-      "n": 10,
-      "name": "The Closing Movement",
-      "kind": "ending",
-      "purpose": "Reframe the opening and pose questions for the three roles.",
-      "words": 100,
+      "n": 5,
+      "name": "The Regulatory Reality",
+      "chapter": "Regulatory boundaries",
+      "kind": "case",
+      "purpose": "Connect the philosophical and economic boundaries to the EU AI Act.",
+      "words": 200,
       "analysis": [
+        "A038",
+        "A045",
+        "A046",
+        "A047",
+        "A048",
+        "A049",
+        "A050",
+        "A057",
+        "A058",
+        "A059",
+        "A060",
+        "A061",
+        "A062",
+        "A063",
+        "A064",
+        "A065",
+        "A066",
         "A067",
         "A068",
         "A069",
         "A070",
         "A071",
         "A072",
+        "A073",
+        "A074",
+        "A075",
+        "A076",
         "A077",
         "A078",
         "A079",
@@ -334,167 +230,293 @@
         "A081",
         "A082",
         "A083",
-        "A084"
+        "A084",
+        "A085",
+        "A086",
+        "A087",
+        "A088",
+        "A089",
+        "A090",
+        "A091",
+        "A092",
+        "A093"
       ],
       "facts": [
-        "F005",
-        "F073"
+        "F033",
+        "F034",
+        "F035",
+        "F036",
+        "F037",
+        "F038",
+        "F039",
+        "F040",
+        "F041",
+        "F042",
+        "F043",
+        "F044"
+      ]
+    },
+    {
+      "n": 6,
+      "name": "The Procurement Framework",
+      "chapter": "Evaluating vendors",
+      "kind": "framework",
+      "purpose": "Provide the three specific questions for the Architect, Engineer, and Principal.",
+      "words": 200,
+      "analysis": [
+        "A065",
+        "A066",
+        "A067",
+        "A068",
+        "A069",
+        "A070",
+        "A071",
+        "A072",
+        "A073",
+        "A074",
+        "A075",
+        "A076",
+        "A077",
+        "A078",
+        "A079",
+        "A080",
+        "A081",
+        "A082",
+        "A083",
+        "A084",
+        "A085",
+        "A086",
+        "A087",
+        "A088",
+        "A089",
+        "A090",
+        "A091",
+        "A092",
+        "A093"
+      ],
+      "facts": [
+        "F029",
+        "F030",
+        "F021",
+        "F028"
+      ]
+    },
+    {
+      "n": 7,
+      "name": "The Conclusion",
+      "chapter": "The cost of silence",
+      "kind": "ending",
+      "purpose": "Return to the opening events and pose the final questions for the three roles.",
+      "words": 150,
+      "analysis": [
+        "A094",
+        "A095",
+        "A096",
+        "A097",
+        "A098",
+        "A099",
+        "A100",
+        "A101",
+        "A102",
+        "A103",
+        "A104",
+        "A105",
+        "A106",
+        "A107",
+        "A108",
+        "A109",
+        "A110",
+        "A111",
+        "A112",
+        "A113",
+        "A114",
+        "A115"
+      ],
+      "facts": [
+        "F050",
+        "F056",
+        "F061",
+        "F063",
+        "F067",
+        "F068",
+        "F069"
       ]
     }
   ],
-  "sponsor_after": 4,
+  "sponsor_after": 3,
   "sentences": [
     {
       "id": "S01-01",
       "section": 1,
-      "text": "2025: Researchers at MIT's Project NANDA examined more than 300 enterprise generative AI initiatives.",
+      "text": "In 2021, Zillow disclosed a $304 million inventory write-down following the failure of its automated home-buying model.",
       "facts": [
-        "F002"
+        "F050",
+        "F056"
       ],
       "analysis": [],
       "beat": "hook",
       "visual": {
         "kind": "evidence",
-        "see": "A timeline showing the year 2025 and the Project NANDA logo."
+        "show": "text",
+        "what": "$304 million inventory write-down in Q3 2021"
       },
-      "words": 14
+      "words": 22
     },
     {
       "id": "S01-02",
       "section": 1,
-      "text": "They found that roughly 95 percent of these pilots failed to produce measurable business value.",
+      "text": "The company saw a 25 percent reduction in company-wide headcount.",
       "facts": [
-        "F005"
+        "F058"
       ],
-      "analysis": [
-        "A001"
-      ],
-      "beat": "none",
+      "analysis": [],
+      "beat": "hook",
       "visual": {
         "kind": "evidence",
-        "see": "A bar chart showing 95 percent failure rate for generative AI pilots."
+        "show": "number",
+        "what": "25 percent reduction in headcount"
       },
-      "words": 15
+      "words": 10
     },
     {
       "id": "S01-03",
       "section": 1,
-      "text": "95 percent. 80 percent. 28 percent. Why 'autonomous' AI keeps failing.",
+      "text": "Rich Barton said the unpredictability in forecasting home prices far exceeds what they anticipated.",
       "facts": [
-        "F005",
-        "F010",
-        "F012"
+        "F060"
       ],
       "analysis": [],
-      "beat": "promise",
+      "beat": "hook",
       "visual": {
-        "kind": "tone",
-        "see": "Large, white numeric fragments appearing one by one on a black background."
+        "kind": "evidence",
+        "show": "quotation",
+        "what": "Rich Barton on forecasting unpredictability"
       },
-      "words": 11
+      "words": 14
     },
     {
       "id": "S01-04",
       "section": 1,
-      "text": "The failure is not caused by poor data quality, weak organisational change management, unclear ownership, or infrastructure gaps. [visual: list of these four items on screen]",
-      "facts": [
-        "F075",
-        "F076"
+      "text": "The failure was not only a lack of model quality.",
+      "facts": [],
+      "analysis": [
+        "A005",
+        "A006"
       ],
-      "analysis": [],
-      "beat": "none",
+      "beat": "hook",
       "visual": {
         "kind": "tone",
-        "see": "a list of the four mentioned factors"
+        "show": "text",
+        "what": "Structural failure"
       },
-      "words": 26
+      "words": 10
     },
     {
       "id": "S01-05",
       "section": 1,
-      "text": "The failure is structural, stemming from a gap between the marketing of autonomy and the reality of architectural decision boundaries.",
+      "text": "The gap between the promise of autonomous AI and its architectural reality creates massive financial and regulatory risks.",
       "facts": [],
       "analysis": [
-        "A003",
-        "A004"
+        "A011",
+        "A013"
       ],
-      "beat": "none",
+      "beat": "promise",
       "visual": {
         "kind": "tone",
-        "see": "A diagram showing a wide gap between two architectural pillars labelled 'Marketing' and 'Architecture'."
+        "show": "text",
+        "what": "The title of the video"
       },
-      "words": 20
+      "words": 18
     },
     {
       "id": "S01-06",
       "section": 1,
-      "text": "The scale of this issue is visible across multiple studies.",
-      "facts": [
-        "F006",
-        "F009",
-        "F011"
+      "text": "Today, vendors use the same promise of autonomy to mask similar architectural risks.",
+      "facts": [],
+      "analysis": [
+        "A011"
       ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Architectural risks"
+      },
+      "words": 13
+    },
+    {
+      "id": "S01-07",
+      "section": 1,
+      "text": "The scale of this issue is visible in the data.",
+      "facts": [],
       "analysis": [
         "A002"
       ],
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "A montage of logos from BCG, RAND Corporation, and Gartner."
+        "show": "chart",
+        "what": "AI failure statistics"
       },
       "words": 10
     },
     {
-      "id": "S01-07",
-      "section": 1,
-      "text": "In 2025, the RAND Corporation found that roughly 80 percent of enterprise AI projects fail to deliver promised business value.",
-      "facts": [
-        "F009",
-        "F010"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A report snippet from RAND Corporation highlighting the 80 percent figure."
-      },
-      "words": 20
-    },
-    {
       "id": "S01-08",
       "section": 1,
-      "text": "By April 2026, Gartner reported that only 28 percent of AI use cases fully succeed and meet ROI expectations.",
+      "text": "MIT's Project NANDA found that roughly 95 percent of enterprise generative AI pilots failed to produce measurable business value.",
       "facts": [
-        "F011",
-        "F012"
+        "F005"
       ],
-      "analysis": [],
+      "analysis": [
+        "A002"
+      ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A Gartner survey graphic showing 28 percent success rate."
+        "show": "chart",
+        "what": "95 percent of generative AI pilots fail"
       },
       "words": 19
     },
     {
-      "id": "S02-01",
-      "section": 2,
-      "text": "The failure is not a lack of capability, but a failure of definition.",
-      "facts": [],
+      "id": "S01-09",
+      "section": 1,
+      "text": "Other studies show similar patterns, with the RAND Corporation finding that roughly 80 percent of enterprise AI projects fail to deliver promised business value.",
+      "facts": [
+        "F010"
+      ],
       "analysis": [
-        "A007"
+        "A003",
+        "A004"
       ],
       "beat": "none",
       "visual": {
-        "kind": "tone",
-        "see": "A dark, minimalist background with the word 'DEFINITION' appearing in white text."
+        "kind": "evidence",
+        "show": "chart",
+        "what": "80 percent of enterprise AI projects fail"
       },
-      "words": 13
+      "words": 24
+    },
+    {
+      "id": "S02-01",
+      "section": 2,
+      "text": "The term is autonomous.",
+      "facts": [
+        "F013"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The word autonomous"
+      },
+      "words": 4
     },
     {
       "id": "S02-02",
       "section": 2,
-      "text": "Every enterprise AI vendor pitch deck uses the word autonomous.",
+      "text": "Vendors use phrases such as autonomous agents, autonomous workflows, and the autonomous enterprise.",
       "facts": [
         "F014"
       ],
@@ -502,14 +524,15 @@
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A rapid montage of blurred pitch deck slides, each with the word 'Autonomous' highlighted."
+        "show": "text",
+        "what": "List of vendor terms"
       },
-      "words": 10
+      "words": 13
     },
     {
       "id": "S02-03",
       "section": 2,
-      "text": "The terminology is pervasive, appearing in sales pitches for autonomous agents, autonomous workflows, and the autonomous enterprise.",
+      "text": "This word appears in board decks, requests for proposals, and budget line items.",
       "facts": [
         "F015"
       ],
@@ -517,104 +540,31 @@
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A list of the three terms appearing one by one on screen."
+        "show": "document",
+        "what": "Board deck and RFP text"
       },
-      "words": 17
+      "words": 13
     },
     {
       "id": "S02-04",
       "section": 2,
-      "text": "This label moves from marketing materials into board decks, into RFPs, and into the line items signed by CFOs.",
-      "facts": [
-        "F016"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A corporate budget spreadsheet showing a line item for 'Autonomous AI Implementation'."
-      },
-      "words": 19
-    },
-    {
-      "id": "S02-05",
-      "section": 2,
-      "text": "However, the technical reality is often just well-instrumented automation.",
+      "text": "Every enterprise AI vendor pitch deck uses the word autonomous.",
       "facts": [],
       "analysis": [
         "A007"
       ],
       "beat": "none",
       "visual": {
-        "kind": "tone",
-        "see": "A diagram showing a linear, automated process flow."
-      },
-      "words": 9
-    },
-    {
-      "id": "S02-06",
-      "section": 2,
-      "text": "These systems can flag, score, recommend, draft, and rank data.",
-      "facts": [
-        "F017"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
         "kind": "evidence",
-        "see": "A checklist on screen: Flag, Score, Recommend, Draft, Rank."
+        "show": "document",
+        "what": "A blurred vendor pitch deck with the word 'autonomous' highlighted"
       },
       "words": 10
     },
     {
-      "id": "S02-07",
+      "id": "S02-05",
       "section": 2,
-      "text": "But a human still approves, overrides, and signs the final decision.",
-      "facts": [
-        "F018"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A digital signature icon being clicked by a cursor."
-      },
-      "words": 11
-    },
-    {
-      "id": "S02-08",
-      "section": 2,
-      "text": "If the Architect asks what a system can decide without a human, the answer shows the claim of autonomy collapses. [visual: an Architect looking at a system diagram]",
-      "facts": [],
-      "analysis": [
-        "A005"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "an Architect looking at a system diagram"
-      },
-      "words": 28
-    },
-    {
-      "id": "S02-09",
-      "section": 2,
-      "text": "The gap between the label and the reality has economic significance beyond semantics.",
-      "facts": [],
-      "analysis": [
-        "A009"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A split screen: 'Label' on the left, 'Reality' on the right, with a widening gap between them."
-      },
-      "words": 13
-    },
-    {
-      "id": "S02-10",
-      "section": 2,
-      "text": "Budget holders are paying to close the gap between the label and the reality without knowing it.",
+      "text": "In most cases, if a vendor is asked what a system can decide without a human, the answer shows the claim is false.",
       "facts": [],
       "analysis": [
         "A008"
@@ -622,584 +572,111 @@
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "A stack of coins being slowly depleted."
+        "show": "text",
+        "what": "Vendor response text"
       },
-      "words": 17
+      "words": 23
     },
     {
-      "id": "S02-11",
+      "id": "S02-06",
       "section": 2,
-      "text": "This gap creates two distinct architectural and economic errors.",
+      "text": "The word autonomous is being used to describe well-instrumented automation.",
       "facts": [],
       "analysis": [
-        "A014"
+        "A010"
       ],
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "Two empty boxes on screen, waiting to be filled."
+        "show": "diagram",
+        "what": "Automation process diagram"
       },
-      "words": 9
+      "words": 10
     },
     {
-      "id": "S02-12",
+      "id": "S02-07",
       "section": 2,
-      "text": "The first is overpaying for automation that is marketed as autonomy.",
-      "facts": [],
-      "analysis": [
-        "A012"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A price tag for 'Autonomy' being compared to a lower price for 'Automation'."
-      },
-      "words": 11
-    },
-    {
-      "id": "S02-13",
-      "section": 2,
-      "text": "The second is underpricing the liability of a system making unapproved judgement calls.",
-      "facts": [],
-      "analysis": [
-        "A013"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A warning icon next to a 'Liability' column in a risk register."
-      },
-      "words": 13
-    },
-    {
-      "id": "S02-14",
-      "section": 2,
-      "text": "To understand why these errors occur, the distinction between a recommendation and a decision must be examined.",
-      "facts": [],
-      "analysis": [
-        "A021"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A transition to a new section header: 'The Philosophical Boundary'."
-      },
-      "words": 17
-    },
-    {
-      "id": "S03-01",
-      "section": 3,
-      "text": "The distinction between a recommendation and a decision is not merely semantic.",
-      "facts": [],
-      "analysis": [
-        "A015"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A split screen showing 'Recommendation' on one side and 'Decision' on the other."
-      },
-      "words": 12
-    },
-    {
-      "id": "S03-02",
-      "section": 3,
-      "text": "In 1785, Immanuel Kant wrote the Groundwork of the Metaphysics of Morals, establishing a framework for autonomy that is stricter than most modern product marketing implies.",
+      "text": "Systems can flag, score, recommend, draft, and rank, but a human still approves, overrides, and signs.",
       "facts": [
-        "F019"
-      ],
-      "analysis": [
-        "A015"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "The title page of Kant's 1785 text."
-      },
-      "words": 26
-    },
-    {
-      "id": "S03-03",
-      "section": 3,
-      "text": "For Kant, autonomy requires two specific components.",
-      "facts": [
-        "F020"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A clean diagram with two empty circles labelled 'Component 1' and 'Component 2'."
-      },
-      "words": 7
-    },
-    {
-      "id": "S03-04",
-      "section": 3,
-      "text": "The first component is self-legislation through reason.",
-      "facts": [
-        "F021"
+        "F016"
       ],
       "analysis": [],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "The text 'Self-legislation through reason' appears in the first circle."
-      },
-      "words": 7
-    },
-    {
-      "id": "S03-05",
-      "section": 3,
-      "text": "This means the agent generates its own governing principle by reasoning about a situation, rather than simply executing a pre-written rule.",
-      "facts": [
-        "F022"
-      ],
-      "analysis": [
-        "A018"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "An animation showing a branching logic tree being replaced by a single, glowing node."
-      },
-      "words": 21
-    },
-    {
-      "id": "S03-06",
-      "section": 3,
-      "text": "A model that ingests a contract, reasons over ambiguous clauses, and produces a risk score with a confidence interval is performing this type of reasoning under uncertainty.",
-      "facts": [
-        "F025"
-      ],
-      "analysis": [
-        "A018"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A technical diagram of a model processing text and outputting a probability score."
-      },
-      "words": 27
-    },
-    {
-      "id": "S03-07",
-      "section": 3,
-      "text": "Such a system possesses epistemic agency, which is the ability to generate knowledge, but it lacks executive agency.",
-      "facts": [],
-      "analysis": [
-        "A019",
-        "A020"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A graphic defining 'Epistemic Agency' vs 'Executive Agency'."
-      },
-      "words": 18
-    },
-    {
-      "id": "S03-08",
-      "section": 3,
-      "text": "The second Kantian component is that the agent must act on that self-generated principle.",
-      "facts": [
-        "F023",
-        "F024"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "The text 'Committed Action' appears in the second circle."
-      },
-      "words": 14
-    },
-    {
-      "id": "S03-09",
-      "section": 3,
-      "text": "If a human must approve a risk score before an action occurs, the system stops one step short of this requirement.",
-      "facts": [
-        "F026"
-      ],
-      "analysis": [
-        "A016"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A workflow diagram where a 'Human Approval' block sits between the AI output and the final action."
-      },
-      "words": 21
-    },
-    {
-      "id": "S03-10",
-      "section": 3,
-      "text": "Mapping these requirements onto modern AI systems provides a more precise way to evaluate autonomy than simply asking if the work is done by a human or a machine.",
-      "facts": [],
-      "analysis": [
-        "A017",
-        "A020"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A summary table comparing 'Human-led', 'AI-led', and 'Autonomous' based on the two components."
-      },
-      "words": 29
-    },
-    {
-      "id": "S03-11",
-      "section": 3,
-      "text": "The gap between reasoning and acting is not just a philosophical problem: it is an economic one. [visual: a split screen showing a philosopher and a balance sheet]",
-      "facts": [],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "a split screen showing a philosopher and a balance sheet"
-      },
-      "words": 28
-    },
-    {
-      "id": "S04-01",
-      "section": 4,
-      "text": "In 1921, Frank Knight published Risk, Uncertainty, and Profit.",
-      "facts": [
-        "F035"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "The cover of the 1921 book 'Risk, Uncertainty, and Profit' by Frank Knight."
-      },
-      "words": 9
-    },
-    {
-      "id": "S04-02",
-      "section": 4,
-      "text": "Knight separates the concepts of risk and uncertainty into two distinct categories.",
-      "facts": [
-        "F036"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A split screen showing the words 'RISK' on the left and 'UNCERTAINTY' on the right."
-      },
-      "words": 12
-    },
-    {
-      "id": "S04-03",
-      "section": 4,
-      "text": "Risk describes a situation with a knowable or estimable probability distribution over outcomes.",
-      "facts": [
-        "F037"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A bell curve graph showing a clear probability distribution."
-      },
-      "words": 13
-    },
-    {
-      "id": "S04-04",
-      "section": 4,
-      "text": "Because risk is measurable, it is insurable.",
-      "facts": [
-        "F038"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "An insurance policy document icon."
-      },
-      "words": 7
-    },
-    {
-      "id": "S04-05",
-      "section": 4,
-      "text": "Because risk is insurable, it is priceable.",
-      "facts": [
-        "F039"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A currency symbol appearing next to a risk metric."
-      },
-      "words": 7
-    },
-    {
-      "id": "S04-06",
-      "section": 4,
-      "text": "Because risk is priceable, it is automatable.",
-      "facts": [
-        "F040"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A digital circuit pattern overlaying a price tag."
-      },
-      "words": 7
-    },
-    {
-      "id": "S04-07",
-      "section": 4,
-      "text": "A risk decision can be handed to a statistical model, a confidence threshold, or an actuarial table.",
-      "facts": [
-        "F041"
-      ],
-      "analysis": [
-        "A027"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "Three icons: a mathematical model, a percentage threshold, and a data table."
-      },
-      "words": 17
-    },
-    {
-      "id": "S04-08",
-      "section": 4,
-      "text": "An AI system's confidence score or explainability output converts a decision into calculable risk.",
-      "facts": [
-        "F047"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A software interface showing a '98% confidence' score."
-      },
-      "words": 14
-    },
-    {
-      "id": "S04-09",
-      "section": 4,
-      "text": "Uncertainty, however, involves situations with no reliable probability distribution.",
-      "facts": [
-        "F042"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A chaotic, non-linear scatter plot with no discernible pattern."
-      },
-      "words": 9
-    },
-    {
-      "id": "S04-10",
-      "section": 4,
-      "text": "Knightian uncertainty involves genuinely novel circumstances where assigning a clean probability misrepresents the lack of knowledge.",
-      "facts": [
-        "F043"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A dark, foggy landscape representing the unknown."
+        "show": "text",
+        "what": "List of system actions and human actions"
       },
       "words": 16
     },
     {
-      "id": "S04-11",
-      "section": 4,
-      "text": "Knight's central claim is that profit exists because someone must bear uncertainty.",
-      "facts": [
-        "F044"
-      ],
+      "id": "S02-08",
+      "section": 2,
+      "text": "Labeling a recommendation engine as autonomous without qualification is incorrect.",
+      "facts": [],
       "analysis": [
         "A030"
       ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A diagram showing 'Uncertainty' leading to 'Profit'."
+        "show": "text",
+        "what": "Recommendation engine label"
+      },
+      "words": 10
+    },
+    {
+      "id": "S02-09",
+      "section": 2,
+      "text": "This is not a failure of engineering and might be good engineering.",
+      "facts": [],
+      "analysis": [
+        "A009"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "Engineering architecture diagram"
       },
       "words": 12
     },
     {
-      "id": "S04-12",
-      "section": 4,
-      "text": "If uncertainty could be priced like ordinary risk, competition would price the profit away.",
-      "facts": [
-        "F045"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A downward trending line graph representing shrinking margins."
-      },
-      "words": 14
-    },
-    {
-      "id": "S04-13",
-      "section": 4,
-      "text": "The persistence of profit is evidence that some uncertainty resists being reduced to a number.",
-      "facts": [
-        "F046"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A single, bright data point isolated from a cluster."
-      },
-      "words": 15
-    },
-    {
-      "id": "S04-14",
-      "section": 4,
-      "text": "This distinction is highly relevant to how an autonomous system should be architected.",
+      "id": "S02-10",
+      "section": 2,
+      "text": "The gap between the label and the reality is not cosmetic.",
       "facts": [],
       "analysis": [
-        "A026"
+        "A011"
       ],
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "A blueprint of a complex software system."
+        "show": "diagram",
+        "what": "Gap between label and reality"
       },
-      "words": 13
+      "words": 11
     },
     {
-      "id": "S04-15",
-      "section": 4,
-      "text": "The design of a human-oversight gate is an expression of Knight's distinction in software.",
-      "facts": [],
-      "analysis": [
-        "A029"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A flowchart showing an automated process hitting a 'Human Review' node."
-      },
-      "words": 14
-    },
-    {
-      "id": "S04-16",
-      "section": 4,
-      "text": "A well-designed gate should trigger when a decision is no longer reducible to a score and becomes something a model cannot responsibly price.",
-      "facts": [],
-      "analysis": [
-        "A028"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A warning icon appearing when a confidence score drops below a set limit."
-      },
-      "words": 23
-    },
-    {
-      "id": "S04-17",
-      "section": 4,
-      "text": "A firm prices correctly when it automates the risk side and keeps a human accountable for the uncertainty side. [visual: a diagram showing a line separating risk and uncertainty]",
+      "id": "S02-11",
+      "section": 2,
+      "text": "The objection is not to the system itself, but to the label, which carries a price.",
       "facts": [],
       "analysis": [
         "A031"
       ],
       "beat": "none",
       "visual": {
-        "kind": "evidence",
-        "see": "a diagram showing a line separating risk and uncertainty"
-      },
-      "words": 29
-    },
-    {
-      "id": "S05-01",
-      "section": 5,
-      "text": "[SPONSOR SLOT]",
-      "facts": [],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
         "kind": "tone",
-        "see": "black screen with sponsor logo"
+        "show": "text",
+        "what": "Price associated with the label"
       },
-      "words": 2
+      "words": 16
     },
     {
-      "id": "S06-01",
-      "section": 6,
-      "text": "The boundary for intervention is not a new concept.",
-      "facts": [],
-      "analysis": [
-        "A023"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A montage of historical legal texts and modern digital code."
-      },
-      "words": 9
-    },
-    {
-      "id": "S06-02",
-      "section": 6,
-      "text": "In 1848, John Stuart Mill wrote the Principles of Political Economy.",
-      "facts": [
-        "F027"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "The title page of Mill's 1848 book."
-      },
-      "words": 11
-    },
-    {
-      "id": "S06-03",
-      "section": 6,
-      "text": "In Chapter XI, titled 'Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle', Mill addressed when an actor should intervene in a transaction.",
-      "facts": [
-        "F028",
-        "F029"
-      ],
-      "analysis": [
-        "A023"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A scan of the chapter heading from the text."
-      },
-      "words": 25
-    },
-    {
-      "id": "S06-04",
-      "section": 6,
-      "text": "Mill argued that while a competent adult is the best judge of their own interest, intervention is the default when a party cannot adequately protect themselves.",
-      "facts": [
-        "F032",
-        "F033"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A simple diagram showing a person inside a circle and an external actor outside."
-      },
-      "words": 26
-    },
-    {
-      "id": "S06-05",
-      "section": 6,
-      "text": "This logic maps onto modern regulation.",
+      "id": "S03-01",
+      "section": 3,
+      "text": "The misuse of the term autonomy can be understood through three philosophical and economic lenses.",
       "facts": [],
       "analysis": [
         "A025"
@@ -1207,533 +684,492 @@
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "A split screen: Mill's text on the left, the EU AI Act on the right."
-      },
-      "words": 6
-    },
-    {
-      "id": "S06-06",
-      "section": 6,
-      "text": "The EU AI Act requires high-risk AI systems to be designed for effective human oversight.",
-      "facts": [
-        "F051",
-        "F052"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "The text of Article 14 highlighted on screen."
+        "show": "text",
+        "what": "Three headings: Kant, Mill, Knight"
       },
       "words": 15
     },
     {
-      "id": "S06-07",
-      "section": 6,
-      "text": "Under Article 14, a person must understand the system's capabilities and be able to intervene before harm occurs.",
+      "id": "S03-02",
+      "section": 3,
+      "text": "Immanuel Kant provided a rigorous definition of autonomy in his 1785 work, Groundwork of the Metaphysics of Morals.",
       "facts": [
-        "F053",
-        "F054"
+        "F019"
       ],
-      "analysis": [],
+      "analysis": [
+        "A019"
+      ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "Bullet points of Article 14 requirements."
+        "show": "document",
+        "what": "Groundwork of the Metaphysics of Morals, 1785"
       },
-      "words": 18
+      "words": 19
     },
     {
-      "id": "S06-08",
-      "section": 6,
-      "text": "The cost of ignoring this boundary is high.",
+      "id": "S03-03",
+      "section": 3,
+      "text": "Kant's definition is stricter than what most product marketing implies.",
       "facts": [],
-      "analysis": [],
+      "analysis": [
+        "A020"
+      ],
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "A dark, heavy background with a single red warning icon."
+        "show": "text",
+        "what": "Marketing claims versus Kantian definition"
+      },
+      "words": 10
+    },
+    {
+      "id": "S03-04",
+      "section": 3,
+      "text": "For Kant, autonomy is not simply acting without being told what to do.",
+      "facts": [],
+      "analysis": [
+        "A021"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Definition of autonomy"
+      },
+      "words": 13
+    },
+    {
+      "id": "S03-05",
+      "section": 3,
+      "text": "Autonomy requires two specific components to be present.",
+      "facts": [],
+      "analysis": [
+        "A022"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "Two components of autonomy"
       },
       "words": 8
     },
     {
-      "id": "S06-09",
-      "section": 6,
-      "text": "Breaches of these obligations can carry fines of up to €15 million or 3 percent of total worldwide annual turnover, whichever is higher.",
+      "id": "S03-06",
+      "section": 3,
+      "text": "The first component is self-legislation through reason.",
       "facts": [
-        "F055"
+        "F020"
       ],
-      "analysis": [],
+      "analysis": [
+        "A023"
+      ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "The text of Article 99 showing the fine amounts."
+        "show": "text",
+        "what": "Component 1: Self-legislation through reason"
       },
-      "words": 23
+      "words": 7
     },
     {
-      "id": "S06-10",
-      "section": 6,
-      "text": "For a company with €500 million in annual global turnover, that 3 percent tier reaches €15 million. [visual: calculation showing 3 percent of €500 million = €15 million]",
-      "facts": [
-        "F057"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "calculation showing 3 percent of €500 million = €15 million"
-      },
-      "words": 28
-    },
-    {
-      "id": "S06-11",
-      "section": 6,
-      "text": "Three thinkers, separated by decades, arrived at the same boundary.",
+      "id": "S03-07",
+      "section": 3,
+      "text": "This means the agent generates its own governing principle by reasoning about a situation, rather than just executing a pre-written rule.",
       "facts": [],
       "analysis": [
-        "A034"
+        "A023"
       ],
       "beat": "none",
       "visual": {
-        "kind": "tone",
-        "see": "A timeline showing 1848, Knight's era, and 2024."
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "Reasoning vs executing rules"
+      },
+      "words": 21
+    },
+    {
+      "id": "S03-08",
+      "section": 3,
+      "text": "The second component is the agent acting on that self-generated principle.",
+      "facts": [
+        "F021"
+      ],
+      "analysis": [
+        "A024"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Component 2: Acting on self-generated principle"
+      },
+      "words": 11
+    },
+    {
+      "id": "S03-09",
+      "section": 3,
+      "text": "Judgement alone does not constitute autonomy; it requires committed action.",
+      "facts": [],
+      "analysis": [
+        "A024"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "Judgement plus action"
       },
       "words": 10
     },
     {
-      "id": "S06-12",
-      "section": 6,
-      "text": "This convergence suggests the boundary is a structural feature of decision-making under genuine uncertainty.",
+      "id": "S03-10",
+      "section": 3,
+      "text": "If a human must approve an AI's judgement before it becomes an action, the system fails Kant's second requirement.",
       "facts": [],
       "analysis": [
-        "A035"
+        "A027"
       ],
       "beat": "none",
       "visual": {
-        "kind": "tone",
-        "see": "A geometric shape where three lines intersect at a single point."
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A flowchart showing: AI Judgement -> Human Approval -> Action"
       },
-      "words": 14
+      "words": 19
     },
     {
-      "id": "S07-01",
-      "section": 7,
-      "text": "Zillow provides a concrete example of the cost of miscalculating this boundary.",
+      "id": "S03-11",
+      "section": 3,
+      "text": "Such a system has epistemic agency but lacks executive agency because it cannot commit to acting on its judgement.",
       "facts": [],
-      "analysis": [],
+      "analysis": [
+        "A028"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Epistemic agency vs executive agency"
+      },
+      "words": 19
+    },
+    {
+      "id": "S03-12",
+      "section": 3,
+      "text": "This distinction is more precise than asking if the work is done by AI or a human.",
+      "facts": [],
+      "analysis": [
+        "A029"
+      ],
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "A wide shot of a quiet suburban street."
-      },
-      "words": 12
-    },
-    {
-      "id": "S07-02",
-      "section": 7,
-      "text": "For years, the Zestimate algorithm functioned as a reasonably reliable valuation tool, treating house prices as a risk-type problem based on a large historical dataset of comparable sales.",
-      "facts": [
-        "F077",
-        "F078"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A screenshot of the Zillow interface showing a Zestimate value."
-      },
-      "words": 28
-    },
-    {
-      "id": "S07-03",
-      "section": 7,
-      "text": "In 2018, the company extended this model to generate automatic cash offers to buy homes at scale.",
-      "facts": [
-        "F079"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A timeline graphic marking the year 2018."
+        "show": "text",
+        "what": "Agency distinction"
       },
       "words": 17
     },
     {
-      "id": "S07-04",
-      "section": 7,
-      "text": "The model for these cash offers forecasted resale value three to six months forward.",
+      "id": "S03-13",
+      "section": 3,
+      "text": "John Stuart Mill addressed when it is legitimate for an actor to intervene in autonomous decision-making in Book V, Chapter XI of the Principles of Political Economy.",
       "facts": [
-        "F080"
+        "F023"
       ],
-      "analysis": [],
+      "analysis": [
+        "A032"
+      ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A diagram showing a forecast line extending 3 to 6 months into the future."
+        "show": "document",
+        "what": "Principles of Political Economy, Book V, Chapter XI"
       },
-      "words": 14
+      "words": 27
     },
     {
-      "id": "S07-05",
-      "section": 7,
-      "text": "However, the housing market experienced extraordinary volatility during this period.",
-      "facts": [
-        "F081"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A jagged, rapidly fluctuating line graph representing market volatility."
-      },
-      "words": 10
-    },
-    {
-      "id": "S07-06",
-      "section": 7,
-      "text": "The forward-looking forecast under these conditions was Knightian uncertainty, not risk.",
+      "id": "S03-14",
+      "section": 3,
+      "text": "While Mill focused on the government, the logic applies to a regulator or an internal risk function in an enterprise.",
       "facts": [],
       "analysis": [
-        "A074"
+        "A033"
       ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "Text on screen: Risk (known probabilities) vs Uncertainty (unknown probabilities)."
-      },
-      "words": 11
-    },
-    {
-      "id": "S07-07",
-      "section": 7,
-      "text": "Zillow's failure was caused by treating uncertainty as if it were risk at scale.",
-      "facts": [],
-      "analysis": [
-        "A075"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A close-up of a mathematical model breaking apart."
-      },
-      "words": 14
-    },
-    {
-      "id": "S07-08",
-      "section": 7,
-      "text": "By November 2021, Zillow disclosed an approximately $304 million inventory write-down for Q3.",
-      "facts": [
-        "F082"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A financial report highlighting the $304 million figure."
-      },
-      "words": 13
-    },
-    {
-      "id": "S07-09",
-      "section": 7,
-      "text": "Bloomberg reported total expected write-downs of up to approximately $569 million.",
-      "facts": [
-        "F083"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A Bloomberg news headline regarding the write-downs."
-      },
-      "words": 11
-    },
-    {
-      "id": "S07-10",
-      "section": 7,
-      "text": "The consequences for the business were severe: a 25 percent reduction in headcount and a statement from CEO Rich Barton that the unpredictability in forecasting home prices far exceeded their anticipation. [visual: news headline about Zillow headcount reduction]",
-      "facts": [
-        "F084",
-        "F085"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "news headline about Zillow headcount reduction"
-      },
-      "words": 38
-    },
-    {
-      "id": "S08-01",
-      "section": 8,
-      "text": "On August 1, 2012, Knight Capital Group experienced a software deployment error.",
-      "facts": [
-        "F087"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A headline from August 2012 regarding Knight Capital."
-      },
-      "words": 12
-    },
-    {
-      "id": "S08-02",
-      "section": 8,
-      "text": "The error caused an automated trading system to flood the market with unintended orders for roughly 45 minutes.",
-      "facts": [
-        "F088"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A fast-moving montage of stock market ticker data."
-      },
-      "words": 18
-    },
-    {
-      "id": "S08-03",
-      "section": 8,
-      "text": "The SEC found that Knight's systems generated automated alerts flagging problems before the market opened that morning. [visual: SEC document highlighting the alert section]",
-      "facts": [
-        "F095"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "SEC document highlighting the alert section"
-      },
-      "words": 24
-    },
-    {
-      "id": "S08-04",
-      "section": 8,
-      "text": "No human escalated these warnings to halt the deployment before it went live. [visual: a timeline of the morning's alerts]",
-      "facts": [
-        "F096"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "a timeline of the morning's alerts"
+        "show": "diagram",
+        "what": "Government vs Regulator/Risk function"
       },
       "words": 20
     },
     {
-      "id": "S08-05",
-      "section": 8,
-      "text": "This is a Kantian failure mode: an epistemic signal exists, but a structural checkpoint for human intervention is missing. [visual: diagram of the broken feedback loop]",
-      "facts": [],
+      "id": "S03-15",
+      "section": 3,
+      "text": "Mill's boundary condition for intervention is built around cases where the affected party cannot adequately judge or protect their own interest.",
+      "facts": [
+        "F025"
+      ],
       "analysis": [
-        "A076"
+        "A035",
+        "A036",
+        "A037"
       ],
       "beat": "none",
       "visual": {
-        "kind": "tone",
-        "see": "diagram of the broken feedback loop"
+        "kind": "evidence",
+        "show": "text",
+        "what": "Mill's boundary condition for intervention"
       },
-      "words": 26
+      "words": 21
     },
     {
-      "id": "S08-06",
-      "section": 8,
-      "text": "The financial impact was immediate.",
-      "facts": [],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A dark screen with a single, sharp line of light."
-      },
-      "words": 5
-    },
-    {
-      "id": "S08-07",
-      "section": 8,
-      "text": "Knight Capital recorded a pre-tax trading loss of approximately $440 million by the time the error was unwound.",
+      "id": "S04-01",
+      "section": 4,
+      "text": "The economic boundary for these decisions is defined by Frank Knight.",
       "facts": [
-        "F089"
+        "F026"
       ],
       "analysis": [],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A financial chart showing the $440 million loss spike."
+        "show": "person_or_place",
+        "what": "Frank Knight"
       },
-      "words": 18
+      "words": 11
     },
     {
-      "id": "S08-08",
-      "section": 8,
-      "text": "This loss was more than the company's total revenue from the prior quarter.",
+      "id": "S04-02",
+      "section": 4,
+      "text": "In 1921, Knight published Risk, Uncertainty, and Profit.",
       "facts": [
-        "F090"
+        "F026"
       ],
       "analysis": [],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A comparison bar chart of the loss versus prior quarter revenue."
-      },
-      "words": 13
-    },
-    {
-      "id": "S08-09",
-      "section": 8,
-      "text": "To avoid collapse, the firm secured roughly $400 million in emergency financing within days.",
-      "facts": [
-        "F091"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "A timeline showing the emergency financing window."
-      },
-      "words": 14
-    },
-    {
-      "id": "S08-10",
-      "section": 8,
-      "text": "The company was acquired within months of the error.",
-      "facts": [
-        "F092"
-      ],
-      "analysis": [],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A news clipping regarding the acquisition."
+        "show": "document",
+        "what": "Risk, Uncertainty, and Profit, 1921"
       },
       "words": 9
     },
     {
-      "id": "S08-11",
-      "section": 8,
-      "text": "In October 2013, the SEC fined Knight Capital $12 million for violating market-access control requirements.",
+      "id": "S04-03",
+      "section": 4,
+      "text": "In the third part of the book, Knight draws a distinction between risk and uncertainty.",
       "facts": [
-        "F093",
-        "F094"
+        "F027",
+        "F028"
       ],
       "analysis": [],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "The SEC fine notice showing the $12 million figure."
+        "show": "text",
+        "what": "Part III: Risk and Uncertainty"
       },
       "words": 15
     },
     {
-      "id": "S09-01",
-      "section": 9,
-      "text": "The Kant, Mill, and Knight frameworks provide a method for evaluating vendor claims or internal architectures. [visual: the three names appearing on screen]",
+      "id": "S04-04",
+      "section": 4,
+      "text": "Risk is a situation with a knowable or estimable probability distribution over outcomes.",
+      "facts": [
+        "F029"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "Probability distribution"
+      },
+      "words": 13
+    },
+    {
+      "id": "S04-05",
+      "section": 4,
+      "text": "Uncertainty describes situations where there is no reliable probability distribution.",
+      "facts": [
+        "F030"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "Lack of probability distribution"
+      },
+      "words": 10
+    },
+    {
+      "id": "S04-06",
+      "section": 4,
+      "text": "Knightian uncertainty involves novel circumstances where assigning a probability misrepresents what is known.",
+      "facts": [
+        "F031"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Definition of Knightian uncertainty"
+      },
+      "words": 13
+    },
+    {
+      "id": "S04-07",
+      "section": 4,
+      "text": "Knight's central claim is that profit exists because someone bears uncertainty.",
+      "facts": [
+        "F032"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Profit and uncertainty"
+      },
+      "words": 11
+    },
+    {
+      "id": "S04-08",
+      "section": 4,
+      "text": "Because risk is measurable, it is insurable, priceable, and automatable.",
       "facts": [],
       "analysis": [
-        "A046"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "the three names appearing on screen"
-      },
-      "words": 23
-    },
-    {
-      "id": "S09-02",
-      "section": 9,
-      "text": "The framework consists of three specific questions to be asked in order.",
-      "facts": [
-        "A047"
-      ],
-      "analysis": [
-        "A047"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "tone",
-        "see": "A numbered list appearing on screen: 1, 2, 3."
-      },
-      "words": 12
-    },
-    {
-      "id": "S09-03",
-      "section": 9,
-      "text": "The first question is whether the system reasons under genuine uncertainty or executes a fixed rule.",
-      "facts": [
-        "A048"
-      ],
-      "analysis": [
-        "A048"
+        "A041"
       ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "The text of question 1 appearing on screen."
+        "show": "text",
+        "what": "A list: Insurable, Priceable, Automatable"
       },
-      "words": 16
+      "words": 10
     },
     {
-      "id": "S09-04",
-      "section": 9,
-      "text": "If a vendor's AI decision is actually a rules engine with a machine-learning label, it is automation rather than autonomy.",
+      "id": "S04-09",
+      "section": 4,
+      "text": "Handing a risk decision to a statistical model or a confidence threshold makes the decision cheaper and more consistent.",
       "facts": [],
       "analysis": [
-        "A049"
+        "A042"
       ],
       "beat": "none",
       "visual": {
         "kind": "evidence",
-        "see": "A split screen showing 'Automation' on the left and 'Autonomy' on the right."
+        "show": "chart",
+        "what": "Cost and consistency of automated risk decisions"
+      },
+      "words": 19
+    },
+    {
+      "id": "S04-10",
+      "section": 4,
+      "text": "If uncertainty could be priced like risk, competition would eliminate profit.",
+      "facts": [],
+      "analysis": [
+        "A043"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "Relationship between pricing uncertainty and profit"
+      },
+      "words": 11
+    },
+    {
+      "id": "S04-11",
+      "section": 4,
+      "text": "The persistence of profit is evidence that some uncertainty cannot be reduced to a number.",
+      "facts": [],
+      "analysis": [
+        "A044"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Uncertainty cannot be reduced to a number"
+      },
+      "words": 15
+    },
+    {
+      "id": "S04-12",
+      "section": 4,
+      "text": "An AI model that reasons over ambiguous clauses to produce a risk score clears the first bar of autonomy, but it is not simple automation.",
+      "facts": [],
+      "analysis": [
+        "A026"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "A legal clause being processed by a model"
+      },
+      "words": 25
+    },
+    {
+      "id": "S04-13",
+      "section": 4,
+      "text": "An AI system must have the risk and uncertainty distinction built into its architecture or it does not have it.",
+      "facts": [],
+      "analysis": [
+        "A059"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "Architectural requirement for risk and uncertainty"
       },
       "words": 20
     },
     {
-      "id": "S09-05",
-      "section": 9,
-      "text": "The second question is whether the system acts or if a human commits the action.",
-      "facts": [
-        "A052"
-      ],
+      "id": "S04-14",
+      "section": 4,
+      "text": "A vendor's sales team understanding Knight's distinction will not help if the software does not encode it.",
+      "facts": [],
       "analysis": [
-        "A052",
-        "A053"
+        "A060"
       ],
       "beat": "none",
       "visual": {
-        "kind": "evidence",
-        "see": "The text of question 2 appearing on screen."
+        "kind": "tone",
+        "show": "text",
+        "what": "Sales understanding vs software encoding"
       },
-      "words": 15
+      "words": 17
     },
     {
-      "id": "S09-06",
-      "section": 9,
-      "text": "The third question is whether the human-oversight boundary is drawn at the risk/uncertainty line or elsewhere.",
-      "facts": [
-        "A056"
-      ],
+      "id": "S04-15",
+      "section": 4,
+      "text": "The distinction between a rule and a fact about system capability is an economic and critical architectural decision.",
+      "facts": [],
       "analysis": [
-        "A056",
-        "A057"
+        "A064"
       ],
       "beat": "none",
       "visual": {
-        "kind": "evidence",
-        "see": "The text of question 3 appearing on screen."
+        "kind": "tone",
+        "show": "text",
+        "what": "Architectural decision: rule vs capability"
       },
-      "words": 16
+      "words": 18
     },
     {
-      "id": "S09-07",
-      "section": 9,
-      "text": "This third question is the most important to spend procurement time on because vendors are least likely to have a crisp answer to it.",
+      "id": "S05-01",
+      "section": 5,
+      "text": "This architectural gap between automation and autonomy is now meeting a legal boundary.",
       "facts": [],
       "analysis": [
         "A061"
@@ -1741,319 +1177,793 @@
       "beat": "none",
       "visual": {
         "kind": "tone",
-        "see": "A close-up of a procurement contract being highlighted."
-      },
-      "words": 24
-    },
-    {
-      "id": "S10-01",
-      "section": 10,
-      "text": "In 2025, researchers at MIT's Project NANDA examined more than 300 enterprise generative AI initiatives.",
-      "facts": [
-        "F005"
-      ],
-      "analysis": [],
-      "beat": "hook",
-      "visual": {
-        "kind": "evidence",
-        "see": "A headline from the MIT Project NANDA study with the number 300 highlighted."
-      },
-      "words": 15
-    },
-    {
-      "id": "S10-02",
-      "section": 10,
-      "text": "The finding that 95 percent of these pilots failed to produce measurable business value suggests that the failure to price the autonomy boundary is a structural risk. [visual: MIT Project NANDA study title]",
-      "facts": [
-        "F005"
-      ],
-      "analysis": [
-        "A067",
-        "A068",
-        "A072",
-        "A079"
-      ],
-      "beat": "none",
-      "visual": {
-        "kind": "evidence",
-        "see": "MIT Project NANDA study title"
-      },
-      "words": 33
-    },
-    {
-      "id": "S10-03",
-      "section": 10,
-      "text": "The Architect must decide where the system's agency ends and human judgement begins.",
-      "facts": [],
-      "analysis": [
-        "A081"
-      ],
-      "beat": "role_question",
-      "visual": {
-        "kind": "tone",
-        "see": "A technical architectural diagram with a red line dividing two zones."
+        "show": "text",
+        "what": "The gap between architecture and policy"
       },
       "words": 13
     },
     {
-      "id": "S10-04",
-      "section": 10,
-      "text": "The Engineer must build the specific mechanisms that enforce that boundary.",
-      "facts": [],
-      "analysis": [
-        "A081"
+      "id": "S05-02",
+      "section": 5,
+      "text": "Several countries are currently legislating AI governance frameworks into law.",
+      "facts": [
+        "F033"
       ],
-      "beat": "role_question",
+      "analysis": [],
+      "beat": "none",
       "visual": {
-        "kind": "tone",
-        "see": "A close up of code implementing a conditional logic gate."
+        "kind": "evidence",
+        "show": "timeline",
+        "what": "Global AI legislation timelines"
       },
-      "words": 11
+      "words": 10
     },
     {
-      "id": "S10-05",
-      "section": 10,
-      "text": "The Principal must decide if the cost of that boundary is correctly priced into the business model.",
+      "id": "S05-03",
+      "section": 5,
+      "text": "The EU AI Act has been around the longest, although it is not yet fully enforced.",
+      "facts": [
+        "F034"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The EU AI Act"
+      },
+      "words": 16
+    },
+    {
+      "id": "S05-04",
+      "section": 5,
+      "text": "Article 14 of the Act requires high-risk AI systems to be designed for effective human oversight.",
+      "facts": [
+        "F035"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "Article 14 of the EU AI Act"
+      },
+      "words": 16
+    },
+    {
+      "id": "S05-05",
+      "section": 5,
+      "text": "This article requires that users understand system capabilities and limitations, be able to intervene, and be able to override decisions before harm occurs.",
+      "facts": [
+        "F036"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Requirements for human oversight under Article 14"
+      },
+      "words": 23
+    },
+    {
+      "id": "S05-06",
+      "section": 5,
+      "text": "Every primary and secondary source reviewed on the drafting of Article 14 discusses it in terms of human agency and risks to health, safety, and fundamental rights.",
+      "facts": [
+        "F044"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "quotation",
+        "what": "Drafting discussions on Article 14"
+      },
+      "words": 27
+    },
+    {
+      "id": "S05-07",
+      "section": 5,
+      "text": "The high-risk provisions in Annex III have been deferred to a December 2027 application date under the EU's Digital Omnibus process.",
+      "facts": [
+        "F042",
+        "F043"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "timeline",
+        "what": "Annex III application date"
+      },
+      "words": 22
+    },
+    {
+      "id": "S05-08",
+      "section": 5,
+      "text": "While enforcement history under the Act is currently thin, the financial stakes for non-compliance are high.",
+      "facts": [
+        "F041"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Current enforcement status"
+      },
+      "words": 16
+    },
+    {
+      "id": "S05-09",
+      "section": 5,
+      "text": "Breaches of obligations for high-risk providers and deployers can result in fines of up to €15 million or 3 percent of total worldwide annual turnover, whichever is higher.",
+      "facts": [
+        "F037"
+      ],
+      "analysis": [
+        "A045",
+        "A046"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "€15 million or 3%"
+      },
+      "words": 29
+    },
+    {
+      "id": "S05-10",
+      "section": 5,
+      "text": "Violations of prohibited practices under Article 5 carry even heavier penalties, reaching up to €35 million or 7 percent of global turnover.",
+      "facts": [
+        "F038"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "€35 million or 7%"
+      },
+      "words": 23
+    },
+    {
+      "id": "S05-11",
+      "section": 5,
+      "text": "These statutory maximums are not typical fines, as actual penalties are set by national authorities within these ceilings.",
+      "facts": [
+        "F039",
+        "F040"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Penalty setting process"
+      },
+      "words": 18
+    },
+    {
+      "id": "S05-12",
+      "section": 5,
+      "text": "For the Engineer, the Architect, and the Principal, the question is no longer just about capability, but about where the oversight boundary is legally enforced.",
       "facts": [],
       "analysis": [
-        "A082"
+        "A061"
       ],
       "beat": "role_question",
       "visual": {
         "kind": "tone",
-        "see": "A blurred financial spreadsheet with a focus on a single line item."
+        "show": "text",
+        "what": "The oversight boundary"
+      },
+      "words": 25
+    },
+    {
+      "id": "S06-01",
+      "section": 6,
+      "text": "The Kant, Mill, and Knight framework provides a vocabulary to ask vendors a specific question during procurement.",
+      "facts": [],
+      "analysis": [
+        "A065"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Names: Kant, Mill, Knight"
       },
       "words": 17
     },
     {
-      "id": "S10-06",
-      "section": 10,
-      "text": "The next episode will cover real regulatory requirements and real design patterns in [NEXT EPISODE].",
+      "id": "S06-02",
+      "section": 6,
+      "text": "The evaluation follows three specific questions in order.",
       "facts": [],
       "analysis": [
-        "A083"
+        "A068",
+        "A069"
       ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Three questions for evaluation"
+      },
+      "words": 8
+    },
+    {
+      "id": "S06-03",
+      "section": 6,
+      "text": "The first question is whether the system reasons under genuine uncertainty or executes a fixed rule.",
+      "facts": [
+        "F030"
+      ],
+      "analysis": [
+        "A070"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Question 1: Uncertainty vs fixed rule"
+      },
+      "words": 16
+    },
+    {
+      "id": "S06-04",
+      "section": 6,
+      "text": "If a vendor's AI decision is actually a rules engine with a machine-learning label, it is automation rather than autonomy.",
+      "facts": [],
+      "analysis": [
+        "A071"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Automation vs Autonomy definition"
+      },
+      "words": 20
+    },
+    {
+      "id": "S06-05",
+      "section": 6,
+      "text": "Automation is usually far cheaper than what AI-powered pricing implies.",
+      "facts": [],
+      "analysis": [
+        "A073"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "chart",
+        "what": "Cost comparison: Automation vs AI-powered"
+      },
+      "words": 10
+    },
+    {
+      "id": "S06-06",
+      "section": 6,
+      "text": "The second question is whether the system acts or if a human commits the action.",
+      "facts": [],
+      "analysis": [
+        "A074",
+        "A075"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Question 2: System action vs human commitment"
+      },
+      "words": 15
+    },
+    {
+      "id": "S06-07",
+      "section": 6,
+      "text": "A system that produces judgement but requires human sign-off has epistemic value but has not delivered labour-cost reduction.",
+      "facts": [],
+      "analysis": [
+        "A076"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "chart",
+        "what": "A comparison of cost: Automation vs. Human-in-the-loop"
+      },
+      "words": 18
+    },
+    {
+      "id": "S06-08",
+      "section": 6,
+      "text": "The third question is whether the human-oversight boundary is drawn at the risk/uncertainty line or elsewhere.",
+      "facts": [
+        "F028",
+        "F029",
+        "F030"
+      ],
+      "analysis": [
+        "A079",
+        "A088"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Question 3: The risk/uncertainty boundary"
+      },
+      "words": 17
+    },
+    {
+      "id": "S06-09",
+      "section": 6,
+      "text": "Drawing a boundary too conservatively inflates cost per decision by paying for unnecessary human-review hours, while a boundary drawn too loosely lets uncertain decisions execute without a human backstop.",
+      "facts": [],
+      "analysis": [
+        "A082",
+        "A083",
+        "A084"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A spectrum showing 'Too Conservative' to 'Too Loose'"
+      },
+      "words": 29
+    },
+    {
+      "id": "S06-10",
+      "section": 6,
+      "text": "Loose boundaries do not eliminate uncertainty; they make it unpriced and unowned as unrecognised liability.",
+      "facts": [],
+      "analysis": [
+        "A085"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Uncertainty as unrecognised liability"
+      },
+      "words": 15
+    },
+    {
+      "id": "S06-11",
+      "section": 6,
+      "text": "The Architect must ask: does the system reason under uncertainty or follow a rule?",
+      "facts": [],
+      "analysis": [
+        "A070"
+      ],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The Architect's question"
+      },
+      "words": 14
+    },
+    {
+      "id": "S06-12",
+      "section": 6,
+      "text": "The Engineer must ask: does the system act, or does a human commit the action?",
+      "facts": [],
+      "analysis": [
+        "A074"
+      ],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The Engineer's question"
+      },
+      "words": 15
+    },
+    {
+      "id": "S06-13",
+      "section": 6,
+      "text": "The Principal must ask: where is the oversight boundary drawn relative to the risk and uncertainty line?",
+      "facts": [
+        "F028",
+        "F029",
+        "F030"
+      ],
+      "analysis": [
+        "A079"
+      ],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The Principal's question"
+      },
+      "words": 17
+    },
+    {
+      "id": "S07-01",
+      "section": 7,
+      "text": "The 2021 Zillow write-down was not a failure of the algorithm itself, but a failure to price the uncertainty of the market.",
+      "facts": [
+        "F050",
+        "F056"
+      ],
+      "analysis": [
+        "A104",
+        "A106",
+        "A108"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Zillow Q3 2021 inventory write-down of approximately $304 million"
+      },
+      "words": 23
+    },
+    {
+      "id": "S07-02",
+      "section": 7,
+      "text": "When the boundary between automated action and human oversight is ignored, the cost is simply deferred to a later date.",
+      "facts": [],
+      "analysis": [
+        "A111",
+        "A112"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "A timeline showing a deferred cost appearing at a later point"
+      },
+      "words": 20
+    },
+    {
+      "id": "S07-03",
+      "section": 7,
+      "text": "That cost might be discovered by an auditor, a board of directors, or a regulator.",
+      "facts": [],
+      "analysis": [
+        "A113",
+        "A114",
+        "A115"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "List of potential actors: auditor, board, regulator"
+      },
+      "words": 15
+    },
+    {
+      "id": "S07-04",
+      "section": 7,
+      "text": "The architecture of autonomy is an economic decision.",
+      "facts": [],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Architecture as an economic decision"
+      },
+      "words": 8
+    },
+    {
+      "id": "S07-05",
+      "section": 7,
+      "text": "The Architect must ask: where does the model's prediction end and a human's judgement begin?",
+      "facts": [],
+      "analysis": [],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "A boundary line between model prediction and human judgement"
+      },
+      "words": 15
+    },
+    {
+      "id": "S07-06",
+      "section": 7,
+      "text": "The Engineer must ask: is there a structural checkpoint that can halt a deployment when an epistemic signal appears?",
+      "facts": [
+        "F068",
+        "F069"
+      ],
+      "analysis": [
+        "A110"
+      ],
+      "beat": "role_question",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "SEC findings regarding Knight Capital's unescalated automated alerts"
+      },
+      "words": 19
+    },
+    {
+      "id": "S07-07",
+      "section": 7,
+      "text": "The Principal must ask: have we priced the uncertainty of this system, or are we merely relying on compliance theatre?",
+      "facts": [],
+      "analysis": [
+        "A099",
+        "A100"
+      ],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Risk vs uncertainty and compliance theatre"
+      },
+      "words": 20
+    },
+    {
+      "id": "S07-08",
+      "section": 7,
+      "text": "The gap between the promise of autonomy and the reality of architectural control remains the primary source of enterprise AI risk.",
+      "facts": [],
+      "analysis": [
+        "A098"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "A gap between autonomy and architectural control"
+      },
+      "words": 21
+    },
+    {
+      "id": "S07-09",
+      "section": 7,
+      "text": "The next chapter begins here.",
+      "facts": [],
+      "analysis": [],
       "beat": "next_episode",
       "visual": {
         "kind": "tone",
-        "see": "The title card for the next episode."
+        "show": "text",
+        "what": "The next chapter begins here"
       },
-      "words": 15
+      "words": 5
     }
   ],
-  "words": 1525,
-  "minutes": 10.9,
+  "words": 1327,
+  "minutes": 9.5,
   "edits": {
     "accepted": [
       {
-        "sentence": "S01-04",
+        "sentence": "S01-05",
         "action": "replace",
-        "text": "The failure is not caused by poor data quality, weak organisational change management, unclear ownership, or infrastructure gaps. [visual: list of these four items on screen]",
-        "facts": [
-          "F075",
-          "F076"
-        ],
-        "analysis": [],
-        "visual": {
-          "kind": "tone",
-          "see": "a list of the four mentioned factors"
-        },
-        "reason": "Uses a more concrete verb 'caused by' instead of the abstract 'is a result of' and adds a visual intent.",
-        "old": "The failure is not merely a result of poor data quality, weak organisational change management, unclear ownership, or infrastructure gaps."
-      },
-      {
-        "sentence": "S02-08",
-        "action": "replace",
-        "text": "If the Architect asks what a system can decide without a human, the answer shows the claim of autonomy collapses. [visual: an Architect looking at a system diagram]",
+        "text": "The gap between the promise of autonomous AI and its architectural reality creates massive financial and regulatory risks.",
         "facts": [],
         "analysis": [
-          "A005"
+          "A011",
+          "A013"
         ],
-        "visual": {
-          "kind": "evidence",
-          "see": "an Architect looking at a system diagram"
-        },
-        "reason": "Follows the 'Who did what to whom' rule by making the Architect the active subject and adds a visual intent.",
-        "old": "If an Architect is asked what a system can decide without a human, the honest answer shows the claim of autonomy collapses."
-      },
-      {
-        "sentence": "S03-11",
-        "action": "replace",
-        "text": "The gap between reasoning and acting is not just a philosophical problem: it is an economic one. [visual: a split screen showing a philosopher and a balance sheet]",
-        "facts": [],
-        "analysis": [],
         "visual": {
           "kind": "tone",
-          "see": "a split screen showing a philosopher and a balance sheet"
+          "show": "text",
+          "what": "The title of the video"
         },
-        "reason": "Replaces the comma splice with a colon and adds a visual intent to bridge to the next section.",
-        "old": "The gap between reasoning and acting is not just a philosophical problem, it is an economic one."
+        "reason": "Removes the 'This video will establish' meta-talk to follow the promise rule.",
+        "old": "This video will establish why the gap between the promise of autonomous AI and its architectural reality creates massive financial and regulatory risks."
       },
       {
-        "sentence": "S04-17",
+        "sentence": "S02-04",
         "action": "replace",
-        "text": "A firm prices correctly when it automates the risk side and keeps a human accountable for the uncertainty side. [visual: a diagram showing a line separating risk and uncertainty]",
+        "text": "Every enterprise AI vendor pitch deck uses the word autonomous.",
         "facts": [],
         "analysis": [
-          "A031"
+          "A007"
         ],
         "visual": {
           "kind": "evidence",
-          "see": "a diagram showing a line separating risk and uncertainty"
+          "show": "document",
+          "what": "A blurred vendor pitch deck with the word 'autonomous' highlighted"
         },
-        "reason": "Removes the unnecessary 'is' to make the sentence more direct and adds a visual intent.",
-        "old": "A firm is pricing correctly when it automates the risk side and keeps a human accountable for the uncertainty side."
+        "reason": "Adds an evidence beat to anchor the claim.",
+        "old": "Every enterprise AI vendor pitch deck uses the word autonomous."
       },
       {
-        "sentence": "S06-10",
+        "sentence": "S03-01",
         "action": "replace",
-        "text": "For a company with €500 million in annual global turnover, that 3 percent tier reaches €15 million. [visual: calculation showing 3 percent of €500 million = €15 million]",
+        "text": "The misuse of the term autonomy can be understood through three philosophical and economic lenses.",
+        "facts": [],
+        "analysis": [
+          "A025"
+        ],
+        "visual": {
+          "kind": "tone",
+          "show": "text",
+          "what": "Three headings: Kant, Mill, Knight"
+        },
+        "reason": "Sets up the framework method more clearly.",
+        "old": "To understand why the term autonomy is misused, the distinction must be grounded in philosophy."
+      },
+      {
+        "sentence": "S03-10",
+        "action": "replace",
+        "text": "If a human must approve an AI's judgement before it becomes an action, the system fails Kant's second requirement.",
+        "facts": [],
+        "analysis": [
+          "A027"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "diagram",
+          "what": "A flowchart showing: AI Judgement -> Human Approval -> Action"
+        },
+        "reason": "Adds a visual intent to explain the abstract concept.",
+        "old": "If a human must approve an AI's judgement before it becomes an action, the system fails Kant's second requirement."
+      },
+      {
+        "sentence": "S04-08",
+        "action": "replace",
+        "text": "Because risk is measurable, it is insurable, priceable, and automatable.",
+        "facts": [],
+        "analysis": [
+          "A041"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "text",
+          "what": "A list: Insurable, Priceable, Automatable"
+        },
+        "reason": "Creates an enumerated framework for the screen.",
+        "old": "Because risk is measurable, it is insurable, priceable, and automatable."
+      },
+      {
+        "sentence": "S04-12",
+        "action": "replace",
+        "text": "An AI model that reasons over ambiguous clauses to produce a risk score clears the first bar of autonomy, but it is not simple automation.",
+        "facts": [],
+        "analysis": [
+          "A026"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "document",
+          "what": "A legal clause being processed by a model"
+        },
+        "reason": "Provides a concrete example of the distinction.",
+        "old": "An AI model that reasons over ambiguous clauses to produce a risk score clears the first bar of autonomy, but it is not simple automation."
+      },
+      {
+        "sentence": "S05-09",
+        "action": "replace",
+        "text": "Breaches of obligations for high-risk providers and deployers can result in fines of up to €15 million or 3 percent of total worldwide annual turnover, whichever is higher.",
         "facts": [
-          "F057"
+          "F037"
+        ],
+        "analysis": [
+          "A045",
+          "A046"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "text",
+          "what": "€15 million or 3%"
+        },
+        "reason": "Ensures numbers are written as digits for on-screen checking.",
+        "old": "Breaches of obligations for high-risk providers and deployers can result in fines of up to €15 million or 3 percent of total worldwide annual turnover, whichever is higher."
+      },
+      {
+        "sentence": "S05-10",
+        "action": "replace",
+        "text": "Violations of prohibited practices under Article 5 carry even heavier penalties, reaching up to €35 million or 7 percent of global turnover.",
+        "facts": [
+          "F038"
         ],
         "analysis": [],
         "visual": {
           "kind": "evidence",
-          "see": "calculation showing 3 percent of €500 million = €15 million"
+          "show": "text",
+          "what": "€35 million or 7%"
         },
-        "reason": "Removes 'approximately' to be more clinical and adds a visual intent for the calculation.",
-        "old": "For a company with €500 million in annual global turnover, that 3 percent tier could reach approximately €15 million."
+        "reason": "Ensures numbers are written as digits for on-screen checking.",
+        "old": "Violations of prohibited practices under Article 5 carry even heavier penalties, reaching up to €35 million or 7 percent of global turnover."
       },
       {
-        "sentence": "S07-10",
+        "sentence": "S06-07",
         "action": "replace",
-        "text": "The consequences for the business were severe: a 25 percent reduction in headcount and a statement from CEO Rich Barton that the unpredictability in forecasting home prices far exceeded their anticipation. [visual: news headline about Zillow headcount reduction]",
-        "facts": [
-          "F084",
-          "F085"
-        ],
-        "analysis": [],
-        "visual": {
-          "kind": "evidence",
-          "see": "news headline about Zillow headcount reduction"
-        },
-        "reason": "Removes 'approximately' and 'a' before 'approximately' to be more clinical, and adds a visual intent.",
-        "old": "The consequences for the business were severe: a approximately 25% reduction in company-wide headcount and a statement from CEO Rich Barton that the unpredictability in forecasting home prices far exceeded their anticipation."
-      },
-      {
-        "sentence": "S08-03",
-        "action": "replace",
-        "text": "The SEC found that Knight's systems generated automated alerts flagging problems before the market opened that morning. [visual: SEC document highlighting the alert section]",
-        "facts": [
-          "F095"
-        ],
-        "analysis": [],
-        "visual": {
-          "kind": "evidence",
-          "see": "SEC document highlighting the alert section"
-        },
-        "reason": "Adds a visual intent to anchor the claim to the primary source.",
-        "old": "The SEC found that Knight's systems generated automated alerts flagging problems before the market opened that morning."
-      },
-      {
-        "sentence": "S08-04",
-        "action": "replace",
-        "text": "No human escalated these warnings to halt the deployment before it went live. [visual: a timeline of the morning's alerts]",
-        "facts": [
-          "F096"
-        ],
-        "analysis": [],
-        "visual": {
-          "kind": "evidence",
-          "see": "a timeline of the morning's alerts"
-        },
-        "reason": "Uses a more active subject ('No human') instead of the passive 'These warnings were never escalated'.",
-        "old": "These warnings were never escalated to a point where a human could halt the deployment before it went live."
-      },
-      {
-        "sentence": "S08-05",
-        "action": "replace",
-        "text": "This is a Kantian failure mode: an epistemic signal exists, but a structural checkpoint for human intervention is missing. [visual: diagram of the broken feedback loop]",
+        "text": "A system that produces judgement but requires human sign-off has epistemic value but has not delivered labour-cost reduction.",
         "facts": [],
         "analysis": [
           "A076"
         ],
         "visual": {
-          "kind": "tone",
-          "see": "diagram of the broken feedback loop"
+          "kind": "evidence",
+          "show": "chart",
+          "what": "A comparison of cost: Automation vs. Human-in-the-loop"
         },
-        "reason": "Replaces the colon with a more direct structure and adds a visual intent.",
-        "old": "This represents a Kantian failure mode: an epistemic signal exists, but a structural checkpoint for human intervention is missing."
+        "reason": "Adds a visual intent to ground the economic argument.",
+        "old": "A system that produces judgement but requires human sign-off has epistemic value but has not delivered labour-cost reduction."
       },
       {
-        "sentence": "S09-01",
+        "sentence": "S06-09",
         "action": "replace",
-        "text": "The Kant, Mill, and Knight frameworks provide a method for evaluating vendor claims or internal architectures. [visual: the three names appearing on screen]",
+        "text": "Drawing a boundary too conservatively inflates cost per decision by paying for unnecessary human-review hours, while a boundary drawn too loosely lets uncertain decisions execute without a human backstop.",
         "facts": [],
         "analysis": [
-          "A046"
-        ],
-        "visual": {
-          "kind": "tone",
-          "see": "the three names appearing on screen"
-        },
-        "reason": "Replaces the passive 'can be converted into' with a more direct, clinical statement and adds a visual intent.",
-        "old": "The Kant, Mill, and Knight stack can be converted into a usable framework for evaluating vendor claims or internal architectures."
-      },
-      {
-        "sentence": "S10-02",
-        "action": "replace",
-        "text": "The finding that 95 percent of these pilots failed to produce measurable business value suggests that the failure to price the autonomy boundary is a structural risk. [visual: MIT Project NANDA study title]",
-        "facts": [
-          "F005"
-        ],
-        "analysis": [
-          "A067",
-          "A068",
-          "A072",
-          "A079"
+          "A082",
+          "A083",
+          "A084"
         ],
         "visual": {
           "kind": "evidence",
-          "see": "MIT Project NANDA study title"
+          "show": "diagram",
+          "what": "A spectrum showing 'Too Conservative' to 'Too Loose'"
         },
-        "reason": "Adds a visual intent to anchor the opening fact to its source.",
-        "old": "The finding that 95 percent of these pilots failed to produce measurable business value suggests that the failure to price the autonomy boundary is a structural risk."
+        "reason": "Uses a diagram to explain the tension of the decision.",
+        "old": "Drawing a boundary too conservatively inflates cost per decision by paying for unnecessary human-review hours, while a boundary drawn too loosely lets uncertain decisions execute without a human backstop."
       }
     ],
-    "rejected": []
+    "rejected": [
+      {
+        "sentence": "S07-01",
+        "action": "replace",
+        "text": "The 2021 Zillow write-down was not a failure of the algorithm itself, but a failure to price the uncertainty of the market.",
+        "facts": [
+          "F050",
+          "F056"
+        ],
+        "analysis": [
+          "A104",
+          "A106",
+          "A108"
+        ],
+        "visual": {
+          "kind": "tone",
+          "show": "person_or_place",
+          "what": "A Zillow office or logo"
+        },
+        "reason": "Reframes the opening event for the bookend.",
+        "why": "the ending must end with a sentence containing [NEXT EPISODE]"
+      },
+      {
+        "sentence": "S07-09",
+        "action": "replace",
+        "text": "[NEXT EPISODE]",
+        "facts": [],
+        "analysis": [],
+        "visual": {
+          "kind": "tone",
+          "show": "text",
+          "what": "Title of the next video"
+        },
+        "reason": "Follows the instruction to use the specific placeholder for the ending.",
+        "why": "nothing is left of the sentence; the last sentence must be complete on its own, with [NEXT EPISODE] standing alone after its full stop or colon"
+      }
+    ]
   },
   "flags": [
-    "Section 1 (The Failure Rate): name \"MIT's\" is not in the facts this sentence is tagged with",
-    "Section 3 (The Philosophical Boundary): name \"Kantian\" is not in the facts this sentence is tagged with",
-    "Section 5 (Sponsor Slot): still failing a check after 3 attempts: the section is 2 words; it should be about 0 (within 25%)",
-    "Section 7 (Case Study: Zillow): 32-word sentence (longer than one breath)",
-    "Section 7 (Case Study: Zillow): 38-word sentence (longer than one breath)",
-    "Section 8 (Case Study: Knight Capital): certainty word \"never\": warranted by the evidence?",
-    "Section 9 (The Autonomy Framework): still failing a check after 3 attempts: \"The Kant, Mill, and Knight stack can be converted …\" uses facts/analysis not given to this section: A046",
-    "Section 9 (The Autonomy Framework): still failing a check after 3 attempts: \"The framework consists of three specific questions…\" uses facts/analysis not given to this section: A047",
-    "Section 9 (The Autonomy Framework): still failing a check after 3 attempts: \"The first question is whether the system reasons u…\" uses facts/analysis not given to this section: A048",
-    "Section 9 (The Autonomy Framework): still failing a check after 3 attempts: \"The second question is whether the system acts or …\" uses facts/analysis not given to this section: A052",
-    "Section 9 (The Autonomy Framework): still failing a check after 3 attempts: \"The third question is whether the human-oversight …\" uses facts/analysis not given to this section: A056",
-    "Section 10 (The Closing Movement): still failing a check after 3 attempts: \"In 2025, researchers at MIT's Project NANDA examin…\" states \"2025,\", which is not in the facts it is tagged with",
-    "Section 10 (The Closing Movement): still failing a check after 3 attempts: \"In 2025, researchers at MIT's Project NANDA examin…\" states \"300\", which is not in the facts it is tagged with",
-    "Section 10 (The Closing Movement): name \"MIT's\" is not in the facts this sentence is tagged with",
-    "Section 10 (The Closing Movement): 33-word sentence (longer than one breath)"
+    "Plan: the sections do not follow the article's order of ideas and the plan gives no reason: check the order",
+    "Section 3 (The Philosophical Framework): name \"Stuart\" is not in the facts this sentence is tagged with",
+    "Section 5 (The Regulatory Reality): name \"EU's\" is not in the facts this sentence is tagged with",
+    "Section 7 (The Conclusion): still failing a check after 3 attempts: \"The Principal must ask: have we priced the uncerta…\" uses \"we\" (the script is fully impersonal)",
+    "Section 7 (The Conclusion): still failing a check after 3 attempts: the ending must end with a sentence containing [NEXT EPISODE]",
+    "The sponsor slot now falls 39% of the way through (target 40% to 55%)."
   ],
   "model_calls": {
     "script-plan": {
       "attempts": [
         {
-          "seconds": 2034.2,
-          "load_s": 25.8,
-          "prompt_tokens": 8210,
-          "prompt_s": 787.1,
-          "answer_tokens": 2717,
-          "answer_s": 1221.2,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 1529.1,
-          "load_s": 0.0,
-          "prompt_tokens": 8294,
-          "prompt_s": 168.9,
-          "answer_tokens": 2782,
-          "answer_s": 1360.0,
+          "seconds": 2873.0,
+          "load_s": 40.6,
+          "prompt_tokens": 8975,
+          "prompt_s": 1299.2,
+          "answer_tokens": 2976,
+          "answer_s": 1533.0,
           "done_reason": "stop"
         }
       ],
@@ -2062,21 +1972,12 @@
     "script-section-01": {
       "attempts": [
         {
-          "seconds": 721.6,
+          "seconds": 905.8,
           "load_s": 0.0,
-          "prompt_tokens": 3624,
-          "prompt_s": 499.2,
-          "answer_tokens": 575,
-          "answer_s": 221.0,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 378.2,
-          "load_s": 0.0,
-          "prompt_tokens": 3667,
-          "prompt_s": 13.5,
-          "answer_tokens": 920,
-          "answer_s": 364.6,
+          "prompt_tokens": 3844,
+          "prompt_s": 528.6,
+          "answer_tokens": 977,
+          "answer_s": 376.1,
           "done_reason": "stop"
         }
       ],
@@ -2085,12 +1986,12 @@
     "script-section-02": {
       "attempts": [
         {
-          "seconds": 696.1,
+          "seconds": 923.0,
           "load_s": 0.0,
-          "prompt_tokens": 3496,
-          "prompt_s": 125.6,
-          "answer_tokens": 1365,
-          "answer_s": 570.4,
+          "prompt_tokens": 3660,
+          "prompt_s": 516.1,
+          "answer_tokens": 1051,
+          "answer_s": 406.8,
           "done_reason": "stop"
         }
       ],
@@ -2099,12 +2000,12 @@
     "script-section-03": {
       "attempts": [
         {
-          "seconds": 598.0,
+          "seconds": 822.2,
           "load_s": 0.0,
-          "prompt_tokens": 3434,
-          "prompt_s": 125.4,
-          "answer_tokens": 1214,
-          "answer_s": 472.5,
+          "prompt_tokens": 3836,
+          "prompt_s": 177.5,
+          "answer_tokens": 1589,
+          "answer_s": 644.7,
           "done_reason": "stop"
         }
       ],
@@ -2113,21 +2014,12 @@
     "script-section-04": {
       "attempts": [
         {
-          "seconds": 654.6,
+          "seconds": 781.0,
           "load_s": 0.0,
-          "prompt_tokens": 3536,
-          "prompt_s": 132.9,
-          "answer_tokens": 1310,
-          "answer_s": 521.6,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 829.7,
-          "load_s": 0.0,
-          "prompt_tokens": 3580,
-          "prompt_s": 153.2,
-          "answer_tokens": 1655,
-          "answer_s": 676.3,
+          "prompt_tokens": 4038,
+          "prompt_s": 213.4,
+          "answer_tokens": 1492,
+          "answer_s": 567.5,
           "done_reason": "stop"
         }
       ],
@@ -2136,55 +2028,35 @@
     "script-section-05": {
       "attempts": [
         {
-          "seconds": 109.9,
+          "seconds": 836.0,
           "load_s": 0.0,
-          "prompt_tokens": 3099,
-          "prompt_s": 72.2,
-          "answer_tokens": 84,
-          "answer_s": 37.7,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 47.1,
-          "load_s": 0.0,
-          "prompt_tokens": 3139,
-          "prompt_s": 12.2,
-          "answer_tokens": 79,
-          "answer_s": 34.8,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 26.2,
-          "load_s": 0.0,
-          "prompt_tokens": 3139,
-          "prompt_s": 0.9,
-          "answer_tokens": 79,
-          "answer_s": 25.3,
+          "prompt_tokens": 4700,
+          "prompt_s": 296.6,
+          "answer_tokens": 1307,
+          "answer_s": 538.3,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "the section is 2 words; it should be about 0 (within 25%)"
-      ]
+      "problems": []
     },
     "script-section-06": {
       "attempts": [
         {
-          "seconds": 900.5,
+          "seconds": 778.6,
           "load_s": 0.0,
-          "prompt_tokens": 3878,
-          "prompt_s": 178.2,
-          "answer_tokens": 1634,
-          "answer_s": 722.2,
+          "prompt_tokens": 4064,
+          "prompt_s": 205.8,
+          "answer_tokens": 1459,
+          "answer_s": 571.6,
           "done_reason": "stop"
         },
         {
-          "seconds": 710.1,
+          "seconds": 754.7,
           "load_s": 0.0,
-          "prompt_tokens": 3954,
-          "prompt_s": 170.5,
-          "answer_tokens": 1254,
-          "answer_s": 539.4,
+          "prompt_tokens": 4121,
+          "prompt_s": 168.0,
+          "answer_tokens": 1437,
+          "answer_s": 586.5,
           "done_reason": "stop"
         }
       ],
@@ -2193,113 +2065,47 @@
     "script-section-07": {
       "attempts": [
         {
-          "seconds": 543.9,
+          "seconds": 696.2,
           "load_s": 0.0,
-          "prompt_tokens": 3351,
-          "prompt_s": 109.3,
-          "answer_tokens": 1025,
-          "answer_s": 434.5,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": []
-    },
-    "script-section-08": {
-      "attempts": [
-        {
-          "seconds": 583.1,
-          "load_s": 0.0,
-          "prompt_tokens": 3403,
-          "prompt_s": 113.2,
-          "answer_tokens": 1065,
-          "answer_s": 469.9,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": []
-    },
-    "script-section-09": {
-      "attempts": [
-        {
-          "seconds": 1003.1,
-          "load_s": 0.0,
-          "prompt_tokens": 3831,
-          "prompt_s": 186.4,
-          "answer_tokens": 1898,
-          "answer_s": 816.5,
+          "prompt_tokens": 4217,
+          "prompt_s": 253.4,
+          "answer_tokens": 1002,
+          "answer_s": 441.5,
           "done_reason": "stop"
         },
         {
-          "seconds": 762.1,
+          "seconds": 537.4,
           "load_s": 0.0,
-          "prompt_tokens": 3930,
-          "prompt_s": 180.4,
-          "answer_tokens": 1378,
-          "answer_s": 581.7,
+          "prompt_tokens": 4276,
+          "prompt_s": 173.6,
+          "answer_tokens": 791,
+          "answer_s": 363.7,
           "done_reason": "stop"
         },
         {
-          "seconds": 478.9,
+          "seconds": 480.1,
           "load_s": 0.0,
-          "prompt_tokens": 3904,
-          "prompt_s": 157.6,
-          "answer_tokens": 782,
-          "answer_s": 321.2,
+          "prompt_tokens": 4286,
+          "prompt_s": 17.5,
+          "answer_tokens": 1008,
+          "answer_s": 462.5,
           "done_reason": "stop"
         }
       ],
       "problems": [
-        "\"The Kant, Mill, and Knight stack can be converted …\" uses facts/analysis not given to this section: A046",
-        "\"The framework consists of three specific questions…\" uses facts/analysis not given to this section: A047",
-        "\"The first question is whether the system reasons u…\" uses facts/analysis not given to this section: A048",
-        "\"The second question is whether the system acts or …\" uses facts/analysis not given to this section: A052",
-        "\"The third question is whether the human-oversight …\" uses facts/analysis not given to this section: A056"
-      ]
-    },
-    "script-section-10": {
-      "attempts": [
-        {
-          "seconds": 457.2,
-          "load_s": 0.0,
-          "prompt_tokens": 3606,
-          "prompt_s": 167.8,
-          "answer_tokens": 645,
-          "answer_s": 289.3,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 451.0,
-          "load_s": 0.0,
-          "prompt_tokens": 3700,
-          "prompt_s": 174.8,
-          "answer_tokens": 630,
-          "answer_s": 276.1,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 453.2,
-          "load_s": 0.0,
-          "prompt_tokens": 3698,
-          "prompt_s": 173.4,
-          "answer_tokens": 652,
-          "answer_s": 279.7,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": [
-        "\"In 2025, researchers at MIT's Project NANDA examin…\" states \"2025,\", which is not in the facts it is tagged with",
-        "\"In 2025, researchers at MIT's Project NANDA examin…\" states \"300\", which is not in the facts it is tagged with"
+        "\"The Principal must ask: have we priced the uncerta…\" uses \"we\" (the script is fully impersonal)",
+        "the ending must end with a sentence containing [NEXT EPISODE]"
       ]
     },
     "script-editor": {
       "attempts": [
         {
-          "seconds": 1523.0,
+          "seconds": 1410.0,
           "load_s": 0.0,
-          "prompt_tokens": 6618,
-          "prompt_s": 653.0,
-          "answer_tokens": 1687,
-          "answer_s": 869.8,
+          "prompt_tokens": 6359,
+          "prompt_s": 590.9,
+          "answer_tokens": 1727,
+          "answer_s": 818.9,
           "done_reason": "stop"
         }
       ],
