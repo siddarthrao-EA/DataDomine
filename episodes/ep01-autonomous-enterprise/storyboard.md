@@ -1,551 +1,412 @@
 # Storyboard: dd-ep01
 
-- **Beats:** 84 (72 planned by the model, 12 cards placed by the engine)
-- **Templates used:** concept_diagram ×18, placeholder_card ×16, kinetic_text ×12, document_highlight ×7, process_flow ×5, big_number ×4, bar_chart ×3, cost_accumulator ×2, role_triptych ×2, photo_frame ×1, thesis_card ×1, architecture_evolve ×1
-- **Assets to get:** 8 (see `assets.csv`) · **Data-driven visuals:** 5 · **Figures to re-draw:** 6
-- **Model time:** 145 min over 24 requests
+- **Beats:** 70 (59 planned by the model, 11 cards placed by the engine)
+- **Templates used (share of planned beats):** concept_diagram ×14 (24%), kinetic_text ×10 (17%), thesis_card ×7 (12%), placeholder_card ×7 (12%), big_number ×3 (5%), architecture_evolve ×3 (5%), role_triptych ×3 (5%), quote_card ×2 (3%), figure_frame ×2 (3%), figure_diagram ×2 (3%), cost_accumulator ×2 (3%), process_flow ×2 (3%), document_highlight ×1 (2%), event_card ×1 (2%)
+- **Assets to get:** 1 (see `assets.csv`) · **Data-driven visuals:** 2 · **Figures in the article:** 6
+- **Model time:** 93 min over 17 requests
 
-## Flags (48)
+## Flags (19)
 
-- Section 1 (The Failure Rate): still failing a check after 3 attempts: beat S01-01: timeline needs 2 to 6 items, not 1
-- Beat at S01-01 rests on facts with no source (F002); its tag reads "Unsourced" until that is settled.
-- Beat at S01-06: template needed: A montage of logos from BCG, RAND Corporation, and Gartner.
-- Beat at S01-07 (bar_chart): timing: beat S01-07 lasts 19 s but bar_chart can hold about 12 s here; add items or split the beat
-- Beat at S02-02 rests on facts with no source (F014, F015); its tag reads "Unsourced" until that is settled.
-- Beat at S02-04 rests on facts with no source (F016); its tag reads "Unsourced" until that is settled.
-- Beat at S02-04: template needed: A corporate budget spreadsheet showing a line item for Autonomous AI Implementation.
-- Beat at S02-05 rests on facts with no source (F017); its tag reads "Unsourced" until that is settled.
-- Beat at S02-07 rests on facts with no source (F018); its tag reads "Unsourced" until that is settled.
-- Beat at S02-07: template needed: A digital signature icon being clicked by a cursor.
-- Beat at S02-08: template needed: An Architect looking at a system diagram.
-- Beat at S02-14: template needed: A transition to a new section header: The Philosophical Boundary.
-- Beat at S03-02 rests on facts with no source (F019); its tag reads "Unsourced" until that is settled.
-- Beat at S03-03 rests on facts with no source (F020, F021, F022); its tag reads "Unsourced" until that is settled.
-- Beat at S03-03 (concept_diagram): timing: beat S03-03 lasts 19 s but concept_diagram can hold about 18 s here; add items or split the beat
-- Beat at S03-06 rests on facts with no source (F025); its tag reads "Unsourced" until that is settled.
-- Beat at S03-08 rests on facts with no source (F023, F024, F026); its tag reads "Unsourced" until that is settled.
-- Beat at S04-02 rests on facts with no source (F036); its tag reads "Unsourced" until that is settled.
-- Beat at S04-03 rests on facts with no source (F037, F038, F039, F040); its tag reads "Unsourced" until that is settled.
-- Beat at S04-07 rests on facts with no source (F041); its tag reads "Unsourced" until that is settled.
-- Beat at S04-08 rests on facts with no source (F047); its tag reads "Unsourced" until that is settled.
-- Beat at S04-09 rests on facts with no source (F042, F043); its tag reads "Unsourced" until that is settled.
-- Beat at S04-09 (thesis_card): timing: beat S04-09 lasts 17 s but thesis_card can hold about 14 s here; use a template with items or split the beat
-- Beat at S04-11 rests on facts with no source (F044, F045, F046); its tag reads "Unsourced" until that is settled.
-- Beat at S04-11 (concept_diagram): timing: beat S04-11 lasts 20 s but concept_diagram can hold about 18 s here; add items or split the beat
-- Beat at S06-01: template needed: A montage of historical legal texts and modern digital code.
-- Beat at S06-04 rests on facts with no source (F032, F033); its tag reads "Unsourced" until that is settled.
-- Beat at S06-10 rests on facts with no source (F057); its tag reads "Unsourced" until that is settled.
-- Beat at S06-11: template needed: A timeline showing the three thinkers and their respective eras.
-- Section 7 (Case Study: Zillow): still failing a check after 3 attempts: beat S07-03: timeline needs 2 to 6 items, not 1
-- Beat at S07-01: template needed: A wide shot of a quiet suburban street.
-- Beat at S07-02 rests on facts with no source (F077, F078); its tag reads "Unsourced" until that is settled.
-- Beat at S07-03 rests on facts with no source (F079); its tag reads "Unsourced" until that is settled.
-- Beat at S07-04 rests on facts with no source (F080); its tag reads "Unsourced" until that is settled.
-- Beat at S07-04: template needed: A diagram showing a forecast line extending 3 to 6 months into the future.
-- Beat at S07-05 rests on facts with no source (F081); its tag reads "Unsourced" until that is settled.
-- Beat at S07-05 (concept_diagram): timing: beat S07-05 lasts 13 s but concept_diagram can hold about 12 s here; add items or split the beat
-- Beat at S07-08 (bar_chart): timing: beat S07-08 lasts 17 s but bar_chart can hold about 12 s here; add items or split the beat
-- Section 8 (Case Study: Knight Capital): still failing a check after 3 attempts: beat S08-01: timeline needs 2 to 6 items, not 1
-- Beat at S08-06 (big_number): timing: beat S08-06 lasts 13 s but big_number can hold about 10 s here; use a template with items or split the beat
-- Beat at S08-10: template needed: A news clipping regarding the acquisition of Knight Capital
-- Section 9 (The Autonomy Framework): still failing a check after 3 attempts: beat S09-02 shows "2", which is not in the facts of its sentences
-- Section 9 (The Autonomy Framework): still failing a check after 3 attempts: beat S09-02 shows "3", which is not in the facts of its sentences
-- Beat at S09-04: template needed: A split screen comparing Automation (rules engine with machine-learning label) and Autonomy.
-- Section 10 (The Closing Movement): still failing a check after 3 attempts: beat S10-01 shows "300", which is not in the facts of its sentences
-- Beat at S10-03 (role_triptych): timing: beat S10-03 lasts 19 s but role_triptych can hold about 18 s here; add items or split the beat
-- 16 of 72 beats are placeholders: the plan needs another pass before Visuals.
-- Images are on the shopping list: no licence recorded means no final render for those beats (licence gate).
+- Figure 4 (a chart) is not in the video: the facts do not state most of its numbers.
+- Beat at S01-06: template needed: Architectural risks masked by promises of autonomy
+- Beat at S01-07 rests on facts with no source (F005, F010); its tag reads "Unsourced" until that is settled.
+- Figure 1 is shown as the article's own image, framed: its diagram description failed the checks (the zone label "Low Value Findings" uses words that are in neither the figure nor the facts: finding; the zone note "Studies showing minimal business impact" uses words that are in neither the figure nor the facts: impact, minim; the box label "MIT PROJECT NANDA 2025
+~95% no…" is 47 characters; the limit is 36).
+- Beat at S02-01 rests on facts with no source (F013); its tag reads "Unsourced" until that is settled.
+- Beat at S02-02 rests on facts with no source (F014); its tag reads "Unsourced" until that is settled.
+- Beat at S02-03 rests on facts with no source (F015); its tag reads "Unsourced" until that is settled.
+- Beat at S02-03: template needed: A collage of board decks, RFPs, and pitch decks with the word autonomous highlighted
+- Beat at S02-06 rests on facts with no source (F016); its tag reads "Unsourced" until that is settled.
+- Beat at S02-09: template needed: An engineering architecture diagram showing a well-designed system
+- Beat at S03-02 rests on facts with no source (F019, F020, F021); its tag reads "Unsourced" until that is settled.
+- Beat at S04-09: template needed: A bar chart comparing the cost and consistency of manual risk decisions versus automated risk decisions using statistical models.
+- Beat at S04-12: template needed: A document showing a legal clause being processed by an AI model to produce a risk score.
+- Beat at S05-02 rests on facts with no source (F033); its tag reads "Unsourced" until that is settled.
+- Beat at S05-03 (concept_diagram): beat S05-03 lasts 25 s; concept_diagram holds about 18 s here
+- Figure 5 is shown as the article's own image, framed: its diagram description failed the checks (the diagram needs at least 2 stages, each tied to one of the sentence ids listed; the zone label "1848" shows "1848", which the facts do not give and the narrator does not say; the zone label "1921" shows "1921", which the facts do not give and the narrator does not say).
+- Beat at S05-08 (cost_accumulator): beat S05-08 lasts 20 s; cost_accumulator holds about 12 s here
+- Beat at S06-07: template needed: A comparison showing cost levels for Automation versus Human-in-the-loop systems.
+- Beat at S07-06: template needed: A document showing SEC findings regarding Knight Capital's unescalated automated alerts.
 
 ## Timeline
 
 **B001** ·  · `brand_intro_outro` · Intro, before the narration starts (added at assembly).
 
-### Section 1: The Failure Rate  
-*music: tense and analytical*
-
-**B002** · 0:00 to 0:09 (10 s) · `placeholder_card` (wanted: timeline) · S01-01  
-title: Project NANDA Research  
-- 2025: MIT Project NANDA examines 300+ initiatives
-<small>Unsourced · F002</small>
-> problem: beat S01-01: timeline needs 2 to 6 items, not 1
-
-**B003** · 0:09 to 0:16 (7 s) · `big_number` · S01-02  
-title: Generative AI pilot failure rate  
-text: 95%  
-<small>Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025… · F005, A001</small>
-
-**B004** · 0:16 to 0:23 (7 s) · `kinetic_text` · S01-03  
-text: 95 percent. 80 percent. 28 percent. Why autonomous AI keeps failing.  
-<small>Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025… · F005, F010, F012</small>
-
-**B005** · 0:23 to 0:33 (9 s) · `concept_diagram` · S01-04  
-title: Commonly cited failure factors  
-- Poor data quality
-- Weak organisational change management
-- Unclear ownership
-- Infrastructure gaps
-<small>Source: Gartner, predictions on generative and agentic AI project… · F075, F076</small>
-
-**B006** · 0:33 to 0:41 (9 s) · `concept_diagram` · S01-05  
-title: The structural gap  
-- Marketing of autonomy
-- Architectural decision boundaries
-<small>Analysis · A003, A004</small>
-
-**B007** · 0:41 to 0:46 (5 s) · `placeholder_card` (wanted: template_needed) · S01-06  
-text: A montage of logos from BCG, RAND Corporation, and Gartner.  
-<small>Source: Boston Consulting Group, Build for the Future / The Widening AI… · F006, F009, F011, A002</small>
-
-**B008** · 0:46 to 1:06 (19 s) · `bar_chart` · S01-07, S01-08  
-title: Enterprise AI project success rates  
-- RAND Corporation: 80% failure
-- Gartner: 28% success
-<small>Source: RAND Corporation, enterprise AI project outcomes analysis (2025) · F009, F010, F011, F012</small>
-> problem: timing: beat S01-07 lasts 19 s but bar_chart can hold about 12 s here; add items or split the beat
-
-**B009** · 1:06 · `chapter_card` · The Autonomy Gap
-
-### Section 2: The Autonomy Gap  
-*music: tense and analytical*
-
-**B010** · 1:08 to 1:14 (6 s) · `kinetic_text` · S02-01  
-text: The failure is not a lack of capability, but a failure of definition.  
-<small>Analysis · A007</small>
-
-**B011** · 1:14 to 1:29 (15 s) · `concept_diagram` · S02-02, S02-03  
-title: Pervasive AI Terminology  
-- Autonomous agents
-- Autonomous workflows
-- The autonomous enterprise
-<small>Unsourced · F014, F015</small>
-
-**B012** · 1:29 to 1:37 (9 s) · `placeholder_card` (wanted: template_needed) · S02-04  
-text: A corporate budget spreadsheet showing a line item for Autonomous AI Implementation.  
-<small>Unsourced · F016</small>
-
-**B013** · 1:37 to 1:49 (12 s) · `process_flow` · S02-05, S02-06  
-title: Well-instrumented Automation  
-- Flag
-- Score
-- Recommend
-- Draft
-- Rank
-<small>Unsourced · F017, A007</small>
-
-**B014** · 1:49 to 1:55 (6 s) · `placeholder_card` (wanted: template_needed) · S02-07  
-text: A digital signature icon being clicked by a cursor.  
-<small>Unsourced · F018</small>
-
-**B015** · 1:55 to 2:03 (8 s) · `placeholder_card` (wanted: template_needed) · S02-08  
-text: An Architect looking at a system diagram.  
-<small>Analysis · A005</small>
-
-**B016** · 2:03 to 2:16 (13 s) · `cost_accumulator` · S02-09, S02-10  
-title: The Economic Gap  
-- Label
-- Reality
-- The Gap
-<small>Analysis · A009, A008</small>
-
-**B017** · 2:16 to 2:21 (5 s) · `kinetic_text` · S02-11  
-text: This gap creates two distinct architectural and economic errors.  
-<small>Analysis · A014</small>
-
-**B018** · 2:21 to 2:33 (12 s) · `concept_diagram` · S02-12, S02-13  
-title: Architectural and Economic Errors  
-- Overpaying for automation
-- Underpricing liability
-<small>Analysis · A012, A013</small>
-
-**B019** · 2:33 to 2:41 (7 s) · `placeholder_card` (wanted: template_needed) · S02-14  
-text: A transition to a new section header: The Philosophical Boundary.  
-<small>Analysis · A021</small>
-
-**B020** · 2:41 · `chapter_card` · The Philosophical Boundary
-
-### Section 3: The Philosophical Boundary  
-*music: contemplative and cerebral*
-
-**B021** · 2:43 to 2:49 (6 s) · `concept_diagram` · S03-01  
-title: The Core Distinction  
-- Recommendation
-- Decision
-<small>Analysis · A015</small>
-
-**B022** · 2:49 to 3:01 (12 s) · `document_highlight` · S03-02  
-title: Groundwork of the Metaphysics of Morals  
-text: establishing a framework for autonomy that is stricter than most modern product marketing implies.  
-<small>Unsourced · F019, A015</small>
-
-**B023** · 3:01 to 3:21 (19 s) · `concept_diagram` · S03-03, S03-04, S03-05  
-title: Kantian Autonomy: Component 1  
-- Self-legislation through reason
-- Generating governing principles
-- Reasoning over situations
-<small>Unsourced · F020, F021, F022, A018</small>
-> problem: timing: beat S03-03 lasts 19 s but concept_diagram can hold about 18 s here; add items or split the beat
-
-**B024** · 3:21 to 3:32 (12 s) · `process_flow` · S03-06  
-title: Reasoning Under Uncertainty  
-- Ingest contract
-- Reason over ambiguous clauses
-- Produce risk score
-- Provide confidence interval
-<small>Unsourced · F025, A018</small>
-
-**B025** · 3:32 to 3:41 (9 s) · `concept_diagram` · S03-07  
-title: Types of Agency  
-- Epistemic agency: generating knowledge
-- Executive agency: committing to action
-<small>Analysis · A019, A020</small>
-
-**B026** · 3:41 to 3:55 (14 s) · `process_flow` · S03-08, S03-09  
-title: The Autonomy Gap  
-- Self-generated principle
-- AI output
-- Human approval
-- Final action
-<small>Unsourced · F023, F024, F026, A016</small>
-
-**B027** · 3:55 to 4:07 (11 s) · `concept_diagram` · S03-10  
-title: Evaluating Autonomy  
-- Self-legislation through reason
-- Acting on self-generated principle
-<small>Analysis · A017, A020</small>
-
-**B028** · 4:07 to 4:13 (7 s) · `kinetic_text` · S03-11  
-text: The gap between reasoning and acting is an economic one.  
-<small>no tag · no facts</small>
-
-**B029** · 4:13 · `chapter_card` · The Economic Boundary
-
-### Section 4: The Economic Boundary  
-*music: intellectual and contemplative*
-
-**B030** · 4:16 to 4:22 (6 s) · `photo_frame` · S04-01  
-title: Frank Knight  
-text: Author of Risk, Uncertainty, and Profit  
-<small>Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton… · F035</small>
-
-**B031** · 4:22 to 4:28 (7 s) · `concept_diagram` · S04-02  
-title: Knightian Distinction  
-- Risk
-- Uncertainty
-<small>Unsourced · F036</small>
-
-**B032** · 4:28 to 4:49 (20 s) · `process_flow` · S04-03, S04-04, S04-05, S04-06  
-title: The Logic of Risk  
-- Knowable probability distribution
-- Measurable and insurable
-- Priceable
-- Automatable
-<small>Unsourced · F037, F038, F039, F040</small>
-
-**B033** · 4:49 to 4:56 (7 s) · `concept_diagram` · S04-07  
-title: Risk Decision Tools  
-- Statistical model
-- Confidence threshold
-- Actuarial table
-<small>Unsourced · F041, A027</small>
-
-**B034** · 4:56 to 5:04 (8 s) · `kinetic_text` · S04-08  
-text: Converts a decision into calculable risk  
-<small>Unsourced · F047</small>
-
-**B035** · 5:04 to 5:21 (17 s) · `thesis_card` · S04-09, S04-10  
-title: Uncertainty  
-text: Situations with no reliable probability distribution involving genuinely novel circumstances.  
-<small>Unsourced · F042, F043</small>
-> problem: timing: beat S04-09 lasts 17 s but thesis_card can hold about 14 s here; use a template with items or split the beat
-
-**B036** · 5:21 to 5:40 (20 s) · `concept_diagram` · S04-11, S04-12, S04-13  
-title: The Source of Profit  
-- Bearing uncertainty
-- Profit existence
-- Resistance to being reduced to a number
-<small>Unsourced · F044, F045, F046, A030</small>
-> problem: timing: beat S04-11 lasts 20 s but concept_diagram can hold about 18 s here; add items or split the beat
-
-**B037** · 5:40 to 5:53 (13 s) · `architecture_evolve` · S04-14, S04-15  
-title: Architecting for Uncertainty  
-- Autonomous system architecture
-- Human-oversight gate
-<small>Analysis · A026, A029</small>
-
-**B038** · 5:53 to 6:02 (9 s) · `kinetic_text` · S04-16  
-text: When a decision is no longer reducible to a score  
-<small>Analysis · A028</small>
-
-**B039** · 6:02 to 6:10 (7 s) · `concept_diagram` · S04-17  
-title: Correct Pricing Strategy  
-- Automate the risk side
-- Human accountability for uncertainty
-<small>Analysis · A031</small>
-
-**B040** · 6:10 · `sponsor_card` · Sponsor slot: a 60-second insert at this point (added at assembly; not in narration time).
-
-**B041** · 6:10 · `chapter_card` · The Regulatory Convergence
-
-### Section 6: The Regulatory Convergence  
-*music: intellectual and slightly foreboding*
-
-**B042** · 6:12 to 6:17 (4 s) · `placeholder_card` (wanted: template_needed) · S06-01  
-text: A montage of historical legal texts and modern digital code.  
-<small>Analysis · A023</small>
-
-**B043** · 6:17 to 6:33 (16 s) · `document_highlight` · S06-02, S06-03  
-title: Principles of Political Economy  
-text: Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle  
-<small>Source: John Stuart Mill, Principles of Political Economy (1848), Book V,… · F027, F028, F029, A023</small>
-
-**B044** · 6:33 to 6:43 (10 s) · `concept_diagram` · S06-04  
-title: Mill's Boundary Condition  
-- Competent adult
-- External actor
-- Inability to protect self
-<small>Unsourced · F032, F033</small>
-
-**B045** · 6:43 to 6:55 (12 s) · `document_highlight` · S06-05, S06-06  
-title: EU AI Act  
-text: High-risk AI systems must be designed for effective human oversight.  
-<small>Source: Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human… · F051, F052, A025</small>
-
-**B046** · 6:55 to 7:03 (9 s) · `process_flow` · S06-07  
-title: Article 14 Requirements  
-- Understand capabilities
-- Understand limitations
-- Intervene before harm
-<small>Source: Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human… · F053, F054</small>
-
-**B047** · 7:03 to 7:07 (4 s) · `kinetic_text` · S06-08  
-text: The cost of ignoring this boundary is high.  
-<small>no tag · no facts</small>
-
-**B048** · 7:07 to 7:18 (10 s) · `cost_accumulator` · S06-09  
-title: Article 99 Fines  
-- Fixed fine: €15 million
-- Turnover fine: 3%
-<small>Source: Regulation (EU) 2024/1689, Article 99(4) · F055</small>
-
-**B049** · 7:18 to 7:27 (9 s) · `big_number` · S06-10  
-title: 3 percent of €500 million turnover  
-text: €15 million  
-<small>Unsourced · F057</small>
-
-**B050** · 7:27 to 7:32 (6 s) · `placeholder_card` (wanted: template_needed) · S06-11  
-text: A timeline showing the three thinkers and their respective eras.  
-<small>Analysis · A034</small>
-
-**B051** · 7:32 to 7:40 (8 s) · `concept_diagram` · S06-12  
-title: Structural Convergence  
-- Decision-making
-- Genuine uncertainty
-- Structural boundary
-<small>Analysis · A035</small>
-
-**B052** · 7:40 · `chapter_card` · Case Study: Zillow
-
-### Section 7: Case Study: Zillow  
+### Section 1: The autonomy gap  
 *music: tense and cautionary*
 
-**B053** · 7:42 to 7:49 (6 s) · `placeholder_card` (wanted: template_needed) · S07-01  
-text: A wide shot of a quiet suburban street.  
-<small>no tag · no facts</small>
+**B002** · 0:00 to 0:09 (10 s) · `big_number` · S01-01  
+title: Zillow inventory write-down  
+text: $304 million  
+<small>Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);… · F050, F056</small>
 
-**B054** · 7:49 to 8:02 (13 s) · `concept_diagram` · S07-02  
-title: Zestimate Valuation Model  
-- Large historical dataset
-- Comparable sales data
-- Risk-type problem
-<small>Unsourced · F077, F078</small>
+**B003** · 0:09 to 0:15 (6 s) · `big_number` · S01-02  
+title: Reduction in company-wide headcount  
+text: 25%  
+<small>Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);… · F058</small>
 
-**B055** · 8:02 to 8:10 (8 s) · `placeholder_card` (wanted: timeline) · S07-03  
-title: Zillow Model Evolution  
-- 2018: Automatic cash offers introduced
-<small>Unsourced · F079</small>
-> problem: beat S07-03: timeline needs 2 to 6 items, not 1
+**B004** · 0:15 to 0:23 (8 s) · `quote_card` · S01-03  
+title: Rich Barton  
+text: the unpredictability in forecasting home prices far exceeds what we anticipated.  
+<small>Source: Rich Barton (Zillow Group CEO), public statement accompanying the Q3… · F060</small>
 
-**B056** · 8:10 to 8:16 (6 s) · `placeholder_card` (wanted: template_needed) · S07-04  
-text: A diagram showing a forecast line extending 3 to 6 months into the future.  
-<small>Unsourced · F080</small>
+**B005** · 0:23 to 0:27 (4 s) · `kinetic_text` · S01-04  
+text: The failure was not only a lack of model quality.  
+<small>Analysis · A005, A006</small>
 
-**B057** · 8:16 to 8:29 (13 s) · `concept_diagram` · S07-05, S07-06  
-title: Risk vs Uncertainty  
-- Risk: Known probabilities
-- Uncertainty: Unknown probabilities
-<small>Unsourced · F081, A074</small>
-> problem: timing: beat S07-05 lasts 13 s but concept_diagram can hold about 12 s here; add items or split the beat
+**B006** · 0:27 to 0:36 (9 s) · `thesis_card` · S01-05  
+title: The Autonomy Gap  
+text: The gap between the promise of autonomous AI and its architectural reality creates massive financial and regulatory risks.  
+<small>Analysis · A011, A013</small>
 
-**B058** · 8:29 to 8:35 (6 s) · `kinetic_text` · S07-07  
-text: Treating uncertainty as if it were risk at scale.  
-<small>Analysis · A075</small>
+**B007** · 0:36 to 0:43 (7 s) · `placeholder_card` (wanted: template_needed) · S01-06  
+text: Architectural risks masked by promises of autonomy  
+<small>Analysis · A011</small>
 
-**B059** · 8:35 to 8:52 (17 s) · `bar_chart` · S07-08, S07-09  
-title: Reported Write-downs  
-- Zillow Q3 Disclosure: 304 million
-- Bloomberg Estimate: 569 million
-<small>Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);… · F082, F083</small>
-> problem: timing: beat S07-08 lasts 17 s but bar_chart can hold about 12 s here; add items or split the beat
+**B008** · 0:43 to 1:08 (25 s) · `figure_frame` · S01-07, S01-08, S01-09  
+title: Figure 1: four independent studies, 2025–2026.  
+<small>Unsourced · F005, F010, A002, A003, A004</small>
 
-**B060** · 8:52 to 9:06 (14 s) · `role_triptych` · S07-10  
-title: Business Consequences  
-- Headcount: 25% reduction
-- CEO: Rich Barton
-- Issue: Unpredictable forecasting
-<small>Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);… · F084, F085</small>
+**B009** · 1:08 · `chapter_card` · The marketing illusion
 
-**B061** · 9:06 · `chapter_card` · Case Study: Knight Capital
+### Section 2: The marketing illusion  
+*music: skeptical and driving*
 
-### Section 8: Case Study: Knight Capital  
-*music: tense and driving*
+**B010** · 1:10 to 1:13 (3 s) · `kinetic_text` · S02-01  
+text: Autonomous  
+<small>Unsourced · F013</small>
 
-**B062** · 9:09 to 9:15 (7 s) · `placeholder_card` (wanted: timeline) · S08-01  
-title: Knight Capital Software Deployment Error  
-- August 1, 2012: Software deployment error
-<small>Source: Knight Capital Group, public trading loss disclosure (August 2,… · F087</small>
-> problem: beat S08-01: timeline needs 2 to 6 items, not 1
+**B011** · 1:13 to 1:21 (7 s) · `quote_card` · S02-02  
+title: Vendor terms  
+text: “Autonomous agents.” “Autonomous workflows.” “The Autonomous Enterprise.”  
+<small>Unsourced · F014</small>
 
-**B063** · 9:15 to 9:24 (8 s) · `kinetic_text` · S08-02  
-text: Unintended orders flooded the market for 45 minutes  
-<small>Source: Knight Capital Group, public trading loss disclosure (August 2,… · F088</small>
+**B012** · 1:21 to 1:33 (12 s) · `placeholder_card` (wanted: template_needed) · S02-03, S02-04  
+text: A collage of board decks, RFPs, and pitch decks with the word autonomous highlighted  
+<small>Unsourced · F015, A007</small>
 
-**B064** · 9:24 to 9:38 (15 s) · `document_highlight` · S08-03, S08-04  
-title: SEC Findings  
-text: Knight's systems generated automated alerts flagging problems before the market opened that morning.  
-<small>Source: U.S. Securities and Exchange Commission, administrative proceeding… · F095, F096</small>
+**B013** · 1:33 to 1:41 (8 s) · `thesis_card` · S02-05  
+text: If a vendor is asked what a system can decide without a human, the answer shows the claim is false.  
+<small>Analysis · A008</small>
 
-**B065** · 9:38 to 9:47 (8 s) · `concept_diagram` · S08-05  
-title: Kantian Failure Mode  
-- Epistemic signal exists
-- Structural checkpoint missing
-<small>Analysis · A076</small>
+**B014** · 1:41 to 1:54 (14 s) · `concept_diagram` · S02-06, S02-07  
+title: Automation vs Autonomy  
+- System: flag, score, recommend, draft, rank
+- Human: approve, override, sign
+<small>Unsourced · F016, A010</small>
 
-**B066** · 9:47 to 9:59 (13 s) · `big_number` · S08-06, S08-07  
-title: Pre-tax trading loss  
-text: $440 million  
-<small>Source: Knight Capital Group, public trading loss disclosure (August 2,… · F089</small>
-> problem: timing: beat S08-06 lasts 13 s but big_number can hold about 10 s here; use a template with items or split the beat
+**B015** · 1:54 to 2:01 (7 s) · `kinetic_text` · S02-08  
+text: Labeling a recommendation engine as autonomous without qualification is incorrect.  
+<small>Analysis · A030</small>
 
-**B067** · 9:59 to 10:05 (6 s) · `bar_chart` · S08-08  
-title: Loss vs Prior Quarter Revenue  
-- Trading loss: 440 million
-- Prior quarter revenue: < 440 million
-<small>Source: Knight Capital Group, public trading loss disclosure (August 2,… · F090</small>
+**B016** · 2:01 to 2:06 (5 s) · `placeholder_card` (wanted: template_needed) · S02-09  
+text: An engineering architecture diagram showing a well-designed system  
+<small>Analysis · A009</small>
 
-**B068** · 10:05 to 10:13 (8 s) · `big_number` · S08-09  
-title: Emergency financing secured  
-text: $400 million  
-<small>Source: Knight Capital Group, public trading loss disclosure (August 2,… · F091</small>
+**B017** · 2:06 to 2:11 (5 s) · `concept_diagram` · S02-10  
+title: The Disconnect  
+- Label
+- Reality
+<small>Analysis · A011</small>
 
-**B069** · 10:13 to 10:17 (4 s) · `placeholder_card` (wanted: template_needed) · S08-10  
-text: A news clipping regarding the acquisition of Knight Capital  
-<small>Source: Knight Capital Group, public trading loss disclosure (August 2,… · F092</small>
+**B018** · 2:11 to 2:17 (6 s) · `kinetic_text` · S02-11  
+text: The objection is not to the system itself, but to the label, which carries a price.  
+<small>Analysis · A031</small>
 
-**B070** · 10:17 to 10:26 (9 s) · `document_highlight` · S08-11  
-title: SEC Fine Notice  
-text: Knight Capital fined 12 million dollars for violating market-access control requirements.  
-<small>Source: U.S. Securities and Exchange Commission, administrative proceeding… · F093, F094</small>
+**B019** · 2:17 · `chapter_card` · Defining autonomy
 
-**B071** · 10:26 · `chapter_card` · The Autonomy Framework
+### Section 3: Defining autonomy  
+*music: contemplative and academic*
 
-### Section 9: The Autonomy Framework  
-*music: analytical and methodical*
-
-**B072** · 10:28 to 10:36 (8 s) · `concept_diagram` · S09-01  
-title: The Autonomy Framework  
+**B020** · 2:19 to 2:26 (7 s) · `concept_diagram` · S03-01  
+title: Lenses of autonomy  
 - Kant
 - Mill
 - Knight
-<small>Analysis · A046</small>
+<small>Analysis · A025</small>
 
-**B073** · 10:36 to 10:49 (13 s) · `placeholder_card` (wanted: process_flow) · S09-02, S09-03  
-title: Evaluation Questions  
-- 1. Does the system reason under genuine uncertainty or execute a fixed rule?
-- 2. Does the system act or does a human commit the action?
-- 3. Is the human-oversight boundary drawn at the risk uncertainty line?
-<small>Analysis · A047, A048</small>
-> problem: beat S09-02 shows "2", which is not in the facts of its sentences
-> problem: beat S09-02 shows "3", which is not in the facts of its sentences
+**B021** · 2:26 to 3:26 (60 s) · `figure_diagram` · S03-02, S03-03, S03-04, S03-05, S03-06, S03-07, S03-08, S03-09, S03-10  
+title: The Kant Test  
+zones: Condition 1; Condition 2  
+parts: Reasoning under uncertainty; Acting on judgement; Most autonomous AI stops here  
+stages: 4, at 0 s, 26 s, 40 s, 52 s  
+<small>Unsourced · F019, F020, F021, A019, A020, A021, A022, A023, A024, A027</small>
 
-**B074** · 10:49 to 10:58 (9 s) · `placeholder_card` (wanted: template_needed) · S09-04  
-text: A split screen comparing Automation (rules engine with machine-learning label) and Autonomy.  
-<small>Analysis · A049</small>
+**B022** · 3:26 to 3:34 (8 s) · `concept_diagram` · S03-11  
+title: Agency distinction  
+- Epistemic agency
+- Executive agency
+<small>Analysis · A028</small>
 
-**B075** · 10:58 to 11:04 (6 s) · `kinetic_text` · S09-05  
-text: Does the system act or if a human commits the action.  
-<small>Analysis · A052, A053</small>
+**B023** · 3:34 to 3:41 (7 s) · `thesis_card` · S03-12  
+text: This distinction is more precise than asking if the work is done by AI or a human.  
+<small>Analysis · A029</small>
 
-**B076** · 11:04 to 11:11 (7 s) · `kinetic_text` · S09-06  
-text: Is the human-oversight boundary drawn at the risk uncertainty line?  
-<small>Analysis · A056, A057</small>
+**B024** · 3:41 to 3:52 (12 s) · `document_highlight` · S03-13  
+title: Principles of Political Economy  
+text: when is it legitimate for an actor to intervene in an enterprise’s autonomous decision-making?  
+<small>Source: John Stuart Mill, Principles of Political Economy (1848), Book V,… · F023, A032</small>
 
-**B077** · 11:11 to 11:19 (8 s) · `document_highlight` · S09-07  
-title: Procurement Contract  
-text: Vendors are least likely to have a crisp answer to the human-oversight boundary question.  
+**B025** · 3:52 to 4:00 (8 s) · `concept_diagram` · S03-14  
+title: Application of Mill's logic  
+- Government
+- Regulator
+- Internal risk function
+<small>Analysis · A033</small>
+
+**B026** · 4:00 to 4:10 (9 s) · `thesis_card` · S03-15  
+title: Mill's boundary condition  
+text: Intervention is built around cases where the affected party cannot adequately judge or protect their own interest.  
+<small>Source: John Stuart Mill, Principles of Political Economy (1848), Book V,… · F025, A035, A036, A037</small>
+
+**B027** · 4:10 · `sponsor_card` · Sponsor slot: a 60-second insert at this point (added at assembly; not in narration time).
+
+**B028** · 4:10 · `chapter_card` · Risk vs uncertainty
+
+### Section 4: Risk vs uncertainty  
+*music: analytical and slightly tense*
+
+**B029** · 4:12 to 5:04 (52 s) · `figure_diagram` · S04-01, S04-02, S04-03, S04-04, S04-05, S04-06, S04-07, S04-08  
+title: Risk and Uncertainty Boundary  
+zones: RISK ZONE — AUTOMATED; UNCERTAINTY ZONE — GATED  
+parts: Budget holder; confidence; score; Human overseer; Regulator  
+stages: 4, at 0 s, 18 s, 25 s, 40 s  
+<small>Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton… · F026, F027, F028, F029, F030, F031, F032, A041</small>
+
+**B030** · 5:04 to 5:12 (8 s) · `placeholder_card` (wanted: template_needed) · S04-09  
+text: A bar chart comparing the cost and consistency of manual risk decisions versus automated risk decisions using statistical models.  
+<small>Analysis · A042</small>
+
+**B031** · 5:12 to 5:18 (6 s) · `concept_diagram` · S04-10  
+title: Pricing Uncertainty  
+- Uncertainty priced like risk
+- Competition increases
+- Profit eliminated
+<small>Analysis · A043</small>
+
+**B032** · 5:18 to 5:25 (7 s) · `kinetic_text` · S04-11  
+text: Uncertainty cannot be reduced to a number  
+<small>Analysis · A044</small>
+
+**B033** · 5:25 to 5:35 (10 s) · `placeholder_card` (wanted: template_needed) · S04-12  
+text: A document showing a legal clause being processed by an AI model to produce a risk score.  
+<small>Analysis · A026</small>
+
+**B034** · 5:35 to 5:43 (8 s) · `architecture_evolve` · S04-13  
+title: AI System Architecture  
+- Standard AI architecture
+- Risk/uncertainty distinction built in
+<small>Analysis · A059</small>
+
+**B035** · 5:43 to 5:50 (7 s) · `concept_diagram` · S04-14  
+title: Encoding the Distinction  
+- Sales team understanding
+- Software encoding
+<small>Analysis · A060</small>
+
+**B036** · 5:50 to 5:58 (8 s) · `thesis_card` · S04-15  
+title: Architectural Decision  
+text: The distinction between a rule and a fact about system capability is an economic and critical architectural decision.  
+<small>Analysis · A064</small>
+
+**B037** · 5:58 · `chapter_card` · Regulatory boundaries
+
+### Section 5: Regulatory boundaries  
+*music: serious and authoritative*
+
+**B038** · 6:01 to 6:07 (7 s) · `thesis_card` · S05-01  
+text: The gap between architecture and policy  
 <small>Analysis · A061</small>
 
-**B078** · 11:19 · `chapter_card` · The Closing Movement
+**B039** · 6:07 to 6:14 (6 s) · `kinetic_text` · S05-02  
+text: Several countries are currently legislating AI governance frameworks into law.  
+<small>Unsourced · F033</small>
 
-### Section 10: The Closing Movement  
-*music: thoughtful and urgent*
+**B040** · 6:14 to 6:39 (25 s) · `concept_diagram` · S05-03, S05-04, S05-05  
+title: Article 14: Human Oversight Requirements  
+- Understand capabilities and limitations
+- Ability to intervene
+- Ability to override decisions
+<small>Source: Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human… · F034, F035, F036</small>
+> problem: hold: beat S05-03 lasts 25 s; concept_diagram holds about 18 s here
 
-**B079** · 11:22 to 11:32 (10 s) · `placeholder_card` (wanted: big_number) · S10-01  
-title: MIT Project NANDA study  
-text: 300  
-<small>Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025… · F005</small>
-> problem: beat S10-01 shows "300", which is not in the facts of its sentences
+**B041** · 6:39 to 6:50 (11 s) · `figure_frame` · S05-06  
+title: Figure 5: three disciplines, 176 years apart, no shared citation between them, arriving at the same line.  
+<small>Source: Regulation (EU) 2024/1689, Article 14(2) · F044</small>
 
-**B080** · 11:32 to 11:42 (11 s) · `document_highlight` · S10-02  
-title: MIT Project NANDA study  
-text: 95 percent of enterprise generative AI pilots failed to produce measurable business value.  
-<small>Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025… · F005, A067, A068, A072, A079</small>
+**B042** · 6:50 to 7:00 (10 s) · `event_card` · S05-07  
+title: Annex III application date  
+text: December 2027  
+<small>Source: The application date for Annex III high-risk obligations was… · F042, F043</small>
 
-**B081** · 11:42 to 12:02 (19 s) · `role_triptych` · S10-03, S10-04, S10-05  
-title: Defining the Autonomy Boundary  
-- Architect: Decide where agency ends and human judgement begins
-- Engineer: Build mechanisms that enforce that boundary
-- Principal: Price the cost of that boundary into the business model
-<small>Analysis · A081, A082</small>
-> problem: timing: beat S10-03 lasts 19 s but role_triptych can hold about 18 s here; add items or split the beat
+**B043** · 7:00 to 7:19 (20 s) · `cost_accumulator` · S05-08, S05-09  
+title: High-risk obligation breaches  
+- Fixed cap: €15 million
+- Turnover cap: 3%
+<small>Source: The application date for Annex III high-risk obligations was… · F041, F037, A045, A046</small>
+> problem: hold: beat S05-08 lasts 20 s; cost_accumulator holds about 12 s here
 
-**B082** · 12:02 to 12:08 (6 s) · `kinetic_text` · S10-06  
-text: Real regulatory requirements and real design patterns  
-<small>Analysis · A083</small>
+**B044** · 7:19 to 7:31 (12 s) · `cost_accumulator` · S05-10  
+title: Prohibited practice violations  
+- Fixed cap: €35 million
+- Turnover cap: 7%
+<small>Source: Regulation (EU) 2024/1689, Article 99(3) · F038</small>
 
-**B083** ·  · `source_card` · Sources, after the narration (added at assembly).
+**B045** · 7:31 to 7:40 (9 s) · `process_flow` · S05-11  
+title: Penalty Setting Process  
+- Statutory maximums set
+- National authorities determine actual penalty
+<small>Source: The application date for Annex III high-risk obligations was… · F039, F040</small>
 
-**B084** ·  · `end_screen` · End screen (added at assembly).
+**B046** · 7:40 to 7:50 (10 s) · `role_triptych` · S05-12  
+title: The oversight boundary  
+- Architect: Legal enforcement of oversight
+- Engineer: Legal enforcement of oversight
+- Principal: Legal enforcement of oversight
+<small>Analysis · A061</small>
+
+**B047** · 7:50 · `chapter_card` · Evaluating vendors
+
+### Section 6: Evaluating vendors  
+*music: analytical and methodical*
+
+**B048** · 7:52 to 8:00 (8 s) · `concept_diagram` · S06-01  
+title: Procurement Framework  
+- Kant
+- Mill
+- Knight
+<small>Analysis · A065</small>
+
+**B049** · 8:00 to 8:05 (5 s) · `process_flow` · S06-02  
+title: Evaluation Steps  
+- Question 1
+- Question 2
+- Question 3
+<small>Analysis · A068, A069</small>
+
+**B050** · 8:05 to 8:21 (16 s) · `concept_diagram` · S06-03, S06-04  
+title: Reasoning vs Execution  
+- Genuine uncertainty
+- Fixed rule
+- Automation vs Autonomy
+<small>Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton… · F030, A070, A071</small>
+
+**B051** · 8:21 to 8:27 (6 s) · `kinetic_text` · S06-05  
+text: Automation is usually far cheaper than what AI-powered pricing implies.  
+<small>Analysis · A073</small>
+
+**B052** · 8:27 to 8:33 (6 s) · `concept_diagram` · S06-06  
+title: Decision Responsibility  
+- System acts
+- Human commits
+<small>Analysis · A074, A075</small>
+
+**B053** · 8:33 to 8:42 (9 s) · `placeholder_card` (wanted: template_needed) · S06-07  
+text: A comparison showing cost levels for Automation versus Human-in-the-loop systems.  
+<small>Analysis · A076</small>
+
+**B054** · 8:42 to 8:50 (7 s) · `kinetic_text` · S06-08  
+text: Where is the human-oversight boundary drawn?  
+<small>Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton… · F028, F029, F030, A079, A088</small>
+
+**B055** · 8:50 to 9:03 (14 s) · `architecture_evolve` · S06-09  
+title: Oversight Boundary Spectrum  
+- Too conservative: inflated cost
+- Risk/uncertainty line
+- Too loose: unrecognised liability
+<small>Analysis · A082, A083, A084</small>
+
+**B056** · 9:03 to 9:11 (8 s) · `thesis_card` · S06-10  
+title: Liability Risk  
+text: Loose boundaries do not eliminate uncertainty; they make it unpriced and unowned as unrecognised liability.  
+<small>Analysis · A085</small>
+
+**B057** · 9:11 to 9:31 (20 s) · `role_triptych` · S06-11, S06-12, S06-13  
+title: Key Procurement Questions  
+- Architect: Does the system reason under uncertainty or follow a rule?
+- Engineer: Does the system act, or does a human commit the action?
+- Principal: Where is the oversight boundary drawn?
+<small>Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton… · F028, F029, F030, A070, A074, A079</small>
+
+**B058** · 9:31 · `chapter_card` · The cost of silence
+
+### Section 7: The cost of silence  
+*music: tense and cautionary*
+
+**B059** · 9:33 to 9:42 (9 s) · `big_number` · S07-01  
+title: Zillow Q3 2021 inventory write-down  
+text: $304 million  
+<small>Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);… · F050, F056, A104, A106, A108</small>
+
+**B060** · 9:42 to 9:50 (8 s) · `architecture_evolve` · S07-02  
+title: The cost of deferred oversight  
+- Automated action occurs
+- Boundary ignored
+- Cost is deferred
+<small>Analysis · A111, A112</small>
+
+**B061** · 9:50 to 9:56 (6 s) · `concept_diagram` · S07-03  
+title: Potential actors discovering cost  
+- Auditor
+- Board of directors
+- Regulator
+<small>Analysis · A113, A114, A115</small>
+
+**B062** · 9:56 to 10:01 (5 s) · `kinetic_text` · S07-04  
+text: The architecture of autonomy is an economic decision.  
+<small>no tag · no facts</small>
+
+**B063** · 10:01 to 10:08 (7 s) · `concept_diagram` · S07-05  
+title: The oversight boundary  
+- Model prediction
+- Human judgement
+<small>no tag · no facts</small>
+
+**B064** · 10:08 to 10:16 (8 s) · `placeholder_card` (wanted: template_needed) · S07-06  
+text: A document showing SEC findings regarding Knight Capital's unescalated automated alerts.  
+<small>Source: U.S. Securities and Exchange Commission, administrative proceeding… · F068, F069, A110</small>
+
+**B065** · 10:16 to 10:24 (8 s) · `role_triptych` · S07-07  
+title: The Principal's question  
+- Architect: where does the model's prediction end and a human's judgement begin?
+- Engineer: is there a structural checkpoint that can halt a deployment when an epistemic signal appears?
+- Principal: have we priced the uncertainty of this system, or are we merely relying on compliance theatre?
+<small>Analysis · A099, A100</small>
+
+**B066** · 10:24 to 10:33 (9 s) · `concept_diagram` · S07-08  
+title: The enterprise AI risk gap  
+- Promise of autonomy
+- Architectural control
+<small>Analysis · A098</small>
+
+**B067** · 10:33 to 10:36 (3 s) · `kinetic_text` · S07-09  
+text: The next chapter begins here.  
+<small>no tag · no facts</small>
+
+**B068** ·  · `source_card` · Sources (1 of 2)
+
+**B069** ·  · `source_card` · Sources (2 of 2)
+
+**B070** ·  · `end_screen` · End screen (added at assembly).
 
 ## Data-driven visuals
 
 | Beat | Template | Title | Values | From facts |
 |---|---|---|---|---|
-| B008 | bar_chart | Enterprise AI project success rates | RAND Corporation: 80% failure; Gartner: 28% success | F009, F010, F011, F012 |
-| B016 | cost_accumulator | The Economic Gap | Label; Reality; The Gap |  |
-| B048 | cost_accumulator | Article 99 Fines | Fixed fine: €15 million; Turnover fine: 3% | F055 |
-| B059 | bar_chart | Reported Write-downs | Zillow Q3 Disclosure: 304 million; Bloomberg Estimate: 569 million | F082, F083 |
-| B067 | bar_chart | Loss vs Prior Quarter Revenue | Trading loss: 440 million; Prior quarter revenue: < 440 million | F090 |
+| B043 | cost_accumulator | High-risk obligation breaches | Fixed cap: €15 million; Turnover cap: 3% | F041, F037 |
+| B044 | cost_accumulator | Prohibited practice violations | Fixed cap: €35 million; Turnover cap: 7% | F038 |
 
 ## Assets (`assets.csv`)
 
 | ID | Beat | Kind | What | Link | Status |
 |---|---|---|---|---|---|
-| A01 | B022 | document capture | Groundwork of the Metaphysics of Morals |  | to supply |
-| A02 | B030 | image | Frank Knight |  | to supply |
-| A03 | B043 | document capture | Principles of Political Economy | https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed | capture automatically |
-| A04 | B045 | document capture | EU AI Act | https://artificialintelligenceact.eu/article/14/ | capture automatically |
-| A05 | B064 | document capture | SEC Findings | https://www.sec.gov/newsroom/press-releases/2013-222 | capture automatically |
-| A06 | B070 | document capture | SEC Fine Notice | https://www.sec.gov/newsroom/press-releases/2013-222 | capture automatically |
-| A07 | B077 | document capture | Procurement Contract |  | to supply |
-| A08 | B080 | document capture | MIT Project NANDA study | https://www.gartner.com/peer-community/post/mits-nanda-report-state-ai-business-report-2025-finds-95-enterprise-ai-initiatives-have-delivered-zero-roi-buy-strategies | capture automatically |
+| A01 | B024 | document capture | Principles of Political Economy | https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed | capture automatically |
 
-## Figures in the article, to re-draw in the channel's look
+## The article's figures
 
-- **Figure 1** (image7.jpg, diagram): The diagram presents five different studies from 2025-2026 showing varying percentages of AI success or value, ranging from 28% to ~95% failure/lack of value.
-- **Figure 2** (image4.png, diagram): The diagram illustrates 'The Kant Test' for autonomy, showing that it requires both Epistemic agency and Executive agency, noting that most 'autonomous AI' possesses the former but lacks the latter.
-- **Figure 3** (image3.png, diagram): The diagram illustrates the risk/uncertainty boundary as a system context diagram, separating an automated Risk Zone from a gated Uncertainty Zone with a regulator enforcing the boundary.
-- **Figure 4** (image6.jpg, diagram): The image is a standard SHAP waterfall output diagram illustrating how different features contribute to a contract risk score.
-- **Figure 5** (image2.png, diagram): The diagram illustrates the concept of independent convergence by showing three different disciplines from 1848, 1921, and 2024 arriving at the same boundary without a shared citation.
-- **Figure 6** (image8.jpg, diagram): A horizontal bar chart comparing AI project failure rates across four different studies: MIT NANDA (~95%), RAND (~80.3%), BCG (~74%), and Gartner (~72%).
-
-Diagram and chart beats that could carry them: B005, B006, B008, B011, B013, B018, B021, B023, B024, B025, B026, B027, B031, B032, B033, B036, B037, B039, B044, B046, B051, B054, B057, B059, B065, B067, B072
+- **Figure 1** (image7.jpg): B008: the article's image, framed. The image presents five different studies from 2025-2026 showing varying percentages of AI success or value, ranging from ~95% with no measurable business value to 28% that fully succeed and meet ROI targets.
+- **Figure 2** (image4.png): B021: redrawn as a staged diagram. The diagram illustrates the two conditions required for autonomy—epistemic agency and executive agency—and notes that most 'autonomous AI' only possesses the first.
+- **Figure 3** (image3.png): B029: redrawn as a staged diagram. The diagram illustrates the risk/uncertainty boundary as a system context diagram, showing the distinction between an automated Risk Zone and a gated Uncertainty Zone, with a Regulator enforcing the boundary.
+- **Figure 4** (image6.jpg): not in the video. The image is a standard SHAP waterfall output diagram illustrating how various contract features contribute to a final contract risk score.
+- **Figure 5** (image2.png): B041: the article's image, framed. The diagram illustrates the concept of independent convergence by showing three different disciplines from 1848, 1921, and 2024 arriving at the same boundary without a shared citation.
+- **Figure 6** (image8.jpg): a chart: pointed out to the planner for S07-07. The image is a bar chart showing AI project failure rates across four independent studies: MIT NANDA (~95%), RAND (~80.3%), BCG (~74%), and Gartner (~72%).

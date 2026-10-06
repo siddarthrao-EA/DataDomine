@@ -1,7 +1,7 @@
 {
   "episode_id": "dd-ep01",
-  "run_id": "20261002-191751-datadomine",
-  "created": "2026-10-02T22:05:57",
+  "run_id": "20261006-131136-datadomine",
+  "created": "2026-10-07T02:01:31",
   "timeline": [
     {
       "beat": "B001",
@@ -15,128 +15,113 @@
     },
     {
       "beat": "B002",
-      "template": "placeholder_card",
+      "template": "big_number",
       "placed_by": "model",
-      "wanted": "timeline",
+      "wanted": "big_number",
       "start": 0.0,
-      "end": 9.625,
-      "seconds": 9.625,
+      "end": 9.9,
+      "seconds": 9.9,
       "section": 1,
       "sentences": [
         "S01-01"
       ],
-      "title": "Project NANDA Research",
-      "text": "",
-      "items": [
-        "2025: MIT Project NANDA examines 300+ initiatives"
-      ],
+      "title": "Zillow inventory write-down",
+      "text": "$304 million",
+      "items": [],
       "facts": [
-        "F002"
+        "F050",
+        "F056"
       ],
       "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": [
-        "beat S01-01: timeline needs 2 to 6 items, not 1"
-      ]
+      "provenance_tag": "Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);…",
+      "problems": []
     },
     {
       "beat": "B003",
       "template": "big_number",
       "placed_by": "model",
       "wanted": "big_number",
-      "start": 9.625,
-      "end": 16.775,
-      "seconds": 7.15,
+      "start": 9.9,
+      "end": 15.55,
+      "seconds": 5.65,
       "section": 1,
       "sentences": [
         "S01-02"
       ],
-      "title": "Generative AI pilot failure rate",
-      "text": "95%",
+      "title": "Reduction in company-wide headcount",
+      "text": "25%",
       "items": [],
       "facts": [
-        "F005"
+        "F058"
       ],
-      "analysis": [
-        "A001"
-      ],
-      "provenance_tag": "Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025…",
+      "analysis": [],
+      "provenance_tag": "Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);…",
       "problems": []
     },
     {
       "beat": "B004",
-      "template": "kinetic_text",
+      "template": "quote_card",
       "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 16.775,
-      "end": 23.975,
-      "seconds": 7.2,
+      "wanted": "quote_card",
+      "start": 15.55,
+      "end": 23.3,
+      "seconds": 7.75,
       "section": 1,
       "sentences": [
         "S01-03"
       ],
-      "title": "",
-      "text": "95 percent. 80 percent. 28 percent. Why autonomous AI keeps failing.",
+      "title": "Rich Barton",
+      "text": "the unpredictability in forecasting home prices far exceeds what we anticipated.",
       "items": [],
       "facts": [
-        "F005",
-        "F010",
-        "F012"
+        "F060"
       ],
       "analysis": [],
-      "provenance_tag": "Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025…",
+      "provenance_tag": "Source: Rich Barton (Zillow Group CEO), public statement accompanying the Q3…",
       "problems": []
     },
     {
       "beat": "B005",
-      "template": "concept_diagram",
+      "template": "kinetic_text",
       "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 23.975,
-      "end": 33.2,
-      "seconds": 9.225,
+      "wanted": "kinetic_text",
+      "start": 23.3,
+      "end": 27.8,
+      "seconds": 4.5,
       "section": 1,
       "sentences": [
         "S01-04"
       ],
-      "title": "Commonly cited failure factors",
-      "text": "",
-      "items": [
-        "Poor data quality",
-        "Weak organisational change management",
-        "Unclear ownership",
-        "Infrastructure gaps"
+      "title": "",
+      "text": "The failure was not only a lack of model quality.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A005",
+        "A006"
       ],
-      "facts": [
-        "F075",
-        "F076"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Gartner, predictions on generative and agentic AI project…",
+      "provenance_tag": "Analysis",
       "problems": []
     },
     {
       "beat": "B006",
-      "template": "concept_diagram",
+      "template": "thesis_card",
       "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 33.2,
-      "end": 41.9,
+      "wanted": "thesis_card",
+      "start": 27.8,
+      "end": 36.5,
       "seconds": 8.7,
       "section": 1,
       "sentences": [
         "S01-05"
       ],
-      "title": "The structural gap",
-      "text": "",
-      "items": [
-        "Marketing of autonomy",
-        "Architectural decision boundaries"
-      ],
+      "title": "The Autonomy Gap",
+      "text": "The gap between the promise of autonomous AI and its architectural reality creates massive financial and regulatory risks.",
+      "items": [],
       "facts": [],
       "analysis": [
-        "A003",
-        "A004"
+        "A011",
+        "A013"
       ],
       "provenance_tag": "Analysis",
       "problems": []
@@ -146,113 +131,104 @@
       "template": "placeholder_card",
       "placed_by": "model",
       "wanted": "template_needed",
-      "start": 41.9,
-      "end": 46.925,
-      "seconds": 5.025,
+      "start": 36.5,
+      "end": 43.225,
+      "seconds": 6.725,
       "section": 1,
       "sentences": [
         "S01-06"
       ],
       "title": "",
-      "text": "A montage of logos from BCG, RAND Corporation, and Gartner.",
+      "text": "Architectural risks masked by promises of autonomy",
       "items": [],
-      "facts": [
-        "F006",
-        "F009",
-        "F011"
-      ],
+      "facts": [],
       "analysis": [
-        "A002"
+        "A011"
       ],
-      "provenance_tag": "Source: Boston Consulting Group, Build for the Future / The Widening AI…",
+      "provenance_tag": "Analysis",
       "problems": []
     },
     {
       "beat": "B008",
-      "template": "bar_chart",
+      "template": "figure_frame",
       "placed_by": "model",
-      "wanted": "bar_chart",
-      "start": 46.925,
-      "end": 66.175,
-      "seconds": 19.25,
+      "wanted": "figure_frame",
+      "start": 43.225,
+      "end": 68.375,
+      "seconds": 25.15,
       "section": 1,
       "sentences": [
         "S01-07",
-        "S01-08"
+        "S01-08",
+        "S01-09"
       ],
-      "title": "Enterprise AI project success rates",
+      "title": "Figure 1: four independent studies, 2025–2026.",
       "text": "",
-      "items": [
-        "RAND Corporation: 80% failure",
-        "Gartner: 28% success"
-      ],
+      "items": [],
       "facts": [
-        "F009",
-        "F010",
-        "F011",
-        "F012"
+        "F005",
+        "F010"
       ],
-      "analysis": [],
-      "provenance_tag": "Source: RAND Corporation, enterprise AI project outcomes analysis (2025)",
-      "problems": [
-        "timing: beat S01-07 lasts 19 s but bar_chart can hold about 12 s here; add items or split the beat"
-      ]
+      "analysis": [
+        "A002",
+        "A003",
+        "A004"
+      ],
+      "provenance_tag": "Unsourced",
+      "problems": [],
+      "figure": 1,
+      "image": "image7.jpg",
+      "caption": "Figure 1: four independent studies, 2025–2026."
     },
     {
       "beat": "B009",
       "template": "chapter_card",
       "placed_by": "python",
-      "start": 66.175,
-      "end": 68.675,
+      "start": 68.375,
+      "end": 70.875,
       "seconds": 2.5,
       "section": 2,
-      "title": "The Autonomy Gap"
+      "title": "The marketing illusion"
     },
     {
       "beat": "B010",
       "template": "kinetic_text",
       "placed_by": "model",
       "wanted": "kinetic_text",
-      "start": 68.675,
-      "end": 74.2,
-      "seconds": 5.525,
+      "start": 70.875,
+      "end": 73.9,
+      "seconds": 3.025,
       "section": 2,
       "sentences": [
         "S02-01"
       ],
       "title": "",
-      "text": "The failure is not a lack of capability, but a failure of definition.",
+      "text": "Autonomous",
       "items": [],
-      "facts": [],
-      "analysis": [
-        "A007"
+      "facts": [
+        "F013"
       ],
-      "provenance_tag": "Analysis",
+      "analysis": [],
+      "provenance_tag": "Unsourced",
       "problems": []
     },
     {
       "beat": "B011",
-      "template": "concept_diagram",
+      "template": "quote_card",
       "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 74.2,
-      "end": 89.1,
-      "seconds": 14.9,
+      "wanted": "quote_card",
+      "start": 73.9,
+      "end": 81.3,
+      "seconds": 7.4,
       "section": 2,
       "sentences": [
-        "S02-02",
-        "S02-03"
+        "S02-02"
       ],
-      "title": "Pervasive AI Terminology",
-      "text": "",
-      "items": [
-        "Autonomous agents",
-        "Autonomous workflows",
-        "The autonomous enterprise"
-      ],
+      "title": "Vendor terms",
+      "text": "“Autonomous agents.” “Autonomous workflows.” “The Autonomous Enterprise.”",
+      "items": [],
       "facts": [
-        "F014",
-        "F015"
+        "F014"
       ],
       "analysis": [],
       "provenance_tag": "Unsourced",
@@ -263,47 +239,19 @@
       "template": "placeholder_card",
       "placed_by": "model",
       "wanted": "template_needed",
-      "start": 89.1,
-      "end": 97.625,
-      "seconds": 8.525,
+      "start": 81.3,
+      "end": 93.275,
+      "seconds": 11.975,
       "section": 2,
       "sentences": [
+        "S02-03",
         "S02-04"
       ],
       "title": "",
-      "text": "A corporate budget spreadsheet showing a line item for Autonomous AI Implementation.",
+      "text": "A collage of board decks, RFPs, and pitch decks with the word autonomous highlighted",
       "items": [],
       "facts": [
-        "F016"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B013",
-      "template": "process_flow",
-      "placed_by": "model",
-      "wanted": "process_flow",
-      "start": 97.625,
-      "end": 109.525,
-      "seconds": 11.9,
-      "section": 2,
-      "sentences": [
-        "S02-05",
-        "S02-06"
-      ],
-      "title": "Well-instrumented Automation",
-      "text": "",
-      "items": [
-        "Flag",
-        "Score",
-        "Recommend",
-        "Draft",
-        "Rank"
-      ],
-      "facts": [
-        "F017"
+        "F015"
       ],
       "analysis": [
         "A007"
@@ -312,641 +260,139 @@
       "problems": []
     },
     {
-      "beat": "B014",
-      "template": "placeholder_card",
+      "beat": "B013",
+      "template": "thesis_card",
       "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 109.525,
-      "end": 115.175,
-      "seconds": 5.65,
+      "wanted": "thesis_card",
+      "start": 93.275,
+      "end": 101.275,
+      "seconds": 8.0,
       "section": 2,
       "sentences": [
-        "S02-07"
+        "S02-05"
       ],
       "title": "",
-      "text": "A digital signature icon being clicked by a cursor.",
-      "items": [],
-      "facts": [
-        "F018"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B015",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 115.175,
-      "end": 123.075,
-      "seconds": 7.9,
-      "section": 2,
-      "sentences": [
-        "S02-08"
-      ],
-      "title": "",
-      "text": "An Architect looking at a system diagram.",
+      "text": "If a vendor is asked what a system can decide without a human, the answer shows the claim is false.",
       "items": [],
       "facts": [],
       "analysis": [
-        "A005"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B016",
-      "template": "cost_accumulator",
-      "placed_by": "model",
-      "wanted": "cost_accumulator",
-      "start": 123.075,
-      "end": 136.05,
-      "seconds": 12.975,
-      "section": 2,
-      "sentences": [
-        "S02-09",
-        "S02-10"
-      ],
-      "title": "The Economic Gap",
-      "text": "",
-      "items": [
-        "Label",
-        "Reality",
-        "The Gap"
-      ],
-      "facts": [],
-      "analysis": [
-        "A009",
         "A008"
       ],
       "provenance_tag": "Analysis",
       "problems": []
     },
     {
-      "beat": "B017",
+      "beat": "B014",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 101.275,
+      "end": 114.9,
+      "seconds": 13.625,
+      "section": 2,
+      "sentences": [
+        "S02-06",
+        "S02-07"
+      ],
+      "title": "Automation vs Autonomy",
+      "text": "",
+      "items": [
+        "System: flag, score, recommend, draft, rank",
+        "Human: approve, override, sign"
+      ],
+      "facts": [
+        "F016"
+      ],
+      "analysis": [
+        "A010"
+      ],
+      "provenance_tag": "Unsourced",
+      "problems": []
+    },
+    {
+      "beat": "B015",
       "template": "kinetic_text",
       "placed_by": "model",
       "wanted": "kinetic_text",
-      "start": 136.05,
-      "end": 141.475,
-      "seconds": 5.425,
+      "start": 114.9,
+      "end": 121.725,
+      "seconds": 6.825,
       "section": 2,
       "sentences": [
-        "S02-11"
+        "S02-08"
       ],
       "title": "",
-      "text": "This gap creates two distinct architectural and economic errors.",
+      "text": "Labeling a recommendation engine as autonomous without qualification is incorrect.",
       "items": [],
       "facts": [],
       "analysis": [
-        "A014"
+        "A030"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B016",
+      "template": "placeholder_card",
+      "placed_by": "model",
+      "wanted": "template_needed",
+      "start": 121.725,
+      "end": 126.75,
+      "seconds": 5.025,
+      "section": 2,
+      "sentences": [
+        "S02-09"
+      ],
+      "title": "",
+      "text": "An engineering architecture diagram showing a well-designed system",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A009"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B017",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 126.75,
+      "end": 131.675,
+      "seconds": 4.925,
+      "section": 2,
+      "sentences": [
+        "S02-10"
+      ],
+      "title": "The Disconnect",
+      "text": "",
+      "items": [
+        "Label",
+        "Reality"
+      ],
+      "facts": [],
+      "analysis": [
+        "A011"
       ],
       "provenance_tag": "Analysis",
       "problems": []
     },
     {
       "beat": "B018",
-      "template": "concept_diagram",
+      "template": "kinetic_text",
       "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 141.475,
-      "end": 153.875,
-      "seconds": 12.4,
+      "wanted": "kinetic_text",
+      "start": 131.675,
+      "end": 137.3,
+      "seconds": 5.625,
       "section": 2,
       "sentences": [
-        "S02-12",
-        "S02-13"
-      ],
-      "title": "Architectural and Economic Errors",
-      "text": "",
-      "items": [
-        "Overpaying for automation",
-        "Underpricing liability"
-      ],
-      "facts": [],
-      "analysis": [
-        "A012",
-        "A013"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B019",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 153.875,
-      "end": 161.25,
-      "seconds": 7.375,
-      "section": 2,
-      "sentences": [
-        "S02-14"
+        "S02-11"
       ],
       "title": "",
-      "text": "A transition to a new section header: The Philosophical Boundary.",
+      "text": "The objection is not to the system itself, but to the label, which carries a price.",
       "items": [],
-      "facts": [],
-      "analysis": [
-        "A021"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B020",
-      "template": "chapter_card",
-      "placed_by": "python",
-      "start": 161.25,
-      "end": 163.75,
-      "seconds": 2.5,
-      "section": 3,
-      "title": "The Philosophical Boundary"
-    },
-    {
-      "beat": "B021",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 163.75,
-      "end": 169.75,
-      "seconds": 6.0,
-      "section": 3,
-      "sentences": [
-        "S03-01"
-      ],
-      "title": "The Core Distinction",
-      "text": "",
-      "items": [
-        "Recommendation",
-        "Decision"
-      ],
-      "facts": [],
-      "analysis": [
-        "A015"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B022",
-      "template": "document_highlight",
-      "placed_by": "model",
-      "wanted": "document_highlight",
-      "start": 169.75,
-      "end": 181.7,
-      "seconds": 11.95,
-      "section": 3,
-      "sentences": [
-        "S03-02"
-      ],
-      "title": "Groundwork of the Metaphysics of Morals",
-      "text": "establishing a framework for autonomy that is stricter than most modern product marketing implies.",
-      "items": [],
-      "facts": [
-        "F019"
-      ],
-      "analysis": [
-        "A015"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B023",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 181.7,
-      "end": 201.05,
-      "seconds": 19.35,
-      "section": 3,
-      "sentences": [
-        "S03-03",
-        "S03-04",
-        "S03-05"
-      ],
-      "title": "Kantian Autonomy: Component 1",
-      "text": "",
-      "items": [
-        "Self-legislation through reason",
-        "Generating governing principles",
-        "Reasoning over situations"
-      ],
-      "facts": [
-        "F020",
-        "F021",
-        "F022"
-      ],
-      "analysis": [
-        "A018"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": [
-        "timing: beat S03-03 lasts 19 s but concept_diagram can hold about 18 s here; add items or split the beat"
-      ]
-    },
-    {
-      "beat": "B024",
-      "template": "process_flow",
-      "placed_by": "model",
-      "wanted": "process_flow",
-      "start": 201.05,
-      "end": 212.55,
-      "seconds": 11.5,
-      "section": 3,
-      "sentences": [
-        "S03-06"
-      ],
-      "title": "Reasoning Under Uncertainty",
-      "text": "",
-      "items": [
-        "Ingest contract",
-        "Reason over ambiguous clauses",
-        "Produce risk score",
-        "Provide confidence interval"
-      ],
-      "facts": [
-        "F025"
-      ],
-      "analysis": [
-        "A018"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B025",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 212.55,
-      "end": 221.1,
-      "seconds": 8.55,
-      "section": 3,
-      "sentences": [
-        "S03-07"
-      ],
-      "title": "Types of Agency",
-      "text": "",
-      "items": [
-        "Epistemic agency: generating knowledge",
-        "Executive agency: committing to action"
-      ],
-      "facts": [],
-      "analysis": [
-        "A019",
-        "A020"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B026",
-      "template": "process_flow",
-      "placed_by": "model",
-      "wanted": "process_flow",
-      "start": 221.1,
-      "end": 235.55,
-      "seconds": 14.45,
-      "section": 3,
-      "sentences": [
-        "S03-08",
-        "S03-09"
-      ],
-      "title": "The Autonomy Gap",
-      "text": "",
-      "items": [
-        "Self-generated principle",
-        "AI output",
-        "Human approval",
-        "Final action"
-      ],
-      "facts": [
-        "F023",
-        "F024",
-        "F026"
-      ],
-      "analysis": [
-        "A016"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B027",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 235.55,
-      "end": 247.0,
-      "seconds": 11.45,
-      "section": 3,
-      "sentences": [
-        "S03-10"
-      ],
-      "title": "Evaluating Autonomy",
-      "text": "",
-      "items": [
-        "Self-legislation through reason",
-        "Acting on self-generated principle"
-      ],
-      "facts": [],
-      "analysis": [
-        "A017",
-        "A020"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B028",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 247.0,
-      "end": 253.6,
-      "seconds": 6.6,
-      "section": 3,
-      "sentences": [
-        "S03-11"
-      ],
-      "title": "",
-      "text": "The gap between reasoning and acting is an economic one.",
-      "items": [],
-      "facts": [],
-      "analysis": [],
-      "provenance_tag": null,
-      "problems": []
-    },
-    {
-      "beat": "B029",
-      "template": "chapter_card",
-      "placed_by": "python",
-      "start": 253.6,
-      "end": 256.1,
-      "seconds": 2.5,
-      "section": 4,
-      "title": "The Economic Boundary"
-    },
-    {
-      "beat": "B030",
-      "template": "photo_frame",
-      "placed_by": "model",
-      "wanted": "photo_frame",
-      "start": 256.1,
-      "end": 262.175,
-      "seconds": 6.075,
-      "section": 4,
-      "sentences": [
-        "S04-01"
-      ],
-      "title": "Frank Knight",
-      "text": "Author of Risk, Uncertainty, and Profit",
-      "items": [],
-      "facts": [
-        "F035"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton…",
-      "problems": []
-    },
-    {
-      "beat": "B031",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 262.175,
-      "end": 268.825,
-      "seconds": 6.65,
-      "section": 4,
-      "sentences": [
-        "S04-02"
-      ],
-      "title": "Knightian Distinction",
-      "text": "",
-      "items": [
-        "Risk",
-        "Uncertainty"
-      ],
-      "facts": [
-        "F036"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B032",
-      "template": "process_flow",
-      "placed_by": "model",
-      "wanted": "process_flow",
-      "start": 268.825,
-      "end": 289.0,
-      "seconds": 20.175,
-      "section": 4,
-      "sentences": [
-        "S04-03",
-        "S04-04",
-        "S04-05",
-        "S04-06"
-      ],
-      "title": "The Logic of Risk",
-      "text": "",
-      "items": [
-        "Knowable probability distribution",
-        "Measurable and insurable",
-        "Priceable",
-        "Automatable"
-      ],
-      "facts": [
-        "F037",
-        "F038",
-        "F039",
-        "F040"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B033",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 289.0,
-      "end": 296.425,
-      "seconds": 7.425,
-      "section": 4,
-      "sentences": [
-        "S04-07"
-      ],
-      "title": "Risk Decision Tools",
-      "text": "",
-      "items": [
-        "Statistical model",
-        "Confidence threshold",
-        "Actuarial table"
-      ],
-      "facts": [
-        "F041"
-      ],
-      "analysis": [
-        "A027"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B034",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 296.425,
-      "end": 304.375,
-      "seconds": 7.95,
-      "section": 4,
-      "sentences": [
-        "S04-08"
-      ],
-      "title": "",
-      "text": "Converts a decision into calculable risk",
-      "items": [],
-      "facts": [
-        "F047"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B035",
-      "template": "thesis_card",
-      "placed_by": "model",
-      "wanted": "thesis_card",
-      "start": 304.375,
-      "end": 321.025,
-      "seconds": 16.65,
-      "section": 4,
-      "sentences": [
-        "S04-09",
-        "S04-10"
-      ],
-      "title": "Uncertainty",
-      "text": "Situations with no reliable probability distribution involving genuinely novel circumstances.",
-      "items": [],
-      "facts": [
-        "F042",
-        "F043"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": [
-        "timing: beat S04-09 lasts 17 s but thesis_card can hold about 14 s here; use a template with items or split the beat"
-      ]
-    },
-    {
-      "beat": "B036",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 321.025,
-      "end": 340.95,
-      "seconds": 19.925,
-      "section": 4,
-      "sentences": [
-        "S04-11",
-        "S04-12",
-        "S04-13"
-      ],
-      "title": "The Source of Profit",
-      "text": "",
-      "items": [
-        "Bearing uncertainty",
-        "Profit existence",
-        "Resistance to being reduced to a number"
-      ],
-      "facts": [
-        "F044",
-        "F045",
-        "F046"
-      ],
-      "analysis": [
-        "A030"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": [
-        "timing: beat S04-11 lasts 20 s but concept_diagram can hold about 18 s here; add items or split the beat"
-      ]
-    },
-    {
-      "beat": "B037",
-      "template": "architecture_evolve",
-      "placed_by": "model",
-      "wanted": "architecture_evolve",
-      "start": 340.95,
-      "end": 353.825,
-      "seconds": 12.875,
-      "section": 4,
-      "sentences": [
-        "S04-14",
-        "S04-15"
-      ],
-      "title": "Architecting for Uncertainty",
-      "text": "",
-      "items": [
-        "Autonomous system architecture",
-        "Human-oversight gate"
-      ],
-      "facts": [],
-      "analysis": [
-        "A026",
-        "A029"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B038",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 353.825,
-      "end": 362.95,
-      "seconds": 9.125,
-      "section": 4,
-      "sentences": [
-        "S04-16"
-      ],
-      "title": "",
-      "text": "When a decision is no longer reducible to a score",
-      "items": [],
-      "facts": [],
-      "analysis": [
-        "A028"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B039",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 362.95,
-      "end": 370.25,
-      "seconds": 7.3,
-      "section": 4,
-      "sentences": [
-        "S04-17"
-      ],
-      "title": "Correct Pricing Strategy",
-      "text": "",
-      "items": [
-        "Automate the risk side",
-        "Human accountability for uncertainty"
-      ],
       "facts": [],
       "analysis": [
         "A031"
@@ -955,729 +401,28 @@
       "problems": []
     },
     {
-      "beat": "B040",
-      "template": "sponsor_card",
-      "placed_by": "python",
-      "start": 370.25,
-      "end": 370.25,
-      "seconds": 60,
-      "section": null,
-      "note": "Sponsor slot: a 60-second insert at this point (added at assembly; not in narration time)."
-    },
-    {
-      "beat": "B041",
+      "beat": "B019",
       "template": "chapter_card",
       "placed_by": "python",
-      "start": 370.25,
-      "end": 372.75,
+      "start": 137.3,
+      "end": 139.8,
       "seconds": 2.5,
-      "section": 6,
-      "title": "The Regulatory Convergence"
+      "section": 3,
+      "title": "Defining autonomy"
     },
     {
-      "beat": "B042",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 372.75,
-      "end": 377.175,
-      "seconds": 4.425,
-      "section": 6,
-      "sentences": [
-        "S06-01"
-      ],
-      "title": "",
-      "text": "A montage of historical legal texts and modern digital code.",
-      "items": [],
-      "facts": [],
-      "analysis": [
-        "A023"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B043",
-      "template": "document_highlight",
-      "placed_by": "model",
-      "wanted": "document_highlight",
-      "start": 377.175,
-      "end": 393.625,
-      "seconds": 16.45,
-      "section": 6,
-      "sentences": [
-        "S06-02",
-        "S06-03"
-      ],
-      "title": "Principles of Political Economy",
-      "text": "Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle",
-      "items": [],
-      "facts": [
-        "F027",
-        "F028",
-        "F029"
-      ],
-      "analysis": [
-        "A023"
-      ],
-      "provenance_tag": "Source: John Stuart Mill, Principles of Political Economy (1848), Book V,…",
-      "problems": []
-    },
-    {
-      "beat": "B044",
+      "beat": "B020",
       "template": "concept_diagram",
       "placed_by": "model",
       "wanted": "concept_diagram",
-      "start": 393.625,
-      "end": 403.925,
-      "seconds": 10.3,
-      "section": 6,
+      "start": 139.8,
+      "end": 146.675,
+      "seconds": 6.875,
+      "section": 3,
       "sentences": [
-        "S06-04"
+        "S03-01"
       ],
-      "title": "Mill's Boundary Condition",
-      "text": "",
-      "items": [
-        "Competent adult",
-        "External actor",
-        "Inability to protect self"
-      ],
-      "facts": [
-        "F032",
-        "F033"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B045",
-      "template": "document_highlight",
-      "placed_by": "model",
-      "wanted": "document_highlight",
-      "start": 403.925,
-      "end": 415.45,
-      "seconds": 11.525,
-      "section": 6,
-      "sentences": [
-        "S06-05",
-        "S06-06"
-      ],
-      "title": "EU AI Act",
-      "text": "High-risk AI systems must be designed for effective human oversight.",
-      "items": [],
-      "facts": [
-        "F051",
-        "F052"
-      ],
-      "analysis": [
-        "A025"
-      ],
-      "provenance_tag": "Source: Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human…",
-      "problems": []
-    },
-    {
-      "beat": "B046",
-      "template": "process_flow",
-      "placed_by": "model",
-      "wanted": "process_flow",
-      "start": 415.45,
-      "end": 423.975,
-      "seconds": 8.525,
-      "section": 6,
-      "sentences": [
-        "S06-07"
-      ],
-      "title": "Article 14 Requirements",
-      "text": "",
-      "items": [
-        "Understand capabilities",
-        "Understand limitations",
-        "Intervene before harm"
-      ],
-      "facts": [
-        "F053",
-        "F054"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human…",
-      "problems": []
-    },
-    {
-      "beat": "B047",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 423.975,
-      "end": 427.875,
-      "seconds": 3.9,
-      "section": 6,
-      "sentences": [
-        "S06-08"
-      ],
-      "title": "",
-      "text": "The cost of ignoring this boundary is high.",
-      "items": [],
-      "facts": [],
-      "analysis": [],
-      "provenance_tag": null,
-      "problems": []
-    },
-    {
-      "beat": "B048",
-      "template": "cost_accumulator",
-      "placed_by": "model",
-      "wanted": "cost_accumulator",
-      "start": 427.875,
-      "end": 438.3,
-      "seconds": 10.425,
-      "section": 6,
-      "sentences": [
-        "S06-09"
-      ],
-      "title": "Article 99 Fines",
-      "text": "",
-      "items": [
-        "Fixed fine: €15 million",
-        "Turnover fine: 3%"
-      ],
-      "facts": [
-        "F055"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Regulation (EU) 2024/1689, Article 99(4)",
-      "problems": []
-    },
-    {
-      "beat": "B049",
-      "template": "big_number",
-      "placed_by": "model",
-      "wanted": "big_number",
-      "start": 438.3,
-      "end": 447.125,
-      "seconds": 8.825,
-      "section": 6,
-      "sentences": [
-        "S06-10"
-      ],
-      "title": "3 percent of €500 million turnover",
-      "text": "€15 million",
-      "items": [],
-      "facts": [
-        "F057"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B050",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 447.125,
-      "end": 452.75,
-      "seconds": 5.625,
-      "section": 6,
-      "sentences": [
-        "S06-11"
-      ],
-      "title": "",
-      "text": "A timeline showing the three thinkers and their respective eras.",
-      "items": [],
-      "facts": [],
-      "analysis": [
-        "A034"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B051",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 452.75,
-      "end": 460.4,
-      "seconds": 7.65,
-      "section": 6,
-      "sentences": [
-        "S06-12"
-      ],
-      "title": "Structural Convergence",
-      "text": "",
-      "items": [
-        "Decision-making",
-        "Genuine uncertainty",
-        "Structural boundary"
-      ],
-      "facts": [],
-      "analysis": [
-        "A035"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B052",
-      "template": "chapter_card",
-      "placed_by": "python",
-      "start": 460.4,
-      "end": 462.9,
-      "seconds": 2.5,
-      "section": 7,
-      "title": "Case Study: Zillow"
-    },
-    {
-      "beat": "B053",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 462.9,
-      "end": 469.25,
-      "seconds": 6.35,
-      "section": 7,
-      "sentences": [
-        "S07-01"
-      ],
-      "title": "",
-      "text": "A wide shot of a quiet suburban street.",
-      "items": [],
-      "facts": [],
-      "analysis": [],
-      "provenance_tag": null,
-      "problems": []
-    },
-    {
-      "beat": "B054",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 469.25,
-      "end": 482.375,
-      "seconds": 13.125,
-      "section": 7,
-      "sentences": [
-        "S07-02"
-      ],
-      "title": "Zestimate Valuation Model",
-      "text": "",
-      "items": [
-        "Large historical dataset",
-        "Comparable sales data",
-        "Risk-type problem"
-      ],
-      "facts": [
-        "F077",
-        "F078"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B055",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "timeline",
-      "start": 482.375,
-      "end": 490.25,
-      "seconds": 7.875,
-      "section": 7,
-      "sentences": [
-        "S07-03"
-      ],
-      "title": "Zillow Model Evolution",
-      "text": "",
-      "items": [
-        "2018: Automatic cash offers introduced"
-      ],
-      "facts": [
-        "F079"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": [
-        "beat S07-03: timeline needs 2 to 6 items, not 1"
-      ]
-    },
-    {
-      "beat": "B056",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 490.25,
-      "end": 496.675,
-      "seconds": 6.425,
-      "section": 7,
-      "sentences": [
-        "S07-04"
-      ],
-      "title": "",
-      "text": "A diagram showing a forecast line extending 3 to 6 months into the future.",
-      "items": [],
-      "facts": [
-        "F080"
-      ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B057",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 496.675,
-      "end": 509.725,
-      "seconds": 13.05,
-      "section": 7,
-      "sentences": [
-        "S07-05",
-        "S07-06"
-      ],
-      "title": "Risk vs Uncertainty",
-      "text": "",
-      "items": [
-        "Risk: Known probabilities",
-        "Uncertainty: Unknown probabilities"
-      ],
-      "facts": [
-        "F081"
-      ],
-      "analysis": [
-        "A074"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": [
-        "timing: beat S07-05 lasts 13 s but concept_diagram can hold about 12 s here; add items or split the beat"
-      ]
-    },
-    {
-      "beat": "B058",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 509.725,
-      "end": 515.875,
-      "seconds": 6.15,
-      "section": 7,
-      "sentences": [
-        "S07-07"
-      ],
-      "title": "",
-      "text": "Treating uncertainty as if it were risk at scale.",
-      "items": [],
-      "facts": [],
-      "analysis": [
-        "A075"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B059",
-      "template": "bar_chart",
-      "placed_by": "model",
-      "wanted": "bar_chart",
-      "start": 515.875,
-      "end": 532.85,
-      "seconds": 16.975,
-      "section": 7,
-      "sentences": [
-        "S07-08",
-        "S07-09"
-      ],
-      "title": "Reported Write-downs",
-      "text": "",
-      "items": [
-        "Zillow Q3 Disclosure: 304 million",
-        "Bloomberg Estimate: 569 million"
-      ],
-      "facts": [
-        "F082",
-        "F083"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);…",
-      "problems": [
-        "timing: beat S07-08 lasts 17 s but bar_chart can hold about 12 s here; add items or split the beat"
-      ]
-    },
-    {
-      "beat": "B060",
-      "template": "role_triptych",
-      "placed_by": "model",
-      "wanted": "role_triptych",
-      "start": 532.85,
-      "end": 546.525,
-      "seconds": 13.675,
-      "section": 7,
-      "sentences": [
-        "S07-10"
-      ],
-      "title": "Business Consequences",
-      "text": "",
-      "items": [
-        "Headcount: 25% reduction",
-        "CEO: Rich Barton",
-        "Issue: Unpredictable forecasting"
-      ],
-      "facts": [
-        "F084",
-        "F085"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);…",
-      "problems": []
-    },
-    {
-      "beat": "B061",
-      "template": "chapter_card",
-      "placed_by": "python",
-      "start": 546.525,
-      "end": 549.025,
-      "seconds": 2.5,
-      "section": 8,
-      "title": "Case Study: Knight Capital"
-    },
-    {
-      "beat": "B062",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "timeline",
-      "start": 549.025,
-      "end": 555.825,
-      "seconds": 6.8,
-      "section": 8,
-      "sentences": [
-        "S08-01"
-      ],
-      "title": "Knight Capital Software Deployment Error",
-      "text": "",
-      "items": [
-        "August 1, 2012: Software deployment error"
-      ],
-      "facts": [
-        "F087"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Knight Capital Group, public trading loss disclosure (August 2,…",
-      "problems": [
-        "beat S08-01: timeline needs 2 to 6 items, not 1"
-      ]
-    },
-    {
-      "beat": "B063",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 555.825,
-      "end": 564.075,
-      "seconds": 8.25,
-      "section": 8,
-      "sentences": [
-        "S08-02"
-      ],
-      "title": "",
-      "text": "Unintended orders flooded the market for 45 minutes",
-      "items": [],
-      "facts": [
-        "F088"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Knight Capital Group, public trading loss disclosure (August 2,…",
-      "problems": []
-    },
-    {
-      "beat": "B064",
-      "template": "document_highlight",
-      "placed_by": "model",
-      "wanted": "document_highlight",
-      "start": 564.075,
-      "end": 578.65,
-      "seconds": 14.575,
-      "section": 8,
-      "sentences": [
-        "S08-03",
-        "S08-04"
-      ],
-      "title": "SEC Findings",
-      "text": "Knight's systems generated automated alerts flagging problems before the market opened that morning.",
-      "items": [],
-      "facts": [
-        "F095",
-        "F096"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: U.S. Securities and Exchange Commission, administrative proceeding…",
-      "problems": []
-    },
-    {
-      "beat": "B065",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 578.65,
-      "end": 587.15,
-      "seconds": 8.5,
-      "section": 8,
-      "sentences": [
-        "S08-05"
-      ],
-      "title": "Kantian Failure Mode",
-      "text": "",
-      "items": [
-        "Epistemic signal exists",
-        "Structural checkpoint missing"
-      ],
-      "facts": [],
-      "analysis": [
-        "A076"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B066",
-      "template": "big_number",
-      "placed_by": "model",
-      "wanted": "big_number",
-      "start": 587.15,
-      "end": 599.775,
-      "seconds": 12.625,
-      "section": 8,
-      "sentences": [
-        "S08-06",
-        "S08-07"
-      ],
-      "title": "Pre-tax trading loss",
-      "text": "$440 million",
-      "items": [],
-      "facts": [
-        "F089"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Knight Capital Group, public trading loss disclosure (August 2,…",
-      "problems": [
-        "timing: beat S08-06 lasts 13 s but big_number can hold about 10 s here; use a template with items or split the beat"
-      ]
-    },
-    {
-      "beat": "B067",
-      "template": "bar_chart",
-      "placed_by": "model",
-      "wanted": "bar_chart",
-      "start": 599.775,
-      "end": 605.5,
-      "seconds": 5.725,
-      "section": 8,
-      "sentences": [
-        "S08-08"
-      ],
-      "title": "Loss vs Prior Quarter Revenue",
-      "text": "",
-      "items": [
-        "Trading loss: 440 million",
-        "Prior quarter revenue: < 440 million"
-      ],
-      "facts": [
-        "F090"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Knight Capital Group, public trading loss disclosure (August 2,…",
-      "problems": []
-    },
-    {
-      "beat": "B068",
-      "template": "big_number",
-      "placed_by": "model",
-      "wanted": "big_number",
-      "start": 605.5,
-      "end": 613.275,
-      "seconds": 7.775,
-      "section": 8,
-      "sentences": [
-        "S08-09"
-      ],
-      "title": "Emergency financing secured",
-      "text": "$400 million",
-      "items": [],
-      "facts": [
-        "F091"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Knight Capital Group, public trading loss disclosure (August 2,…",
-      "problems": []
-    },
-    {
-      "beat": "B069",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 613.275,
-      "end": 617.55,
-      "seconds": 4.275,
-      "section": 8,
-      "sentences": [
-        "S08-10"
-      ],
-      "title": "",
-      "text": "A news clipping regarding the acquisition of Knight Capital",
-      "items": [],
-      "facts": [
-        "F092"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: Knight Capital Group, public trading loss disclosure (August 2,…",
-      "problems": []
-    },
-    {
-      "beat": "B070",
-      "template": "document_highlight",
-      "placed_by": "model",
-      "wanted": "document_highlight",
-      "start": 617.55,
-      "end": 626.275,
-      "seconds": 8.725,
-      "section": 8,
-      "sentences": [
-        "S08-11"
-      ],
-      "title": "SEC Fine Notice",
-      "text": "Knight Capital fined 12 million dollars for violating market-access control requirements.",
-      "items": [],
-      "facts": [
-        "F093",
-        "F094"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: U.S. Securities and Exchange Commission, administrative proceeding…",
-      "problems": []
-    },
-    {
-      "beat": "B071",
-      "template": "chapter_card",
-      "placed_by": "python",
-      "start": 626.275,
-      "end": 628.775,
-      "seconds": 2.5,
-      "section": 9,
-      "title": "The Autonomy Framework"
-    },
-    {
-      "beat": "B072",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 628.775,
-      "end": 636.7,
-      "seconds": 7.925,
-      "section": 9,
-      "sentences": [
-        "S09-01"
-      ],
-      "title": "The Autonomy Framework",
+      "title": "Lenses of autonomy",
       "text": "",
       "items": [
         "Kant",
@@ -1686,124 +431,647 @@
       ],
       "facts": [],
       "analysis": [
-        "A046"
+        "A025"
       ],
       "provenance_tag": "Analysis",
       "problems": []
     },
     {
-      "beat": "B073",
-      "template": "placeholder_card",
+      "beat": "B021",
+      "template": "figure_diagram",
       "placed_by": "model",
-      "wanted": "process_flow",
-      "start": 636.7,
-      "end": 649.625,
-      "seconds": 12.925,
-      "section": 9,
+      "wanted": "figure_diagram",
+      "start": 146.675,
+      "end": 206.35,
+      "seconds": 59.675,
+      "section": 3,
       "sentences": [
-        "S09-02",
-        "S09-03"
+        "S03-02",
+        "S03-03",
+        "S03-04",
+        "S03-05",
+        "S03-06",
+        "S03-07",
+        "S03-08",
+        "S03-09",
+        "S03-10"
       ],
-      "title": "Evaluation Questions",
+      "title": "The Kant Test",
       "text": "",
-      "items": [
-        "1. Does the system reason under genuine uncertainty or execute a fixed rule?",
-        "2. Does the system act or does a human commit the action?",
-        "3. Is the human-oversight boundary drawn at the risk uncertainty line?"
+      "items": [],
+      "facts": [
+        "F019",
+        "F020",
+        "F021"
       ],
-      "facts": [],
       "analysis": [
-        "A047",
-        "A048"
+        "A019",
+        "A020",
+        "A021",
+        "A022",
+        "A023",
+        "A024",
+        "A027"
       ],
-      "provenance_tag": "Analysis",
-      "problems": [
-        "beat S09-02 shows \"2\", which is not in the facts of its sentences",
-        "beat S09-02 shows \"3\", which is not in the facts of its sentences"
+      "provenance_tag": "Unsourced",
+      "problems": [],
+      "figure": 2,
+      "image": "image4.png",
+      "caption": "Figure 2: what autonomy requires, per Kant’s two conditions.",
+      "diagram": {
+        "title": "The Kant Test",
+        "zones": [
+          {
+            "id": "z1",
+            "label": "Condition 1",
+            "note": "Epistemic agency"
+          },
+          {
+            "id": "z2",
+            "label": "Condition 2",
+            "note": "Executive agency"
+          }
+        ],
+        "boxes": [
+          {
+            "id": "b1",
+            "zone": "z1",
+            "label": "Reasoning under uncertainty"
+          },
+          {
+            "id": "b2",
+            "zone": "z2",
+            "label": "Acting on judgement"
+          },
+          {
+            "id": "b3",
+            "zone": "",
+            "label": "Most autonomous AI stops here"
+          }
+        ],
+        "arrows": [
+          {
+            "from": "z1",
+            "to": "z2",
+            "label": "plus"
+          }
+        ],
+        "boundary": {
+          "between": [
+            "z1",
+            "z2"
+          ],
+          "gate": ""
+        },
+        "stages": [
+          {
+            "sentence": "S03-02",
+            "show": [
+              "z1",
+              "z2"
+            ]
+          },
+          {
+            "sentence": "S03-06",
+            "show": [
+              "b1"
+            ]
+          },
+          {
+            "sentence": "S03-08",
+            "show": [
+              "b2",
+              "z1>z2"
+            ]
+          },
+          {
+            "sentence": "S03-10",
+            "show": [
+              "b3",
+              "boundary"
+            ]
+          }
+        ]
+      },
+      "stages": [
+        {
+          "at": 0.0,
+          "show": [
+            "z1",
+            "z2"
+          ]
+        },
+        {
+          "at": 25.525,
+          "show": [
+            "b1"
+          ]
+        },
+        {
+          "at": 39.9,
+          "show": [
+            "b2",
+            "z1>z2"
+          ]
+        },
+        {
+          "at": 51.975,
+          "show": [
+            "b3",
+            "boundary"
+          ]
+        }
       ]
     },
     {
-      "beat": "B074",
-      "template": "placeholder_card",
+      "beat": "B022",
+      "template": "concept_diagram",
       "placed_by": "model",
-      "wanted": "template_needed",
-      "start": 649.625,
-      "end": 658.35,
-      "seconds": 8.725,
-      "section": 9,
+      "wanted": "concept_diagram",
+      "start": 206.35,
+      "end": 214.65,
+      "seconds": 8.3,
+      "section": 3,
       "sentences": [
-        "S09-04"
+        "S03-11"
       ],
-      "title": "",
-      "text": "A split screen comparing Automation (rules engine with machine-learning label) and Autonomy.",
-      "items": [],
+      "title": "Agency distinction",
+      "text": "",
+      "items": [
+        "Epistemic agency",
+        "Executive agency"
+      ],
       "facts": [],
       "analysis": [
-        "A049"
+        "A028"
       ],
       "provenance_tag": "Analysis",
       "problems": []
     },
     {
-      "beat": "B075",
-      "template": "kinetic_text",
+      "beat": "B023",
+      "template": "thesis_card",
       "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 658.35,
-      "end": 664.35,
-      "seconds": 6.0,
-      "section": 9,
+      "wanted": "thesis_card",
+      "start": 214.65,
+      "end": 221.275,
+      "seconds": 6.625,
+      "section": 3,
       "sentences": [
-        "S09-05"
+        "S03-12"
       ],
       "title": "",
-      "text": "Does the system act or if a human commits the action.",
+      "text": "This distinction is more precise than asking if the work is done by AI or a human.",
       "items": [],
       "facts": [],
       "analysis": [
-        "A052",
-        "A053"
+        "A029"
       ],
       "provenance_tag": "Analysis",
       "problems": []
     },
     {
-      "beat": "B076",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 664.35,
-      "end": 671.75,
-      "seconds": 7.4,
-      "section": 9,
-      "sentences": [
-        "S09-06"
-      ],
-      "title": "",
-      "text": "Is the human-oversight boundary drawn at the risk uncertainty line?",
-      "items": [],
-      "facts": [],
-      "analysis": [
-        "A056",
-        "A057"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B077",
+      "beat": "B024",
       "template": "document_highlight",
       "placed_by": "model",
       "wanted": "document_highlight",
-      "start": 671.75,
-      "end": 679.775,
-      "seconds": 8.025,
-      "section": 9,
+      "start": 221.275,
+      "end": 232.775,
+      "seconds": 11.5,
+      "section": 3,
       "sentences": [
-        "S09-07"
+        "S03-13"
       ],
-      "title": "Procurement Contract",
-      "text": "Vendors are least likely to have a crisp answer to the human-oversight boundary question.",
+      "title": "Principles of Political Economy",
+      "text": "when is it legitimate for an actor to intervene in an enterprise’s autonomous decision-making?",
+      "items": [],
+      "facts": [
+        "F023"
+      ],
+      "analysis": [
+        "A032"
+      ],
+      "provenance_tag": "Source: John Stuart Mill, Principles of Political Economy (1848), Book V,…",
+      "problems": []
+    },
+    {
+      "beat": "B025",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 232.775,
+      "end": 240.65,
+      "seconds": 7.875,
+      "section": 3,
+      "sentences": [
+        "S03-14"
+      ],
+      "title": "Application of Mill's logic",
+      "text": "",
+      "items": [
+        "Government",
+        "Regulator",
+        "Internal risk function"
+      ],
+      "facts": [],
+      "analysis": [
+        "A033"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B026",
+      "template": "thesis_card",
+      "placed_by": "model",
+      "wanted": "thesis_card",
+      "start": 240.65,
+      "end": 250.075,
+      "seconds": 9.425,
+      "section": 3,
+      "sentences": [
+        "S03-15"
+      ],
+      "title": "Mill's boundary condition",
+      "text": "Intervention is built around cases where the affected party cannot adequately judge or protect their own interest.",
+      "items": [],
+      "facts": [
+        "F025"
+      ],
+      "analysis": [
+        "A035",
+        "A036",
+        "A037"
+      ],
+      "provenance_tag": "Source: John Stuart Mill, Principles of Political Economy (1848), Book V,…",
+      "problems": []
+    },
+    {
+      "beat": "B027",
+      "template": "sponsor_card",
+      "placed_by": "python",
+      "start": 250.075,
+      "end": 250.075,
+      "seconds": 60,
+      "section": null,
+      "note": "Sponsor slot: a 60-second insert at this point (added at assembly; not in narration time)."
+    },
+    {
+      "beat": "B028",
+      "template": "chapter_card",
+      "placed_by": "python",
+      "start": 250.075,
+      "end": 252.575,
+      "seconds": 2.5,
+      "section": 4,
+      "title": "Risk vs uncertainty"
+    },
+    {
+      "beat": "B029",
+      "template": "figure_diagram",
+      "placed_by": "model",
+      "wanted": "figure_diagram",
+      "start": 252.575,
+      "end": 304.475,
+      "seconds": 51.9,
+      "section": 4,
+      "sentences": [
+        "S04-01",
+        "S04-02",
+        "S04-03",
+        "S04-04",
+        "S04-05",
+        "S04-06",
+        "S04-07",
+        "S04-08"
+      ],
+      "title": "Risk and Uncertainty Boundary",
+      "text": "",
+      "items": [],
+      "facts": [
+        "F026",
+        "F027",
+        "F028",
+        "F029",
+        "F030",
+        "F031",
+        "F032"
+      ],
+      "analysis": [
+        "A041"
+      ],
+      "provenance_tag": "Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton…",
+      "problems": [],
+      "figure": 3,
+      "image": "image3.png",
+      "caption": "Figure 3: the risk/uncertainty boundary as a system context diagram.",
+      "diagram": {
+        "title": "Risk and Uncertainty Boundary",
+        "zones": [
+          {
+            "id": "z1",
+            "label": "RISK ZONE — AUTOMATED",
+            "note": "Knowable probability distribution"
+          },
+          {
+            "id": "z2",
+            "label": "UNCERTAINTY ZONE — GATED",
+            "note": "No reliable probability distribution"
+          }
+        ],
+        "boxes": [
+          {
+            "id": "b1",
+            "zone": "",
+            "label": "Budget holder"
+          },
+          {
+            "id": "b2",
+            "zone": "z1",
+            "label": "confidence"
+          },
+          {
+            "id": "b3",
+            "zone": "z1",
+            "label": "score"
+          },
+          {
+            "id": "b4",
+            "zone": "z2",
+            "label": "Human overseer"
+          },
+          {
+            "id": "b5",
+            "zone": "",
+            "label": "Regulator"
+          }
+        ],
+        "arrows": [
+          {
+            "from": "b1",
+            "to": "z1",
+            "label": "funds"
+          }
+        ],
+        "boundary": {
+          "between": [
+            "z1",
+            "z2"
+          ],
+          "gate": "THE GATE"
+        },
+        "stages": [
+          {
+            "sentence": "S04-01",
+            "show": [
+              "b1"
+            ]
+          },
+          {
+            "sentence": "S04-04",
+            "show": [
+              "z1",
+              "b2",
+              "b3",
+              "b1>z1"
+            ]
+          },
+          {
+            "sentence": "S04-05",
+            "show": [
+              "z2",
+              "b4",
+              "boundary"
+            ]
+          },
+          {
+            "sentence": "S04-07",
+            "show": [
+              "b5"
+            ]
+          }
+        ]
+      },
+      "stages": [
+        {
+          "at": 0.0,
+          "show": [
+            "b1"
+          ]
+        },
+        {
+          "at": 17.55,
+          "show": [
+            "z1",
+            "b2",
+            "b3",
+            "b1>z1"
+          ]
+        },
+        {
+          "at": 24.8,
+          "show": [
+            "z2",
+            "b4",
+            "boundary"
+          ]
+        },
+        {
+          "at": 39.875,
+          "show": [
+            "b5"
+          ]
+        }
+      ]
+    },
+    {
+      "beat": "B030",
+      "template": "placeholder_card",
+      "placed_by": "model",
+      "wanted": "template_needed",
+      "start": 304.475,
+      "end": 312.825,
+      "seconds": 8.35,
+      "section": 4,
+      "sentences": [
+        "S04-09"
+      ],
+      "title": "",
+      "text": "A bar chart comparing the cost and consistency of manual risk decisions versus automated risk decisions using statistical models.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A042"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B031",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 312.825,
+      "end": 318.825,
+      "seconds": 6.0,
+      "section": 4,
+      "sentences": [
+        "S04-10"
+      ],
+      "title": "Pricing Uncertainty",
+      "text": "",
+      "items": [
+        "Uncertainty priced like risk",
+        "Competition increases",
+        "Profit eliminated"
+      ],
+      "facts": [],
+      "analysis": [
+        "A043"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B032",
+      "template": "kinetic_text",
+      "placed_by": "model",
+      "wanted": "kinetic_text",
+      "start": 318.825,
+      "end": 325.6,
+      "seconds": 6.775,
+      "section": 4,
+      "sentences": [
+        "S04-11"
+      ],
+      "title": "",
+      "text": "Uncertainty cannot be reduced to a number",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A044"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B033",
+      "template": "placeholder_card",
+      "placed_by": "model",
+      "wanted": "template_needed",
+      "start": 325.6,
+      "end": 335.4,
+      "seconds": 9.8,
+      "section": 4,
+      "sentences": [
+        "S04-12"
+      ],
+      "title": "",
+      "text": "A document showing a legal clause being processed by an AI model to produce a risk score.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A026"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B034",
+      "template": "architecture_evolve",
+      "placed_by": "model",
+      "wanted": "architecture_evolve",
+      "start": 335.4,
+      "end": 343.3,
+      "seconds": 7.9,
+      "section": 4,
+      "sentences": [
+        "S04-13"
+      ],
+      "title": "AI System Architecture",
+      "text": "",
+      "items": [
+        "Standard AI architecture",
+        "Risk/uncertainty distinction built in"
+      ],
+      "facts": [],
+      "analysis": [
+        "A059"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B035",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 343.3,
+      "end": 350.65,
+      "seconds": 7.35,
+      "section": 4,
+      "sentences": [
+        "S04-14"
+      ],
+      "title": "Encoding the Distinction",
+      "text": "",
+      "items": [
+        "Sales team understanding",
+        "Software encoding"
+      ],
+      "facts": [],
+      "analysis": [
+        "A060"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B036",
+      "template": "thesis_card",
+      "placed_by": "model",
+      "wanted": "thesis_card",
+      "start": 350.65,
+      "end": 358.75,
+      "seconds": 8.1,
+      "section": 4,
+      "sentences": [
+        "S04-15"
+      ],
+      "title": "Architectural Decision",
+      "text": "The distinction between a rule and a fact about system capability is an economic and critical architectural decision.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A064"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B037",
+      "template": "chapter_card",
+      "placed_by": "python",
+      "start": 358.75,
+      "end": 361.25,
+      "seconds": 2.5,
+      "section": 5,
+      "title": "Regulatory boundaries"
+    },
+    {
+      "beat": "B038",
+      "template": "thesis_card",
+      "placed_by": "model",
+      "wanted": "thesis_card",
+      "start": 361.25,
+      "end": 367.95,
+      "seconds": 6.7,
+      "section": 5,
+      "sentences": [
+        "S05-01"
+      ],
+      "title": "",
+      "text": "The gap between architecture and policy",
       "items": [],
       "facts": [],
       "analysis": [
@@ -1813,131 +1081,762 @@
       "problems": []
     },
     {
-      "beat": "B078",
-      "template": "chapter_card",
-      "placed_by": "python",
-      "start": 679.775,
-      "end": 682.275,
-      "seconds": 2.5,
-      "section": 10,
-      "title": "The Closing Movement"
-    },
-    {
-      "beat": "B079",
-      "template": "placeholder_card",
-      "placed_by": "model",
-      "wanted": "big_number",
-      "start": 682.275,
-      "end": 692.075,
-      "seconds": 9.8,
-      "section": 10,
-      "sentences": [
-        "S10-01"
-      ],
-      "title": "MIT Project NANDA study",
-      "text": "300",
-      "items": [],
-      "facts": [
-        "F005"
-      ],
-      "analysis": [],
-      "provenance_tag": "Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025…",
-      "problems": [
-        "beat S10-01 shows \"300\", which is not in the facts of its sentences"
-      ]
-    },
-    {
-      "beat": "B080",
-      "template": "document_highlight",
-      "placed_by": "model",
-      "wanted": "document_highlight",
-      "start": 692.075,
-      "end": 702.8,
-      "seconds": 10.725,
-      "section": 10,
-      "sentences": [
-        "S10-02"
-      ],
-      "title": "MIT Project NANDA study",
-      "text": "95 percent of enterprise generative AI pilots failed to produce measurable business value.",
-      "items": [],
-      "facts": [
-        "F005"
-      ],
-      "analysis": [
-        "A067",
-        "A068",
-        "A072",
-        "A079"
-      ],
-      "provenance_tag": "Source: MIT Project NANDA, The GenAI Divide: State of AI in Business 2025…",
-      "problems": []
-    },
-    {
-      "beat": "B081",
-      "template": "role_triptych",
-      "placed_by": "model",
-      "wanted": "role_triptych",
-      "start": 702.8,
-      "end": 722.225,
-      "seconds": 19.425,
-      "section": 10,
-      "sentences": [
-        "S10-03",
-        "S10-04",
-        "S10-05"
-      ],
-      "title": "Defining the Autonomy Boundary",
-      "text": "",
-      "items": [
-        "Architect: Decide where agency ends and human judgement begins",
-        "Engineer: Build mechanisms that enforce that boundary",
-        "Principal: Price the cost of that boundary into the business model"
-      ],
-      "facts": [],
-      "analysis": [
-        "A081",
-        "A082"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": [
-        "timing: beat S10-03 lasts 19 s but role_triptych can hold about 18 s here; add items or split the beat"
-      ]
-    },
-    {
-      "beat": "B082",
+      "beat": "B039",
       "template": "kinetic_text",
       "placed_by": "model",
       "wanted": "kinetic_text",
-      "start": 722.225,
-      "end": 728.45,
-      "seconds": 6.225,
-      "section": 10,
+      "start": 367.95,
+      "end": 374.125,
+      "seconds": 6.175,
+      "section": 5,
       "sentences": [
-        "S10-06"
+        "S05-02"
       ],
       "title": "",
-      "text": "Real regulatory requirements and real design patterns",
+      "text": "Several countries are currently legislating AI governance frameworks into law.",
       "items": [],
+      "facts": [
+        "F033"
+      ],
+      "analysis": [],
+      "provenance_tag": "Unsourced",
+      "problems": []
+    },
+    {
+      "beat": "B040",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 374.125,
+      "end": 399.0,
+      "seconds": 24.875,
+      "section": 5,
+      "sentences": [
+        "S05-03",
+        "S05-04",
+        "S05-05"
+      ],
+      "title": "Article 14: Human Oversight Requirements",
+      "text": "",
+      "items": [
+        "Understand capabilities and limitations",
+        "Ability to intervene",
+        "Ability to override decisions"
+      ],
+      "facts": [
+        "F034",
+        "F035",
+        "F036"
+      ],
+      "analysis": [],
+      "provenance_tag": "Source: Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human…",
+      "problems": [
+        "hold: beat S05-03 lasts 25 s; concept_diagram holds about 18 s here"
+      ]
+    },
+    {
+      "beat": "B041",
+      "template": "figure_frame",
+      "placed_by": "model",
+      "wanted": "figure_frame",
+      "start": 399.0,
+      "end": 410.275,
+      "seconds": 11.275,
+      "section": 5,
+      "sentences": [
+        "S05-06"
+      ],
+      "title": "Figure 5: three disciplines, 176 years apart, no shared citation between them, arriving at the same line.",
+      "text": "",
+      "items": [],
+      "facts": [
+        "F044"
+      ],
+      "analysis": [],
+      "provenance_tag": "Source: Regulation (EU) 2024/1689, Article 14(2)",
+      "problems": [],
+      "figure": 5,
+      "image": "image2.png",
+      "caption": "Figure 5: three disciplines, 176 years apart, no shared citation between them, arriving at the same line."
+    },
+    {
+      "beat": "B042",
+      "template": "event_card",
+      "placed_by": "model",
+      "wanted": "event_card",
+      "start": 410.275,
+      "end": 420.2,
+      "seconds": 9.925,
+      "section": 5,
+      "sentences": [
+        "S05-07"
+      ],
+      "title": "Annex III application date",
+      "text": "December 2027",
+      "items": [],
+      "facts": [
+        "F042",
+        "F043"
+      ],
+      "analysis": [],
+      "provenance_tag": "Source: The application date for Annex III high-risk obligations was…",
+      "problems": []
+    },
+    {
+      "beat": "B043",
+      "template": "cost_accumulator",
+      "placed_by": "model",
+      "wanted": "cost_accumulator",
+      "start": 420.2,
+      "end": 439.7,
+      "seconds": 19.5,
+      "section": 5,
+      "sentences": [
+        "S05-08",
+        "S05-09"
+      ],
+      "title": "High-risk obligation breaches",
+      "text": "",
+      "items": [
+        "Fixed cap: €15 million",
+        "Turnover cap: 3%"
+      ],
+      "facts": [
+        "F041",
+        "F037"
+      ],
+      "analysis": [
+        "A045",
+        "A046"
+      ],
+      "provenance_tag": "Source: The application date for Annex III high-risk obligations was…",
+      "problems": [
+        "hold: beat S05-08 lasts 20 s; cost_accumulator holds about 12 s here"
+      ]
+    },
+    {
+      "beat": "B044",
+      "template": "cost_accumulator",
+      "placed_by": "model",
+      "wanted": "cost_accumulator",
+      "start": 439.7,
+      "end": 451.425,
+      "seconds": 11.725,
+      "section": 5,
+      "sentences": [
+        "S05-10"
+      ],
+      "title": "Prohibited practice violations",
+      "text": "",
+      "items": [
+        "Fixed cap: €35 million",
+        "Turnover cap: 7%"
+      ],
+      "facts": [
+        "F038"
+      ],
+      "analysis": [],
+      "provenance_tag": "Source: Regulation (EU) 2024/1689, Article 99(3)",
+      "problems": []
+    },
+    {
+      "beat": "B045",
+      "template": "process_flow",
+      "placed_by": "model",
+      "wanted": "process_flow",
+      "start": 451.425,
+      "end": 460.25,
+      "seconds": 8.825,
+      "section": 5,
+      "sentences": [
+        "S05-11"
+      ],
+      "title": "Penalty Setting Process",
+      "text": "",
+      "items": [
+        "Statutory maximums set",
+        "National authorities determine actual penalty"
+      ],
+      "facts": [
+        "F039",
+        "F040"
+      ],
+      "analysis": [],
+      "provenance_tag": "Source: The application date for Annex III high-risk obligations was…",
+      "problems": []
+    },
+    {
+      "beat": "B046",
+      "template": "role_triptych",
+      "placed_by": "model",
+      "wanted": "role_triptych",
+      "start": 460.25,
+      "end": 470.325,
+      "seconds": 10.075,
+      "section": 5,
+      "sentences": [
+        "S05-12"
+      ],
+      "title": "The oversight boundary",
+      "text": "",
+      "items": [
+        "Architect: Legal enforcement of oversight",
+        "Engineer: Legal enforcement of oversight",
+        "Principal: Legal enforcement of oversight"
+      ],
       "facts": [],
       "analysis": [
-        "A083"
+        "A061"
       ],
       "provenance_tag": "Analysis",
       "problems": []
     },
     {
-      "beat": "B083",
+      "beat": "B047",
+      "template": "chapter_card",
+      "placed_by": "python",
+      "start": 470.325,
+      "end": 472.825,
+      "seconds": 2.5,
+      "section": 6,
+      "title": "Evaluating vendors"
+    },
+    {
+      "beat": "B048",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 472.825,
+      "end": 480.975,
+      "seconds": 8.15,
+      "section": 6,
+      "sentences": [
+        "S06-01"
+      ],
+      "title": "Procurement Framework",
+      "text": "",
+      "items": [
+        "Kant",
+        "Mill",
+        "Knight"
+      ],
+      "facts": [],
+      "analysis": [
+        "A065"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B049",
+      "template": "process_flow",
+      "placed_by": "model",
+      "wanted": "process_flow",
+      "start": 480.975,
+      "end": 485.975,
+      "seconds": 5.0,
+      "section": 6,
+      "sentences": [
+        "S06-02"
+      ],
+      "title": "Evaluation Steps",
+      "text": "",
+      "items": [
+        "Question 1",
+        "Question 2",
+        "Question 3"
+      ],
+      "facts": [],
+      "analysis": [
+        "A068",
+        "A069"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B050",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 485.975,
+      "end": 501.975,
+      "seconds": 16.0,
+      "section": 6,
+      "sentences": [
+        "S06-03",
+        "S06-04"
+      ],
+      "title": "Reasoning vs Execution",
+      "text": "",
+      "items": [
+        "Genuine uncertainty",
+        "Fixed rule",
+        "Automation vs Autonomy"
+      ],
+      "facts": [
+        "F030"
+      ],
+      "analysis": [
+        "A070",
+        "A071"
+      ],
+      "provenance_tag": "Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton…",
+      "problems": []
+    },
+    {
+      "beat": "B051",
+      "template": "kinetic_text",
+      "placed_by": "model",
+      "wanted": "kinetic_text",
+      "start": 501.975,
+      "end": 507.775,
+      "seconds": 5.8,
+      "section": 6,
+      "sentences": [
+        "S06-05"
+      ],
+      "title": "",
+      "text": "Automation is usually far cheaper than what AI-powered pricing implies.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A073"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B052",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 507.775,
+      "end": 513.775,
+      "seconds": 6.0,
+      "section": 6,
+      "sentences": [
+        "S06-06"
+      ],
+      "title": "Decision Responsibility",
+      "text": "",
+      "items": [
+        "System acts",
+        "Human commits"
+      ],
+      "facts": [],
+      "analysis": [
+        "A074",
+        "A075"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B053",
+      "template": "placeholder_card",
+      "placed_by": "model",
+      "wanted": "template_needed",
+      "start": 513.775,
+      "end": 522.675,
+      "seconds": 8.9,
+      "section": 6,
+      "sentences": [
+        "S06-07"
+      ],
+      "title": "",
+      "text": "A comparison showing cost levels for Automation versus Human-in-the-loop systems.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A076"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B054",
+      "template": "kinetic_text",
+      "placed_by": "model",
+      "wanted": "kinetic_text",
+      "start": 522.675,
+      "end": 530.075,
+      "seconds": 7.4,
+      "section": 6,
+      "sentences": [
+        "S06-08"
+      ],
+      "title": "",
+      "text": "Where is the human-oversight boundary drawn?",
+      "items": [],
+      "facts": [
+        "F028",
+        "F029",
+        "F030"
+      ],
+      "analysis": [
+        "A079",
+        "A088"
+      ],
+      "provenance_tag": "Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton…",
+      "problems": []
+    },
+    {
+      "beat": "B055",
+      "template": "architecture_evolve",
+      "placed_by": "model",
+      "wanted": "architecture_evolve",
+      "start": 530.075,
+      "end": 543.65,
+      "seconds": 13.575,
+      "section": 6,
+      "sentences": [
+        "S06-09"
+      ],
+      "title": "Oversight Boundary Spectrum",
+      "text": "",
+      "items": [
+        "Too conservative: inflated cost",
+        "Risk/uncertainty line",
+        "Too loose: unrecognised liability"
+      ],
+      "facts": [],
+      "analysis": [
+        "A082",
+        "A083",
+        "A084"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B056",
+      "template": "thesis_card",
+      "placed_by": "model",
+      "wanted": "thesis_card",
+      "start": 543.65,
+      "end": 551.625,
+      "seconds": 7.975,
+      "section": 6,
+      "sentences": [
+        "S06-10"
+      ],
+      "title": "Liability Risk",
+      "text": "Loose boundaries do not eliminate uncertainty; they make it unpriced and unowned as unrecognised liability.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A085"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B057",
+      "template": "role_triptych",
+      "placed_by": "model",
+      "wanted": "role_triptych",
+      "start": 551.625,
+      "end": 571.275,
+      "seconds": 19.65,
+      "section": 6,
+      "sentences": [
+        "S06-11",
+        "S06-12",
+        "S06-13"
+      ],
+      "title": "Key Procurement Questions",
+      "text": "",
+      "items": [
+        "Architect: Does the system reason under uncertainty or follow a rule?",
+        "Engineer: Does the system act, or does a human commit the action?",
+        "Principal: Where is the oversight boundary drawn?"
+      ],
+      "facts": [
+        "F028",
+        "F029",
+        "F030"
+      ],
+      "analysis": [
+        "A070",
+        "A074",
+        "A079"
+      ],
+      "provenance_tag": "Source: Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton…",
+      "problems": []
+    },
+    {
+      "beat": "B058",
+      "template": "chapter_card",
+      "placed_by": "python",
+      "start": 571.275,
+      "end": 573.775,
+      "seconds": 2.5,
+      "section": 7,
+      "title": "The cost of silence"
+    },
+    {
+      "beat": "B059",
+      "template": "big_number",
+      "placed_by": "model",
+      "wanted": "big_number",
+      "start": 573.775,
+      "end": 582.9,
+      "seconds": 9.125,
+      "section": 7,
+      "sentences": [
+        "S07-01"
+      ],
+      "title": "Zillow Q3 2021 inventory write-down",
+      "text": "$304 million",
+      "items": [],
+      "facts": [
+        "F050",
+        "F056"
+      ],
+      "analysis": [
+        "A104",
+        "A106",
+        "A108"
+      ],
+      "provenance_tag": "Source: Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021);…",
+      "problems": []
+    },
+    {
+      "beat": "B060",
+      "template": "architecture_evolve",
+      "placed_by": "model",
+      "wanted": "architecture_evolve",
+      "start": 582.9,
+      "end": 590.825,
+      "seconds": 7.925,
+      "section": 7,
+      "sentences": [
+        "S07-02"
+      ],
+      "title": "The cost of deferred oversight",
+      "text": "",
+      "items": [
+        "Automated action occurs",
+        "Boundary ignored",
+        "Cost is deferred"
+      ],
+      "facts": [],
+      "analysis": [
+        "A111",
+        "A112"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B061",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 590.825,
+      "end": 596.95,
+      "seconds": 6.125,
+      "section": 7,
+      "sentences": [
+        "S07-03"
+      ],
+      "title": "Potential actors discovering cost",
+      "text": "",
+      "items": [
+        "Auditor",
+        "Board of directors",
+        "Regulator"
+      ],
+      "facts": [],
+      "analysis": [
+        "A113",
+        "A114",
+        "A115"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B062",
+      "template": "kinetic_text",
+      "placed_by": "model",
+      "wanted": "kinetic_text",
+      "start": 596.95,
+      "end": 601.8,
+      "seconds": 4.85,
+      "section": 7,
+      "sentences": [
+        "S07-04"
+      ],
+      "title": "",
+      "text": "The architecture of autonomy is an economic decision.",
+      "items": [],
+      "facts": [],
+      "analysis": [],
+      "provenance_tag": null,
+      "problems": []
+    },
+    {
+      "beat": "B063",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 601.8,
+      "end": 608.35,
+      "seconds": 6.55,
+      "section": 7,
+      "sentences": [
+        "S07-05"
+      ],
+      "title": "The oversight boundary",
+      "text": "",
+      "items": [
+        "Model prediction",
+        "Human judgement"
+      ],
+      "facts": [],
+      "analysis": [],
+      "provenance_tag": null,
+      "problems": []
+    },
+    {
+      "beat": "B064",
+      "template": "placeholder_card",
+      "placed_by": "model",
+      "wanted": "template_needed",
+      "start": 608.35,
+      "end": 616.475,
+      "seconds": 8.125,
+      "section": 7,
+      "sentences": [
+        "S07-06"
+      ],
+      "title": "",
+      "text": "A document showing SEC findings regarding Knight Capital's unescalated automated alerts.",
+      "items": [],
+      "facts": [
+        "F068",
+        "F069"
+      ],
+      "analysis": [
+        "A110"
+      ],
+      "provenance_tag": "Source: U.S. Securities and Exchange Commission, administrative proceeding…",
+      "problems": []
+    },
+    {
+      "beat": "B065",
+      "template": "role_triptych",
+      "placed_by": "model",
+      "wanted": "role_triptych",
+      "start": 616.475,
+      "end": 624.425,
+      "seconds": 7.95,
+      "section": 7,
+      "sentences": [
+        "S07-07"
+      ],
+      "title": "The Principal's question",
+      "text": "",
+      "items": [
+        "Architect: where does the model's prediction end and a human's judgement begin?",
+        "Engineer: is there a structural checkpoint that can halt a deployment when an epistemic signal appears?",
+        "Principal: have we priced the uncertainty of this system, or are we merely relying on compliance theatre?"
+      ],
+      "facts": [],
+      "analysis": [
+        "A099",
+        "A100"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B066",
+      "template": "concept_diagram",
+      "placed_by": "model",
+      "wanted": "concept_diagram",
+      "start": 624.425,
+      "end": 633.275,
+      "seconds": 8.85,
+      "section": 7,
+      "sentences": [
+        "S07-08"
+      ],
+      "title": "The enterprise AI risk gap",
+      "text": "",
+      "items": [
+        "Promise of autonomy",
+        "Architectural control"
+      ],
+      "facts": [],
+      "analysis": [
+        "A098"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": []
+    },
+    {
+      "beat": "B067",
+      "template": "kinetic_text",
+      "placed_by": "model",
+      "wanted": "kinetic_text",
+      "start": 633.275,
+      "end": 636.175,
+      "seconds": 2.9,
+      "section": 7,
+      "sentences": [
+        "S07-09"
+      ],
+      "title": "",
+      "text": "The next chapter begins here.",
+      "items": [],
+      "facts": [],
+      "analysis": [],
+      "provenance_tag": null,
+      "problems": []
+    },
+    {
+      "beat": "B068",
       "template": "source_card",
       "placed_by": "python",
       "start": null,
       "end": null,
       "seconds": null,
       "section": null,
+      "title": "Sources (1 of 2)",
+      "items": [
+        "Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021); Bloomberg, “Zillow Shuts Down Home-Flipping Business After Racking Up Losses” (November 2, 2021), reporting write-downs of up to ~$569 million and a ~25% workforce reduction",
+        "Rich Barton (Zillow Group CEO), public statement accompanying the Q3 2021 earnings disclosure, as reported by Bloomberg and CNN Business (November 2021)",
+        "John Stuart Mill, Principles of Political Economy (1848), Book V, Chapter XI, “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.” Full text: Online Library of Liberty / Econlib (public domain)",
+        "Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton Mifflin, 1921), Part III. Full text: Online Library of Liberty / Econlib (public domain)",
+        "Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human Oversight.”",
+        "Regulation (EU) 2024/1689, Article 14(2)",
+        "The application date for Annex III high-risk obligations was deferred from 2 August 2026 to 2 December 2027 by the Digital Omnibus on AI, Regulation (EU) 2026/1744, published in the Official Journal on 24 July 2026 and in force from 27 July 2026"
+      ],
+      "first": 1,
       "note": "Sources, after the narration (added at assembly)."
     },
     {
-      "beat": "B084",
+      "beat": "B069",
+      "template": "source_card",
+      "placed_by": "python",
+      "start": null,
+      "end": null,
+      "seconds": null,
+      "section": null,
+      "title": "Sources (2 of 2)",
+      "items": [
+        "Regulation (EU) 2024/1689, Article 99(4), administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher, for breaches including high-risk provider/deployer obligations",
+        "Regulation (EU) 2024/1689, Article 99(3), administrative fines of up to €35,000,000 or 7% of total worldwide annual turnover, whichever is higher, for violations of the Article 5 prohibited-practices list",
+        "U.S. Securities and Exchange Commission, administrative proceeding against Knight Capital Americas LLC (October 16, 2013), $12 million fine for violations of Rule 15c3-5 (market access controls)"
+      ],
+      "first": 8,
+      "note": "Sources, after the narration (added at assembly)."
+    },
+    {
+      "beat": "B070",
       "template": "end_screen",
       "placed_by": "python",
       "start": null,
@@ -1948,82 +1847,39 @@
     }
   ],
   "music_moods": {
-    "1": "tense and analytical",
-    "2": "tense and analytical",
-    "3": "contemplative and cerebral",
-    "4": "intellectual and contemplative",
-    "6": "intellectual and slightly foreboding",
-    "7": "tense and cautionary",
-    "8": "tense and driving",
-    "9": "analytical and methodical",
-    "10": "thoughtful and urgent"
+    "1": "tense and cautionary",
+    "2": "skeptical and driving",
+    "3": "contemplative and academic",
+    "4": "analytical and slightly tense",
+    "5": "serious and authoritative",
+    "6": "analytical and methodical",
+    "7": "tense and cautionary"
   },
   "data": [
     {
-      "beat": "B008",
-      "template": "bar_chart",
-      "title": "Enterprise AI project success rates",
-      "items": [
-        "RAND Corporation: 80% failure",
-        "Gartner: 28% success"
-      ],
-      "facts": [
-        "F009",
-        "F010",
-        "F011",
-        "F012"
-      ],
-      "complete": true
-    },
-    {
-      "beat": "B016",
+      "beat": "B043",
       "template": "cost_accumulator",
-      "title": "The Economic Gap",
+      "title": "High-risk obligation breaches",
       "items": [
-        "Label",
-        "Reality",
-        "The Gap"
+        "Fixed cap: €15 million",
+        "Turnover cap: 3%"
       ],
-      "facts": [],
+      "facts": [
+        "F041",
+        "F037"
+      ],
       "complete": true
     },
     {
-      "beat": "B048",
+      "beat": "B044",
       "template": "cost_accumulator",
-      "title": "Article 99 Fines",
+      "title": "Prohibited practice violations",
       "items": [
-        "Fixed fine: €15 million",
-        "Turnover fine: 3%"
+        "Fixed cap: €35 million",
+        "Turnover cap: 7%"
       ],
       "facts": [
-        "F055"
-      ],
-      "complete": true
-    },
-    {
-      "beat": "B059",
-      "template": "bar_chart",
-      "title": "Reported Write-downs",
-      "items": [
-        "Zillow Q3 Disclosure: 304 million",
-        "Bloomberg Estimate: 569 million"
-      ],
-      "facts": [
-        "F082",
-        "F083"
-      ],
-      "complete": true
-    },
-    {
-      "beat": "B067",
-      "template": "bar_chart",
-      "title": "Loss vs Prior Quarter Revenue",
-      "items": [
-        "Trading loss: 440 million",
-        "Prior quarter revenue: < 440 million"
-      ],
-      "facts": [
-        "F090"
+        "F038"
       ],
       "complete": true
     }
@@ -2033,177 +1889,240 @@
       "figure": 1,
       "file": "image7.jpg",
       "kind": "diagram",
-      "summary": "The diagram presents five different studies from 2025-2026 showing varying percentages of AI success or value, ranging from 28% to ~95% failure/lack of value."
+      "summary": "The image presents five different studies from 2025-2026 showing varying percentages of AI success or value, ranging from ~95% with no measurable business value to 28% that fully succeed and meet ROI targets.",
+      "used": "B008: the article's image, framed"
     },
     {
       "figure": 2,
       "file": "image4.png",
       "kind": "diagram",
-      "summary": "The diagram illustrates 'The Kant Test' for autonomy, showing that it requires both Epistemic agency and Executive agency, noting that most 'autonomous AI' possesses the former but lacks the latter."
+      "summary": "The diagram illustrates the two conditions required for autonomy—epistemic agency and executive agency—and notes that most 'autonomous AI' only possesses the first.",
+      "used": "B021: redrawn as a staged diagram"
     },
     {
       "figure": 3,
       "file": "image3.png",
       "kind": "diagram",
-      "summary": "The diagram illustrates the risk/uncertainty boundary as a system context diagram, separating an automated Risk Zone from a gated Uncertainty Zone with a regulator enforcing the boundary."
+      "summary": "The diagram illustrates the risk/uncertainty boundary as a system context diagram, showing the distinction between an automated Risk Zone and a gated Uncertainty Zone, with a Regulator enforcing the boundary.",
+      "used": "B029: redrawn as a staged diagram"
     },
     {
       "figure": 4,
       "file": "image6.jpg",
       "kind": "diagram",
-      "summary": "The image is a standard SHAP waterfall output diagram illustrating how different features contribute to a contract risk score."
+      "summary": "The image is a standard SHAP waterfall output diagram illustrating how various contract features contribute to a final contract risk score.",
+      "used": "not in the video"
     },
     {
       "figure": 5,
       "file": "image2.png",
       "kind": "diagram",
-      "summary": "The diagram illustrates the concept of independent convergence by showing three different disciplines from 1848, 1921, and 2024 arriving at the same boundary without a shared citation."
+      "summary": "The diagram illustrates the concept of independent convergence by showing three different disciplines from 1848, 1921, and 2024 arriving at the same boundary without a shared citation.",
+      "used": "B041: the article's image, framed"
     },
     {
       "figure": 6,
       "file": "image8.jpg",
       "kind": "diagram",
-      "summary": "A horizontal bar chart comparing AI project failure rates across four different studies: MIT NANDA (~95%), RAND (~80.3%), BCG (~74%), and Gartner (~72%)."
+      "summary": "The image is a bar chart showing AI project failure rates across four independent studies: MIT NANDA (~95%), RAND (~80.3%), BCG (~74%), and Gartner (~72%).",
+      "used": "a chart: pointed out to the planner for S07-07"
     }
   ],
   "diagram_beats": [
-    "B005",
-    "B006",
-    "B008",
-    "B011",
-    "B013",
-    "B018",
-    "B021",
-    "B023",
-    "B024",
+    "B014",
+    "B017",
+    "B020",
+    "B022",
     "B025",
-    "B026",
-    "B027",
     "B031",
-    "B032",
-    "B033",
-    "B036",
-    "B037",
-    "B039",
-    "B044",
-    "B046",
-    "B051",
-    "B054",
-    "B057",
-    "B059",
-    "B065",
-    "B067",
-    "B072"
+    "B034",
+    "B035",
+    "B040",
+    "B045",
+    "B048",
+    "B049",
+    "B050",
+    "B052",
+    "B055",
+    "B060",
+    "B061",
+    "B063",
+    "B066"
   ],
   "template_counts": {
-    "placeholder_card": 16,
-    "big_number": 4,
-    "kinetic_text": 12,
-    "concept_diagram": 18,
-    "bar_chart": 3,
-    "process_flow": 5,
+    "big_number": 3,
+    "quote_card": 2,
+    "kinetic_text": 10,
+    "thesis_card": 7,
+    "placeholder_card": 7,
+    "figure_frame": 2,
+    "concept_diagram": 14,
+    "figure_diagram": 2,
+    "document_highlight": 1,
+    "architecture_evolve": 3,
+    "event_card": 1,
     "cost_accumulator": 2,
-    "document_highlight": 7,
-    "photo_frame": 1,
-    "thesis_card": 1,
-    "architecture_evolve": 1,
-    "role_triptych": 2
+    "process_flow": 2,
+    "role_triptych": 3
   },
   "flags": [
-    "Section 1 (The Failure Rate): still failing a check after 3 attempts: beat S01-01: timeline needs 2 to 6 items, not 1",
-    "Beat at S01-01 rests on facts with no source (F002); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S01-06: template needed: A montage of logos from BCG, RAND Corporation, and Gartner.",
-    "Beat at S01-07 (bar_chart): timing: beat S01-07 lasts 19 s but bar_chart can hold about 12 s here; add items or split the beat",
-    "Beat at S02-02 rests on facts with no source (F014, F015); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S02-04 rests on facts with no source (F016); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S02-04: template needed: A corporate budget spreadsheet showing a line item for Autonomous AI Implementation.",
-    "Beat at S02-05 rests on facts with no source (F017); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S02-07 rests on facts with no source (F018); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S02-07: template needed: A digital signature icon being clicked by a cursor.",
-    "Beat at S02-08: template needed: An Architect looking at a system diagram.",
-    "Beat at S02-14: template needed: A transition to a new section header: The Philosophical Boundary.",
-    "Beat at S03-02 rests on facts with no source (F019); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S03-03 rests on facts with no source (F020, F021, F022); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S03-03 (concept_diagram): timing: beat S03-03 lasts 19 s but concept_diagram can hold about 18 s here; add items or split the beat",
-    "Beat at S03-06 rests on facts with no source (F025); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S03-08 rests on facts with no source (F023, F024, F026); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-02 rests on facts with no source (F036); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-03 rests on facts with no source (F037, F038, F039, F040); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-07 rests on facts with no source (F041); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-08 rests on facts with no source (F047); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-09 rests on facts with no source (F042, F043); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-09 (thesis_card): timing: beat S04-09 lasts 17 s but thesis_card can hold about 14 s here; use a template with items or split the beat",
-    "Beat at S04-11 rests on facts with no source (F044, F045, F046); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-11 (concept_diagram): timing: beat S04-11 lasts 20 s but concept_diagram can hold about 18 s here; add items or split the beat",
-    "Beat at S06-01: template needed: A montage of historical legal texts and modern digital code.",
-    "Beat at S06-04 rests on facts with no source (F032, F033); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S06-10 rests on facts with no source (F057); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S06-11: template needed: A timeline showing the three thinkers and their respective eras.",
-    "Section 7 (Case Study: Zillow): still failing a check after 3 attempts: beat S07-03: timeline needs 2 to 6 items, not 1",
-    "Beat at S07-01: template needed: A wide shot of a quiet suburban street.",
-    "Beat at S07-02 rests on facts with no source (F077, F078); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S07-03 rests on facts with no source (F079); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S07-04 rests on facts with no source (F080); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S07-04: template needed: A diagram showing a forecast line extending 3 to 6 months into the future.",
-    "Beat at S07-05 rests on facts with no source (F081); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S07-05 (concept_diagram): timing: beat S07-05 lasts 13 s but concept_diagram can hold about 12 s here; add items or split the beat",
-    "Beat at S07-08 (bar_chart): timing: beat S07-08 lasts 17 s but bar_chart can hold about 12 s here; add items or split the beat",
-    "Section 8 (Case Study: Knight Capital): still failing a check after 3 attempts: beat S08-01: timeline needs 2 to 6 items, not 1",
-    "Beat at S08-06 (big_number): timing: beat S08-06 lasts 13 s but big_number can hold about 10 s here; use a template with items or split the beat",
-    "Beat at S08-10: template needed: A news clipping regarding the acquisition of Knight Capital",
-    "Section 9 (The Autonomy Framework): still failing a check after 3 attempts: beat S09-02 shows \"2\", which is not in the facts of its sentences",
-    "Section 9 (The Autonomy Framework): still failing a check after 3 attempts: beat S09-02 shows \"3\", which is not in the facts of its sentences",
-    "Beat at S09-04: template needed: A split screen comparing Automation (rules engine with machine-learning label) and Autonomy.",
-    "Section 10 (The Closing Movement): still failing a check after 3 attempts: beat S10-01 shows \"300\", which is not in the facts of its sentences",
-    "Beat at S10-03 (role_triptych): timing: beat S10-03 lasts 19 s but role_triptych can hold about 18 s here; add items or split the beat",
-    "16 of 72 beats are placeholders: the plan needs another pass before Visuals.",
-    "Images are on the shopping list: no licence recorded means no final render for those beats (licence gate)."
+    "Figure 4 (a chart) is not in the video: the facts do not state most of its numbers.",
+    "Beat at S01-06: template needed: Architectural risks masked by promises of autonomy",
+    "Beat at S01-07 rests on facts with no source (F005, F010); its tag reads \"Unsourced\" until that is settled.",
+    "Figure 1 is shown as the article's own image, framed: its diagram description failed the checks (the zone label \"Low Value Findings\" uses words that are in neither the figure nor the facts: finding; the zone note \"Studies showing minimal business impact\" uses words that are in neither the figure nor the facts: impact, minim; the box label \"MIT PROJECT NANDA 2025\n~95% no…\" is 47 characters; the limit is 36).",
+    "Beat at S02-01 rests on facts with no source (F013); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S02-02 rests on facts with no source (F014); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S02-03 rests on facts with no source (F015); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S02-03: template needed: A collage of board decks, RFPs, and pitch decks with the word autonomous highlighted",
+    "Beat at S02-06 rests on facts with no source (F016); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S02-09: template needed: An engineering architecture diagram showing a well-designed system",
+    "Beat at S03-02 rests on facts with no source (F019, F020, F021); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S04-09: template needed: A bar chart comparing the cost and consistency of manual risk decisions versus automated risk decisions using statistical models.",
+    "Beat at S04-12: template needed: A document showing a legal clause being processed by an AI model to produce a risk score.",
+    "Beat at S05-02 rests on facts with no source (F033); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S05-03 (concept_diagram): beat S05-03 lasts 25 s; concept_diagram holds about 18 s here",
+    "Figure 5 is shown as the article's own image, framed: its diagram description failed the checks (the diagram needs at least 2 stages, each tied to one of the sentence ids listed; the zone label \"1848\" shows \"1848\", which the facts do not give and the narrator does not say; the zone label \"1921\" shows \"1921\", which the facts do not give and the narrator does not say).",
+    "Beat at S05-08 (cost_accumulator): beat S05-08 lasts 20 s; cost_accumulator holds about 12 s here",
+    "Beat at S06-07: template needed: A comparison showing cost levels for Automation versus Human-in-the-loop systems.",
+    "Beat at S07-06: template needed: A document showing SEC findings regarding Knight Capital's unescalated automated alerts."
   ],
   "model_calls": {
-    "storyboard-beats-01": {
+    "storyboard-diagram-1": {
       "attempts": [
         {
-          "seconds": 564.6,
-          "load_s": 33.9,
-          "prompt_tokens": 1943,
-          "prompt_s": 302.4,
-          "answer_tokens": 627,
-          "answer_s": 228.2,
+          "seconds": 308.2,
+          "load_s": 39.8,
+          "prompt_tokens": 1303,
+          "prompt_s": 134.1,
+          "answer_tokens": 432,
+          "answer_s": 134.3,
           "done_reason": "stop"
         },
         {
-          "seconds": 238.7,
+          "seconds": 167.0,
           "load_s": 0.0,
-          "prompt_tokens": 2008,
-          "prompt_s": 14.1,
-          "answer_tokens": 619,
-          "answer_s": 224.6,
+          "prompt_tokens": 1504,
+          "prompt_s": 29.3,
+          "answer_tokens": 474,
+          "answer_s": 137.7,
           "done_reason": "stop"
         },
         {
-          "seconds": 213.9,
+          "seconds": 151.7,
           "load_s": 0.0,
-          "prompt_tokens": 2009,
-          "prompt_s": 8.5,
-          "answer_tokens": 567,
-          "answer_s": 205.4,
+          "prompt_tokens": 1489,
+          "prompt_s": 27.6,
+          "answer_tokens": 416,
+          "answer_s": 124.0,
           "done_reason": "stop"
         }
       ],
       "problems": [
-        "beat S01-01: timeline needs 2 to 6 items, not 1",
-        "timing: beat S01-07 lasts 19 s but bar_chart can hold about 12 s here; add items or split the beat"
+        "the zone label \"Low Value Findings\" uses words that are in neither the figure nor the facts: finding",
+        "the zone note \"Studies showing minimal business impact\" uses words that are in neither the figure nor the facts: impact, minim",
+        "the box label \"MIT PROJECT NANDA 2025\n~95% no…\" is 47 characters; the limit is 36",
+        "the box label \"RAND CORPORATION 2025\n~80% fai…\" is 48 characters; the limit is 36",
+        "the box label \"GARTNER April 2026\n28% fully succeed\" shows \"2026\", which the facts do not give and the narrator does not say",
+        "the box label \"GARTNER April 2026\n28% fully succeed\" shows \"28\", which the facts do not give and the narrator does not say"
       ]
+    },
+    "storyboard-diagram-2": {
+      "attempts": [
+        {
+          "seconds": 312.7,
+          "load_s": 0.0,
+          "prompt_tokens": 1465,
+          "prompt_s": 184.9,
+          "answer_tokens": 447,
+          "answer_s": 126.9,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 142.6,
+          "load_s": 0.0,
+          "prompt_tokens": 1510,
+          "prompt_s": 11.9,
+          "answer_tokens": 441,
+          "answer_s": 130.6,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "storyboard-diagram-3": {
+      "attempts": [
+        {
+          "seconds": 350.4,
+          "load_s": 0.0,
+          "prompt_tokens": 1370,
+          "prompt_s": 164.2,
+          "answer_tokens": 615,
+          "answer_s": 185.2,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "storyboard-diagram-5": {
+      "attempts": [
+        {
+          "seconds": 267.1,
+          "load_s": 0.0,
+          "prompt_tokens": 1145,
+          "prompt_s": 137.1,
+          "answer_tokens": 435,
+          "answer_s": 129.4,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 147.4,
+          "load_s": 0.0,
+          "prompt_tokens": 1297,
+          "prompt_s": 16.2,
+          "answer_tokens": 442,
+          "answer_s": 131.2,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 129.3,
+          "load_s": 0.0,
+          "prompt_tokens": 1320,
+          "prompt_s": 12.2,
+          "answer_tokens": 402,
+          "answer_s": 117.0,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": [
+        "the diagram needs at least 2 stages, each tied to one of the sentence ids listed",
+        "the zone label \"1848\" shows \"1848\", which the facts do not give and the narrator does not say",
+        "the zone label \"1921\" shows \"1921\", which the facts do not give and the narrator does not say",
+        "the zone label \"2024\" shows \"2024\", which the facts do not give and the narrator does not say"
+      ]
+    },
+    "storyboard-beats-01": {
+      "attempts": [
+        {
+          "seconds": 381.6,
+          "load_s": 0.0,
+          "prompt_tokens": 2131,
+          "prompt_s": 249.3,
+          "answer_tokens": 425,
+          "answer_s": 131.5,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
     },
     "storyboard-beats-02": {
       "attempts": [
         {
-          "seconds": 620.4,
+          "seconds": 372.8,
           "load_s": 0.0,
-          "prompt_tokens": 2145,
-          "prompt_s": 334.5,
-          "answer_tokens": 774,
-          "answer_s": 284.9,
+          "prompt_tokens": 2322,
+          "prompt_s": 153.4,
+          "answer_tokens": 676,
+          "answer_s": 218.5,
           "done_reason": "stop"
         }
       ],
@@ -2212,90 +2131,54 @@
     "storyboard-beats-03": {
       "attempts": [
         {
-          "seconds": 594.4,
+          "seconds": 433.0,
           "load_s": 0.0,
-          "prompt_tokens": 2158,
-          "prompt_s": 336.7,
-          "answer_tokens": 696,
-          "answer_s": 256.9,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 273.0,
-          "load_s": 0.0,
-          "prompt_tokens": 2227,
-          "prompt_s": 14.4,
-          "answer_tokens": 696,
-          "answer_s": 258.4,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 268.2,
-          "load_s": 0.0,
-          "prompt_tokens": 2214,
-          "prompt_s": 5.2,
-          "answer_tokens": 696,
-          "answer_s": 262.9,
+          "prompt_tokens": 2248,
+          "prompt_s": 273.3,
+          "answer_tokens": 483,
+          "answer_s": 158.9,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "timing: beat S03-03 lasts 19 s but concept_diagram can hold about 18 s here; add items or split the beat"
-      ]
+      "problems": []
     },
     "storyboard-beats-04": {
       "attempts": [
         {
-          "seconds": 697.4,
+          "seconds": 453.7,
           "load_s": 0.0,
-          "prompt_tokens": 2419,
-          "prompt_s": 378.9,
-          "answer_tokens": 839,
-          "answer_s": 317.5,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 378.8,
-          "load_s": 0.0,
-          "prompt_tokens": 2512,
-          "prompt_s": 18.5,
-          "answer_tokens": 950,
-          "answer_s": 360.2,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 330.2,
-          "load_s": 0.0,
-          "prompt_tokens": 2463,
-          "prompt_s": 13.5,
-          "answer_tokens": 837,
-          "answer_s": 316.6,
+          "prompt_tokens": 2183,
+          "prompt_s": 271.8,
+          "answer_tokens": 542,
+          "answer_s": 181.0,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "timing: beat S04-09 lasts 17 s but thesis_card can hold about 14 s here; use a template with items or split the beat",
-        "timing: beat S04-11 lasts 20 s but concept_diagram can hold about 18 s here; add items or split the beat"
-      ]
+      "problems": []
+    },
+    "storyboard-beats-05": {
+      "attempts": [
+        {
+          "seconds": 549.1,
+          "load_s": 0.0,
+          "prompt_tokens": 2580,
+          "prompt_s": 319.1,
+          "answer_tokens": 668,
+          "answer_s": 229.2,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
     },
     "storyboard-beats-06": {
       "attempts": [
         {
-          "seconds": 641.9,
+          "seconds": 614.5,
           "load_s": 0.0,
-          "prompt_tokens": 2236,
-          "prompt_s": 348.7,
-          "answer_tokens": 757,
-          "answer_s": 292.2,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 326.0,
-          "load_s": 0.0,
-          "prompt_tokens": 2364,
-          "prompt_s": 25.0,
-          "answer_tokens": 782,
-          "answer_s": 301.0,
+          "prompt_tokens": 2662,
+          "prompt_s": 333.4,
+          "answer_tokens": 838,
+          "answer_s": 280.2,
           "done_reason": "stop"
         }
       ],
@@ -2304,144 +2187,26 @@
     "storyboard-beats-07": {
       "attempts": [
         {
-          "seconds": 531.4,
+          "seconds": 536.6,
           "load_s": 0.0,
-          "prompt_tokens": 1979,
-          "prompt_s": 302.3,
-          "answer_tokens": 620,
-          "answer_s": 228.0,
+          "prompt_tokens": 2538,
+          "prompt_s": 299.3,
+          "answer_tokens": 722,
+          "answer_s": 236.5,
           "done_reason": "stop"
         },
         {
-          "seconds": 281.2,
+          "seconds": 251.1,
           "load_s": 0.0,
-          "prompt_tokens": 2098,
-          "prompt_s": 22.6,
-          "answer_tokens": 690,
-          "answer_s": 258.6,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 255.5,
-          "load_s": 0.0,
-          "prompt_tokens": 2056,
-          "prompt_s": 12.4,
-          "answer_tokens": 654,
-          "answer_s": 243.0,
+          "prompt_tokens": 2591,
+          "prompt_s": 12.0,
+          "answer_tokens": 729,
+          "answer_s": 239.0,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "beat S07-03: timeline needs 2 to 6 items, not 1",
-        "timing: beat S07-05 lasts 13 s but concept_diagram can hold about 12 s here; add items or split the beat",
-        "timing: beat S07-08 lasts 17 s but bar_chart can hold about 12 s here; add items or split the beat"
-      ]
-    },
-    "storyboard-beats-08": {
-      "attempts": [
-        {
-          "seconds": 561.8,
-          "load_s": 0.0,
-          "prompt_tokens": 1981,
-          "prompt_s": 307.2,
-          "answer_tokens": 680,
-          "answer_s": 253.7,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 279.8,
-          "load_s": 0.0,
-          "prompt_tokens": 2061,
-          "prompt_s": 16.7,
-          "answer_tokens": 704,
-          "answer_s": 263.0,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 266.4,
-          "load_s": 0.0,
-          "prompt_tokens": 2027,
-          "prompt_s": 9.0,
-          "answer_tokens": 686,
-          "answer_s": 257.4,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": [
-        "beat S08-01: timeline needs 2 to 6 items, not 1",
-        "timing: beat S08-06 lasts 13 s but big_number can hold about 10 s here; use a template with items or split the beat"
-      ]
-    },
-    "storyboard-beats-09": {
-      "attempts": [
-        {
-          "seconds": 457.2,
-          "load_s": 0.0,
-          "prompt_tokens": 1753,
-          "prompt_s": 271.3,
-          "answer_tokens": 494,
-          "answer_s": 185.0,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 182.1,
-          "load_s": 0.0,
-          "prompt_tokens": 1838,
-          "prompt_s": 16.8,
-          "answer_tokens": 454,
-          "answer_s": 165.2,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 198.1,
-          "load_s": 0.0,
-          "prompt_tokens": 1809,
-          "prompt_s": 12.1,
-          "answer_tokens": 503,
-          "answer_s": 185.9,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": [
-        "beat S09-02 shows \"2\", which is not in the facts of its sentences",
-        "beat S09-02 shows \"3\", which is not in the facts of its sentences"
-      ]
-    },
-    "storyboard-beats-10": {
-      "attempts": [
-        {
-          "seconds": 284.8,
-          "load_s": 0.0,
-          "prompt_tokens": 1697,
-          "prompt_s": 155.5,
-          "answer_tokens": 351,
-          "answer_s": 128.3,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 128.2,
-          "load_s": 0.0,
-          "prompt_tokens": 1778,
-          "prompt_s": 16.5,
-          "answer_tokens": 308,
-          "answer_s": 111.7,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 144.5,
-          "load_s": 0.0,
-          "prompt_tokens": 1815,
-          "prompt_s": 19.9,
-          "answer_tokens": 350,
-          "answer_s": 124.6,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": [
-        "beat S10-01 shows \"300\", which is not in the facts of its sentences",
-        "timing: beat S10-03 lasts 19 s but role_triptych can hold about 18 s here; add items or split the beat"
-      ]
+      "problems": []
     }
   },
-  "model_seconds": 8718
+  "model_seconds": 5569
 }
