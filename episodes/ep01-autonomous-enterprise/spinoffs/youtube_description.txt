@@ -1,35 +1,28 @@
-Enterprise generative AI pilots show a 95 percent failure rate in producing measurable business value. Research from MIT's Project NANDA, RAND Corporation, and Gartner establishes a significant gap between vendor promises and actual ROI.
-While vendors pitch the autonomous enterprise, only 28 percent of AI use cases meet ROI expectations. This video examines the structural gap between automated risk and true autonomy.
+The gap between marketing labels and architectural reality creates massive financial and regulatory risks. This video establishes why enterprise AI initiatives often fail to produce measurable business value.
+Automated systems can flag and recommend, but human oversight remains a requirement for high-risk applications. The mismatch between promised autonomy and the necessity of human intervention drives significant liability.
 
 The full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous
 
 CHAPTERS (provisional; final times come from the finished video)
-0:00 The Failure Rate
-0:58 The Autonomy Gap
-2:22 The Philosophical Boundary
-3:52 The Economic Boundary
-6:31 Sponsor Slot
-6:32 The Regulatory Convergence
-7:55 Case Study: Zillow
-9:07 Case Study: Knight Capital
-10:21 The Autonomy Framework
-11:15 The Closing Movement
+0:00 The autonomy gap
+1:00 The marketing illusion
+1:59 Defining autonomy
+4:41 Risk vs uncertainty
+6:14 Regulatory boundaries
+7:56 Evaluating vendors
+9:26 The cost of silence
 
 SOURCES
-1. MIT Project NANDA, The GenAI Divide: State of AI in Business 2025 (2025) — based on 52 executive interviews, 153 senior-leader surveys, and analysis of 300+ public AI initiatives. https://www.gartner.com/peer-community/post/mits-nanda-report-state-ai-business-report-2025-finds-95-enterprise-ai-initiatives-have-delivered-zero-roi-buy-strategies [couldn't check (the site answered 403)]
-2. RAND Corporation, enterprise AI project outcomes analysis (2025). https://www.rand.org/pubs/research_reports/RRA2680-1.html [couldn't check (the site answered 403)]
-3. Gartner, survey of 782 infrastructure and operations leaders (April 2026). https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-says-artificial-intelligence-projects-in-infrastructure-and-operations-stall-ahead-of-meaningful-roi-returns [couldn't check (the site answered 403)]
-4. Gartner, predictions on generative and agentic AI project abandonment (2024–2026 forecasts). https://www.gartner.com/en/articles/genai-project-failure [couldn't check (the site answered 403)]
-5. BCG’s “10-20-70” framework attributing AI success primarily to people/process/culture rather than algorithms. https://www.bcg.com/featured-insights/the-leaders-guide-to-transforming-with-ai
-6. Boston Consulting Group, Build for the Future / The Widening AI Value Gap (2025), survey of 1,250 senior executives. https://media-publications.bcg.com/The-Widening-AI-Value-Gap-October-2025.pdf
-7. Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton Mifflin, 1921), Part III. Full text: Online Library of Liberty / Econlib (public domain). https://oll.libertyfund.org/titles/knight-risk-uncertainty-and-profit [couldn't check (the site answered 403)]
-8. John Stuart Mill, Principles of Political Economy (1848), Book V, Chapter XI, “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.” Full text: Online Library of Liberty / Econlib (public domain). https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed [couldn't check (the site answered 403)]
-9. Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human Oversight.” https://artificialintelligenceact.eu/article/14/
-10. Regulation (EU) 2024/1689, Article 99(4) — administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher, for breaches including high-risk provider/deployer obligations. https://artificialintelligenceact.eu/article/99/
-11. Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021); Bloomberg, “Zillow Shuts Down Home-Flipping Business After Racking Up Losses” (November 2, 2021) — reporting write-downs of up to ~$569 million and a ~25% workforce reduction. https://www.bloomberg.com/news/articles/2021-11-02/zillow-shuts-down-home-flipping-business-after-racking-up-losses [couldn't check (the site answered 403)]
-12. Rich Barton (Zillow Group CEO), public statement accompanying the Q3 2021 earnings disclosure, as reported by Bloomberg and CNN Business (November 2021). https://investors.zillowgroup.com/news-and-events/news/news-details/2021/Zillow-Group-Reports-Third-Quarter-2021-Financial-Results--Shares-Plan-to-Wind-Down-Zillow-Offers-Operations/default.aspx [couldn't check (the site answered 403)]
-13. Knight Capital Group, public trading loss disclosure (August 2, 2012); contemporaneous reporting including The New York Times DealBook and CBS News on the ~$440 million loss and ~$400 million emergency financing. https://archive.nytimes.com/dealbook.nytimes.com/2012/08/02/knight-capital-says-trading-mishap-cost-it-440-million/
-14. U.S. Securities and Exchange Commission, administrative proceeding against Knight Capital Americas LLC (October 16, 2013) — $12 million fine for violations of Rule 15c3-5 (market access controls). https://www.sec.gov/newsroom/press-releases/2013-222
+1. Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021); Bloomberg, “Zillow Shuts Down Home-Flipping Business After Racking Up Losses” (November 2, 2021), reporting write-downs of up to ~$569 million and a ~25% workforce reduction. https://www.bloomberg.com/news/articles/2021-11-02/zillow-shuts-down-home-flipping-business-after-racking-up-losses
+2. Rich Barton (Zillow Group CEO), public statement accompanying the Q3 2021 earnings disclosure, as reported by Bloomberg and CNN Business (November 2021). https://investors.zillowgroup.com/news-and-events/news/news-details/2021/Zillow-Group-Reports-Third-Quarter-2021-Financial-Results--Shares-Plan-to-Wind-Down-Zillow-Offers-Operations/default.aspx
+3. John Stuart Mill, Principles of Political Economy (1848), Book V, Chapter XI, “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.” Full text: Online Library of Liberty / Econlib (public domain). https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed
+4. Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton Mifflin, 1921), Part III. Full text: Online Library of Liberty / Econlib (public domain). https://oll.libertyfund.org/titles/knight-risk-uncertainty-and-profit
+5. Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human Oversight.” https://artificialintelligenceact.eu/article/14/
+6. Regulation (EU) 2024/1689, Article 14(2). https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng
+7. The application date for Annex III high-risk obligations was deferred from 2 August 2026 to 2 December 2027 by the Digital Omnibus on AI, Regulation (EU) 2026/1744, published in the Official Journal on 24 July 2026 and in force from 27 July 2026. https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force
+8. Regulation (EU) 2024/1689, Article 99(4), administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher, for breaches including high-risk provider/deployer obligations. https://artificialintelligenceact.eu/article/99/
+9. Regulation (EU) 2024/1689, Article 99(3), administrative fines of up to €35,000,000 or 7% of total worldwide annual turnover, whichever is higher, for violations of the Article 5 prohibited-practices list. https://artificialintelligenceact.eu/article/99/
+10. U.S. Securities and Exchange Commission, administrative proceeding against Knight Capital Americas LLC (October 16, 2013), $12 million fine for violations of Rule 15c3-5 (market access controls). https://www.sec.gov/newsroom/press-releases/2013-222
 
 CREDITS
 [CREDITS: filled at publish-prep from assets.csv]

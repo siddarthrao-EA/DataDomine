@@ -1,141 +1,127 @@
 {
   "episode_id": "dd-ep01",
-  "run_id": "20261002-095642-datadomine",
-  "created": "2026-10-02T14:16:41",
+  "run_id": "20261006-131136-datadomine",
+  "created": "2026-10-07T00:10:24",
   "canonical_url": "https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
   "ideas": [
     {
       "id": "I1",
-      "takeaway": "Enterprise AI pilots fail at a rate of 95 percent because the structural gap between marketing labels and architectural implementation is rarely addressed.",
+      "takeaway": "Enterprise AI pilots face a high failure rate, with research showing roughly 95% of generative AI initiatives fail to produce measurable business value.",
       "facts": [
         "F005"
       ],
       "analysis": [
-        "A004"
+        "A002"
+      ],
+      "linkedin_fit": 5,
+      "x_fit": 2
+    },
+    {
+      "id": "I2",
+      "takeaway": "The gap between the marketing label of autonomy and the actual architectural reality of a system creates economic risks that do not appear on vendor pitch decks.",
+      "facts": [
+        "F014"
+      ],
+      "analysis": [
+        "A011",
+        "A013",
+        "A018"
       ],
       "linkedin_fit": 5,
       "x_fit": 3
     },
     {
-      "id": "I2",
-      "takeaway": "A system that provides reasoning but requires human sign-off for action has epistemic agency but lacks the executive agency required for true autonomy.",
-      "facts": [
-        "F025",
-        "F026"
-      ],
-      "analysis": [
-        "A019",
-        "A020"
-      ],
-      "linkedin_fit": 4,
-      "x_fit": 5
-    },
-    {
       "id": "I3",
-      "takeaway": "Zillow's $304 million inventory write-down occurred because the company treated Knightian uncertainty as if it were calculable risk.",
+      "takeaway": "Approving an AI budget requires pricing two distinct factors: the labour-hours the system replaces and the residual risk that remains with a human.",
       "facts": [
-        "F074",
-        "F075",
-        "F079",
-        "F080",
-        "F081",
-        "F082"
+        "F017",
+        "F018"
       ],
       "analysis": [
-        "A075"
+        "A014"
       ],
       "linkedin_fit": 5,
       "x_fit": 4
     },
     {
       "id": "I4",
-      "takeaway": "Knight Capital's $440 million loss demonstrates the cost of an architecture where automated alerts exist but no structural checkpoint allows a human to halt a deployment.",
+      "takeaway": "A system that produces judgement but requires human sign-off for action provides epistemic value but fails to deliver labour-cost reduction.",
       "facts": [
-        "F088",
-        "F089",
-        "F095",
-        "F096"
-      ],
-      "analysis": [
-        "A076"
-      ],
-      "linkedin_fit": 5,
-      "x_fit": 4
-    },
-    {
-      "id": "I5",
-      "takeaway": "Effective AI architecture must distinguish between priceable risk, which can be automated, and uncertainty, which requires a human-oversight gate.",
-      "facts": [
-        "F036",
-        "F037",
-        "F042",
-        "F047"
+        "F016"
       ],
       "analysis": [
         "A028",
-        "A029",
-        "A040"
+        "A076"
       ],
       "linkedin_fit": 4,
       "x_fit": 5
     },
     {
-      "id": "I6",
-      "takeaway": "Procurement teams can expose vague vendor claims by asking for the specific point in the execution graph where the human-oversight boundary is enforced.",
+      "id": "I5",
+      "takeaway": "Drawing a human-oversight boundary too loosely allows uncertain, hard-to-reverse decisions to execute without an accountable human, creating unpriced liability.",
       "facts": [
-        "F064"
+        "F028",
+        "F030"
       ],
       "analysis": [
-        "A062",
-        "A063",
-        "A064"
-      ],
-      "linkedin_fit": 5,
-      "x_fit": 4
-    },
-    {
-      "id": "I7",
-      "takeaway": "Drawing a human-oversight boundary too loosely leaves liability unpriced, while drawing it too conservatively inflates costs by wasting human review on automatable risk.",
-      "facts": [
-        "F037",
-        "F039",
-        "F042"
-      ],
-      "analysis": [
-        "A058",
-        "A059",
-        "A060"
+        "A084",
+        "A085"
       ],
       "linkedin_fit": 5,
       "x_fit": 3
     },
     {
-      "id": "I8",
-      "takeaway": "The EU AI Act requires high-risk systems to be designed so that humans can understand limitations and intervene before harm occurs.",
+      "id": "I6",
+      "takeaway": "Zillow's $304 million inventory write-down in 2021 occurred because the company treated Knightian uncertainty as if it were measurable risk.",
       "facts": [
-        "F052",
-        "F053",
-        "F054"
+        "F030",
+        "F054",
+        "F056"
       ],
       "analysis": [
-        "A025"
+        "A104",
+        "A106",
+        "A108"
       ],
-      "linkedin_fit": 5,
-      "x_fit": 2
+      "linkedin_fit": 4,
+      "x_fit": 3
+    },
+    {
+      "id": "I7",
+      "takeaway": "A written risk policy can be silently bypassed by engineers or batch jobs, whereas a boundary enforced in the execution path requires deliberate re-architecting to change.",
+      "facts": [],
+      "analysis": [
+        "A061",
+        "A062",
+        "A063"
+      ],
+      "linkedin_fit": 3,
+      "x_fit": 5
+    },
+    {
+      "id": "I8",
+      "takeaway": "To expose vague vendor claims, RFPs should require stating the specific point in the codebase or execution graph where the distinction between priceable risk and uncertainty is enforced.",
+      "facts": [],
+      "analysis": [
+        "A089",
+        "A091"
+      ],
+      "linkedin_fit": 4,
+      "x_fit": 5
     }
   ],
   "picks": {
     "linkedin": [
+      "I5",
       "I1",
-      "I3",
-      "I4",
-      "I6"
+      "I2",
+      "I3"
     ],
     "x": [
-      "I2",
-      "I5",
-      "I3",
-      "I4"
+      "I4",
+      "I7",
+      "I8",
+      "I3"
     ]
   },
   "posts": [
@@ -143,76 +129,70 @@
       "id": "linkedin-01",
       "platform": "linkedin",
       "kind": "idea",
-      "idea": "I1",
+      "idea": "I5",
       "facts": [
-        "F005",
-        "A004"
+        "F028",
+        "F030"
       ],
       "analysis": [
-        "A004"
+        "A084",
+        "A085"
       ],
-      "text": "Enterprise generative AI pilots fail to produce measurable business value at a rate of 95 percent. (F005)\n\nThis failure rate is not a result of poor model quality. (A004) Instead, a structural gap exists between marketing labels and architectural implementation. (A004)\n\nWhen the definition of a system remains undefined, the gap between what is promised and what is built grows. (A004) This misalignment prevents pilots from moving into production-ready environments. (A004)\n\nDecision-makers must decide whether to continue funding pilots based on vendor labels or to mandate architectural definitions that bridge the gap between marketing and implementation. (A004)\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
+      "text": "A human-oversight boundary drawn too loosely allows uncertain, hard-to-reverse decisions to execute without an accountable human, creating unpriced liability.\n\nWhen you design an automated system, you must distinguish between risk and uncertainty. Risk involves known probability distributions. Uncertainty describes situations where no reliable probability distribution exists. \n\nIf your oversight boundary is too wide, the system may encounter these uncertain states and act autonomously. Because these decisions are often hard to reverse, the lack of a human backstop means the business is exposed to consequences it has not prepared for.\n\nLoose boundaries do not eliminate uncertainty. Instead, they transform it into an unowned and unpriced liability. The business carries the cost of the error, but the architecture has not factored that cost into the decision logic.\n\nYou must decide whether your current oversight thresholds are tight enough to catch decisions that the system cannot mathematically predict.\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
       "first_reply": null,
-      "words": 97,
-      "chars": 667
+      "words": 145,
+      "chars": 1015
     },
     {
       "id": "linkedin-02",
       "platform": "linkedin",
       "kind": "idea",
-      "idea": "I3",
+      "idea": "I1",
       "facts": [
-        "F079",
-        "F080",
-        "F081",
-        "F082"
+        "F005"
       ],
       "analysis": [
-        "A075"
+        "A002"
       ],
-      "text": "Zillow's $304 million inventory write-down occurred because the company treated Knightian uncertainty as if it were calculable risk. (A075)\n\nIn 2018, Zillow extended the Zestimate model to generate automatic cash offers to buy homes at scale. (F079) This model forecasted resale value three to six months forward. (F080)\n\nThe housing market experienced extraordinary volatility during this period. (F081) By November 2021, Zillow disclosed an approximately $304 million inventory write-down for Q3. (F082)\n\nWhen scaling automated systems, you must distinguish between measurable risk and fundamental uncertainty. (A075) The decision is whether your architecture can survive the volatility that models cannot predict.\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
+      "text": "Roughly 95% of enterprise generative AI pilots fail to produce measurable business value.\n\nThis failure rate is not a fringe result. Research from MIT’s Project NANDA shows that the vast majority of these initiatives do not translate into tangible economic outcomes for the organisation.\n\nWhen a pilot fails to move the needle on business metrics, the cost is not just the wasted compute or the software licences. The real cost is the opportunity cost of the engineering talent and the architectural momentum lost while chasing unproven models.\n\nDecision-makers must move beyond the initial excitement of a demonstration. You need to determine if your current AI strategy is built on a foundation of measurable utility or if it is simply an expensive experiment in technical capability.\n\nYour next decision is whether to continue funding pilots that lack clear architectural integration or to pivot towards systems designed for production-ready value.\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
       "first_reply": null,
-      "words": 100,
-      "chars": 716
+      "words": 148,
+      "chars": 951
     },
     {
       "id": "linkedin-03",
       "platform": "linkedin",
       "kind": "idea",
-      "idea": "I4",
+      "idea": "I2",
       "facts": [
-        "F088",
-        "F089",
-        "F095",
-        "F096"
+        "F014"
       ],
       "analysis": [
-        "A076"
+        "A011",
+        "A013",
+        "A018"
       ],
-      "text": "Automated alerts fail to prevent catastrophic losses if the architecture lacks a structural checkpoint for human intervention. F096. A076.\n\nKnight Capital recorded a pre-tax trading loss of approximately $440 million after an error caused its automated trading system to flood the market with unintended orders for roughly 45 minutes. F089. F088.\n\nBefore the market opened that morning, the systems generated automated alerts flagging problems. F095. However, these warnings were never escalated to a point where a human could halt the deployment before it went live. F096.\n\nThis represents a failure mode where an epistemic signal exists but the structural capacity for human intervention is missing. A076.\n\nThe decision for leadership is whether to invest in monitoring alone, or to build the architectural safeguards required to stop a deployment when those monitors trigger.\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
+      "text": "The gap between marketing labels for autonomy and the actual architectural reality of a system creates economic risks that do not appear on vendor pitch decks.\n\nVendors frequently use terms such as “Autonomous agents,” “Autonomous workflows,” and “The Autonomous Enterprise” to describe their offerings.\n\nThis gap between the label and the reality is not merely cosmetic.\n\nWhen the architecture does not support the promised level of autonomy, the resulting errors are architecture failures.\n\nThese failures carry financial consequences that are absent from vendor presentations.\n\nBecause these risks matter economically, the gap between what is sold and what is built must be assessed through the lens of system design.\n\nYou must decide whether to prioritise the vendor's definition of autonomy or to audit the underlying architecture before committing capital.\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
       "first_reply": null,
-      "words": 132,
-      "chars": 878
+      "words": 128,
+      "chars": 862
     },
     {
       "id": "linkedin-04",
       "platform": "linkedin",
       "kind": "idea",
-      "idea": "I6",
+      "idea": "I3",
       "facts": [
-        "A062",
-        "A063",
-        "A064"
+        "F017",
+        "F018"
       ],
       "analysis": [
-        "A062",
-        "A063",
-        "A064"
+        "A014"
       ],
-      "text": "Procurement teams can expose vague vendor claims by asking for the specific point in the execution graph where the human-oversight boundary is enforced.\n\nVague promises about AI autonomy often mask significant operational risks. When a vendor claims a system is autonomous, the distinction between statistical risk and true uncertainty is often left undefined. This lack of clarity creates liability gaps for the enterprise.\n\nTo mitigate this, the Request for Proposal (RFP) should require more than just a policy document. It must identify the specific point in the codebase or execution graph where the distinction between automated processing and human judgement is enforced. \n\nWriting specific language into the RFP ensures that vague answers become conspicuous. For every decision category, the vendor must state if the decision is treated as a statistically priceable risk or as uncertainty requiring human intervention. \n\nThe decision for the procurement lead is to move beyond high-level service level agreements and demand technical proof of where the human-in-the-loop actually sits within the system architecture.\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
+      "text": "Approving an AI budget requires pricing two distinct factors: the labour-hours the system replaces and the residual risk that remains with a human.\n\nWhen you evaluate a proposal for a new AI system, the first calculation is the direct cost reduction. You must determine how many labour-hours the system replaces and the resulting impact on your operational expenditure. This is the most visible part of the economic equation.\n\nThe second calculation is often more complex. You must price the residual risk that remains with a human. Even when a system automates a task, a person remains responsible for the output and the consequences of any errors. This risk carries its own economic weight, including potential liability and the cost of oversight.\n\nAn AI budget is not just a software procurement cost. It is a decision on how to reallocate your human capital and how much risk you are willing to carry on your balance sheet. You must decide if the labour savings justify the cost of managing the remaining human responsibility.\n\nThe full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
       "first_reply": null,
-      "words": 166,
-      "chars": 1124
+      "words": 171,
+      "chars": 1030
     },
     {
       "id": "linkedin-video",
@@ -220,91 +200,85 @@
       "kind": "video",
       "idea": null,
       "facts": [
-        "F005",
-        "F010",
-        "F012",
-        "F075",
-        "F076"
+        "F056"
       ],
-      "analysis": [],
-      "text": "Enterprise AI initiatives frequently fail to deliver promised business value (F005, F010, F012).\n\nResearch from MIT’s Project NANDA shows that roughly 95 percent of enterprise generative AI pilots failed to produce measurable business value (F005). The RAND Corporation found that roughly 80 percent of enterprise AI projects fail to deliver promised value (F010). Gartner reported that only 28 percent of AI use cases fully succeed and meet ROI expectations (F012).\n\nFor the Principal, these figures represent a significant risk to capital allocation. While common causes of failure include poor data quality and infrastructure gaps (F075, F076), the scale of these failures suggests that the gap between technical implementation and business objectives remains wide.\n\nThe full video: [VIDEO URL]",
+      "analysis": [
+        "A104",
+        "A111",
+        "A112",
+        "A113",
+        "A114",
+        "A115"
+      ],
+      "text": "This video establishes how the gap between the marketing of autonomous AI and its architectural reality creates significant financial and regulatory risks.\n\nIn 2021, Zillow disclosed a $304 million inventory write-down after its automated home-buying model failed to account for market uncertainty. This was not a failure of the algorithm, but a failure to define where automated action ends and human oversight begins.\n\nFor those signing off on production systems, the architecture of autonomy is an economic decision. When the boundary between a model's prediction and human judgement is ignored, the cost is not eliminated. It is simply deferred to a later date, where it may be discovered by an auditor, a board of directors, or a regulator.\n\nThe full video: [VIDEO URL]",
       "first_reply": null,
-      "words": 113,
-      "chars": 768
+      "words": 118,
+      "chars": 745
     },
     {
       "id": "x-01",
       "platform": "x",
       "kind": "idea",
-      "idea": "I2",
+      "idea": "I4",
       "facts": [
-        "F025",
-        "F026"
+        "F016"
       ],
       "analysis": [
-        "A019",
-        "A020"
+        "A028",
+        "A076"
       ],
-      "text": "A system that reasons over uncertainty but requires human sign-off lacks executive agency. It possesses epistemic agency, but cannot commit to acting on its judgement. This distinction is more precise than asking if a human or AI does the work.",
+      "text": "A system that flags, scores, or recommends provides epistemic value. However, if a human must still approve, override, or sign off on every action, the system lacks executive agency and fails to deliver labour-cost reduction.",
       "first_reply": "The full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
-      "words": 40,
-      "chars": 244
+      "words": 35,
+      "chars": 225
     },
     {
       "id": "x-02",
       "platform": "x",
       "kind": "idea",
-      "idea": "I5",
-      "facts": [
-        "F036",
-        "F037",
-        "F042",
-        "F047"
-      ],
+      "idea": "I7",
+      "facts": [],
       "analysis": [
-        "A028",
-        "A040"
+        "A061",
+        "A062",
+        "A063"
       ],
-      "text": "AI architecture must distinguish between risk and uncertainty. Risk involves knowable probabilities that a model can price. Uncertainty lacks a reliable distribution. A human-oversight gate must trigger when a decision cannot be reduced to a score.",
+      "text": "A written risk policy can be silently bypassed by engineers or batch jobs. A boundary enforced in the execution path requires deliberate re-architecting to change. Architecture is the difference between a suggestion and a constraint.",
       "first_reply": "The full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
-      "words": 36,
-      "chars": 248
+      "words": 35,
+      "chars": 233
     },
     {
       "id": "x-03",
       "platform": "x",
       "kind": "idea",
-      "idea": "I3",
-      "facts": [
-        "F080",
-        "F081",
-        "F082"
-      ],
+      "idea": "I8",
+      "facts": [],
       "analysis": [
-        "A075"
+        "A089",
+        "A091"
       ],
-      "text": "Zillow's $304 million inventory write-down in 2021 happened because the Zestimate model treated Knightian uncertainty as if it were calculable risk. Forecasting resale value three to six months forward failed during market volatility.",
+      "text": "To expose vague vendor claims, include a requirement in the RFP to identify the specific point in the codebase or execution graph where the distinction between priceable risk and uncertainty is enforced. This makes vague answers conspicuous.",
       "first_reply": "The full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
-      "words": 33,
-      "chars": 234
+      "words": 37,
+      "chars": 241
     },
     {
       "id": "x-04",
       "platform": "x",
       "kind": "idea",
-      "idea": "I4",
+      "idea": "I3",
       "facts": [
-        "F089",
-        "F095",
-        "F096"
+        "F017",
+        "F018"
       ],
       "analysis": [
-        "A076"
+        "A014"
       ],
-      "text": "Knight Capital lost $440 million because automated alerts flagged errors before the market opened, but no structural checkpoint allowed a human to halt the deployment. An epistemic signal is useless without a mechanism for intervention.",
+      "text": "Approving an AI budget involves pricing two different things: the labour-hours the system replaces and the residual risk that remains with a human.",
       "first_reply": "The full essay: https://raosiddharth.substack.com/p/what-it-means-to-have-an-autonomous",
-      "words": 35,
-      "chars": 236
+      "words": 23,
+      "chars": 147
     },
     {
       "id": "x-video",
@@ -312,239 +286,159 @@
       "kind": "video",
       "idea": null,
       "facts": [
-        "F005",
-        "F010",
-        "F012"
+        "F050",
+        "F056"
       ],
-      "analysis": [],
-      "text": "MIT’s Project NANDA found 95 percent of enterprise generative AI pilots failed to produce measurable business value. RAND Corporation found 80 percent of enterprise AI projects fail to deliver promised value. Gartner found only 28 percent succeed.",
+      "analysis": [
+        "A098",
+        "A099",
+        "A111",
+        "A112"
+      ],
+      "text": "Zillow's $304 million write-down in 2021 shows the cost of ignoring the boundary between automated action and human oversight. When autonomy is treated as a marketing label rather than an architectural decision, the cost is simply deferred.",
       "first_reply": "The full video: [VIDEO URL]",
       "words": 37,
-      "chars": 247
+      "chars": 240
     }
+  ],
+  "untouched_parts": [
+    "Mill: where autonomy has to be bounded",
+    "The price of getting it wrong",
+    "The Convergence",
+    "A note from the author."
   ],
   "blog": {
     "plan": {
-      "title": "The Autonomy Gap. Why enterprise AI pilots fail to deliver value.",
-      "deck": "The failure of enterprise AI initiatives often stems from a structural gap between the marketing label of autonomy and the actual architectural implementation of decision-making boundaries.",
+      "argument": "The failure of enterprise AI initiatives often stems from a structural gap between the marketing label of autonomy and the architectural reality, which can be resolved by using economic and philosophical principles to define the boundary between automatable risk and unpriceable uncertainty.",
+      "title": "The Autonomy Gap. Why enterprise AI fails to deliver value.",
+      "deck": "Many AI pilots fail to produce measurable business value because the term 'autonomous' is used to describe well-instrumented automation. Resolving this requires a precise architectural boundary between priceable risk and unpriceable uncertainty.",
       "sections": [
         {
-          "heading": "The value gap",
-          "purpose": "To establish the scale of AI pilot failure using multiple research sources.",
-          "words": 200,
+          "heading": "The illusion of autonomy",
+          "purpose": "To establish the scale of AI failure and the linguistic confusion driving it.",
+          "paragraphs": 2,
           "facts": [
-            "F002",
-            "F003",
-            "F004",
             "F005",
-            "F006",
-            "F007",
-            "F008",
-            "F009",
-            "F010",
-            "F011",
-            "F012"
+            "F014"
           ],
           "analysis": [
-            "A001",
             "A002",
-            "A003",
-            "A004"
-          ]
-        },
-        {
-          "heading": "Defining autonomy",
-          "purpose": "To contrast vendor marketing with Kantian philosophical requirements.",
-          "words": 250,
-          "facts": [
-            "F013",
-            "F014",
-            "F015",
-            "F016",
-            "F017",
-            "F018",
-            "F019",
-            "F020",
-            "F021",
-            "F022",
-            "F023",
-            "F024",
-            "F025",
-            "F026"
-          ],
-          "analysis": [
-            "A005",
             "A006",
             "A007",
-            "A015",
-            "A016",
-            "A017",
-            "A018",
-            "A019",
-            "A020",
-            "A021",
-            "A022"
-          ]
+            "A010"
+          ],
+          "words": 130
         },
         {
-          "heading": "Risk versus uncertainty",
-          "purpose": "To introduce the economic boundary for decision-making using Mill and Knight.",
-          "words": 250,
+          "heading": "The economic cost of mislabeling",
+          "purpose": "To explain how incorrect definitions of autonomy lead to financial errors in budgeting and liability.",
+          "paragraphs": 3,
           "facts": [
-            "F027",
-            "F028",
-            "F029",
-            "F030",
-            "F031",
-            "F032",
-            "F033",
-            "F034",
-            "F035",
-            "F036",
-            "F037",
-            "F038",
-            "F039",
-            "F040",
-            "F041",
-            "F042",
-            "F043",
-            "F044",
-            "F045",
-            "F046",
-            "F047",
-            "F048",
-            "F049"
+            "F017",
+            "F018"
           ],
           "analysis": [
-            "A023",
-            "A024",
-            "A025",
-            "A026",
-            "A027",
-            "A028",
-            "A029",
-            "A030",
-            "A031"
-          ]
-        },
-        {
-          "heading": "The cost of misaligned boundaries",
-          "purpose": "To illustrate the consequences of boundary errors through Zillow and Knight Capital.",
-          "words": 250,
-          "facts": [
-            "F077",
-            "F078",
-            "F079",
-            "F080",
-            "F081",
-            "F082",
-            "F083",
-            "F084",
-            "F085",
-            "F087",
-            "F088",
-            "F089",
-            "F090",
-            "F091",
-            "F092",
-            "F093",
-            "F094",
-            "F095",
-            "F096"
+            "A011",
+            "A012",
+            "A014",
+            "A015"
           ],
-          "analysis": [
-            "A073",
-            "A074",
-            "A075",
-            "A076",
-            "A077"
-          ]
+          "words": 195
         },
         {
-          "heading": "An architectural framework",
-          "purpose": "To provide a three-question framework for evaluating AI systems.",
-          "words": 150,
+          "heading": "Defining the boundary",
+          "purpose": "To introduce the philosophical and economic frameworks for identifying true autonomy.",
+          "paragraphs": 4,
           "facts": [
-            "F019",
-            "F020",
+            "F016",
             "F021",
-            "F023",
-            "F025",
-            "F026",
-            "F035",
-            "F036",
-            "F037",
-            "F042"
+            "F029",
+            "F030"
           ],
           "analysis": [
-            "A045",
-            "A046",
-            "A047",
-            "A048",
-            "A049",
-            "A050",
-            "A051",
-            "A052",
-            "A053",
-            "A054",
-            "A055",
-            "A056",
-            "A057",
-            "A058",
-            "A059",
-            "A060",
-            "A061",
-            "A062",
-            "A063",
-            "A064",
+            "A021",
+            "A022",
+            "A027",
+            "A028"
+          ],
+          "words": 260
+        },
+        {
+          "heading": "Case study: Zillow",
+          "purpose": "To demonstrate the consequence of treating uncertainty as risk.",
+          "paragraphs": 3,
+          "facts": [
+            "F050",
+            "F054",
+            "F056",
+            "F060"
+          ],
+          "analysis": [
+            "A104",
+            "A106",
+            "A108",
+            "A110"
+          ],
+          "words": 195
+        },
+        {
+          "heading": "Architecting for certainty",
+          "purpose": "To provide a practical framework for evaluating vendor claims during procurement.",
+          "paragraphs": 3,
+          "facts": [
+            "F029",
+            "F030"
+          ],
+          "analysis": [
             "A065",
-            "A066"
-          ]
+            "A066",
+            "A070",
+            "A074"
+          ],
+          "words": 195
         }
       ],
       "stats": [
         {
           "number": "95%",
-          "label": "Enterprise generative AI pilots that failed to produce measurable business value",
+          "label": "of enterprise generative AI pilots that failed to produce measurable value",
           "fact": "F005"
         },
         {
-          "number": "80%",
-          "label": "Enterprise AI projects that fail to deliver promised business value",
-          "fact": "F010"
+          "number": "€35 million",
+          "label": "maximum fine for prohibited practices under the EU AI Act",
+          "fact": "F038"
         },
         {
-          "number": "28%",
-          "label": "AI use cases that fully succeed and meet ROI expectations",
-          "fact": "F012"
+          "number": "$440 million",
+          "label": "pre-tax trading loss recorded by Knight Capital",
+          "fact": "F063"
         }
       ],
       "stats_after": 1,
-      "finding_after": 2,
-      "figure_after": 3,
+      "finding_after": 3,
+      "figure_after": 5,
       "finding": {
-        "text": "The gap between the label of autonomy and the actual implementation of decision-making boundaries has significant economic consequences.",
-        "source_label": "Analysis",
-        "fact": "A009"
+        "text": "Roughly 95% of enterprise generative AI pilots failed to produce measurable business value.",
+        "source_label": "MIT's Project NANDA, 2025",
+        "fact": "F005",
+        "omit": "F005 has no source"
       },
       "action": {
-        "header": "Evaluate your AI procurement",
-        "words": 100,
-        "facts": [
-          "F063",
-          "F064"
-        ],
+        "header": "The Procurement Framework",
+        "paragraphs": 2,
+        "facts": [],
         "analysis": [
-          "A062",
-          "A063",
-          "A064",
-          "A065",
-          "A066"
-        ]
+          "A068",
+          "A069",
+          "A089",
+          "A091"
+        ],
+        "words": 130
       },
       "figure": {
-        "label": "The Autonomy Boundary Framework",
-        "describes": "A flowchart showing the three decision gates: Reasoning (Kant), Action (Kant), and Risk vs Uncertainty (Knight)."
+        "label": "The Autonomy Decision Matrix",
+        "describes": "A flowchart showing the three questions to distinguish between automation, epistemic agency, and true executive autonomy."
       }
     },
     "parts": [
@@ -552,39 +446,23 @@
         "n": 1,
         "paragraphs": [
           {
-            "text": "Enterprise generative AI pilots are failing to deliver measurable business value at scale. Researchers at MIT’s Project NANDA examined more than 300 enterprise generative AI initiatives in 2025, interviewing 52 executives and surveying 153 senior leaders across industries. Their findings show that roughly 95 percent of these pilots failed to produce measurable business value.",
+            "text": "MIT’s Project NANDA found that roughly 95% of enterprise generative AI pilots failed to produce measurable business value. This is not a fringe result. You are likely seeing this pattern in your own budget allocations, where high expectations meet stagnant returns.",
             "facts": [
-              "F002",
-              "F003",
-              "F004",
               "F005"
-            ],
-            "analysis": [
-              "A001"
-            ]
-          },
-          {
-            "text": "Other research confirms this trend, though the specific figures vary. In 2025, Boston Consulting Group reported that around 60 percent of companies saw hardly any material value from AI investments, while 74 percent showed no tangible value. A RAND Corporation analysis from 2025 found that roughly 80 percent of enterprise AI projects fail to deliver promised business value. Most recently, in April 2026, Gartner surveyed infrastructure and operations leaders and found that only 28 percent of AI use cases fully succeed and meet ROI expectations.",
-            "facts": [
-              "F006",
-              "F007",
-              "F008",
-              "F009",
-              "F010",
-              "F011",
-              "F012"
             ],
             "analysis": [
               "A002"
             ]
           },
           {
-            "text": "The disagreement between these different percentages is informative. It suggests that the failure is structural rather than a single measurable bug. A specific structural cause exists that has little to do with model quality and everything to do with an undefined word.",
-            "facts": [],
+            "text": "The failure stems from a structural gap that has nothing to do with model quality. Every enterprise AI vendor's pitch deck uses the word autonomous, but they use it to describe well-instrumented automation. When you ask your vendor for an autonomous agent, you are often just buying a more complex version of a standard workflow.",
+            "facts": [
+              "F014"
+            ],
             "analysis": [
-              "A002",
-              "A003",
-              "A004"
+              "A006",
+              "A007",
+              "A010"
             ]
           }
         ]
@@ -593,53 +471,29 @@
         "n": 2,
         "paragraphs": [
           {
-            "text": "The word is autonomous. Every enterprise AI vendor pitch deck uses the term. It appears in the form of autonomous agents, autonomous workflows, and the autonomous enterprise. This language reaches the highest levels of the organisation, appearing in board decks, in RFPs, and in line items signed by CFOs.",
-            "facts": [
-              "F013",
-              "F014",
-              "F015",
-              "F016"
-            ],
-            "analysis": []
+            "text": "The gap between the marketing label and the architectural reality is not cosmetic. When you ask a vendor for an autonomous agent, you are often buying a more complex version of automation that lacks true independence. This mismatch creates a structural error in how value is calculated.",
+            "facts": [],
+            "analysis": [
+              "A011",
+              "A015"
+            ]
           },
           {
-            "text": "However, a distinction exists between what these systems actually do and what the label implies. Most systems can flag, score, recommend, draft, and rank. In these workflows, a human still approves, overrides, and signs. When asked what a system can decide without a human, the honest answer shows the claim of autonomy collapses. The word autonomous is often used to describe well-instrumented automation.",
+            "text": "Approving an AI budget involves pricing two distinct variables. The first thing priced is how many labour-hours the system replaces. The second thing priced is how much residual risk remains with a human.",
             "facts": [
               "F017",
               "F018"
             ],
             "analysis": [
-              "A005",
-              "A007"
+              "A014"
             ]
           },
           {
-            "text": "To understand the gap, one can look to Immanuel Kant, who wrote Groundwork of the Metaphysics of Morals in 1785. For Kant, autonomy requires two components. The first is self-legislation through reason, where an agent generates its own governing principle by reasoning about a situation rather than executing a pre-written rule. The second is that the agent must act on that self-generated principle. In this sense, autonomy requires both judgement and committed action.",
-            "facts": [
-              "F019",
-              "F020",
-              "F021",
-              "F022",
-              "F023",
-              "F024"
-            ],
-            "analysis": []
-          },
-          {
-            "text": "Modern AI often meets the first bar but fails the second. A model that ingests a contract, reasons over ambiguous clauses, and produces a risk score with a confidence interval is performing reasoning under uncertainty. Such a system has epistemic agency, meaning it can reason, but it lacks executive agency because it cannot commit to acting on its judgement. If a human must approve a risk score before an action occurs, the system stops one step short of the Kantian requirement. The objection is not to the system itself, but to the label. Mapping these requirements onto modern AI provides a more precise distinction than asking if the work is done by AI or a human.",
-            "facts": [
-              "F025",
-              "F026"
-            ],
+            "text": "Getting the definition of autonomy wrong results in incorrect numbers for both labour replacement and residual risk. You are paying to close the gap between the label and reality without knowing it. This mislabelling leads to fundamental errors in budgeting and liability.",
+            "facts": [],
             "analysis": [
-              "A015",
-              "A016",
-              "A017",
-              "A018",
-              "A019",
-              "A020",
-              "A021",
-              "A022"
+              "A012",
+              "A015"
             ]
           }
         ]
@@ -648,40 +502,39 @@
         "n": 3,
         "paragraphs": [
           {
-            "text": "The transition from reasoning to execution requires a clear boundary for intervention. In 1848, John Stuart Mill addressed this in the Principles of Political Economy. In Chapter XI, titled “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle”, Mill examined when a government should intervene in the actions of individuals. In an enterprise, this actor is often a regulator or an internal risk function. Mill argued that a competent adult making free choices is the best judge of their own interest. However, he identified extraordinary situations where this presumption of self-judgement breaks down, making intervention the reasonable default. This occurs when the affected party cannot adequately judge or protect their own interest in a transaction.",
+            "text": "To resolve this gap, you must distinguish between risk and uncertainty. Risk describes a situation where you can estimate a probability distribution over possible outcomes. Uncertainty describes situations where no such reliable probability distribution exists.",
             "facts": [
-              "F027",
-              "F028",
               "F029",
-              "F030",
-              "F031",
-              "F032",
-              "F033",
-              "F034"
+              "F030"
             ],
             "analysis": []
           },
           {
-            "text": "While Mill defines the legitimacy of intervention, Frank Knight provides the economic framework for where that intervention must occur. In his 1921 book, Risk, Uncertainty, and Profit, Knight separates risk from uncertainty. Risk involves a knowable probability distribution. Because risk is measurable, it is insurable, priceable, and automatable. A risk decision can be handed to a statistical model or a confidence threshold. Uncertainty, however, describes situations with no reliable probability distribution, such as genuinely novel circumstances. Knight argued that profit exists because someone must bear this uncertainty. If uncertainty could be priced like risk, competition would eliminate profit. An AI system's confidence score converts a decision into calculable risk, but a judgement call with no clean precedent, where the downside is large and hard to reverse, remains uncertainty. The architectural gate is the system correctly identifying where risk ends and uncertainty begins.",
+            "text": "True autonomy requires more than just a system that can flag, score, recommend, or rank information. For Kant, autonomy is not simply acting without being told what to do. It requires two specific components to be present simultaneously.",
             "facts": [
-              "F035",
-              "F036",
-              "F037",
-              "F038",
-              "F039",
-              "F040",
-              "F041",
-              "F042",
-              "F043",
-              "F044",
-              "F045",
-              "F046",
-              "F047",
-              "F048",
-              "F049"
+              "F016"
             ],
             "analysis": [
-              "A026"
+              "A021",
+              "A022"
+            ]
+          },
+          {
+            "text": "The first component is the ability to generate a principle or judgement. The second component is the agent acting on that self-generated principle. If a human must approve an AI's judgement before it becomes an action, the system fails the second requirement.",
+            "facts": [
+              "F021"
+            ],
+            "analysis": [
+              "A027"
+            ]
+          },
+          {
+            "text": "When you ask a vendor for an autonomous solution, check if they are actually selling epistemic agency. Such a system can process information, but it lacks executive agency because it cannot commit to acting on its own judgement. You are paying for a tool that still requires a human to approve, override, and sign off on every decision.",
+            "facts": [
+              "F016"
+            ],
+            "analysis": [
+              "A028"
             ]
           }
         ]
@@ -690,44 +543,31 @@
         "n": 4,
         "paragraphs": [
           {
-            "text": "Zillow provides a clear example of the consequences of miscalculating these boundaries. For years, the Zestimate algorithm functioned as a reasonably reliable valuation tool. It was a risk-type problem because it was built on a large historical dataset of comparable sales. In 2018, Zillow extended this model to generate automatic cash offers to buy homes at scale. This new model forecasted resale value three to six months forward. However, the housing market experienced extraordinary volatility during this period. The forward-looking forecast under those conditions was Knightian uncertainty, not risk. Zillow's failure was caused by treating uncertainty as if it were risk at scale. By November 2021, Zillow disclosed an approximately $304 million inventory write-down for Q3. Bloomberg reported total expected write-downs of up to approximately $569 million. This resulted in a approximately 25% reduction in company-wide headcount. CEO Rich Barton stated that the unpredictability in forecasting home prices far exceeds what they anticipated.",
+            "text": "In 2021, Zillow Offers attempted to automate the home buying process. The system used a model to forecast resale values three to six months into the future during a period of extraordinary housing market volatility. This approach treated Knightian uncertainty as if it were manageable risk. Because the model could not account for these unpredictable shifts, the business faced a massive failure in judgement.",
             "facts": [
-              "F077",
-              "F078",
-              "F079",
-              "F080",
-              "F081",
-              "F082",
-              "F083",
-              "F084",
-              "F085",
-              "A073",
-              "A074",
-              "A075"
+              "F050",
+              "F054"
             ],
             "analysis": [
-              "A073",
-              "A074",
-              "A075"
+              "A104",
+              "A106"
             ]
           },
           {
-            "text": "Knight Capital demonstrates a different failure mode. On August 1, 2012, a software deployment error caused an automated trading system to flood the market with unintended orders for roughly 45 minutes. Knight Capital recorded a pre-tax trading loss of approximately $440 million by the time the error was unwound. This loss was more than the company's prior quarter's total revenue. The SEC's findings noted that Knight's systems generated automated alerts flagging problems before the market opened that morning. These automated warnings were never escalated to a point where a human could halt the deployment before it went live. This represents a Kantian failure mode where an epistemic signal exists but a structural checkpoint for human intervention is missing. Knight Capital secured roughly $400 million in emergency financing within days to avoid collapse and was acquired within months of the error. In October 2013, the SEC fined Knight Capital $12 million for violating market-access control requirements. These two cases demonstrate both halves of the framework.",
+            "text": "The financial consequences were immediate. Zillow disclosed a write-down of approximately $304 million in its Q3 2021 results. Rich Barton noted that the unpredictability in forecasting home prices far exceeded the company's initial anticipations. This statement describes a system that treated unpriceable uncertainty as risk at scale until a nine-figure loss occurred.",
             "facts": [
-              "F087",
-              "F088",
-              "F089",
-              "F090",
-              "F091",
-              "F092",
-              "F093",
-              "F094",
-              "F095",
-              "F096"
+              "F056",
+              "F060"
             ],
             "analysis": [
-              "A076",
-              "A077"
+              "A108"
+            ]
+          },
+          {
+            "text": "An epistemic signal of this volatility existed, but the structural executive checkpoint required to stop capital movement was missing. When you design or sign off on these systems, you must ensure that the architecture can distinguish between what is known and what is fundamentally unknowable. If you cannot price the uncertainty, you cannot safely automate the decision.",
+            "facts": [],
+            "analysis": [
+              "A110"
             ]
           }
         ]
@@ -736,61 +576,30 @@
         "n": 5,
         "paragraphs": [
           {
-            "text": "The Kant-Mill-Knight stack can be converted into a usable framework for evaluating vendor claims or internal architectures. This framework consists of three specific questions to be asked in order.",
+            "text": "You can use the vocabulary provided by Kant, Mill, and Knight to move past marketing labels during procurement. Instead of accepting a claim of autonomy, ask your vendor to define the architectural boundary where a decision stops being priceable and requires a human. This forces a distinction between risk, which has a knowable probability distribution, and uncertainty, which has no reliable distribution.",
             "facts": [
-              "A046",
-              "A047"
+              "F029",
+              "F030"
             ],
             "analysis": [
-              "A046",
-              "A047"
+              "A065",
+              "A066"
             ]
           },
           {
-            "text": "The first question is whether the system reasons under genuine uncertainty or executes a fixed rule. If a vendor's AI decision is actually a rules engine with a machine-learning label, it is automation rather than autonomy. Automation should be priced and evaluated as automation, as it is usually far cheaper than what 'AI-powered' pricing implies.",
+            "text": "The first question is whether the system reasons under genuine uncertainty or simply executes a fixed rule. If the system cannot model the lack of a probability distribution, it is not managing uncertainty. It is merely operating within a narrow, pre-defined automation loop.",
             "facts": [
-              "A048",
-              "A049",
-              "A050",
-              "A051"
+              "F030"
             ],
             "analysis": [
-              "A048",
-              "A049",
-              "A050",
-              "A051"
+              "A070"
             ]
           },
           {
-            "text": "The second question is whether the system acts or if a human commits the action. This is the Kantian test. A system that produces judgment but requires human sign-off before action has epistemic value but has not delivered the labour-cost reduction implied by 'autonomous'. In such systems, savings are found in judgment-formation speed rather than headcount.",
-            "facts": [
-              "A052",
-              "A053",
-              "A054",
-              "A055"
-            ],
+            "text": "The second question concerns the execution of the decision. You must determine if the system acts independently or if a human must commit the action. A system that acts without a structural checkpoint for unpriceable uncertainty is a liability, not an asset.",
+            "facts": [],
             "analysis": [
-              "A052",
-              "A053",
-              "A054",
-              "A055"
-            ]
-          },
-          {
-            "text": "The third question is whether the human-oversight boundary is drawn at the risk/uncertainty line or elsewhere. This is the Knight test. A boundary drawn too conservatively gates decisions that are priceable risk, which inflates costs by paying for unnecessary human-review hours. A boundary drawn too loosely allows uncertain, hard-to-reverse decisions to execute without a human backstop, leaving liability unpriced and unowned on the balance sheet. Both mistakes cost real money but do not appear as line items until it is too late to be cost-effective.",
-            "facts": [
-              "A056",
-              "A057",
-              "A058",
-              "A059",
-              "A060"
-            ],
-            "analysis": [
-              "A056",
-              "A057",
-              "A058",
-              "A059",
-              "A060"
+              "A074"
             ]
           }
         ]
@@ -799,315 +608,134 @@
         "n": 6,
         "paragraphs": [
           {
-            "text": "You can test a vendor's architectural maturity during the procurement process. Instead of accepting vague claims of autonomy, write specific language into the RFP to make omissions conspicuous. For every decision category, ask the vendor to state if the decision is treated as statistically priceable risk or uncertainty requiring human judgement. Do not settle for a policy document. Require them to identify the specific point in the codebase or execution graph where that distinction is enforced.",
+            "text": "The Kant-Mill-Knight stack provides a practical method for evaluating vendor claims or proposed architectures. You should apply three specific questions in a strict order to determine if a system is truly autonomous or merely automated. This sequence moves from the philosophical basis of the decision to the economic reality of the risk and finally to the technical enforcement of the boundary.",
             "facts": [],
             "analysis": [
-              "A062",
-              "A063",
-              "A064"
+              "A068",
+              "A069"
             ]
           },
           {
-            "text": "Vendors will either provide a technical answer or reveal that the distinction was never deliberately made. Both outcomes are useful and cost nothing to ask for. Use this clarity to decide whether the system's boundaries align with your economic requirements.",
+            "text": "When drafting a RFP, write the third question using precise language to make vague answers conspicuous. Ask your vendor to identify the specific point in the codebase or the execution graph where the distinction between priceable risk and unpriceable uncertainty is enforced. This ensures you are not paying for a system that lacks a structural checkpoint for high-stakes decisions.",
             "facts": [],
             "analysis": [
-              "A065",
-              "A066"
+              "A089",
+              "A091"
             ]
           }
         ]
       }
     ],
-    "words": 1399,
+    "words": 831,
     "sources": [
-      1,
-      2,
-      3,
-      4,
-      5,
+      9,
+      16,
       6,
       14,
-      15,
-      16,
-      17
+      15
     ],
     "facts": [
-      "A009",
-      "A046",
-      "A047",
-      "A048",
-      "A049",
-      "A050",
-      "A051",
-      "A052",
-      "A053",
-      "A054",
-      "A055",
-      "A056",
-      "A057",
-      "A058",
-      "A059",
-      "A060",
-      "A073",
-      "A074",
-      "A075",
-      "F002",
-      "F003",
-      "F004",
       "F005",
-      "F006",
-      "F007",
-      "F008",
-      "F009",
-      "F010",
-      "F011",
-      "F012",
-      "F013",
       "F014",
-      "F015",
       "F016",
       "F017",
       "F018",
-      "F019",
-      "F020",
       "F021",
-      "F022",
-      "F023",
-      "F024",
-      "F025",
-      "F026",
-      "F027",
-      "F028",
       "F029",
       "F030",
-      "F031",
-      "F032",
-      "F033",
-      "F034",
-      "F035",
-      "F036",
-      "F037",
       "F038",
-      "F039",
-      "F040",
-      "F041",
-      "F042",
-      "F043",
-      "F044",
-      "F045",
-      "F046",
-      "F047",
-      "F048",
-      "F049",
-      "F077",
-      "F078",
-      "F079",
-      "F080",
-      "F081",
-      "F082",
-      "F083",
-      "F084",
-      "F085",
-      "F087",
-      "F088",
-      "F089",
-      "F090",
-      "F091",
-      "F092",
-      "F093",
-      "F094",
-      "F095",
-      "F096"
+      "F050",
+      "F054",
+      "F056",
+      "F060",
+      "F063"
     ],
     "page": "spinoffs/blog.html"
   },
   "youtube": {
     "titles": [
       {
-        "text": "95%. 80%. 28%. Why 'autonomous' AI keeps failing",
+        "text": "95%. 80%. Why 'autonomous' AI fails to deliver value",
         "facts": [
           "F005",
-          "F010",
-          "F012"
+          "F010"
         ]
       },
       {
-        "text": "95%. 80%. 28%. Why the autonomy gap prevents AI ROI",
+        "text": "$304 million. 25%. Why the autonomy gap creates financial risk",
         "facts": [
-          "F005",
-          "F010",
-          "F012"
+          "F056",
+          "F058"
         ]
       },
       {
-        "text": "95%. 80%. 28%. Why enterprise AI fails to deliver value",
+        "text": "€35 million. 7%. Why architectural autonomy is a regulatory trap",
         "facts": [
-          "F005",
-          "F010",
-          "F012"
+          "F038"
         ]
       }
     ],
     "hook_lines": [
       {
-        "text": "Enterprise generative AI pilots show a 95 percent failure rate in producing measurable business value. Research from MIT's Project NANDA, RAND Corporation, and Gartner establishes a significant gap between vendor promises and actual ROI.",
+        "text": "The gap between marketing labels and architectural reality creates massive financial and regulatory risks. This video establishes why enterprise AI initiatives often fail to produce measurable business value.",
         "facts": [
           "F005",
           "F010",
-          "F012",
-          "F002",
-          "F009",
-          "F011"
+          "F014"
         ]
       },
       {
-        "text": "While vendors pitch the autonomous enterprise, only 28 percent of AI use cases meet ROI expectations. This video examines the structural gap between automated risk and true autonomy.",
+        "text": "Automated systems can flag and recommend, but human oversight remains a requirement for high-risk applications. The mismatch between promised autonomy and the necessity of human intervention drives significant liability.",
         "facts": [
-          "F012",
-          "F014",
-          "F015",
-          "F016"
+          "F016",
+          "F035",
+          "F036"
         ]
       }
     ],
     "tags": [
-      "enterprise AI",
-      "generative AI",
-      "AI architecture",
-      "autonomous agents",
-      "AI ROI",
-      "AI failure",
-      "risk vs uncertainty",
-      "EU AI Act",
-      "Zillow case study",
-      "Knight Capital",
-      "AI governance",
-      "decision making",
-      "AI implementation"
+      "autonomous ai",
+      "enterprise ai",
+      "ai architecture",
+      "ai risk management",
+      "eu ai act",
+      "ai governance",
+      "ai failure",
+      "ai regulation",
+      "ai implementation",
+      "ai business value"
     ],
     "chapters": [
       {
         "time": "0:00",
-        "name": "The Failure Rate"
+        "name": "The autonomy gap"
       },
       {
-        "time": "0:58",
-        "name": "The Autonomy Gap"
+        "time": "1:00",
+        "name": "The marketing illusion"
       },
       {
-        "time": "2:22",
-        "name": "The Philosophical Boundary"
+        "time": "1:59",
+        "name": "Defining autonomy"
       },
       {
-        "time": "3:52",
-        "name": "The Economic Boundary"
+        "time": "4:41",
+        "name": "Risk vs uncertainty"
       },
       {
-        "time": "6:31",
-        "name": "Sponsor Slot"
+        "time": "6:14",
+        "name": "Regulatory boundaries"
       },
       {
-        "time": "6:32",
-        "name": "The Regulatory Convergence"
+        "time": "7:56",
+        "name": "Evaluating vendors"
       },
       {
-        "time": "7:55",
-        "name": "Case Study: Zillow"
-      },
-      {
-        "time": "9:07",
-        "name": "Case Study: Knight Capital"
-      },
-      {
-        "time": "10:21",
-        "name": "The Autonomy Framework"
-      },
-      {
-        "time": "11:15",
-        "name": "The Closing Movement"
+        "time": "9:26",
+        "name": "The cost of silence"
       }
     ],
     "sources": [
-      {
-        "n": 1,
-        "text": "MIT Project NANDA, The GenAI Divide: State of AI in Business 2025 (2025) — based on 52 executive interviews, 153 senior-leader surveys, and analysis of 300+ public AI initiatives.",
-        "urls": [
-          "https://www.gartner.com/peer-community/post/mits-nanda-report-state-ai-business-report-2025-finds-95-enterprise-ai-initiatives-have-delivered-zero-roi-buy-strategies"
-        ],
-        "link": "couldn't check (the site answered 403)"
-      },
-      {
-        "n": 3,
-        "text": "RAND Corporation, enterprise AI project outcomes analysis (2025).",
-        "urls": [
-          "https://www.rand.org/pubs/research_reports/RRA2680-1.html"
-        ],
-        "link": "couldn't check (the site answered 403)"
-      },
-      {
-        "n": 4,
-        "text": "Gartner, survey of 782 infrastructure and operations leaders (April 2026).",
-        "urls": [
-          "https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-says-artificial-intelligence-projects-in-infrastructure-and-operations-stall-ahead-of-meaningful-roi-returns"
-        ],
-        "link": "couldn't check (the site answered 403)"
-      },
-      {
-        "n": 12,
-        "text": "Gartner, predictions on generative and agentic AI project abandonment (2024–2026 forecasts).",
-        "urls": [
-          "https://www.gartner.com/en/articles/genai-project-failure"
-        ],
-        "link": "couldn't check (the site answered 403)"
-      },
-      {
-        "n": 13,
-        "text": "BCG’s “10-20-70” framework attributing AI success primarily to people/process/culture rather than algorithms.",
-        "urls": [
-          "https://www.bcg.com/featured-insights/the-leaders-guide-to-transforming-with-ai"
-        ],
-        "link": "ok"
-      },
-      {
-        "n": 2,
-        "text": "Boston Consulting Group, Build for the Future / The Widening AI Value Gap (2025), survey of 1,250 senior executives.",
-        "urls": [
-          "https://media-publications.bcg.com/The-Widening-AI-Value-Gap-October-2025.pdf"
-        ],
-        "link": "ok"
-      },
-      {
-        "n": 6,
-        "text": "Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton Mifflin, 1921), Part III. Full text: Online Library of Liberty / Econlib (public domain).",
-        "urls": [
-          "https://oll.libertyfund.org/titles/knight-risk-uncertainty-and-profit"
-        ],
-        "link": "couldn't check (the site answered 403)"
-      },
-      {
-        "n": 5,
-        "text": "John Stuart Mill, Principles of Political Economy (1848), Book V, Chapter XI, “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.” Full text: Online Library of Liberty / Econlib (public domain).",
-        "urls": [
-          "https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed"
-        ],
-        "link": "couldn't check (the site answered 403)"
-      },
-      {
-        "n": 7,
-        "text": "Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human Oversight.”",
-        "urls": [
-          "https://artificialintelligenceact.eu/article/14/"
-        ],
-        "link": "ok"
-      },
-      {
-        "n": 8,
-        "text": "Regulation (EU) 2024/1689, Article 99(4) — administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher, for breaches including high-risk provider/deployer obligations.",
-        "urls": [
-          "https://artificialintelligenceact.eu/article/99/"
-        ],
-        "link": "ok"
-      },
       {
         "n": 14,
         "text": "Zillow Group Inc., Q3 2021 earnings disclosure (November 2, 2021); Bloomberg, “Zillow Shuts Down Home-Flipping Business After Racking Up Losses” (November 2, 2021) — reporting write-downs of up to ~$569 million and a ~25% workforce reduction.",
@@ -1125,10 +753,58 @@
         "link": "couldn't check (the site answered 403)"
       },
       {
-        "n": 16,
-        "text": "Knight Capital Group, public trading loss disclosure (August 2, 2012); contemporaneous reporting including The New York Times DealBook and CBS News on the ~$440 million loss and ~$400 million emergency financing.",
+        "n": 5,
+        "text": "John Stuart Mill, Principles of Political Economy (1848), Book V, Chapter XI, “Of the Grounds and Limits of the Laisser-Faire or Non-Interference Principle.” Full text: Online Library of Liberty / Econlib (public domain).",
         "urls": [
-          "https://archive.nytimes.com/dealbook.nytimes.com/2012/08/02/knight-capital-says-trading-mishap-cost-it-440-million/"
+          "https://oll.libertyfund.org/titles/mill-principles-of-political-economy-ashley-ed"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 6,
+        "text": "Frank H. Knight, Risk, Uncertainty, and Profit (Boston: Houghton Mifflin, 1921), Part III. Full text: Online Library of Liberty / Econlib (public domain).",
+        "urls": [
+          "https://oll.libertyfund.org/titles/knight-risk-uncertainty-and-profit"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 7,
+        "text": "Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human Oversight.”",
+        "urls": [
+          "https://artificialintelligenceact.eu/article/14/"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 11,
+        "text": "Regulation (EU) 2024/1689, Article 14(2).",
+        "urls": [
+          "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 10,
+        "text": "The application date for Annex III high-risk obligations was deferred from 2 August 2026 to 2 December 2027 by the Digital Omnibus on AI, Regulation (EU) 2026/1744, published in the Official Journal on 24 July 2026 and in force from 27 July 2026.",
+        "urls": [
+          "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 8,
+        "text": "Regulation (EU) 2024/1689, Article 99(4) — administrative fines of up to €15,000,000 or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher, for breaches including high-risk provider/deployer obligations.",
+        "urls": [
+          "https://artificialintelligenceact.eu/article/99/"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 9,
+        "text": "Regulation (EU) 2024/1689, Article 99(3) — administrative fines of up to €35,000,000 or 7% of total worldwide annual turnover, whichever is higher, for violations of the Article 5 prohibited-practices list.",
+        "urls": [
+          "https://artificialintelligenceact.eu/article/99/"
         ],
         "link": "ok"
       },
@@ -1144,262 +820,123 @@
     "description": "spinoffs/youtube_description.txt"
   },
   "flags": [
-    "Ideas: these ids do not exist: A001, A004",
-    "linkedin-01: still failing a check after 3 attempts: it uses facts/analysis it was not given: A004",
-    "linkedin-01: still failing a check after 3 attempts: \"Enterprise generative AI pilots fail to produce m…\" states \"005\", which is not in the facts it is tagged with",
-    "linkedin-01: still failing a check after 3 attempts: \"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-    "linkedin-01: still failing a check after 3 attempts: \"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-    "linkedin-01: still failing a check after 3 attempts: \"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-    "linkedin-01: still failing a check after 3 attempts: \"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-    "linkedin-01: still failing a check after 3 attempts: \"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-    "linkedin-01: still failing a check after 3 attempts: the post is 97 words; it must be 120 to 200",
-    "linkedin-02: still failing a check after 3 attempts: \"Zillow's $304 million inventory write-down occurr…\" states \"075\", which is not in the facts it is tagged with",
-    "linkedin-02: still failing a check after 3 attempts: \"Zillow's $304 million inventory write-down occurr…\" states \"079\", which is not in the facts it is tagged with",
-    "linkedin-02: still failing a check after 3 attempts: \"Zillow's $304 million inventory write-down occurr…\" states \"080\", which is not in the facts it is tagged with",
-    "linkedin-02: still failing a check after 3 attempts: \"Zillow's $304 million inventory write-down occurr…\" states \"081\", which is not in the facts it is tagged with",
-    "linkedin-02: still failing a check after 3 attempts: \"Zillow's $304 million inventory write-down occurr…\" states \"082\", which is not in the facts it is tagged with",
-    "linkedin-02: still failing a check after 3 attempts: \"Zillow's $304 million inventory write-down occurr…\" states \"075\", which is not in the facts it is tagged with",
-    "linkedin-02: still failing a check after 3 attempts: the post is 100 words; it must be 120 to 200",
-    "linkedin-03: still failing a check after 3 attempts: \"Automated alerts fail to prevent catastrophic los…\" states \"096\", which is not in the facts it is tagged with",
-    "linkedin-03: still failing a check after 3 attempts: \"Automated alerts fail to prevent catastrophic los…\" states \"076\", which is not in the facts it is tagged with",
-    "linkedin-03: still failing a check after 3 attempts: \"Automated alerts fail to prevent catastrophic los…\" states \"089\", which is not in the facts it is tagged with",
-    "linkedin-03: still failing a check after 3 attempts: \"Automated alerts fail to prevent catastrophic los…\" states \"088\", which is not in the facts it is tagged with",
-    "linkedin-03: still failing a check after 3 attempts: \"Automated alerts fail to prevent catastrophic los…\" states \"095\", which is not in the facts it is tagged with",
-    "linkedin-03: still failing a check after 3 attempts: \"Automated alerts fail to prevent catastrophic los…\" states \"096\", which is not in the facts it is tagged with",
-    "linkedin-03: still failing a check after 3 attempts: \"Automated alerts fail to prevent catastrophic los…\" states \"076\", which is not in the facts it is tagged with",
-    "linkedin-03: still failing a check after 3 attempts: the opening must be the takeaway alone: one sentence",
-    "linkedin-04: still failing a check after 3 attempts: it uses facts/analysis it was not given: A062, A063, A064",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"005,\", which is not in the facts it is tagged with",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"010,\", which is not in the facts it is tagged with",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"012\", which is not in the facts it is tagged with",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"005\", which is not in the facts it is tagged with",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"010\", which is not in the facts it is tagged with",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"012\", which is not in the facts it is tagged with",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"075,\", which is not in the facts it is tagged with",
-    "linkedin-video: still failing a check after 3 attempts: \"Enterprise AI initiatives frequently fail to deli…\" states \"076\", which is not in the facts it is tagged with",
-    "Blog plan: these ids do not exist: A009",
-    "Blog part 4: still failing a check after 3 attempts: it uses facts/analysis it was not given: A073, A074, A075",
-    "Blog part 4: still failing a check after 3 attempts: the part is 317 words; it should be about 250 (within 25%)",
-    "Blog part 5: still failing a check after 3 attempts: it uses facts/analysis it was not given: A046, A047",
-    "Blog part 5: still failing a check after 3 attempts: it uses facts/analysis it was not given: A048, A049, A050, A051",
-    "Blog part 5: still failing a check after 3 attempts: it uses facts/analysis it was not given: A052, A053, A054, A055",
-    "Blog part 5: still failing a check after 3 attempts: \"judgment\" should be \"judgement\" (British spelling)",
-    "Blog part 5: still failing a check after 3 attempts: it uses facts/analysis it was not given: A056, A057, A058, A059, A060",
-    "Blog part 5: still failing a check after 3 attempts: the part is 225 words; it should be about 150 (within 25%)",
-    "Blog: The blog is 1399 words; the target is 800 to 1200.",
-    "Blog: The finding callout rests on A009, which has no source attached; check its label.",
+    "Blog plan: the finding callout is left out of the page: F005 has no source (a callout must rest on a sourced fact)",
+    "Blog part 1: still failing a check after 3 attempts: the part is 96 words in 2 paragraphs; it should be about 130 words in 2 paragraphs (within 25%)",
+    "Blog part 2: still failing a check after 3 attempts: the part is 122 words in 3 paragraphs; it should be about 195 words in 3 paragraphs (within 25%)",
+    "Blog part 3: still failing a check after 3 attempts: the part is 173 words in 4 paragraphs; it should be about 260 words in 4 paragraphs (within 25%)",
+    "Blog: The page has no finding callout: F005 has no source. A callout must rest on a sourced fact.",
     "Blog: The blog page has a figure placeholder: it is not ready to upload until the redrawn figure is in.",
-    "YouTube metadata: Source 1: couldn't check (the site answered 403)",
-    "YouTube metadata: Source 3: couldn't check (the site answered 403)",
-    "YouTube metadata: Source 4: couldn't check (the site answered 403)",
-    "YouTube metadata: Source 12: couldn't check (the site answered 403)",
-    "YouTube metadata: Source 6: couldn't check (the site answered 403)",
-    "YouTube metadata: Source 5: couldn't check (the site answered 403)",
-    "YouTube metadata: Source 14: couldn't check (the site answered 403)",
-    "YouTube metadata: Source 15: couldn't check (the site answered 403)",
-    "YouTube metadata: A chapter is shorter than 10 seconds; YouTube ignores chapter lists like that.",
+    "YouTube metadata: 4 source link(s) could not be checked automatically (the sites refuse automatic visits): sources 14, 15, 5, 6. Open each by hand once.",
+    "Parts of the article that no post and no blog section draws on: Mill: where autonomy has to be bounded; The price of getting it wrong; The Convergence; A note from the author..",
     "[VIDEO URL] is a placeholder in the video posts and the blog until the video is live."
   ],
   "model_calls": {
     "spinoffs-ideas": {
       "attempts": [
         {
-          "seconds": 1436.2,
-          "load_s": 24.5,
-          "prompt_tokens": 8162,
-          "prompt_s": 957.0,
-          "answer_tokens": 899,
-          "answer_s": 454.6,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 472.6,
-          "load_s": 0.0,
-          "prompt_tokens": 8199,
-          "prompt_s": 15.2,
-          "answer_tokens": 901,
-          "answer_s": 457.1,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 555.9,
-          "load_s": 0.0,
-          "prompt_tokens": 8194,
-          "prompt_s": 7.2,
-          "answer_tokens": 1037,
-          "answer_s": 548.5,
+          "seconds": 1956.2,
+          "load_s": 40.1,
+          "prompt_tokens": 8579,
+          "prompt_s": 1420.1,
+          "answer_tokens": 932,
+          "answer_s": 495.8,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "these ids do not exist: A001, A004"
-      ]
+      "problems": []
     },
     "spinoffs-linkedin-01": {
       "attempts": [
         {
-          "seconds": 580.8,
+          "seconds": 627.0,
           "load_s": 0.0,
-          "prompt_tokens": 3004,
-          "prompt_s": 477.9,
-          "answer_tokens": 204,
-          "answer_s": 101.8,
+          "prompt_tokens": 3148,
+          "prompt_s": 506.1,
+          "answer_tokens": 224,
+          "answer_s": 120.1,
           "done_reason": "stop"
         },
         {
-          "seconds": 146.0,
+          "seconds": 154.6,
           "load_s": 0.0,
-          "prompt_tokens": 3175,
-          "prompt_s": 31.5,
-          "answer_tokens": 221,
-          "answer_s": 114.4,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 116.4,
-          "load_s": 0.0,
-          "prompt_tokens": 3170,
-          "prompt_s": 10.4,
-          "answer_tokens": 209,
-          "answer_s": 105.9,
+          "prompt_tokens": 3191,
+          "prompt_s": 13.2,
+          "answer_tokens": 250,
+          "answer_s": 141.4,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "it uses facts/analysis it was not given: A004",
-        "\"Enterprise generative AI pilots fail to produce m…\" states \"005\", which is not in the facts it is tagged with",
-        "\"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-        "\"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-        "\"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-        "\"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-        "\"Enterprise generative AI pilots fail to produce m…\" states \"004\", which is not in the facts it is tagged with",
-        "the post is 97 words; it must be 120 to 200"
-      ]
+      "problems": []
     },
     "spinoffs-linkedin-02": {
       "attempts": [
         {
-          "seconds": 169.5,
+          "seconds": 131.4,
           "load_s": 0.0,
-          "prompt_tokens": 3117,
-          "prompt_s": 39.3,
-          "answer_tokens": 280,
-          "answer_s": 130.1,
+          "prompt_tokens": 3120,
+          "prompt_s": 20.3,
+          "answer_tokens": 191,
+          "answer_s": 111.0,
           "done_reason": "stop"
         },
         {
-          "seconds": 166.0,
+          "seconds": 148.8,
           "load_s": 0.0,
-          "prompt_tokens": 3318,
-          "prompt_s": 37.5,
-          "answer_tokens": 265,
-          "answer_s": 128.4,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 142.8,
-          "load_s": 0.0,
-          "prompt_tokens": 3333,
-          "prompt_s": 32.3,
-          "answer_tokens": 248,
-          "answer_s": 110.4,
+          "prompt_tokens": 3163,
+          "prompt_s": 13.4,
+          "answer_tokens": 231,
+          "answer_s": 135.3,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "\"Zillow's $304 million inventory write-down occurr…\" states \"075\", which is not in the facts it is tagged with",
-        "\"Zillow's $304 million inventory write-down occurr…\" states \"079\", which is not in the facts it is tagged with",
-        "\"Zillow's $304 million inventory write-down occurr…\" states \"080\", which is not in the facts it is tagged with",
-        "\"Zillow's $304 million inventory write-down occurr…\" states \"081\", which is not in the facts it is tagged with",
-        "\"Zillow's $304 million inventory write-down occurr…\" states \"082\", which is not in the facts it is tagged with",
-        "\"Zillow's $304 million inventory write-down occurr…\" states \"075\", which is not in the facts it is tagged with",
-        "the post is 100 words; it must be 120 to 200"
-      ]
+      "problems": []
     },
     "spinoffs-linkedin-03": {
       "attempts": [
         {
-          "seconds": 171.5,
+          "seconds": 160.3,
           "load_s": 0.0,
-          "prompt_tokens": 3097,
-          "prompt_s": 37.2,
-          "answer_tokens": 283,
-          "answer_s": 134.2,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 167.9,
-          "load_s": 0.0,
-          "prompt_tokens": 3286,
-          "prompt_s": 36.4,
-          "answer_tokens": 272,
-          "answer_s": 131.4,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 160.8,
-          "load_s": 0.0,
-          "prompt_tokens": 3273,
-          "prompt_s": 30.9,
-          "answer_tokens": 263,
-          "answer_s": 129.9,
+          "prompt_tokens": 3147,
+          "prompt_s": 25.6,
+          "answer_tokens": 254,
+          "answer_s": 134.5,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "\"Automated alerts fail to prevent catastrophic los…\" states \"096\", which is not in the facts it is tagged with",
-        "\"Automated alerts fail to prevent catastrophic los…\" states \"076\", which is not in the facts it is tagged with",
-        "\"Automated alerts fail to prevent catastrophic los…\" states \"089\", which is not in the facts it is tagged with",
-        "\"Automated alerts fail to prevent catastrophic los…\" states \"088\", which is not in the facts it is tagged with",
-        "\"Automated alerts fail to prevent catastrophic los…\" states \"095\", which is not in the facts it is tagged with",
-        "\"Automated alerts fail to prevent catastrophic los…\" states \"096\", which is not in the facts it is tagged with",
-        "\"Automated alerts fail to prevent catastrophic los…\" states \"076\", which is not in the facts it is tagged with",
-        "the opening must be the takeaway alone: one sentence"
-      ]
+      "problems": []
     },
     "spinoffs-linkedin-04": {
       "attempts": [
         {
-          "seconds": 155.5,
+          "seconds": 130.5,
           "load_s": 0.0,
-          "prompt_tokens": 3058,
-          "prompt_s": 29.7,
-          "answer_tokens": 251,
-          "answer_s": 125.7,
+          "prompt_tokens": 3124,
+          "prompt_s": 21.1,
+          "answer_tokens": 202,
+          "answer_s": 109.3,
           "done_reason": "stop"
         },
         {
-          "seconds": 123.3,
+          "seconds": 158.3,
           "load_s": 0.0,
-          "prompt_tokens": 3188,
-          "prompt_s": 26.3,
-          "answer_tokens": 208,
-          "answer_s": 97.0,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 164.2,
-          "load_s": 0.0,
-          "prompt_tokens": 3126,
-          "prompt_s": 11.2,
-          "answer_tokens": 291,
-          "answer_s": 152.8,
+          "prompt_tokens": 3167,
+          "prompt_s": 13.6,
+          "answer_tokens": 257,
+          "answer_s": 144.5,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "it uses facts/analysis it was not given: A062, A063, A064"
-      ]
+      "problems": []
     },
     "spinoffs-x-01": {
       "attempts": [
         {
-          "seconds": 86.9,
+          "seconds": 85.1,
           "load_s": 0.0,
-          "prompt_tokens": 3010,
-          "prompt_s": 43.2,
-          "answer_tokens": 107,
-          "answer_s": 43.6,
+          "prompt_tokens": 3049,
+          "prompt_s": 40.7,
+          "answer_tokens": 98,
+          "answer_s": 44.4,
           "done_reason": "stop"
         }
       ],
@@ -1408,12 +945,12 @@
     "spinoffs-x-02": {
       "attempts": [
         {
-          "seconds": 92.1,
+          "seconds": 61.8,
           "load_s": 0.0,
-          "prompt_tokens": 3065,
-          "prompt_s": 40.6,
-          "answer_tokens": 120,
-          "answer_s": 51.4,
+          "prompt_tokens": 3035,
+          "prompt_s": 23.5,
+          "answer_tokens": 90,
+          "answer_s": 38.2,
           "done_reason": "stop"
         }
       ],
@@ -1422,12 +959,12 @@
     "spinoffs-x-03": {
       "attempts": [
         {
-          "seconds": 85.0,
+          "seconds": 56.1,
           "load_s": 0.0,
-          "prompt_tokens": 3058,
-          "prompt_s": 39.9,
-          "answer_tokens": 110,
-          "answer_s": 45.0,
+          "prompt_tokens": 3020,
+          "prompt_s": 20.9,
+          "answer_tokens": 82,
+          "answer_s": 35.1,
           "done_reason": "stop"
         }
       ],
@@ -1436,12 +973,12 @@
     "spinoffs-x-04": {
       "attempts": [
         {
-          "seconds": 77.7,
+          "seconds": 50.5,
           "load_s": 0.0,
-          "prompt_tokens": 3038,
-          "prompt_s": 36.6,
-          "answer_tokens": 102,
-          "answer_s": 41.0,
+          "prompt_tokens": 3019,
+          "prompt_s": 21.1,
+          "answer_tokens": 80,
+          "answer_s": 29.3,
           "done_reason": "stop"
         }
       ],
@@ -1450,62 +987,26 @@
     "spinoffs-linkedin-video": {
       "attempts": [
         {
-          "seconds": 226.6,
+          "seconds": 315.6,
           "load_s": 0.0,
-          "prompt_tokens": 3318,
-          "prompt_s": 94.4,
-          "answer_tokens": 282,
-          "answer_s": 132.1,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 150.8,
-          "load_s": 0.0,
-          "prompt_tokens": 3380,
-          "prompt_s": 14.8,
-          "answer_tokens": 246,
-          "answer_s": 136.0,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 142.6,
-          "load_s": 0.0,
-          "prompt_tokens": 3493,
-          "prompt_s": 29.3,
-          "answer_tokens": 240,
-          "answer_s": 113.3,
+          "prompt_tokens": 4009,
+          "prompt_s": 202.8,
+          "answer_tokens": 241,
+          "answer_s": 112.7,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"005,\", which is not in the facts it is tagged with",
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"010,\", which is not in the facts it is tagged with",
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"012\", which is not in the facts it is tagged with",
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"005\", which is not in the facts it is tagged with",
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"010\", which is not in the facts it is tagged with",
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"012\", which is not in the facts it is tagged with",
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"075,\", which is not in the facts it is tagged with",
-        "\"Enterprise AI initiatives frequently fail to deli…\" states \"076\", which is not in the facts it is tagged with"
-      ]
+      "problems": []
     },
     "spinoffs-x-video": {
       "attempts": [
         {
-          "seconds": 129.1,
+          "seconds": 355.8,
           "load_s": 0.0,
-          "prompt_tokens": 3288,
-          "prompt_s": 90.6,
-          "answer_tokens": 89,
-          "answer_s": 38.4,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 50.9,
-          "load_s": 0.0,
-          "prompt_tokens": 3325,
-          "prompt_s": 11.7,
-          "answer_tokens": 99,
-          "answer_s": 39.1,
+          "prompt_tokens": 3979,
+          "prompt_s": 295.8,
+          "answer_tokens": 128,
+          "answer_s": 59.8,
           "done_reason": "stop"
         }
       ],
@@ -1514,180 +1015,183 @@
     "spinoffs-blog-plan": {
       "attempts": [
         {
-          "seconds": 2175.6,
+          "seconds": 1767.6,
           "load_s": 0.0,
-          "prompt_tokens": 8340,
-          "prompt_s": 966.0,
-          "answer_tokens": 2329,
-          "answer_s": 1209.3,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 1287.1,
-          "load_s": 0.0,
-          "prompt_tokens": 8417,
-          "prompt_s": 209.2,
-          "answer_tokens": 2044,
-          "answer_s": 1077.6,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 1118.7,
-          "load_s": 0.0,
-          "prompt_tokens": 8402,
-          "prompt_s": 188.4,
-          "answer_tokens": 1789,
-          "answer_s": 930.0,
+          "prompt_tokens": 9024,
+          "prompt_s": 1120.3,
+          "answer_tokens": 1141,
+          "answer_s": 647.0,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "these ids do not exist: A009"
-      ]
+      "problems": []
     },
     "spinoffs-blog-01": {
       "attempts": [
         {
-          "seconds": 428.4,
+          "seconds": 288.9,
           "load_s": 0.0,
-          "prompt_tokens": 3393,
-          "prompt_s": 234.2,
-          "answer_tokens": 464,
-          "answer_s": 193.1,
+          "prompt_tokens": 3419,
+          "prompt_s": 199.5,
+          "answer_tokens": 229,
+          "answer_s": 88.2,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 110.2,
+          "load_s": 0.0,
+          "prompt_tokens": 3471,
+          "prompt_s": 15.9,
+          "answer_tokens": 227,
+          "answer_s": 94.1,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 121.8,
+          "load_s": 0.0,
+          "prompt_tokens": 3471,
+          "prompt_s": 12.0,
+          "answer_tokens": 237,
+          "answer_s": 109.7,
           "done_reason": "stop"
         }
       ],
-      "problems": []
+      "problems": [
+        "the part is 96 words in 2 paragraphs; it should be about 130 words in 2 paragraphs (within 25%)"
+      ]
     },
     "spinoffs-blog-02": {
       "attempts": [
         {
-          "seconds": 510.9,
+          "seconds": 206.6,
           "load_s": 0.0,
-          "prompt_tokens": 3635,
-          "prompt_s": 205.3,
-          "answer_tokens": 689,
-          "answer_s": 305.5,
+          "prompt_tokens": 3430,
+          "prompt_s": 95.0,
+          "answer_tokens": 273,
+          "answer_s": 111.5,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 141.1,
+          "load_s": 0.0,
+          "prompt_tokens": 3483,
+          "prompt_s": 16.1,
+          "answer_tokens": 290,
+          "answer_s": 124.9,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 140.1,
+          "load_s": 0.0,
+          "prompt_tokens": 3483,
+          "prompt_s": 11.9,
+          "answer_tokens": 290,
+          "answer_s": 128.1,
           "done_reason": "stop"
         }
       ],
-      "problems": []
+      "problems": [
+        "the part is 122 words in 3 paragraphs; it should be about 195 words in 3 paragraphs (within 25%)"
+      ]
     },
     "spinoffs-blog-03": {
       "attempts": [
         {
-          "seconds": 581.0,
+          "seconds": 371.5,
           "load_s": 0.0,
-          "prompt_tokens": 3849,
-          "prompt_s": 196.4,
-          "answer_tokens": 867,
-          "answer_s": 384.5,
+          "prompt_tokens": 3472,
+          "prompt_s": 204.5,
+          "answer_tokens": 380,
+          "answer_s": 166.9,
           "done_reason": "stop"
         },
         {
-          "seconds": 298.9,
+          "seconds": 181.2,
           "load_s": 0.0,
-          "prompt_tokens": 3944,
-          "prompt_s": 19.4,
-          "answer_tokens": 586,
-          "answer_s": 279.3,
+          "prompt_tokens": 3525,
+          "prompt_s": 15.8,
+          "answer_tokens": 368,
+          "answer_s": 165.3,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 182.4,
+          "load_s": 0.0,
+          "prompt_tokens": 3525,
+          "prompt_s": 9.1,
+          "answer_tokens": 402,
+          "answer_s": 173.1,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": [
+        "the part is 173 words in 4 paragraphs; it should be about 260 words in 4 paragraphs (within 25%)"
+      ]
+    },
+    "spinoffs-blog-04": {
+      "attempts": [
+        {
+          "seconds": 334.9,
+          "load_s": 0.0,
+          "prompt_tokens": 3486,
+          "prompt_s": 201.0,
+          "answer_tokens": 316,
+          "answer_s": 133.7,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 199.6,
+          "load_s": 0.0,
+          "prompt_tokens": 3539,
+          "prompt_s": 16.1,
+          "answer_tokens": 396,
+          "answer_s": 183.4,
           "done_reason": "stop"
         }
       ],
       "problems": []
     },
-    "spinoffs-blog-04": {
-      "attempts": [
-        {
-          "seconds": 599.8,
-          "load_s": 0.0,
-          "prompt_tokens": 3674,
-          "prompt_s": 280.6,
-          "answer_tokens": 743,
-          "answer_s": 319.1,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 308.3,
-          "load_s": 0.0,
-          "prompt_tokens": 3743,
-          "prompt_s": 15.5,
-          "answer_tokens": 709,
-          "answer_s": 292.7,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 309.6,
-          "load_s": 0.0,
-          "prompt_tokens": 3743,
-          "prompt_s": 9.7,
-          "answer_tokens": 710,
-          "answer_s": 299.7,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": [
-        "it uses facts/analysis it was not given: A073, A074, A075",
-        "the part is 317 words; it should be about 250 (within 25%)"
-      ]
-    },
     "spinoffs-blog-05": {
       "attempts": [
         {
-          "seconds": 619.8,
+          "seconds": 322.7,
           "load_s": 0.0,
-          "prompt_tokens": 3881,
-          "prompt_s": 318.4,
-          "answer_tokens": 745,
-          "answer_s": 301.3,
+          "prompt_tokens": 3430,
+          "prompt_s": 190.8,
+          "answer_tokens": 289,
+          "answer_s": 131.8,
           "done_reason": "stop"
         },
         {
-          "seconds": 237.7,
+          "seconds": 169.0,
           "load_s": 0.0,
-          "prompt_tokens": 3971,
-          "prompt_s": 19.2,
-          "answer_tokens": 546,
-          "answer_s": 218.4,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 279.3,
-          "load_s": 0.0,
-          "prompt_tokens": 3945,
-          "prompt_s": 11.1,
-          "answer_tokens": 659,
-          "answer_s": 268.0,
+          "prompt_tokens": 3483,
+          "prompt_s": 12.5,
+          "answer_tokens": 327,
+          "answer_s": 156.3,
           "done_reason": "stop"
         }
       ],
-      "problems": [
-        "it uses facts/analysis it was not given: A046, A047",
-        "it uses facts/analysis it was not given: A048, A049, A050, A051",
-        "it uses facts/analysis it was not given: A052, A053, A054, A055",
-        "\"judgment\" should be \"judgement\" (British spelling)",
-        "it uses facts/analysis it was not given: A056, A057, A058, A059, A060",
-        "the part is 225 words; it should be about 150 (within 25%)"
-      ]
+      "problems": []
     },
     "spinoffs-blog-06": {
       "attempts": [
         {
-          "seconds": 352.9,
+          "seconds": 170.0,
           "load_s": 0.0,
-          "prompt_tokens": 3308,
-          "prompt_s": 222.8,
-          "answer_tokens": 256,
-          "answer_s": 130.0,
+          "prompt_tokens": 3424,
+          "prompt_s": 88.4,
+          "answer_tokens": 205,
+          "answer_s": 81.5,
           "done_reason": "stop"
         },
         {
-          "seconds": 124.9,
+          "seconds": 114.2,
           "load_s": 0.0,
-          "prompt_tokens": 3352,
-          "prompt_s": 13.6,
-          "answer_tokens": 239,
-          "answer_s": 111.2,
+          "prompt_tokens": 3476,
+          "prompt_s": 13.5,
+          "answer_tokens": 235,
+          "answer_s": 100.6,
           "done_reason": "stop"
         }
       ],
@@ -1696,17 +1200,26 @@
     "spinoffs-metadata": {
       "attempts": [
         {
-          "seconds": 567.0,
+          "seconds": 427.3,
           "load_s": 0.0,
-          "prompt_tokens": 4679,
-          "prompt_s": 329.8,
-          "answer_tokens": 506,
-          "answer_s": 237.1,
+          "prompt_tokens": 4079,
+          "prompt_s": 272.2,
+          "answer_tokens": 340,
+          "answer_s": 155.0,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 193.2,
+          "load_s": 0.0,
+          "prompt_tokens": 4111,
+          "prompt_s": 6.3,
+          "answer_tokens": 409,
+          "answer_s": 186.9,
           "done_reason": "stop"
         }
       ],
       "problems": []
     }
   },
-  "model_seconds": 15571
+  "model_seconds": 9834
 }
