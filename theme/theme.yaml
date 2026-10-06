@@ -17,6 +17,7 @@ brand:
   url: datadomine.com
 
 provenance_tag: drawn    # drawn = part of each clip | off = no tag (separate overlay clips: not built)
+provenance_tag_px: 30    # height of the tag's text in pixels on the 1080-line frame (was 21 on the pilot)
 
 video:
   width: 1920

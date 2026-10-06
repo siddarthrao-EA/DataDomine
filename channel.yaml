@@ -1,4 +1,4 @@
-# DataDomine: channel settings read by the Content Factory engine (Rev 5).
+# DataDomine: channel settings read by the Content Factory engine (Rev 6, Rev 6.1).
 channel: datadomine
 prefix: dd                      # episode IDs: dd-ep01, dd-ep02, ...
 retired_episodes: []            # abandoned episode numbers, never reused
@@ -9,10 +9,11 @@ intake:
   min_image_width: 1920         # narrower images -> warning (full-screen needs 1920 px)
 
 script:
-  words: [1260, 1680]           # total, sponsor slot excluded (9 to 12 minutes)
+  words: [1260, 1680]           # total SPOKEN words, sponsor slot excluded (9 to 12 minutes). A figure counts as the
+                                # words it takes to say it: "2021" is two words, "$304 million" is six.
   wpm: 140                      # narration pace
   sponsor_window: [0.40, 0.55]  # where the sponsor slot may fall, by share of words
-  promise_within_words: 105     # about 45 seconds
+  promise_within_words: 105     # about 45 seconds (spoken words)
   max_sentence_words: 30        # longer sentences are flagged (one breath)
   section_tolerance: 0.25       # each section within 25% of its budget
 
@@ -24,7 +25,7 @@ spinoffs:
   link_line: "The full essay: {url}"
   x_max_chars: 280              # the post leaves room for a link inside this limit
   hashtags: false
-  blog_words: [800, 1200]
+  blog_words: [800, 1200]       # the plan aims for the middle (about 1,000); outside this range is flagged
   blog_tag: Architecture
 
 voice:
@@ -32,7 +33,7 @@ voice:
   voice: bm_fable               # British male
   lang: b                       # b = British English
   speed: 0.91                   # 154 words per minute measured at 1.0; this gives about 140
-  wpm: 140
+  wpm: 140                      # checked in spoken words, the same count the Script uses
   gap_sentence_s: 0.35
   gap_section_s: 2.5
   gap_sponsor_s: 2.5

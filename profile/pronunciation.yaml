@@ -4,9 +4,21 @@
 #          Applies only to the text the voice reads; the written script is never changed.
 # accept:  words the voice says correctly but the recogniser mishears, so the check stops flagging them.
 #          heard: what the recogniser writes. means: the word that was actually said.
+#          Use it for different words that sound the same (Knight / night). Spelling variants of one word
+#          (judgement / judgment) and figures ("€500m", "304") are handled by the engine itself.
 
 say: {}
 
 accept:
   - heard: "nice and"         # measured 2026-10-02: the recogniser's mishearing of "Knightian"
     means: Knightian
+  - heard: night              # pilot S08-01, S08-03: "Knight Capital" written as "Night Capital"
+    means: Knight
+  - heard: affirm             # pilot S04-17: "A firm prices correctly" written as "Affirm prices correctly"
+    means: a firm
+  - heard: right down         # pilot S07-08: "write-down" written as "right down"
+    means: write down
+
+# Still to judge by ear on the new narration (bug list V-07): "Knightian" (heard as "Nyssian"),
+# "error" (heard as "era"), "cash" (heard as "cache"). If the voice really says them wrongly, add a
+# respelling under say:, for example   error: "errer"
