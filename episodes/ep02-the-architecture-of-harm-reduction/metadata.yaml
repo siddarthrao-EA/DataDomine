@@ -1,0 +1,15 @@
+id: dd-ep02
+channel: datadomine
+episode: 2
+folder: ep02-the-architecture-of-harm-reduction
+created: '2026-10-10T01:34:53'
+created_by_run: 20261010-013452-datadomine
+history:
+- time: '2026-10-10T01:34:53'
+  event: Intake started
+  run: 20261010-013452-datadomine
+approvals: []
+source_name: The Architecture of Harm Reduction.docx
+source_sha256: a507e46f7ee26c361bc736bf1dbf4e08bbdf6d42d1c1e8af8497291fa10347b6
+stage: intake-done
+updated: '2026-10-10T01:34:54'
