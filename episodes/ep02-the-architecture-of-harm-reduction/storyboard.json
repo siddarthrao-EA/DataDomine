@@ -1,7 +1,7 @@
 {
   "episode_id": "dd-ep02",
-  "run_id": "20261010-013452-datadomine",
-  "created": "2026-10-10T13:12:55",
+  "run_id": "20261011-015742-datadomine",
+  "created": "2026-10-11T04:06:01",
   "timeline": [
     {
       "beat": "B001",
@@ -15,9 +15,11 @@
     },
     {
       "beat": "B002",
-      "template": "event_card",
+      "template": "event",
+      "family": "event",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "event",
+      "fell_back": false,
       "start": 0.0,
       "end": 9.4,
       "seconds": 9.4,
@@ -26,7 +28,7 @@
         "S01-01"
       ],
       "title": "Dutch Data Protection Authority fine",
-      "text": "1 January 2021",
+      "text": "January 1, 2021",
       "items": [],
       "facts": [
         "F056"
@@ -37,9 +39,11 @@
     },
     {
       "beat": "B003",
-      "template": "big_number",
+      "template": "number",
+      "family": "number",
       "placed_by": "model",
-      "wanted": "big_number",
+      "wanted": "number",
+      "fell_back": false,
       "start": 9.4,
       "end": 22.025,
       "seconds": 12.625,
@@ -57,14 +61,16 @@
       "analysis": [],
       "provenance_tag": "Source: The Craft of AI (note 24) on the 2020 \"Ongekend Onrecht\"…",
       "problems": [
-        "hold: beat S01-02 lasts 13 s; big_number holds about 10 s here"
+        "hold: beat S01-02 lasts 13 s; number holds about 10 s here"
       ]
     },
     {
       "beat": "B004",
-      "template": "thesis_card",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 22.025,
       "end": 31.1,
       "seconds": 9.075,
@@ -72,7 +78,7 @@
       "sentences": [
         "S01-03"
       ],
-      "title": "",
+      "title": "Central Thesis",
       "text": "Preventing harm in autonomous systems is a structural design problem rather than just a policy issue.",
       "items": [],
       "facts": [],
@@ -82,9 +88,11 @@
     },
     {
       "beat": "B005",
-      "template": "concept_diagram",
+      "template": "diagram",
+      "family": "structure",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "structure",
+      "fell_back": false,
       "start": 31.1,
       "end": 38.35,
       "seconds": 7.25,
@@ -92,24 +100,68 @@
       "sentences": [
         "S01-04"
       ],
-      "title": "System Failure Drivers",
+      "title": "Systemic Failure",
       "text": "",
-      "items": [
-        "Bad data",
-        "Structural design failure"
-      ],
+      "items": [],
       "facts": [],
       "analysis": [
         "A071"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "diagram": {
+          "title": "Systemic Failure",
+          "zones": [
+            {
+              "id": "z1",
+              "label": "Data Input",
+              "note": ""
+            },
+            {
+              "id": "z2",
+              "label": "System Architecture",
+              "note": ""
+            }
+          ],
+          "boxes": [
+            {
+              "id": "z1b1",
+              "zone": "z1",
+              "label": "bad data",
+              "icon": "data"
+            },
+            {
+              "id": "z1b2",
+              "zone": "z1",
+              "label": "biased data",
+              "icon": "data"
+            },
+            {
+              "id": "z2b1",
+              "zone": "z2",
+              "label": "no human judgement",
+              "icon": null
+            }
+          ],
+          "arrows": [],
+          "boundary": {
+            "between": [
+              "z1",
+              "z2"
+            ],
+            "gate": ""
+          }
+        }
+      }
     },
     {
       "beat": "B006",
-      "template": "kinetic_text",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "kinetic_text",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 38.35,
       "end": 44.35,
       "seconds": 6.0,
@@ -117,8 +169,8 @@
       "sentences": [
         "S01-05"
       ],
-      "title": "",
-      "text": "A total collapse of political trust",
+      "title": "The Dutch government",
+      "text": "Total collapse of political trust",
       "items": [],
       "facts": [
         "F056",
@@ -140,23 +192,23 @@
     },
     {
       "beat": "B008",
-      "template": "placeholder_card",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "template_needed",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 46.85,
-      "end": 58.075,
-      "seconds": 11.225,
+      "end": 52.725,
+      "seconds": 5.875,
       "section": 2,
       "sentences": [
-        "S02-01",
-        "S02-02"
+        "S02-01"
       ],
-      "title": "",
-      "text": "A split screen showing the Dutch tax authority building and a union protest sign.",
+      "title": "The Dutch case",
+      "text": "The Dutch tax authority building",
       "items": [],
       "facts": [
-        "F081",
-        "F082"
+        "F081"
       ],
       "analysis": [],
       "provenance_tag": "Unsourced",
@@ -164,88 +216,125 @@
     },
     {
       "beat": "B009",
-      "template": "thesis_card",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "thesis_card",
-      "start": 58.075,
-      "end": 72.725,
-      "seconds": 14.65,
+      "wanted": "slot",
+      "fell_back": false,
+      "start": 52.725,
+      "end": 58.075,
+      "seconds": 5.35,
       "section": 2,
       "sentences": [
-        "S02-03",
-        "S02-04",
-        "S02-05"
+        "S02-02"
       ],
-      "title": "",
-      "text": "The case studies are not clean natural experiments; automating a response to real problems was not the mistake.",
+      "title": "The Tessa case",
+      "text": "A union protest sign",
       "items": [],
-      "facts": [],
-      "analysis": [
-        "A113",
-        "A114",
-        "A019"
+      "facts": [
+        "F082"
       ],
-      "provenance_tag": "Analysis",
+      "analysis": [],
+      "provenance_tag": "Unsourced",
       "problems": []
     },
     {
       "beat": "B010",
-      "template": "concept_diagram",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 72.725,
-      "end": 81.425,
-      "seconds": 8.7,
+      "wanted": "statement",
+      "fell_back": false,
+      "start": 58.075,
+      "end": 68.3,
+      "seconds": 10.225,
       "section": 2,
       "sentences": [
-        "S02-06",
-        "S02-07"
+        "S02-03",
+        "S02-04"
       ],
-      "title": "The core mistake",
-      "text": "",
-      "items": [
-        "Better architecture",
-        "Automation itself"
-      ],
+      "title": "The automation decision",
+      "text": "In both cases, a real underlying problem existed. Automating a response to these real problems was not the mistake.",
+      "items": [],
       "facts": [],
       "analysis": [
-        "A020",
-        "A021"
+        "A113",
+        "A114"
       ],
       "provenance_tag": "Analysis",
       "problems": []
     },
     {
       "beat": "B011",
-      "template": "architecture_evolve",
+      "template": "comparison",
+      "family": "comparison",
       "placed_by": "model",
-      "wanted": "architecture_evolve",
-      "start": 81.425,
-      "end": 90.4,
-      "seconds": 8.975,
+      "wanted": "comparison",
+      "fell_back": false,
+      "start": 68.3,
+      "end": 77.425,
+      "seconds": 9.125,
       "section": 2,
       "sentences": [
-        "S02-08"
+        "S02-05",
+        "S02-06"
       ],
-      "title": "System flow without a stop point",
+      "title": "Complexity of cases",
       "text": "",
       "items": [
-        "System logic",
-        "Harmful output",
-        "Person receives output"
+        "Natural experiments | Not clean",
+        "Architecture | Might not prevent harm"
       ],
       "facts": [],
       "analysis": [
-        "A115"
+        "A019",
+        "A020"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null
+        ],
+        "active": 1
+      }
     },
     {
       "beat": "B012",
-      "template": "concept_diagram",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "process",
+      "fell_back": true,
+      "start": 77.425,
+      "end": 90.4,
+      "seconds": 12.975,
+      "section": 2,
+      "sentences": [
+        "S02-07",
+        "S02-08"
+      ],
+      "title": "",
+      "text": "The mistake was not the automation itself.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A021",
+        "A115"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": [
+        "drop: beat S02-07 shows \"2\", which is neither said in its sentences nor in their facts"
+      ]
+    },
+    {
+      "beat": "B013",
+      "template": "comparison",
+      "family": "comparison",
+      "placed_by": "model",
+      "wanted": "comparison",
+      "fell_back": false,
       "start": 90.4,
       "end": 97.95,
       "seconds": 7.55,
@@ -256,22 +345,30 @@
       "title": "The conversion",
       "text": "",
       "items": [
-        "Defensible automation",
-        "No circuit breaker",
-        "Catastrophic outcome"
+        "Before | Defensible automation decision",
+        "After | Catastrophic decision"
       ],
       "facts": [],
       "analysis": [
         "A115"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null
+        ],
+        "active": 1
+      }
     },
     {
-      "beat": "B013",
-      "template": "role_triptych",
+      "beat": "B014",
+      "template": "ranking",
+      "family": "ranking",
       "placed_by": "model",
-      "wanted": "role_triptych",
+      "wanted": "ranking",
+      "fell_back": false,
       "start": 97.95,
       "end": 105.375,
       "seconds": 7.425,
@@ -279,23 +376,30 @@
       "sentences": [
         "S02-10"
       ],
-      "title": "",
+      "title": "Deployment roles",
       "text": "",
       "items": [
-        "Architect: designs the logic",
-        "Engineer: builds the flow",
-        "Principal: signs off on deployment"
+        "Level | Architect designs logic",
+        "Level | Engineer builds flow",
+        "Level | Principal signs off"
       ],
       "facts": [],
       "analysis": [],
       "provenance_tag": null,
-      "problems": []
+      "problems": [],
+      "extra": {
+        "top_label": "most effective",
+        "bottom_label": "least effective",
+        "active": 2
+      }
     },
     {
-      "beat": "B014",
-      "template": "concept_diagram",
+      "beat": "B015",
+      "template": "diagram",
+      "family": "structure",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "structure",
+      "fell_back": false,
       "start": 105.375,
       "end": 113.225,
       "seconds": 7.85,
@@ -305,61 +409,103 @@
       ],
       "title": "Liability flow",
       "text": "",
-      "items": [
-        "Lack of structural mechanism",
-        "Intercept errors",
-        "Every role inherits liability"
-      ],
-      "facts": [],
-      "analysis": [],
-      "provenance_tag": null,
-      "problems": []
-    },
-    {
-      "beat": "B015",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 113.225,
-      "end": 120.15,
-      "seconds": 6.925,
-      "section": 2,
-      "sentences": [
-        "S02-12"
-      ],
-      "title": "",
-      "text": "Lack of a structural constraint on its agency.",
       "items": [],
       "facts": [],
       "analysis": [],
       "provenance_tag": null,
-      "problems": []
+      "problems": [],
+      "extra": {
+        "diagram": {
+          "title": "Liability flow",
+          "zones": [
+            {
+              "id": "z1",
+              "label": "Roles",
+              "note": ""
+            },
+            {
+              "id": "z2",
+              "label": "Output",
+              "note": ""
+            }
+          ],
+          "boxes": [
+            {
+              "id": "z1b1",
+              "zone": "z1",
+              "label": "Architect",
+              "icon": null
+            },
+            {
+              "id": "z1b2",
+              "zone": "z1",
+              "label": "Engineer",
+              "icon": null
+            },
+            {
+              "id": "z1b3",
+              "zone": "z1",
+              "label": "Principal",
+              "icon": null
+            },
+            {
+              "id": "z2b1",
+              "zone": "z2",
+              "label": "Harmful result",
+              "icon": null
+            }
+          ],
+          "arrows": [],
+          "boundary": {
+            "between": [
+              "z1",
+              "z2"
+            ],
+            "gate": ""
+          }
+        }
+      }
     },
     {
       "beat": "B016",
-      "template": "kinetic_text",
+      "template": "comparison",
+      "family": "comparison",
       "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 120.15,
+      "wanted": "comparison",
+      "fell_back": false,
+      "start": 113.225,
       "end": 127.35,
-      "seconds": 7.2,
+      "seconds": 14.125,
       "section": 2,
       "sentences": [
+        "S02-12",
         "S02-13"
       ],
-      "title": "",
-      "text": "Shift from what the system can do to what it is prevented from doing.",
-      "items": [],
+      "title": "Shift in focus",
+      "text": "",
+      "items": [
+        "Old focus | Intelligence of the model",
+        "New focus | Structural constraint on agency"
+      ],
       "facts": [],
       "analysis": [],
       "provenance_tag": null,
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null
+        ],
+        "active": 1
+      }
     },
     {
       "beat": "B017",
-      "template": "thesis_card",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 127.35,
       "end": 137.125,
       "seconds": 9.775,
@@ -368,8 +514,8 @@
         "S02-14",
         "S02-15"
       ],
-      "title": "Safety Framework",
-      "text": "A new way to categorise and implement safety through structural constraints.",
+      "title": "New safety framework",
+      "text": "This requires a new way to categorise and implement safety. The following framework defines how to build these constraints.",
       "items": [],
       "facts": [],
       "analysis": [],
@@ -388,9 +534,11 @@
     },
     {
       "beat": "B019",
-      "template": "placeholder_card",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "template_needed",
+      "wanted": "ranking",
+      "fell_back": true,
       "start": 139.625,
       "end": 150.55,
       "seconds": 10.925,
@@ -399,20 +547,27 @@
         "S03-01"
       ],
       "title": "",
-      "text": "The NIOSH hierarchy diagram",
+      "text": "The National Institute for Occupational Safety and Health, or NIOSH, uses a hierarchy of controls: a five-level method for reducing workplace hazards.",
       "items": [],
       "facts": [
         "F026"
       ],
       "analysis": [],
       "provenance_tag": "Source: CDC/NIOSH, \"Hierarchy of Controls\"",
-      "problems": []
+      "problems": [
+        "drop: beat S03-01 shows \"1\", which is neither said in its sentences nor in their facts",
+        "drop: beat S03-01 shows \"2\", which is neither said in its sentences nor in their facts",
+        "drop: beat S03-01 shows \"3\", which is neither said in its sentences nor in their facts",
+        "drop: beat S03-01 shows \"4\", which is neither said in its sentences nor in their facts"
+      ]
     },
     {
       "beat": "B020",
-      "template": "placeholder_card",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "template_needed",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 150.55,
       "end": 157.775,
       "seconds": 7.225,
@@ -420,8 +575,8 @@
       "sentences": [
         "S03-02"
       ],
-      "title": "",
-      "text": "A factory floor",
+      "title": "Factory Floor",
+      "text": "",
       "items": [],
       "facts": [
         "F001",
@@ -433,9 +588,11 @@
     },
     {
       "beat": "B021",
-      "template": "concept_diagram",
+      "template": "comparison",
+      "family": "comparison",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "comparison",
+      "fell_back": false,
       "start": 157.775,
       "end": 163.075,
       "seconds": 5.3,
@@ -443,11 +600,11 @@
       "sentences": [
         "S03-03"
       ],
-      "title": "Hierarchy translation",
+      "title": "Hierarchy Translation",
       "text": "",
       "items": [
-        "Factory controls",
-        "AI controls"
+        "Factory Controls | Physical barriers | Manual procedures | PPE",
+        "AI Controls | Structural guardrails | Routing decisions | Redress"
       ],
       "facts": [
         "F002"
@@ -456,13 +613,22 @@
         "A086"
       ],
       "provenance_tag": "Unsourced",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          "factory",
+          "ai"
+        ],
+        "active": 1
+      }
     },
     {
       "beat": "B022",
-      "template": "kinetic_text",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "kinetic_text",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 163.075,
       "end": 166.9,
       "seconds": 3.825,
@@ -471,7 +637,7 @@
         "S03-04"
       ],
       "title": "",
-      "text": "Safety is not a single binary claim",
+      "text": "Safety is not a single binary claim.",
       "items": [],
       "facts": [],
       "analysis": [
@@ -482,9 +648,11 @@
     },
     {
       "beat": "B023",
-      "template": "architecture_evolve",
+      "template": "ranking",
+      "family": "ranking",
       "placed_by": "model",
-      "wanted": "architecture_evolve",
+      "wanted": "ranking",
+      "fell_back": false,
       "start": 166.9,
       "end": 174.0,
       "seconds": 7.1,
@@ -492,27 +660,33 @@
       "sentences": [
         "S03-05"
       ],
-      "title": "Safety control stack",
+      "title": "Safety Stack",
       "text": "",
       "items": [
-        "Eliminate",
-        "Substitute",
-        "Engineer",
-        "Govern",
-        "Redress"
+        "Highest Leverage | Eliminate",
+        "High Leverage | Substitute",
+        "Medium Leverage | Engineer",
+        "Low Leverage | Govern",
+        "Lowest Leverage | Redress"
       ],
       "facts": [],
       "analysis": [
         "A085"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "top_label": "Controls ranked by cost to bypass",
+        "active": 4
+      }
     },
     {
       "beat": "B024",
-      "template": "thesis_card",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 174.0,
       "end": 186.475,
       "seconds": 12.475,
@@ -521,7 +695,7 @@
         "S03-06",
         "S03-07"
       ],
-      "title": "Elimination",
+      "title": "Eliminate",
       "text": "Elimination is the highest-leverage and cheapest-in-hindsight control, because it means not building the capability that creates exposure.",
       "items": [],
       "facts": [
@@ -536,9 +710,11 @@
     },
     {
       "beat": "B025",
-      "template": "concept_diagram",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 186.475,
       "end": 198.9,
       "seconds": 12.425,
@@ -547,13 +723,9 @@
         "S03-08",
         "S03-09"
       ],
-      "title": "Substitution methods",
-      "text": "",
-      "items": [
-        "Smaller models",
-        "Human steps",
-        "Narrower authority"
-      ],
+      "title": "Substitute",
+      "text": "Substitution involves routing decisions to a lower-risk method, such as smaller models, human steps, or narrower authority.",
+      "items": [],
       "facts": [
         "F003"
       ],
@@ -566,9 +738,11 @@
     },
     {
       "beat": "B026",
-      "template": "concept_diagram",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 198.9,
       "end": 212.4,
       "seconds": 13.5,
@@ -577,14 +751,9 @@
         "S03-10",
         "S03-11"
       ],
-      "title": "Engineering guardrails",
-      "text": "",
-      "items": [
-        "Rate limits",
-        "Confidence thresholds",
-        "Circuit breakers",
-        "Kill switches"
-      ],
+      "title": "Engineer",
+      "text": "Engineering involves building structural guardrails in the execution path, such as rate limits, confidence thresholds, circuit breakers, and kill switches.",
+      "items": [],
       "facts": [
         "F003"
       ],
@@ -597,9 +766,11 @@
     },
     {
       "beat": "B027",
-      "template": "placeholder_card",
+      "template": "diagram",
+      "family": "process",
       "placed_by": "model",
-      "wanted": "template_needed",
+      "wanted": "process",
+      "fell_back": false,
       "start": 212.4,
       "end": 221.125,
       "seconds": 8.725,
@@ -607,22 +778,36 @@
       "sentences": [
         "S03-12"
       ],
-      "title": "",
-      "text": "A flow chart showing a blocked path",
-      "items": [],
+      "title": "Engineering Control Path",
+      "text": "",
+      "items": [
+        "Step 1 | Request enters path",
+        "Step 2 | Guardrail check",
+        "Step 3 | Harmful path blocked"
+      ],
       "facts": [],
       "analysis": [
         "A010",
         "A097"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          "check",
+          null
+        ],
+        "numbered": true
+      }
     },
     {
       "beat": "B028",
-      "template": "placeholder_card",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "template_needed",
+      "wanted": "process",
+      "fell_back": true,
       "start": 221.125,
       "end": 235.225,
       "seconds": 14.1,
@@ -632,7 +817,7 @@
         "S03-14"
       ],
       "title": "",
-      "text": "A flowchart showing a bypass of a policy gate",
+      "text": "The fourth level is Govern.",
       "items": [],
       "facts": [
         "F003"
@@ -642,13 +827,18 @@
         "A099"
       ],
       "provenance_tag": "Unsourced",
-      "problems": []
+      "problems": [
+        "drop: beat S03-13 shows \"1\", which is neither said in its sentences nor in their facts",
+        "drop: beat S03-13 shows \"1\", which is neither said in its sentences nor in their facts"
+      ]
     },
     {
       "beat": "B029",
-      "template": "thesis_card",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": true,
       "start": 235.225,
       "end": 251.125,
       "seconds": 15.9,
@@ -657,8 +847,8 @@
         "S03-15",
         "S03-16"
       ],
-      "title": "Redress",
-      "text": "An organisation using redress as its main defence has adopted the most expensive control in the hierarchy.",
+      "title": "",
+      "text": "The final level is Redress.",
       "items": [],
       "facts": [
         "F003"
@@ -669,13 +859,17 @@
         "A102"
       ],
       "provenance_tag": "Unsourced",
-      "problems": []
+      "problems": [
+        "beat S03-15: the text is 186 characters; statement allows 160"
+      ]
     },
     {
       "beat": "B030",
-      "template": "process_flow",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "process_flow",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 251.125,
       "end": 269.025,
       "seconds": 17.9,
@@ -684,13 +878,9 @@
         "S03-17",
         "S03-18"
       ],
-      "title": "Procurement checklist",
-      "text": "",
-      "items": [
-        "Identify the harm scenario",
-        "Check if control is in execution path",
-        "Verify re-validation of changes"
-      ],
+      "title": "Procurement Focus",
+      "text": "Buyers should ask if the control is enforced in the execution path or just written down, and demand to see how the hierarchy re-validates changes.",
+      "items": [],
       "facts": [],
       "analysis": [
         "A103",
@@ -698,7 +888,9 @@
         "A106"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [
+        "hold: beat S03-17 lasts 18 s; statement holds about 14 s here"
+      ]
     },
     {
       "beat": "B031",
@@ -722,44 +914,27 @@
     },
     {
       "beat": "B033",
-      "template": "event_card",
+      "template": "event",
+      "family": "event",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "event",
+      "fell_back": false,
       "start": 271.525,
-      "end": 278.625,
-      "seconds": 7.1,
-      "section": 4,
-      "sentences": [
-        "S04-01"
-      ],
-      "title": "Principles of Political Economy",
-      "text": "1848",
-      "items": [],
-      "facts": [
-        "F004"
-      ],
-      "analysis": [
-        "A026"
-      ],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B034",
-      "template": "event_card",
-      "placed_by": "model",
-      "wanted": "event_card",
-      "start": 278.625,
       "end": 283.775,
-      "seconds": 5.15,
+      "seconds": 12.25,
       "section": 4,
       "sentences": [
+        "S04-01",
         "S04-02"
       ],
-      "title": "On Liberty",
-      "text": "1859",
-      "items": [],
+      "title": "Mill's publications",
+      "text": "",
+      "items": [
+        "1848: Principles of Political Economy",
+        "1859: On Liberty"
+      ],
       "facts": [
+        "F004",
         "F007",
         "F008"
       ],
@@ -770,10 +945,12 @@
       "problems": []
     },
     {
-      "beat": "B035",
-      "template": "placeholder_card",
+      "beat": "B034",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "template_needed",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 283.775,
       "end": 289.425,
       "seconds": 5.65,
@@ -781,8 +958,8 @@
       "sentences": [
         "S04-03"
       ],
-      "title": "",
-      "text": "A portrait of J.S. Mill",
+      "title": "John Stuart Mill",
+      "text": "19th century",
       "items": [],
       "facts": [],
       "analysis": [
@@ -792,10 +969,12 @@
       "problems": []
     },
     {
-      "beat": "B036",
-      "template": "placeholder_card",
+      "beat": "B035",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "quote_card",
+      "wanted": "evidence",
+      "fell_back": true,
       "start": 289.425,
       "end": 305.55,
       "seconds": 16.125,
@@ -804,8 +983,8 @@
         "S04-04",
         "S04-05"
       ],
-      "title": "The harm principle",
-      "text": "The only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+      "title": "",
+      "text": "On Liberty is built around one very simple principle.",
       "items": [],
       "facts": [
         "F009",
@@ -814,14 +993,16 @@
       "analysis": [],
       "provenance_tag": "Source: Mill, J.S. (1859). On Liberty, Ch. 1. Full text: Online Library of…",
       "problems": [
-        "beat S04-04: quote_card may only show a quotation listed for the section, copied word for word; use another template for this beat"
+        "drop: beat S04-04: evidence may only show a quotation listed for the section, copied word for word"
       ]
     },
     {
-      "beat": "B037",
-      "template": "placeholder_card",
+      "beat": "B036",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "quote_card",
+      "wanted": "evidence",
+      "fell_back": true,
       "start": 305.55,
       "end": 318.275,
       "seconds": 12.725,
@@ -830,8 +1011,8 @@
         "S04-06",
         "S04-07"
       ],
-      "title": "Mill on individual welfare",
-      "text": "A person's own good, physical or moral, is not by itself sufficient warrant for interference — over himself, over his own body and mind, Mill writes, the individual is sovereign.",
+      "title": "",
+      "text": "Mill writes that a person's own physical or moral good is not sufficient warrant for interference over themselves.",
       "items": [],
       "facts": [
         "F011",
@@ -842,14 +1023,16 @@
       ],
       "provenance_tag": "Source: Mill, J.S. (1859), On Liberty, Ch. 1, as cited in Online Library of…",
       "problems": [
-        "\"Mill on individual welfare | A person's \" uses a dash"
+        "\"Mill on individual sovereignty | A perso\" uses a dash"
       ]
     },
     {
-      "beat": "B038",
-      "template": "concept_diagram",
+      "beat": "B037",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "process",
+      "fell_back": true,
       "start": 318.275,
       "end": 332.55,
       "seconds": 14.275,
@@ -858,13 +1041,9 @@
         "S04-08",
         "S04-09"
       ],
-      "title": "The gap in the principle",
-      "text": "",
-      "items": [
-        "Justification for interference",
-        "The gap",
-        "Mechanism to prevent harm"
-      ],
+      "title": "",
+      "text": "This principle is a boundary on power rather than a design specification.",
+      "items": [],
       "facts": [],
       "analysis": [
         "A032",
@@ -872,13 +1051,17 @@
         "A034"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [
+        "drop: beat S04-08 shows \"1\", which is neither said in its sentences nor in their facts"
+      ]
     },
     {
-      "beat": "B039",
-      "template": "event_card",
+      "beat": "B038",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "event",
+      "fell_back": true,
       "start": 332.55,
       "end": 343.35,
       "seconds": 10.8,
@@ -886,21 +1069,25 @@
       "sentences": [
         "S04-10"
       ],
-      "title": "No automated systems",
-      "text": "1859",
+      "title": "",
+      "text": "Mill did not have to close the gap between principle and mechanism because there were no automated systems making millions of decisions daily in 1859.",
       "items": [],
       "facts": [],
       "analysis": [
         "A035"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [
+        "beat S04-10: a sequence needs at least two dated items; for one event give the date in text"
+      ]
     },
     {
-      "beat": "B040",
-      "template": "concept_diagram",
+      "beat": "B039",
+      "template": "comparison",
+      "family": "comparison",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "comparison",
+      "fell_back": false,
       "start": 343.35,
       "end": 355.0,
       "seconds": 11.65,
@@ -909,11 +1096,11 @@
         "S04-11",
         "S04-12"
       ],
-      "title": "Types of conduct",
+      "title": "Conduct types",
       "text": "",
       "items": [
-        "Self-regarding: smoking or gambling",
-        "Other-regarding: impact on others"
+        "Self-regarding | smoking | gambling",
+        "Other-regarding | hiring algorithms | benefits models | chatbots"
       ],
       "facts": [],
       "analysis": [
@@ -921,59 +1108,64 @@
         "A037"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null
+        ],
+        "active": 1
+      }
+    },
+    {
+      "beat": "B040",
+      "template": "statement",
+      "family": "statement",
+      "placed_by": "model",
+      "wanted": "structure",
+      "fell_back": true,
+      "start": 355.0,
+      "end": 372.025,
+      "seconds": 17.025,
+      "section": 4,
+      "sentences": [
+        "S04-13",
+        "S04-14"
+      ],
+      "title": "",
+      "text": "However, drawing this line is harder for systems like hiring algorithms, benefits models, or chatbots, because their conduct is not self-regarding.",
+      "items": [],
+      "facts": [],
+      "analysis": [
+        "A038",
+        "A039",
+        "A064",
+        "A065"
+      ],
+      "provenance_tag": "Analysis",
+      "problems": [
+        "beat S04-13: structure needs 2 to 3 items, not 1"
+      ]
     },
     {
       "beat": "B041",
-      "template": "concept_diagram",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 355.0,
-      "end": 365.15,
-      "seconds": 10.15,
-      "section": 4,
-      "sentences": [
-        "S04-13"
-      ],
-      "title": "Other-regarding systems",
-      "text": "",
-      "items": [
-        "Hiring algorithms",
-        "Benefits models",
-        "Chatbots"
-      ],
-      "facts": [],
-      "analysis": [
-        "A038"
-      ],
-      "provenance_tag": "Analysis",
-      "problems": []
-    },
-    {
-      "beat": "B042",
-      "template": "architecture_evolve",
-      "placed_by": "model",
-      "wanted": "architecture_evolve",
-      "start": 365.15,
+      "wanted": "statement",
+      "fell_back": false,
+      "start": 372.025,
       "end": 383.875,
-      "seconds": 18.725,
+      "seconds": 11.85,
       "section": 4,
       "sentences": [
-        "S04-14",
         "S04-15"
       ],
-      "title": "AI and the harm principle",
-      "text": "",
-      "items": [
-        "AI has no self-regarding sphere",
-        "All actions are other-regarding",
-        "Harm principle becomes a design requirement"
-      ],
+      "title": "Design Requirement",
+      "text": "The harm principle is a design requirement for autonomous systems rather than an optional ethical overlay.",
+      "items": [],
       "facts": [],
       "analysis": [
-        "A039",
-        "A064",
-        "A065",
         "A040",
         "A041",
         "A066"
@@ -982,7 +1174,7 @@
       "problems": []
     },
     {
-      "beat": "B043",
+      "beat": "B042",
       "template": "chapter_card",
       "placed_by": "python",
       "start": 383.875,
@@ -992,10 +1184,12 @@
       "title": "Pricing the externality"
     },
     {
-      "beat": "B044",
-      "template": "thesis_card",
+      "beat": "B043",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 386.375,
       "end": 391.825,
       "seconds": 5.45,
@@ -1014,10 +1208,12 @@
       "problems": []
     },
     {
-      "beat": "B045",
-      "template": "concept_diagram",
+      "beat": "B044",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "chart",
+      "fell_back": true,
       "start": 391.825,
       "end": 405.875,
       "seconds": 14.05,
@@ -1026,72 +1222,124 @@
         "S05-02",
         "S05-03"
       ],
-      "title": "Market Inefficiency",
-      "text": "",
-      "items": [
-        "Unpriced expense: growing",
-        "Producer balance sheet: flat",
-        "Production: exceeds social optimum"
-      ],
+      "title": "",
+      "text": "The expense of skipping harm reduction grows while unpriced, though it does not appear on the producer's balance sheet.",
+      "items": [],
       "facts": [],
       "analysis": [
         "A051",
         "A052"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [
+        "drop: beat S05-02 shows \"100\", which is neither said in its sentences nor in their facts",
+        "drop: beat S05-02 shows \"50\", which is neither said in its sentences nor in their facts"
+      ]
     },
     {
-      "beat": "B046",
-      "template": "event_card",
+      "beat": "B045",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "event",
+      "fell_back": true,
       "start": 405.875,
-      "end": 411.125,
-      "seconds": 5.25,
+      "end": 417.35,
+      "seconds": 11.475,
       "section": 5,
       "sentences": [
-        "S05-04"
+        "S05-04",
+        "S05-05"
       ],
-      "title": "Arthur Pigou wrote The Economics of Welfare",
-      "text": "1920",
+      "title": "",
+      "text": "In 1920, Arthur Pigou wrote The Economics of Welfare.",
       "items": [],
       "facts": [
-        "F027"
+        "F027",
+        "F028"
       ],
       "analysis": [],
       "provenance_tag": "Source: Pigou, A.C. (1920). The Economics of Welfare. Macmillan, as…",
-      "problems": []
+      "problems": [
+        "beat S05-04: a sequence needs at least two dated items; for one event give the date in text"
+      ]
     },
     {
-      "beat": "B047",
-      "template": "document_highlight",
+      "beat": "B046",
+      "template": "diagram",
+      "family": "structure",
       "placed_by": "model",
-      "wanted": "document_highlight",
-      "start": 411.125,
+      "wanted": "structure",
+      "fell_back": false,
+      "start": 417.35,
       "end": 426.0,
-      "seconds": 14.875,
+      "seconds": 8.65,
       "section": 5,
       "sentences": [
-        "S05-05",
         "S05-06"
       ],
-      "title": "The Economics of Welfare",
-      "text": "a cost that an activity imposes on a third party, but which never shows up in the price the activity's producer actually pays.",
+      "title": "Negative Externality",
+      "text": "",
       "items": [],
       "facts": [
-        "F028",
         "F029"
       ],
       "analysis": [],
       "provenance_tag": "Source: Pigou, A.C. (1920). The Economics of Welfare. Macmillan, as…",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "diagram": {
+          "title": "Negative Externality",
+          "zones": [
+            {
+              "id": "z1",
+              "label": "Producer",
+              "note": ""
+            },
+            {
+              "id": "z2",
+              "label": "Third party",
+              "note": ""
+            }
+          ],
+          "boxes": [
+            {
+              "id": "z1b1",
+              "zone": "z1",
+              "label": "price",
+              "icon": null
+            },
+            {
+              "id": "z1b2",
+              "zone": "z1",
+              "label": "activity",
+              "icon": null
+            },
+            {
+              "id": "z2b1",
+              "zone": "z2",
+              "label": "cost",
+              "icon": null
+            }
+          ],
+          "arrows": [],
+          "boundary": {
+            "between": [
+              "z1",
+              "z2"
+            ],
+            "gate": ""
+          }
+        }
+      }
     },
     {
-      "beat": "B048",
-      "template": "kinetic_text",
+      "beat": "B047",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "kinetic_text",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 426.0,
       "end": 434.875,
       "seconds": 8.875,
@@ -1100,8 +1348,8 @@
         "S05-07",
         "S05-08"
       ],
-      "title": "",
-      "text": "Industrial smoke and the Pigouvian tax",
+      "title": "Industrial smoke",
+      "text": "Pigou's example and the Pigouvian tax fix",
       "items": [],
       "facts": [
         "F030",
@@ -1114,58 +1362,52 @@
       "problems": []
     },
     {
-      "beat": "B049",
-      "template": "event_card",
+      "beat": "B048",
+      "template": "comparison",
+      "family": "comparison",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "comparison",
+      "fell_back": false,
       "start": 434.875,
-      "end": 440.925,
-      "seconds": 6.05,
+      "end": 449.9,
+      "seconds": 15.025,
       "section": 5,
       "sentences": [
-        "S05-09"
+        "S05-09",
+        "S05-10"
       ],
-      "title": "Ronald Coase wrote The Problem of Social Cost",
-      "text": "1960",
-      "items": [],
+      "title": "Bargaining Conditions",
+      "text": "",
+      "items": [
+        "Coase | Reciprocal | Negotiable",
+        "AI Systems | Opaque algorithm | Unaware party"
+      ],
       "facts": [
         "F032",
         "F033"
       ],
-      "analysis": [],
-      "provenance_tag": "Source: Coase, R. (1960). \"The Problem of Social Cost.\" Journal of Law and…",
-      "problems": []
-    },
-    {
-      "beat": "B050",
-      "template": "concept_diagram",
-      "placed_by": "model",
-      "wanted": "concept_diagram",
-      "start": 440.925,
-      "end": 449.9,
-      "seconds": 8.975,
-      "section": 5,
-      "sentences": [
-        "S05-10"
-      ],
-      "title": "Failure of Bargaining",
-      "text": "",
-      "items": [
-        "Producer: opaque algorithm",
-        "Affected party: unaware"
-      ],
-      "facts": [],
       "analysis": [
         "A055"
       ],
-      "provenance_tag": "Analysis",
-      "problems": []
+      "provenance_tag": "Source: Coase, R. (1960). \"The Problem of Social Cost.\" Journal of Law and…",
+      "problems": [
+        "hold: beat S05-09 lasts 15 s; comparison holds about 12 s here"
+      ],
+      "extra": {
+        "icons": [
+          null,
+          "ai"
+        ],
+        "active": 1
+      }
     },
     {
-      "beat": "B051",
-      "template": "thesis_card",
+      "beat": "B049",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 449.9,
       "end": 455.45,
       "seconds": 5.55,
@@ -1173,7 +1415,7 @@
       "sentences": [
         "S05-11"
       ],
-      "title": "",
+      "title": "Framework Applicability",
       "text": "Pigou's framing is more applicable to black box systems than Coase's.",
       "items": [],
       "facts": [],
@@ -1184,10 +1426,12 @@
       "problems": []
     },
     {
-      "beat": "B052",
-      "template": "process_flow",
+      "beat": "B050",
+      "template": "diagram",
+      "family": "process",
       "placed_by": "model",
-      "wanted": "process_flow",
+      "wanted": "process",
+      "fell_back": false,
       "start": 455.45,
       "end": 469.275,
       "seconds": 13.825,
@@ -1196,12 +1440,12 @@
         "S05-12",
         "S05-13"
       ],
-      "title": "Inferring Value of Risk",
+      "title": "Viscusi's Method",
       "text": "",
       "items": [
-        "Observe dangerous jobs",
-        "Measure compensation demands",
-        "Infer value of risk"
+        "Step | Dangerous jobs",
+        "Step | Compensation demands",
+        "Step | Value of risk"
       ],
       "facts": [
         "F034",
@@ -1209,13 +1453,23 @@
       ],
       "analysis": [],
       "provenance_tag": "Source: Kniesner, T.J. & Viscusi, W.K. (2019). \"The Value of a Statistical…",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null,
+          null
+        ],
+        "numbered": true
+      }
     },
     {
-      "beat": "B053",
-      "template": "big_number",
+      "beat": "B051",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "big_number",
+      "wanted": "number",
+      "fell_back": true,
       "start": 469.275,
       "end": 475.65,
       "seconds": 6.375,
@@ -1223,8 +1477,8 @@
       "sentences": [
         "S05-14"
       ],
-      "title": "Value of a statistical life in the United States",
-      "text": "$10 million",
+      "title": "",
+      "text": "The value of a statistical life in the United States is roughly $10 million.",
       "items": [],
       "facts": [
         "F036"
@@ -1233,13 +1487,17 @@
         "A057"
       ],
       "provenance_tag": "Source: Kniesner, T.J. & Viscusi, W.K. (2019). \"The Value of a Statistical…",
-      "problems": []
+      "problems": [
+        "drop: beat S05-14 shows \"2024\", which is neither said in its sentences nor in their facts"
+      ]
     },
     {
-      "beat": "B054",
-      "template": "architecture_evolve",
+      "beat": "B052",
+      "template": "diagram",
+      "family": "process",
       "placed_by": "model",
-      "wanted": "architecture_evolve",
+      "wanted": "process",
+      "fell_back": false,
       "start": 475.65,
       "end": 485.45,
       "seconds": 9.8,
@@ -1247,12 +1505,12 @@
       "sentences": [
         "S05-15"
       ],
-      "title": "The Lifecycle of Unarchitected Harm",
+      "title": "Displacement of Harm",
       "text": "",
       "items": [
-        "Harm displaced to downstream parties",
-        "Harm accumulates unpriced",
-        "Harm forced back to builder's balance sheet"
+        "Step | Builder's balance sheet",
+        "Step | Downstream parties",
+        "Gate | Forced back to builder"
       ],
       "facts": [],
       "analysis": [
@@ -1260,10 +1518,18 @@
         "A059"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null,
+          null
+        ],
+        "numbered": true
+      }
     },
     {
-      "beat": "B055",
+      "beat": "B053",
       "template": "chapter_card",
       "placed_by": "python",
       "start": 485.45,
@@ -1273,10 +1539,12 @@
       "title": "The chatbot failure"
     },
     {
-      "beat": "B056",
-      "template": "big_number",
+      "beat": "B054",
+      "template": "number",
+      "family": "number",
       "placed_by": "model",
-      "wanted": "big_number",
+      "wanted": "number",
+      "fell_back": false,
       "start": 487.95,
       "end": 495.15,
       "seconds": 7.2,
@@ -1295,10 +1563,12 @@
       "problems": []
     },
     {
-      "beat": "B057",
-      "template": "big_number",
+      "beat": "B055",
+      "template": "number",
+      "family": "number",
       "placed_by": "model",
-      "wanted": "big_number",
+      "wanted": "number",
+      "fell_back": false,
       "start": 495.15,
       "end": 501.775,
       "seconds": 6.625,
@@ -1317,10 +1587,12 @@
       "problems": []
     },
     {
-      "beat": "B058",
-      "template": "event_card",
+      "beat": "B056",
+      "template": "event",
+      "family": "event",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "event",
+      "fell_back": false,
       "start": 501.775,
       "end": 508.35,
       "seconds": 6.575,
@@ -1328,7 +1600,7 @@
       "sentences": [
         "S06-03"
       ],
-      "title": "NEDA announces helpline closure",
+      "title": "NEDA helpline closure announcement",
       "text": "Spring 2023",
       "items": [],
       "facts": [
@@ -1339,10 +1611,12 @@
       "problems": []
     },
     {
-      "beat": "B059",
-      "template": "thesis_card",
+      "beat": "B057",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 508.35,
       "end": 516.5,
       "seconds": 8.15,
@@ -1350,8 +1624,8 @@
       "sentences": [
         "S06-04"
       ],
-      "title": "",
-      "text": "NEDA leadership stated that rising call volume and wait times drove the change, not the unionisation vote.",
+      "title": "NEDA leadership statement",
+      "text": "Rising call volume and wait times drove the change, not the unionisation vote.",
       "items": [],
       "facts": [
         "F065"
@@ -1363,10 +1637,12 @@
       "problems": []
     },
     {
-      "beat": "B060",
-      "template": "kinetic_text",
+      "beat": "B058",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "kinetic_text",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 516.5,
       "end": 521.975,
       "seconds": 5.475,
@@ -1374,8 +1650,8 @@
       "sentences": [
         "S06-05"
       ],
-      "title": "",
-      "text": "A chatbot named Tessa",
+      "title": "Tessa",
+      "text": "NEDA chatbot",
       "items": [],
       "facts": [
         "F066"
@@ -1385,10 +1661,12 @@
       "problems": []
     },
     {
-      "beat": "B061",
-      "template": "concept_diagram",
+      "beat": "B059",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 521.975,
       "end": 534.25,
       "seconds": 12.275,
@@ -1396,13 +1674,9 @@
       "sentences": [
         "S06-06"
       ],
-      "title": "Tessa's original design",
-      "text": "",
-      "items": [
-        "Narrow, rules-based tool",
-        "Built by academic researchers",
-        "Dr. Ellen Fitzsimmons-Craft"
-      ],
+      "title": "Dr. Ellen Fitzsimmons-Craft",
+      "text": "Washington University psychiatry professor",
+      "items": [],
       "facts": [
         "F067",
         "F068",
@@ -1413,10 +1687,12 @@
       "problems": []
     },
     {
-      "beat": "B062",
-      "template": "architecture_evolve",
+      "beat": "B060",
+      "template": "diagram",
+      "family": "process",
       "placed_by": "model",
-      "wanted": "architecture_evolve",
+      "wanted": "process",
+      "fell_back": false,
       "start": 534.25,
       "end": 544.225,
       "seconds": 9.975,
@@ -1424,12 +1700,12 @@
       "sentences": [
         "S06-07"
       ],
-      "title": "System modification by Cass",
+      "title": "System modification",
       "text": "",
       "items": [
-        "Rules-based prevention tool",
-        "Enhanced Q&A feature added",
-        "Generative capability enabled"
+        "Step | Rules-based prevention tool",
+        "Step | Enhanced question and answer feature",
+        "Step | Generative capability added"
       ],
       "facts": [
         "F070",
@@ -1439,13 +1715,23 @@
         "A075"
       ],
       "provenance_tag": "Source: NPR, \"Chatbot that offered bad advice for eating disorders taken…",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null,
+          null
+        ],
+        "numbered": true
+      }
     },
     {
-      "beat": "B063",
-      "template": "concept_diagram",
+      "beat": "B061",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 544.225,
       "end": 555.325,
       "seconds": 11.1,
@@ -1453,13 +1739,9 @@
       "sentences": [
         "S06-08"
       ],
-      "title": "Tessa's recommendations",
-      "text": "",
-      "items": [
-        "Weight loss",
-        "Weekly weigh-ins",
-        "Calorie deficit of up to 1,000 calories a day"
-      ],
+      "title": "Tessa recommendations",
+      "text": "Tessa recommended weight loss, weekly weigh-ins, and a calorie deficit of up to 1,000 calories a day.",
+      "items": [],
       "facts": [
         "F072"
       ],
@@ -1470,10 +1752,12 @@
       "problems": []
     },
     {
-      "beat": "B064",
-      "template": "kinetic_text",
+      "beat": "B062",
+      "template": "slot",
+      "family": "slot",
       "placed_by": "model",
-      "wanted": "kinetic_text",
+      "wanted": "slot",
+      "fell_back": false,
       "start": 555.325,
       "end": 562.0,
       "seconds": 6.675,
@@ -1481,8 +1765,8 @@
       "sentences": [
         "S06-09"
       ],
-      "title": "",
-      "text": "Behaviours that led to her own eating disorder",
+      "title": "Sharon Maxwell",
+      "text": "Weight-inclusive consultant",
       "items": [],
       "facts": [
         "F073"
@@ -1492,10 +1776,12 @@
       "problems": []
     },
     {
-      "beat": "B065",
-      "template": "event_card",
+      "beat": "B063",
+      "template": "event",
+      "family": "event",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "event",
+      "fell_back": false,
       "start": 562.0,
       "end": 573.1,
       "seconds": 11.1,
@@ -1503,7 +1789,7 @@
       "sentences": [
         "S06-10"
       ],
-      "title": "Specialist flags Tessa screenshots",
+      "title": "Internal warning flagged",
       "text": "October 2022",
       "items": [],
       "facts": [
@@ -1516,10 +1802,12 @@
       "problems": []
     },
     {
-      "beat": "B066",
-      "template": "thesis_card",
+      "beat": "B064",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 573.1,
       "end": 580.075,
       "seconds": 6.975,
@@ -1527,7 +1815,7 @@
       "sentences": [
         "S06-11"
       ],
-      "title": "",
+      "title": "Governance",
       "text": "NEDA did not fail to govern Tessa because there was a clinically designed underlying programme.",
       "items": [],
       "facts": [],
@@ -1538,10 +1826,12 @@
       "problems": []
     },
     {
-      "beat": "B067",
-      "template": "process_flow",
+      "beat": "B065",
+      "template": "comparison",
+      "family": "comparison",
       "placed_by": "model",
-      "wanted": "process_flow",
+      "wanted": "comparison",
+      "fell_back": false,
       "start": 580.075,
       "end": 587.55,
       "seconds": 7.475,
@@ -1552,8 +1842,8 @@
       "title": "The failure point",
       "text": "",
       "items": [
-        "Vendor upgrades to generative tool",
-        "No system re-engineering performed"
+        "Original | Clinically designed programme",
+        "Upgraded | Generative tool with no re-engineering"
       ],
       "facts": [],
       "analysis": [
@@ -1564,13 +1854,22 @@
         "A094"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          null,
+          null
+        ],
+        "active": 1
+      }
     },
     {
-      "beat": "B068",
-      "template": "thesis_card",
+      "beat": "B066",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 587.55,
       "end": 598.0,
       "seconds": 10.45,
@@ -1589,7 +1888,7 @@
       "problems": []
     },
     {
-      "beat": "B069",
+      "beat": "B067",
       "template": "chapter_card",
       "placed_by": "python",
       "start": 598.0,
@@ -1599,54 +1898,42 @@
       "title": "Architecture as strategy"
     },
     {
-      "beat": "B070",
-      "template": "event_card",
+      "beat": "B068",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "event_card",
+      "wanted": "event",
+      "fell_back": true,
       "start": 600.5,
-      "end": 608.85,
-      "seconds": 8.35,
+      "end": 616.05,
+      "seconds": 15.55,
       "section": 7,
       "sentences": [
-        "S07-01"
+        "S07-01",
+        "S07-02"
       ],
-      "title": "Dutch Data Protection Authority fine",
-      "text": "2021",
+      "title": "",
+      "text": "The 2021 fine issued by the Dutch Data Protection Authority was not just a penalty for a data error.",
       "items": [],
       "facts": [
         "F056"
       ],
-      "analysis": [],
-      "provenance_tag": "Unsourced",
-      "problems": []
-    },
-    {
-      "beat": "B071",
-      "template": "kinetic_text",
-      "placed_by": "model",
-      "wanted": "kinetic_text",
-      "start": 608.85,
-      "end": 616.05,
-      "seconds": 7.2,
-      "section": 7,
-      "sentences": [
-        "S07-02"
-      ],
-      "title": "",
-      "text": "The cost of harm moving downstream",
-      "items": [],
-      "facts": [],
       "analysis": [
         "A119"
       ],
-      "provenance_tag": "Analysis",
-      "problems": []
+      "provenance_tag": "Unsourced",
+      "problems": [
+        "hold: beat S07-01 lasts 16 s; event holds about 10 s here",
+        "beat S07-01: an event with a date in text has no items; leave them empty, or leave text empty for a sequence"
+      ]
     },
     {
-      "beat": "B072",
-      "template": "concept_diagram",
+      "beat": "B069",
+      "template": "comparison",
+      "family": "comparison",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "comparison",
+      "fell_back": false,
       "start": 616.05,
       "end": 624.85,
       "seconds": 8.8,
@@ -1654,11 +1941,11 @@
       "sentences": [
         "S07-03"
       ],
-      "title": "Consequences of system failure",
+      "title": "Consequences of failure",
       "text": "",
       "items": [
-        "21 percent bank stock drop",
-        "Resignation of Mark Rutte"
+        "Bank stock | 21% drop",
+        "Government | Mark Rutte resignation"
       ],
       "facts": [
         "F058",
@@ -1666,13 +1953,22 @@
       ],
       "analysis": [],
       "provenance_tag": "Source: The Craft of AI (note 24) on the 2020 \"Ongekend Onrecht\"…",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "icons": [
+          "bank",
+          "government"
+        ],
+        "active": 1
+      }
     },
     {
-      "beat": "B073",
-      "template": "concept_diagram",
+      "beat": "B070",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "concept_diagram",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 624.85,
       "end": 631.825,
       "seconds": 6.975,
@@ -1680,13 +1976,9 @@
       "sentences": [
         "S07-04"
       ],
-      "title": "Architecture and cost",
-      "text": "",
-      "items": [
-        "Robust architecture",
-        "Reduced structural harm",
-        "Lowered long-term cost"
-      ],
+      "title": "",
+      "text": "Skipping the architecture that makes harm structurally difficult to cause does not make the cost disappear.",
+      "items": [],
       "facts": [],
       "analysis": [
         "A118"
@@ -1695,10 +1987,12 @@
       "problems": []
     },
     {
-      "beat": "B074",
-      "template": "thesis_card",
+      "beat": "B071",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "thesis_card",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 631.825,
       "end": 640.35,
       "seconds": 8.525,
@@ -1706,7 +2000,7 @@
       "sentences": [
         "S07-05"
       ],
-      "title": "Economic reality",
+      "title": "Economic input",
       "text": "Harm reduction is a load-bearing economic input that the business case for automation assumes but rarely itemises.",
       "items": [],
       "facts": [],
@@ -1717,10 +2011,12 @@
       "problems": []
     },
     {
-      "beat": "B075",
-      "template": "kinetic_text",
+      "beat": "B072",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "kinetic_text",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 640.35,
       "end": 645.575,
       "seconds": 5.225,
@@ -1728,8 +2024,8 @@
       "sentences": [
         "S07-06"
       ],
-      "title": "",
-      "text": "Architecture as Strategy series",
+      "title": "Series info",
+      "text": "This is the third piece in the Architecture as Strategy series.",
       "items": [],
       "facts": [],
       "analysis": [
@@ -1739,10 +2035,12 @@
       "problems": []
     },
     {
-      "beat": "B076",
-      "template": "role_triptych",
+      "beat": "B073",
+      "template": "ranking",
+      "family": "ranking",
       "placed_by": "model",
-      "wanted": "role_triptych",
+      "wanted": "ranking",
+      "fell_back": false,
       "start": 645.575,
       "end": 664.025,
       "seconds": 18.45,
@@ -1755,9 +2053,9 @@
       "title": "Strategic questions",
       "text": "",
       "items": [
-        "Architect: Is the system designed to make harm structurally hard to cause?",
-        "Engineer: Are the safety constraints part of the deployment logic?",
-        "Principal: Has the business priced the risk of the system's agency?"
+        "Architect | Is the system designed to make harm structurally hard to cause?",
+        "Engineer | Are the safety constraints part of the deployment logic?",
+        "Principal | Has the business priced the risk of the system's agency?"
       ],
       "facts": [],
       "analysis": [
@@ -1765,13 +2063,20 @@
         "A121"
       ],
       "provenance_tag": "Analysis",
-      "problems": []
+      "problems": [],
+      "extra": {
+        "top_label": "most effective",
+        "bottom_label": "least effective",
+        "active": 2
+      }
     },
     {
-      "beat": "B077",
-      "template": "placeholder_card",
+      "beat": "B074",
+      "template": "statement",
+      "family": "statement",
       "placed_by": "model",
-      "wanted": "template_needed",
+      "wanted": "statement",
+      "fell_back": false,
       "start": 664.025,
       "end": 668.15,
       "seconds": 4.125,
@@ -1780,7 +2085,7 @@
         "S07-10"
       ],
       "title": "",
-      "text": "A title card for the next episode",
+      "text": "The investigation continues in the next episode.",
       "items": [],
       "facts": [],
       "analysis": [
@@ -1790,7 +2095,7 @@
       "problems": []
     },
     {
-      "beat": "B078",
+      "beat": "B075",
       "template": "source_card",
       "placed_by": "python",
       "start": null,
@@ -1811,7 +2116,7 @@
       "note": "Sources, after the narration (added at assembly)."
     },
     {
-      "beat": "B079",
+      "beat": "B076",
       "template": "source_card",
       "placed_by": "python",
       "start": null,
@@ -1832,7 +2137,7 @@
       "note": "Sources, after the narration (added at assembly)."
     },
     {
-      "beat": "B080",
+      "beat": "B077",
       "template": "source_card",
       "placed_by": "python",
       "start": null,
@@ -1852,7 +2157,7 @@
       "note": "Sources, after the narration (added at assembly)."
     },
     {
-      "beat": "B081",
+      "beat": "B078",
       "template": "end_screen",
       "placed_by": "python",
       "start": null,
@@ -1863,88 +2168,140 @@
     }
   ],
   "music_moods": {
-    "1": "tense and serious",
+    "1": "tense and investigative",
     "2": "tense and analytical",
     "3": "analytical and structured",
-    "4": "contemplative and intellectual",
-    "5": "analytical and slightly foreboding",
+    "4": "contemplative and academic",
+    "5": "analytical and sobering",
     "6": "somber and cautionary",
-    "7": "serious and contemplative"
+    "7": "tense and analytical"
   },
-  "data": [],
+  "data": [
+    {
+      "beat": "B003",
+      "template": "number",
+      "title": "Families wrongly accused of fraud",
+      "items": [],
+      "facts": [
+        "F058",
+        "F061"
+      ],
+      "complete": true
+    },
+    {
+      "beat": "B033",
+      "template": "event",
+      "title": "Mill's publications",
+      "items": [
+        "1848: Principles of Political Economy",
+        "1859: On Liberty"
+      ],
+      "facts": [
+        "F004",
+        "F007",
+        "F008"
+      ],
+      "complete": true
+    },
+    {
+      "beat": "B054",
+      "template": "number",
+      "title": "NEDA helpline duration",
+      "items": [],
+      "facts": [
+        "F062"
+      ],
+      "complete": true
+    },
+    {
+      "beat": "B055",
+      "template": "number",
+      "title": "Helpline calls in final year",
+      "items": [],
+      "facts": [
+        "F063"
+      ],
+      "complete": true
+    }
+  ],
   "figures": [],
   "diagram_beats": [
     "B005",
-    "B010",
     "B011",
-    "B012",
+    "B013",
     "B014",
+    "B015",
+    "B016",
     "B021",
     "B023",
-    "B025",
-    "B026",
-    "B030",
-    "B038",
-    "B040",
-    "B041",
-    "B042",
-    "B045",
+    "B027",
+    "B039",
+    "B046",
+    "B048",
     "B050",
     "B052",
-    "B054",
-    "B061",
-    "B062",
-    "B063",
-    "B067",
-    "B072",
+    "B060",
+    "B065",
+    "B069",
     "B073"
   ],
   "template_counts": {
-    "event_card": 9,
-    "big_number": 4,
-    "thesis_card": 11,
-    "concept_diagram": 16,
-    "kinetic_text": 9,
-    "placeholder_card": 9,
-    "architecture_evolve": 5,
-    "role_triptych": 2,
-    "process_flow": 3,
-    "document_highlight": 1
+    "event": 4,
+    "number": 3,
+    "statement": 32,
+    "structure": 3,
+    "slot": 9,
+    "comparison": 8,
+    "ranking": 3,
+    "process": 4
   },
   "flags": [
     "Beat at S01-01 rests on facts with no source (F056); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S01-02 (big_number): beat S01-02 lasts 13 s; big_number holds about 10 s here",
-    "Beat at S02-01 rests on facts with no source (F081, F082); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S02-01: template needed: A split screen showing the Dutch tax authority building and a union protest sign.",
-    "Beat at S03-01: template needed: The NIOSH hierarchy diagram",
+    "Beat at S01-02 (number): beat S01-02 lasts 13 s; number holds about 10 s here",
+    "Beat at S02-01 rests on facts with no source (F081); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S02-02 rests on facts with no source (F082); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S02-07 (process) fell back to Statement: beat S02-07 shows \"2\", which is neither said in its sentences nor in their facts",
+    "Section 3 (A hierarchy of controls): still failing a check after 3 attempts: beat S03-15: the text is 186 characters; statement allows 160",
+    "Beat at S03-01 (ranking) fell back to Statement: beat S03-01 shows \"1\", which is neither said in its sentences nor in their facts; beat S03-01 shows \"2\", which is neither said in its sentences nor in their facts",
     "Beat at S03-02 rests on facts with no source (F001, F080); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S03-02: template needed: A factory floor",
     "Beat at S03-03 rests on facts with no source (F002); its tag reads \"Unsourced\" until that is settled.",
     "Beat at S03-06 rests on facts with no source (F003); its tag reads \"Unsourced\" until that is settled.",
     "Beat at S03-08 rests on facts with no source (F003); its tag reads \"Unsourced\" until that is settled.",
     "Beat at S03-10 rests on facts with no source (F003); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S03-12: template needed: A flow chart showing a blocked path",
     "Beat at S03-13 rests on facts with no source (F003); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S03-13: template needed: A flowchart showing a bypass of a policy gate",
+    "Beat at S03-13 (process) fell back to Statement: beat S03-13 shows \"1\", which is neither said in its sentences nor in their facts; beat S03-13 shows \"1\", which is neither said in its sentences nor in their facts",
     "Beat at S03-15 rests on facts with no source (F003); its tag reads \"Unsourced\" until that is settled.",
-    "Section 4 (The boundary of harm): still failing a check after 3 attempts: beat S04-04: quote_card may only show a quotation listed for the section, copied word for word; use another template for this beat",
-    "Section 4 (The boundary of harm): still failing a check after 3 attempts: \"Mill on individual welfare | A person's \" uses a dash",
-    "Beat at S04-01 rests on facts with no source (F004); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-02 rests on facts with no source (F007, F008); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S04-03: template needed: A portrait of J.S. Mill",
+    "Beat at S03-15 (statement) fell back to Statement: the text is 186 characters; statement allows 160",
+    "Beat at S03-17 (statement): beat S03-17 lasts 18 s; statement holds about 14 s here",
+    "Section 4 (The boundary of harm): still failing a check after 3 attempts: \"Mill on individual sovereignty | A perso\" uses a dash",
+    "Section 4 (The boundary of harm): still failing a check after 3 attempts: beat S04-10: a sequence needs at least two dated items; for one event give the date in text",
+    "Section 4 (The boundary of harm): still failing a check after 3 attempts: beat S04-13: structure needs 2 to 3 items, not 1",
+    "Beat at S04-01 rests on facts with no source (F004, F007, F008); its tag reads \"Unsourced\" until that is settled.",
+    "Beat at S04-04 (evidence) fell back to Statement: beat S04-04: evidence may only show a quotation listed for the section, copied word for word",
+    "Beat at S04-06 (evidence) fell back to Statement: \"Mill on individual sovereignty | A perso\" uses a dash",
+    "Beat at S04-08 (process) fell back to Statement: beat S04-08 shows \"1\", which is neither said in its sentences nor in their facts",
+    "Beat at S04-10 (event) fell back to Statement: a sequence needs at least two dated items; for one event give the date in text",
+    "Beat at S04-13 (structure) fell back to Statement: structure needs 2 to 3 items, not 1",
+    "Section 5 (Pricing the externality): still failing a check after 3 attempts: beat S05-04: a sequence needs at least two dated items; for one event give the date in text",
+    "Beat at S05-02 (chart) fell back to Statement: beat S05-02 shows \"100\", which is neither said in its sentences nor in their facts; beat S05-02 shows \"50\", which is neither said in its sentences nor in their facts",
+    "Beat at S05-04 (event) fell back to Statement: a sequence needs at least two dated items; for one event give the date in text",
+    "Beat at S05-09 (comparison): beat S05-09 lasts 15 s; comparison holds about 12 s here",
+    "Beat at S05-14 (number) fell back to Statement: beat S05-14 shows \"2024\", which is neither said in its sentences nor in their facts",
+    "Section 7 (Architecture as strategy): still failing a check after 3 attempts: beat S07-01: an event with a date in text has no items; leave them empty, or leave text empty for a sequence",
     "Beat at S07-01 rests on facts with no source (F056); its tag reads \"Unsourced\" until that is settled.",
-    "Beat at S07-10: template needed: A title card for the next episode"
+    "Beat at S07-01 (event) fell back to Statement: an event with a date in text has no items; leave them empty, or leave text empty for a sequence",
+    "Images are on the shopping list: no licence recorded means no final render for those beats (licence gate)."
   ],
   "model_calls": {
     "storyboard-beats-01": {
       "attempts": [
         {
-          "seconds": 382.5,
-          "load_s": 38.3,
-          "prompt_tokens": 2012,
-          "prompt_s": 229.3,
-          "answer_tokens": 362,
-          "answer_s": 114.8,
+          "seconds": 289.8,
+          "load_s": 39.3,
+          "prompt_tokens": 2028,
+          "prompt_s": 156.9,
+          "answer_tokens": 378,
+          "answer_s": 93.6,
           "done_reason": "stop"
         }
       ],
@@ -1953,30 +2310,12 @@
     "storyboard-beats-02": {
       "attempts": [
         {
-          "seconds": 464.7,
+          "seconds": 481.6,
           "load_s": 0.0,
-          "prompt_tokens": 2406,
-          "prompt_s": 178.6,
-          "answer_tokens": 838,
-          "answer_s": 285.5,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 271.1,
-          "load_s": 0.0,
-          "prompt_tokens": 2450,
-          "prompt_s": 12.7,
-          "answer_tokens": 773,
-          "answer_s": 258.3,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 291.8,
-          "load_s": 0.0,
-          "prompt_tokens": 2476,
-          "prompt_s": 13.1,
-          "answer_tokens": 819,
-          "answer_s": 278.6,
+          "prompt_tokens": 2418,
+          "prompt_s": 175.7,
+          "answer_tokens": 865,
+          "answer_s": 305.0,
           "done_reason": "stop"
         }
       ],
@@ -1985,93 +2324,125 @@
     "storyboard-beats-03": {
       "attempts": [
         {
-          "seconds": 588.1,
+          "seconds": 696.8,
           "load_s": 0.0,
-          "prompt_tokens": 2882,
-          "prompt_s": 251.0,
-          "answer_tokens": 1022,
-          "answer_s": 336.5,
+          "prompt_tokens": 2894,
+          "prompt_s": 272.8,
+          "answer_tokens": 1106,
+          "answer_s": 422.9,
           "done_reason": "stop"
         },
         {
-          "seconds": 487.0,
+          "seconds": 619.1,
           "load_s": 0.0,
-          "prompt_tokens": 3017,
-          "prompt_s": 159.1,
-          "answer_tokens": 954,
-          "answer_s": 327.9,
-          "done_reason": "stop"
-        }
-      ],
-      "problems": []
-    },
-    "storyboard-beats-04": {
-      "attempts": [
-        {
-          "seconds": 539.6,
-          "load_s": 0.0,
-          "prompt_tokens": 2987,
-          "prompt_s": 260.1,
-          "answer_tokens": 808,
-          "answer_s": 278.5,
+          "prompt_tokens": 2959,
+          "prompt_s": 179.0,
+          "answer_tokens": 1098,
+          "answer_s": 440.0,
           "done_reason": "stop"
         },
         {
-          "seconds": 332.1,
+          "seconds": 594.1,
           "load_s": 0.0,
-          "prompt_tokens": 3055,
-          "prompt_s": 15.2,
-          "answer_tokens": 918,
-          "answer_s": 316.8,
-          "done_reason": "stop"
-        },
-        {
-          "seconds": 314.7,
-          "load_s": 0.0,
-          "prompt_tokens": 3115,
-          "prompt_s": 20.8,
-          "answer_tokens": 848,
-          "answer_s": 293.8,
+          "prompt_tokens": 2935,
+          "prompt_s": 163.0,
+          "answer_tokens": 1123,
+          "answer_s": 431.0,
           "done_reason": "stop"
         }
       ],
       "problems": [
-        "beat S04-04: quote_card may only show a quotation listed for the section, copied word for word; use another template for this beat",
-        "\"Mill on individual welfare | A person's \" uses a dash"
+        "beat S03-15: the text is 186 characters; statement allows 160"
+      ]
+    },
+    "storyboard-beats-04": {
+      "attempts": [
+        {
+          "seconds": 611.8,
+          "load_s": 0.0,
+          "prompt_tokens": 3003,
+          "prompt_s": 313.0,
+          "answer_tokens": 772,
+          "answer_s": 297.8,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 314.9,
+          "load_s": 0.0,
+          "prompt_tokens": 3062,
+          "prompt_s": 12.2,
+          "answer_tokens": 755,
+          "answer_s": 302.6,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 336.5,
+          "load_s": 0.0,
+          "prompt_tokens": 3057,
+          "prompt_s": 8.3,
+          "answer_tokens": 825,
+          "answer_s": 328.1,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": [
+        "\"Mill on individual sovereignty | A perso\" uses a dash",
+        "beat S04-10: a sequence needs at least two dated items; for one event give the date in text",
+        "beat S04-13: structure needs 2 to 3 items, not 1"
       ]
     },
     "storyboard-beats-05": {
       "attempts": [
         {
-          "seconds": 557.1,
+          "seconds": 715.9,
           "load_s": 0.0,
-          "prompt_tokens": 2865,
-          "prompt_s": 245.4,
-          "answer_tokens": 897,
-          "answer_s": 310.5,
+          "prompt_tokens": 2881,
+          "prompt_s": 296.4,
+          "answer_tokens": 1055,
+          "answer_s": 418.4,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 596.3,
+          "load_s": 0.0,
+          "prompt_tokens": 2953,
+          "prompt_s": 179.9,
+          "answer_tokens": 1045,
+          "answer_s": 416.3,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 505.0,
+          "load_s": 0.0,
+          "prompt_tokens": 2945,
+          "prompt_s": 161.2,
+          "answer_tokens": 869,
+          "answer_s": 343.8,
           "done_reason": "stop"
         }
       ],
-      "problems": []
+      "problems": [
+        "beat S05-04: a sequence needs at least two dated items; for one event give the date in text"
+      ]
     },
     "storyboard-beats-06": {
       "attempts": [
         {
-          "seconds": 591.9,
+          "seconds": 670.1,
           "load_s": 0.0,
-          "prompt_tokens": 2919,
-          "prompt_s": 249.6,
-          "answer_tokens": 976,
-          "answer_s": 341.3,
+          "prompt_tokens": 2935,
+          "prompt_s": 294.6,
+          "answer_tokens": 998,
+          "answer_s": 374.5,
           "done_reason": "stop"
         },
         {
-          "seconds": 374.4,
+          "seconds": 384.1,
           "load_s": 0.0,
-          "prompt_tokens": 2972,
-          "prompt_s": 19.6,
-          "answer_tokens": 981,
-          "answer_s": 354.7,
+          "prompt_tokens": 3017,
+          "prompt_s": 16.8,
+          "answer_tokens": 940,
+          "answer_s": 367.2,
           "done_reason": "stop"
         }
       ],
@@ -2080,17 +2451,37 @@
     "storyboard-beats-07": {
       "attempts": [
         {
-          "seconds": 398.7,
+          "seconds": 441.8,
           "load_s": 0.0,
-          "prompt_tokens": 2350,
-          "prompt_s": 182.6,
-          "answer_tokens": 641,
-          "answer_s": 215.0,
+          "prompt_tokens": 2366,
+          "prompt_s": 206.2,
+          "answer_tokens": 627,
+          "answer_s": 234.7,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 217.8,
+          "load_s": 0.0,
+          "prompt_tokens": 2417,
+          "prompt_s": 14.0,
+          "answer_tokens": 542,
+          "answer_s": 203.7,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 222.0,
+          "load_s": 0.0,
+          "prompt_tokens": 2417,
+          "prompt_s": 0.9,
+          "answer_tokens": 597,
+          "answer_s": 221.0,
           "done_reason": "stop"
         }
       ],
-      "problems": []
+      "problems": [
+        "beat S07-01: an event with a date in text has no items; leave them empty, or leave text empty for a sequence"
+      ]
     }
   },
-  "model_seconds": 5594
+  "model_seconds": 7698
 }
