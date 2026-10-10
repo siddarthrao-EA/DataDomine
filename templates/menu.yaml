@@ -1,18 +1,17 @@
-# DataDomine: template menu (Rev 6 §6.5, fix round Rev 6.1 §4.6 to 4.8). Read by the Storyboard stage; the contract for the Visuals stage.
+# DataDomine: the visual families (Rev 7 section 12, build plan WP 5). Read by the Storyboard stage; the contract for the Visuals stage.
 #
-# The model may only pick templates marked `pick: model`, and only describes content.
-# Templates marked `pick: python` are placed by the engine (cards, tags, bookends, the article's figures).
-# Templates marked `pick: off` exist but are not offered to the planner.
+# Ten families, a closed list. The planner names one family for each beat and fills its fields; Python picks the variant
+# (for example Number as a single figure, a pair, or a pictogram), runs the family's checks, and when a check fails and the
+# model cannot fix it, the beat drops to Statement. There is no "template needed" and no placeholder card.
 #
-# For each template:
-#   tool      which tool renders it (every template is drawn in Manim; the storyboard never depends on this)
-#   use       when to choose it (shown to the model)
-#   needs     nothing | facts (numbers from Ingest facts) | document (a quoted source passage) | image (a licensed picture)
+# For each family:
+#   use       when to choose it, and the format of its fields (shown to the model)
+#   needs     nothing | facts (numbers and dates from the Ingest facts) | image (a picture to supply in Resolve)
 #   title/text  "required" or "optional" or "none", with the longest allowed length in characters
-#   items     [fewest, most] short lines (steps, states, bars, events); [0, 0] = not used
-#   max_s     longest time it may hold the screen through its own motion
+#   items     [fewest, most] short lines; [0, 0] = not used
+#   max_s     longest the family holds the screen through its own motion
 #
-# per_item_s        for item-based templates: seconds of screen time each item can carry
+# per_item_s        for item-based families: seconds of screen time each item can carry
 # hold_over         how far a beat may run past its hold time before it is flagged (never a retry)
 # figure_max_s      the longest one of the article's figures stays on screen as a diagram
 # sources_per_card  sources on one source card; more sources make more cards
@@ -25,125 +24,91 @@ figure_max_s: 60
 sources_per_card: 7
 
 templates:
-  architecture_evolve:
+  statement:
     tool: manim
     pick: model
-    use: 'A system described in the narration that changes in stages (a component added, a gate appearing, a constraint added). Each item is one stage. Not for the article''s own figures: those are placed for you.'
-    needs: nothing
-    title: [required, 60]
-    text: [none, 0]
-    items: [2, 6]
-  concept_diagram:
-    tool: manim
-    pick: model
-    use: 'An idea with named parts that relate to each other (two conditions that must both hold, three disciplines arriving at one line). Each item is one part. A diagram shows a relationship: do not use it for a plain list of phrases or examples.'
-    needs: nothing
-    title: [required, 60]
-    text: [none, 0]
-    items: [2, 5]
-  process_flow:
-    tool: manim
-    pick: model
-    use: 'Steps or questions asked in order. Each item is one step.'
-    needs: nothing
-    title: [required, 60]
-    text: [none, 0]
-    items: [2, 6]
-  bar_chart:
-    tool: manim
-    pick: model
-    use: 'Comparing two or more numbers that measure the same thing in the same unit. Each item is "label: value", every value a number taken from the facts. Never mix a failure rate with a success rate on one chart.'
-    needs: facts
-    title: [required, 60]
-    text: [none, 0]
-    items: [2, 6]
-  timeline:
-    tool: manim
-    pick: model
-    use: 'Two or more dated events in order. Each item is "date: event", every date taken from the facts. For a single event use event_card.'
-    needs: facts
-    title: [required, 60]
-    text: [none, 0]
-    items: [2, 6]
-  event_card:
-    tool: manim
-    pick: model
-    use: 'One dated event: the date large, and one line saying who did what. Text is the date as shown ("1 August 2012", "2018"); title is who did what.'
-    needs: facts
-    title: [required, 90]
-    text: [required, 24]
-    items: [0, 0]
-    max_s: 10
-  cost_accumulator:
-    tool: manim
-    pick: model
-    use: 'Money adding up or stepping through tiers (fines, losses, a worked example). Each item is "label: amount", every amount a number taken from the facts.'
-    needs: facts
-    title: [required, 60]
-    text: [none, 0]
-    items: [2, 5]
-  big_number:
-    tool: manim
-    pick: model
-    use: 'One number that matters, alone on screen. Text is the number as shown ("95%", "$440 million"); title says what it measures.'
-    needs: facts
-    title: [required, 70]
-    text: [required, 20]
-    items: [0, 0]
-    max_s: 10
-  kinetic_text:
-    tool: manim
-    pick: model
-    use: 'A short phrase from the narration that should land, animated word by word.'
-    needs: nothing
-    title: [none, 0]
-    text: [required, 90]
-    items: [0, 0]
-    max_s: 12
-  thesis_card:
-    tool: manim
-    pick: model
-    use: 'The argument or a key finding stated as one sentence on a dark band.'
+    use: 'A claim in words: the argument, a finding, a phrase that should land. Text is one sentence taken from the narration. Title is an optional short heading.'
     needs: nothing
     title: [optional, 40]
     text: [required, 160]
     items: [0, 0]
     max_s: 14
-  quote_card:
+  number:
     tool: manim
     pick: model
-    use: 'The exact words of a named person or document. Text is the quotation, copied word for word from the quotations listed for the section; title is who said it. If no quotation is listed, do not use this template.'
+    use: 'One figure and what it is compared with. Text is the number as shown ("95%", "+55%", "$440 million", "1 in 10"); title says what it measures. A change needs a baseline and a period: items has one line such as "on 2024". For a pair, give two items "233: 2024" and "362: 2025" and leave the baseline out.'
+    needs: facts
+    title: [required, 70]
+    text: [required, 20]
+    items: [0, 2]
+    max_s: 10
+  event:
+    tool: manim
+    pick: model
+    use: 'An actor''s dated action, or a short sequence. For one event: text is the date as shown ("October 2, 2023", "2018") and title is who did what. For a sequence: leave text empty and give 2 to 6 items written "date: event", every date from the facts; title is the heading.'
+    needs: facts
+    title: [required, 90]
+    text: [optional, 24]
+    items: [0, 6]
+    max_s: 10
+  comparison:
+    tool: manim
+    pick: model
+    use: 'Two or three things side by side. Each item is one side written "Heading | row | row | row" (two to four short rows). Rows come from the facts or the narration.'
+    needs: nothing
+    title: [optional, 60]
+    text: [none, 0]
+    items: [2, 3]
+  chart:
+    tool: manim
+    pick: model
+    use: 'Quantities over time (labels are years: drawn as a line) or across categories (drawn as bars). Each item is "label: value", every value a number taken from the facts, all in one unit. Title is the finding. Never mix a failure rate with a success rate on one chart.'
+    needs: facts
+    title: [required, 60]
+    text: [none, 0]
+    items: [2, 8]
+  process:
+    tool: manim
+    pick: model
+    use: 'Steps, a path, a gate, a block or a bypass, in order. Each item is one step written "Step | short tag line". Optional text, for a gate or a bypass: "gate after 2: Human gate; bypass 1 to 3: No review".'
+    needs: nothing
+    title: [required, 60]
+    text: [optional, 120]
+    items: [2, 6]
+  structure:
+    tool: manim
+    pick: model
+    use: 'What sits where and what talks to what. Each item is one zone written "Zone name: part, part, part" (two or three zones, up to four parts each). Optional text "gate: Human gate" puts a gate on the line between the first two zones. Do not use it for a plain list of phrases.'
+    needs: nothing
+    title: [required, 60]
+    text: [optional, 60]
+    items: [2, 3]
+  ranking:
+    tool: manim
+    pick: model
+    use: 'Ranked levels or layers, in the article''s order. Each item is "Level | one line". Optional text names the two ends: "most effective | least effective".'
+    needs: nothing
+    title: [required, 60]
+    text: [optional, 60]
+    items: [3, 6]
+  evidence:
+    tool: manim
+    pick: model
+    use: 'The exact words a named person or document says. Text is the quotation, copied word for word from the quotations listed for the section; title is who said it; one item names the source. If no quotation is listed, do not use this family.'
     needs: facts
     title: [required, 60]
     text: [required, 220]
-    items: [0, 0]
+    items: [0, 1]
     max_s: 16
-  document_highlight:
+  slot:
     tool: manim
     pick: model
-    use: 'A source document on screen with one passage highlighted. Title is the document; text is the passage, copied word for word from the quotations listed for the section. If no quotation is listed, do not use this template.'
-    needs: document
-    title: [required, 80]
-    text: [required, 220]
-    items: [0, 0]
-    max_s: 16
-  photo_frame:
-    tool: manim
-    pick: off                     # back on the menu once image intake and the licence gate exist (Rev 6.1 VZ-08)
-    use: 'A person or place, framed. Title is who or what. Only when the narration names them.'
+    use: 'A person, place or object the narration names. Title is the label (a name and dates); text is an optional caption. The editor adds the picture in Resolve.'
     needs: image
     title: [required, 60]
     text: [optional, 80]
     items: [0, 0]
     max_s: 10
-  role_triptych:
-    tool: manim
-    pick: model
-    use: 'The three roles side by side, each with one line. Exactly three items, written "Architect: ...", "Engineer: ...", "Principal: ...". Only for these three roles; any other three-part content uses concept_diagram.'
-    needs: nothing
-    title: [optional, 60]
-    text: [none, 0]
-    items: [3, 3]
 
   # Placed by the engine, never picked by the model.
   figure_diagram: {tool: manim, pick: python}       # one of the article's figures, redrawn in stages (Rev 6.1 §4.7)
@@ -152,6 +117,5 @@ templates:
   provenance_tag: {tool: manim, pick: python}       # drawn into each clip: source name, "Analysis" or "Unsourced"
   chapter_card: {tool: manim, pick: python}         # full screen, in the gap before a section
   source_card: {tool: manim, pick: python}          # at most sources_per_card sources each
-  placeholder_card: {tool: manim, pick: python}     # "template needed", or a failed beat
   sponsor_card: {tool: manim, pick: python}
   end_screen: {tool: manim, pick: python}
