@@ -1,0 +1,3117 @@
+{
+  "episode_id": "dd-ep02",
+  "run_id": "20261010-013452-datadomine",
+  "model": "gemma4:26b",
+  "created": "2026-10-10T06:07:23",
+  "exact_tokens": 10167,
+  "thesis": "Integrating harm reduction into the structural architecture of AI systems is a necessary economic and design requirement rather than an optional ethical consideration.",
+  "sections": [
+    {
+      "title": "The Architecture of Harm Reduction",
+      "purpose": "Introduces the rising scale of documented AI incidents and their significant economic costs to organizations."
+    },
+    {
+      "title": "Where harm reduction starts: the smallest, strictest principle",
+      "purpose": "Establishes John Stuart Mill's harm principle as a philosophical boundary for justifying interference in autonomous actions."
+    },
+    {
+      "title": "From principle to practice: harm reduction becomes a movement, then a discipline",
+      "purpose": "Traces the evolution of harm reduction from public health and product safety engineering into a practical method of redesigning points of contact."
+    },
+    {
+      "title": "The economic theory: harm as a mispriced cost, not a moral cost",
+      "purpose": "Explains how unmanaged harm functions as a negative externality that eventually impacts a firm's balance sheet."
+    },
+    {
+      "title": "Extending the argument to AI systems",
+      "purpose": "Applies philosophical, practical, and economic frameworks to the specific design requirements of autonomous AI systems."
+    },
+    {
+      "title": "The Dutch childcare benefits scandal, 2013–2019 — a risk score with no room for a human to say \"wait.\"",
+      "purpose": "Demonstrates the catastrophic social and financial consequences of an AI system lacking structural interference points."
+    },
+    {
+      "title": "NEDA's Tessa chatbot, 2023 — replacing a harm-reduction service with a system that reintroduced the harm.",
+      "purpose": "Illustrates how upgrading a validated tool to a generative one without structural safeguards can reintroduce the very harm an organization seeks to prevent."
+    },
+    {
+      "title": "The architecture of harm reduction",
+      "purpose": "Proposes a ranked hierarchy of controls—Eliminate, Substitute, Engineer, Govern, and Redress—for building safe AI."
+    },
+    {
+      "title": "A caveat, and the actual thesis",
+      "purpose": "Refines the argument by clarifying that while architecture may not prevent all harm, it is the critical factor in preventing catastrophic failures."
+    },
+    {
+      "title": "A note from the author.",
+      "purpose": "Contextualizes the article as part of a larger series on strategic design decisions in autonomous systems."
+    }
+  ],
+  "cases": [
+    {
+      "name": "Dutch childcare benefits scandal",
+      "tag": "real",
+      "section": "The Dutch childcare benefits scandal, 2013–2019 — a risk score with no room for a human to say \"wait.\""
+    },
+    {
+      "name": "NEDA's Tessa chatbot",
+      "tag": "real",
+      "section": "NEDA's Tessa chatbot, 2023 — replacing a harm-reduction service with a system that reintroduced the harm."
+    }
+  ],
+  "facts": [
+    {
+      "section": 1,
+      "statement": "NIOSH's hierarchy of controls was built for factory floors decades before language models.",
+      "quote": "and NIOSH's hierarchy of controls, ... before anyone was building language models.",
+      "kind": "other",
+      "id": "F001",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "The hierarchy of controls translates almost without modification to AI.",
+      "quote": "and NIOSH's hierarchy of controls, ... before anyone was building language models.",
+      "kind": "other",
+      "id": "F002",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "The hierarchy consists of Eliminate, Substitute, Engineer, Govern, and Redress.",
+      "quote": "Eliminate. The highest-leverage, cheapest-in-hindsight ... as its main line of defense.",
+      "kind": "other",
+      "id": "F003",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "The first piece of the series used Mill's 1848 Principles of Political Economy.",
+      "quote": "The first piece worked out, ... the boundary of genuine autonomy",
+      "kind": "attribution",
+      "id": "F004",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "The first piece used the chapter on the limits of laissez-faire from Mill's 1848 work.",
+      "quote": "The first piece worked out, ... the boundary of genuine autonomy",
+      "kind": "other",
+      "id": "F005",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "The first piece used Mill's work to establish when an outside party is entitled to intervene in autonomous decision-making.",
+      "quote": "The first piece worked out, ... the boundary of genuine autonomy",
+      "kind": "other",
+      "id": "F006",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "This piece uses Mill's On Liberty, published in 1859.",
+      "quote": "This piece needs an earlier, stricter, and in some ways more radical Mill: the Mill of On Liberty, published in 1859, eleven years after the Principles and unmistakably the sharper instrument.",
+      "kind": "attribution",
+      "id": "F007",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "On Liberty was published in 1859.",
+      "quote": "This piece needs an earlier, stricter, and in some ways more radical Mill: the Mill of On Liberty, published in 1859, eleven years after the Principles and unmistakably the sharper instrument.",
+      "kind": "date",
+      "id": "F008",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "On Liberty is built around what Mill calls 'one very simple principle.'",
+      "quote": "On Liberty is built around what Mill calls, more than once, \"one very simple principle.",
+      "kind": "attribution",
+      "id": "F009",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        4,
+        5
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "The core statement of the principle is: 'The only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.'",
+      "quote": "Its core statement reads: 'The ... prevent harm to others.'",
+      "kind": "quotation",
+      "id": "F010",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Mill writes that a person's own physical or moral good is not sufficient warrant for interference over themselves.",
+      "quote": "A person's own good, physical or moral, is not by itself sufficient warrant for interference — over himself, over his own body and mind, Mill writes, the individual is sovereign.",
+      "kind": "attribution",
+      "id": "F011",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        5
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Mill writes that over his own body and mind, the individual is sovereign.",
+      "quote": "A person's own good, physical or moral, is not by itself sufficient warrant for interference — over himself, over his own body and mind, Mill writes, the individual is sovereign.",
+      "kind": "quotation",
+      "id": "F012",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        5
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The modern harm reduction movement is usually dated to the early-to-mid 1980s.",
+      "quote": "The modern harm reduction movement is usually dated to the early-to-mid 1980s, in direct response to the HIV/AIDS crisis among people who inject drugs.",
+      "kind": "date",
+      "id": "F013",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        7
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The movement arose in response to the HIV/AIDS crisis among people who inject drugs.",
+      "quote": "The modern harm reduction movement is usually dated to the early-to-mid 1980s, in direct response to the HIV/AIDS crisis among people who inject drugs.",
+      "kind": "named_event",
+      "id": "F014",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        7
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "In 1984, the Junky Union began distributing sterile syringes in the Netherlands.",
+      "quote": "In 1984 in the Netherlands, the Junky Union began distributing sterile syringes in response to hepatitis B transmission — the first documented needle exchange.",
+      "kind": "date",
+      "id": "F015",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        8
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The Junky Union's distribution was in response to hepatitis B transmission.",
+      "quote": "In 1984 in the Netherlands, the Junky Union began distributing sterile syringes in response to hepatitis B transmission — the first documented needle exchange.",
+      "kind": "other",
+      "id": "F016",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        8
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The UK's first needle exchange opened in Merseyside, England, in 1985.",
+      "quote": "In 1985, in Merseyside, England, the UK's first needle exchange opened, and the \"Merseyside model\" that came out of it — meet people where they are, reduce the harm of a behavior you cannot and will not eliminate, rather than demanding abstinence as the price of help — became the template the rest of the world eventually copied.",
+      "kind": "date",
+      "id": "F017",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        9
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The Merseyside model involves meeting people where they are and reducing harm rather than demanding abstinence.",
+      "quote": "In 1985, in Merseyside, England, the UK's first needle exchange opened, and the \"Merseyside model\" that came out of it — meet people where they are, reduce the harm of a behavior you cannot and will not eliminate, rather than demanding abstinence as the price of help — became the template the rest of the world eventually copied.",
+      "kind": "other",
+      "id": "F018",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        9
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The philosophy was built by people bearing the harm directly, not by institutions managing risk.",
+      "quote": "It was, from the beginning, a philosophy built by the people bearing the harm directly, not handed down by an institution managing risk on a spreadsheet.",
+      "kind": "attribution",
+      "id": "F019",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "Advocates in the U.S. built underground syringe-exchange networks through the late 1980s.",
+      "quote": "Advocates in the U.S. built underground syringe-exchange networks through the late 1980s, at real personal legal risk, years before any public health agency would touch the idea.",
+      "kind": "date",
+      "id": "F020",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        10
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The U.S. Secretary of Health and Human Services formally concluded syringe exchange was safe and effective in 1998.",
+      "quote": "It took until 1998 ... already saving lives on the ground.",
+      "kind": "date",
+      "id": "F021",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "Product safety engineering arrived at a similar insight in roughly the same decades.",
+      "quote": "Product safety engineering arrived at a version of the same insight from a different direction",
+      "kind": "date",
+      "id": "F022",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        12,
+        13,
+        14
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "Ralph Nader's 1965 book Unsafe at Any Speed criticized the American auto industry's priority of style over safety.",
+      "quote": "Ralph Nader's 1965 Unsafe at Any Speed criticized the American auto industry for putting style ahead of safety, and it helped spur the National Traffic and Motor Vehicle Safety Act of 1966, the country's first significant automobile safety legislation.",
+      "kind": "date",
+      "id": "F023",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        12
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The National Traffic and Motor Vehicle Safety Act of 1966 was spurred by Nader's book.",
+      "quote": "Ralph Nader's 1965 Unsafe at Any Speed criticized the American auto industry for putting style ahead of safety, and it helped spur the National Traffic and Motor Vehicle Safety Act of 1966, the country's first significant automobile safety legislation.",
+      "kind": "date",
+      "id": "F024",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        12
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "The Consumer Product Safety Act followed in 1972.",
+      "quote": "The Consumer Product Safety Act followed in 1972, extending federal protection from cars to consumer products generally.",
+      "kind": "date",
+      "id": "F025",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        13
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "NIOSH uses a hierarchy of controls, a five-level method for reducing workplace hazards.",
+      "quote": "Occupational safety practice, meanwhile, settled on what NIOSH now calls the hierarchy of controls: a ranked, five-level method for reducing workplace hazards, running from eliminating the hazard entirely, through substituting something less dangerous, through engineering controls that remove it structurally, down to administrative policy and, only as the last resort, protective equipment worn by the exposed individual.",
+      "kind": "other",
+      "id": "F026",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Arthur Pigou wrote The Economics of Welfare in 1920.",
+      "quote": "The foundational text is Arthur Pigou's 1920 The Economics of Welfare",
+      "kind": "attribution",
+      "id": "F027",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        15
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Arthur Pigou's text formalized the economic definition of a negative externality.",
+      "quote": "The foundational text is Arthur Pigou's 1920 The Economics of Welfare, which formalized what's now the standard economic definition of a negative externality",
+      "kind": "other",
+      "id": "F028",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        15
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "A negative externality is a cost an activity imposes on a third party that does not appear in the producer's price.",
+      "quote": "a cost that an activity imposes on a third party, but which never shows up in the price the activity's producer actually pays.",
+      "kind": "quotation",
+      "id": "F029",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        15
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Pigou used industrial smoke as an example.",
+      "quote": "Pigou's example was industrial smoke — a factory's private cost of production doesn't include the cost its pollution imposes on everyone breathing the air downwind",
+      "kind": "attribution",
+      "id": "F030",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        16
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "The Pigouvian tax was Pigou's proposed fix.",
+      "quote": "Pigou's proposed fix, the \"Pigouvian tax,\" was to force the producer to internalize the externality — to make the private cost and the social cost the same number, so the market's own price signal starts doing the work of discouraging the harm.\n\nRonald Coase's 1960 rebuttal, \"The Problem of Social Cost,\" complicated this considerably — Coase argued that externalities are reciprocal, that the harm caused by an activity can't be attributed to one party alone without also considering the party bearing it, and that under the right conditions, private bargaining between the parties can reach an efficient outcome without a tax at all. Coase is right that the real world is messier than a smokestack and a Pigouvian tax.",
+      "kind": "other",
+      "id": "F031",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        17,
+        18
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Ronald Coase wrote 'The Problem of Social Cost' in 1960.",
+      "quote": "Ronald Coase's 1960 rebuttal, \"The Problem of Social Cost",
+      "kind": "attribution",
+      "id": "F032",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        18
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Coase argued that externalities are reciprocal.",
+      "quote": "Coase argued that externalities are reciprocal, that the harm caused by an activity can't be attributed to",
+      "kind": "other",
+      "id": "F033",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        18
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "W. Kip Viscusi has done decades of work on the value of a statistical life.",
+      "quote": "the standard-bearer here is W. Kip Viscusi's decades of work on the value of a statistical life.",
+      "kind": "attribution",
+      "id": "F034",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        19,
+        20
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Viscusi's method infers the value of risk by looking at compensation demands for dangerous jobs.",
+      "quote": "Viscusi's method — inferring how ... for the risk itself—",
+      "kind": "other",
+      "id": "F035",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "The value of a statistical life in the United States is roughly $10 million.",
+      "quote": "currently puts the value of a statistical life at roughly $10 million in the United States.",
+      "kind": "number",
+      "id": "F036",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        19
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "U.S. federal agencies use this number to decide if safety regulations' benefits justify their costs.",
+      "quote": "That number isn't philosophical; it's the number U.S. federal agencies use, under a practice that traces back to the Reagan-era adoption of cost-benefit regulatory analysis, to decide whether a given safety regulation's benefits justify its costs.",
+      "kind": "other",
+      "id": "F037",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        20
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "The practice of using cost-benefit regulatory analysis traces back to the Reagan era.",
+      "quote": "a practice that traces back to the Reagan-era adoption of cost-benefit regulatory analysis",
+      "kind": "attribution",
+      "id": "F038",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        20
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "DeepMind's 2022 taxonomy of language model risks was led by Laura Weidinger.",
+      "quote": "DeepMind's 2022 taxonomy of language model risks, led by Laura Weidinger, is the most careful attempt I've found to make this concrete rather than abstract.",
+      "kind": "attribution",
+      "id": "F039",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        21
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "The DeepMind paper organizes 21 distinct mechanisms of harm into six categories.",
+      "quote": "The paper organizes 21 distinct mechanisms of harm into six categories — discrimination and exclusion, information hazards, misinformation, malicious use, harms from the human-AI interaction itself, and broader automation and socioeconomic harms — and its central methodological point is one every deployer should sit with: a harm's point of origin indicates which mitigations are appropriate, so the useful question is where in the pipeline a given harm starts.",
+      "kind": "other",
+      "id": "F040",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        21
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "NIST published the AI Risk Management Framework in January 2023.",
+      "quote": "NIST's AI Risk Management Framework, published in January 2023, is the closest thing the field has to an institutional answer to \"now build something out of that taxonomy.\"",
+      "kind": "date",
+      "id": "F041",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        22,
+        23
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "NIST's framework includes four functions: Govern, Map, Measure, and Manage.",
+      "quote": "Its four functions — Govern, Map, Measure, Manage — are explicitly designed as a continuous cycle rather than a one-time checklist: govern the organizational culture and accountability structures, map where and how a system could cause harm across its full lifecycle, measure that risk with actual metrics rather than intuition, and manage — meaning prioritize, mitigate, and monitor — what the first three functions surface.",
+      "kind": "other",
+      "id": "F042",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        22
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "The NIST framework is voluntary in the United States.",
+      "quote": "It's voluntary in the U.S., which matters, because the EU took the opposite approach.",
+      "kind": "other",
+      "id": "F043",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        22,
+        23
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "The EU AI Act's Article 5 bans a list of AI practices deemed to have unacceptable risk.",
+      "quote": "The EU AI Act's Article 5 outright bans a defined list of AI practices deemed unacceptable-risk, with fines up to €35 million or 7 percent of global turnover, a substantially higher ceiling than the human-oversight provisions under Article 14 that the second piece in this series covered.",
+      "kind": "other",
+      "id": "F044",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        23
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The Dutch childcare benefits scandal occurred from 2013 to 2019.",
+      "quote": "Starting in 2013, the ... to say \"wait.\"",
+      "kind": "date",
+      "id": "F045",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The Dutch Tax and Customs Administration used a self-learning risk-classification algorithm to flag suspected fraud in childcare benefits applications.",
+      "quote": "Starting in 2013, the ... benefits applications.",
+      "kind": "other",
+      "id": "F046",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The model treated small, common paperwork errors as fraud indicators with the same weight as evidence of actual organized fraud rings.",
+      "quote": "The model treated small, common paperwork errors — a missed signature, a late form — as fraud indicators with the same weight as evidence of actual organized fraud rings",
+      "kind": "other",
+      "id": "F047",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The model used dual nationality as an input variable.",
+      "quote": "The model treated small, common paperwork errors — a missed signature, a late form — as fraud indicators with the same weight as evidence of actual organized fraud rings, and it used dual nationality as an input variable",
+      "kind": "other",
+      "id": "F048",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The use of dual nationality was in direct violation of Dutch and EU non-discrimination law.",
+      "quote": "The model treated small, common paperwork errors — a missed signature, a late form — as fraud indicators with the same weight as evidence of actual organized fraud rings, and it used dual nationality as an input variable, in direct violation of Dutch and EU non-discrimination law.",
+      "kind": "other",
+      "id": "F049",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Once an application was flagged, the system triggered an all or nothing rule of full benefit suspension and full clawback of past payments.",
+      "quote": "Once a family's application was flagged, the system triggered an \"all or nothing\" rule: full benefit suspension and full clawback of years of past payments",
+      "kind": "other",
+      "id": "F050",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The system had no proportionality, no case-by-case discretion, and no structural point for human caseworker judgment before harm was inflicted.",
+      "quote": "Once a family's application was flagged, the system triggered an \"all or nothing\" rule: full benefit suspension and full clawback of years of past payments, with no proportionality, no case-by-case discretion, and — this is the part that turns an ability failure into an architectural one — no structural point at which a human caseworker's judgment was required before the harm was inflicted.",
+      "kind": "other",
+      "id": "F051",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "A 2020 parliamentary investigation titled Ongekend Onrecht found that roughly 26,000 families had been wrongly accused.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused",
+      "kind": "named_event",
+      "id": "F052",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Wrongly accused families faced average repayment demands of €20,000 to €60,000 with no payment plans permitted.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted",
+      "kind": "number",
+      "id": "F053",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Between 1,600 and 3,532 children were removed from their homes into foster care due to the financial devastation.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care",
+      "kind": "number",
+      "id": "F054",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "split": true
+    },
+    {
+      "section": 6,
+      "statement": "Families lost homes, filed for bankruptcy, and in some cases took their own lives.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care after the financial devastation destabilized the household. Families lost homes, filed for bankruptcy, and in multiple documented cases, took their own lives.",
+      "kind": "other",
+      "id": "F055",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25,
+        26
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The Dutch Data Protection Authority fined the tax authority €2.75 million in 2021 for discriminatory processing of nationality data.",
+      "quote": "The consequences were not ... in their risk model.",
+      "kind": "number",
+      "id": "F056",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The authority was fined a further €3.7 million in 2022 over a separate fraud-blacklist database.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care after the financial devastation destabilized the household. Families lost homes, filed for bankruptcy, and in multiple documented cases, took their own lives. The Dutch Data Protection Authority fined the tax authority €2.75 million in 2021 for the discriminatory processing of nationality data in its risk model, and a further €3.7 million in 2022 over a separate fraud-blacklist database.",
+      "kind": "number",
+      "id": "F057",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25,
+        26,
+        27
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "On January 15, 2021, the entire cabinet of Prime Minister Mark Rutte resigned.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care after the financial devastation destabilized the household. Families lost homes, filed for bankruptcy, and in multiple documented cases, took their own lives. The Dutch Data Protection Authority fined the tax authority €2.75 million in 2021 for the discriminatory processing of nationality data in its risk model, and a further €3.7 million in 2022 over a separate fraud-blacklist database. On January 15, 2021, the entire cabinet of Prime Minister Mark Rutte resigned",
+      "kind": "named_event",
+      "id": "F058",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25,
+        26,
+        27
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Mark Rutte said tens of thousands of parents were crushed under the wheels of the state.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care after the financial devastation destabilized the household. Families lost homes, filed for bankruptcy, and in multiple documented cases, took their own lives. The Dutch Data Protection Authority fined the tax authority €2.75 million in 2021 for the discriminatory processing of nationality data in its risk model, and a further €3.7 million in 2022 over a separate fraud-blacklist database. On January 15, 2021, the entire cabinet of Prime Minister Mark Rutte resigned, with Rutte telling the press that tens of thousands of parents had been, in his words, crushed under the wheels of the state.",
+      "kind": "quotation",
+      "id": "F059",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "A €500 million compensation package followed the scandal.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care after the financial devastation destabilized the household. Families lost homes, filed for bankruptcy, and in multiple documented cases, took their own lives. The Dutch Data Protection Authority fined the tax authority €2.75 million in 2021 for the discriminatory processing of nationality data in its risk model, and a further €3.7 million in 2022 over a separate fraud-blacklist database. On January 15, 2021, the entire cabinet of Prime Minister Mark Rutte resigned, with Rutte telling the press that tens of thousands of parents had been, in his words, crushed under the wheels of the state. A €500 million compensation package followed",
+      "kind": "number",
+      "id": "F060",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Reporting eventually placed the total number of wrongly accused families as high as 35,000.",
+      "quote": "The consequences were not abstract. A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care after the financial devastation destabilized the household. Families lost homes, filed for bankruptcy, and in multiple documented cases, took their own lives. The Dutch Data Protection Authority fined the tax authority €2.75 million in 2021 for the discriminatory processing of nationality data in its risk model, and a further €3.7 million in 2022 over a separate fraud-blacklist database. On January 15, 2021, the entire cabinet of Prime Minister Mark Rutte resigned, with Rutte telling the press that tens of thousands of parents had been, in his words, crushed under the wheels of the state. A €500 million compensation package followed, alongside a wave of further reporting that eventually put the total number of wrongly accused families as high as 35,000.",
+      "kind": "number",
+      "id": "F061",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The National Eating Disorders Association ran a national helpline for 24 years.",
+      "quote": "The National Eating Disorders Association ran a national helpline for 24 years",
+      "kind": "other",
+      "id": "F062",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        30
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The helpline fielded nearly 70,000 calls in its final year of full operation.",
+      "quote": "The National Eating Disorders Association ran a national helpline for 24 years, fielding nearly 70,000 calls in its final year of full operation.",
+      "kind": "number",
+      "id": "F063",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        30
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "NEDA announced it was closing the human-staffed helpline in spring 2023.",
+      "quote": "In spring 2023, NEDA announced it was closing that human-staffed helpline",
+      "kind": "date",
+      "id": "F064",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        31
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "NEDA's leadership stated the change was driven by rising call volume and wait times rather than the unionization vote.",
+      "quote": "though NEDA's leadership stated the change was driven by rising call volume and wait times rather than the unionization vote",
+      "kind": "attribution",
+      "id": "F065",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        31
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "NEDA directed people to a chatbot named Tessa instead.",
+      "quote": "and directing people to a chatbot named Tessa instead.",
+      "kind": "other",
+      "id": "F066",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        31
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Tessa was originally built by academic researchers, including Washington University psychiatry professor Dr. Ellen Fitzsimmons-Craft.",
+      "quote": "Tessa had originally been built by academic researchers, including Washington University psychiatry professor Dr. Ellen Fitzsimmons-Craft",
+      "kind": "attribution",
+      "id": "F067",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Tessa was originally a narrow, rules-based prevention tool.",
+      "quote": "as a narrow, rules-based prevention tool",
+      "kind": "other",
+      "id": "F068",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        32
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "A 2021 study found real, measured benefit in Tessa's original scripted form.",
+      "quote": "and a 2021 study had found real, measured benefit in its original scripted form.",
+      "kind": "other",
+      "id": "F069",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        32
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The version NEDA deployed to replace its human helpline had been modified by the vendor, Cass.",
+      "quote": "The version NEDA deployed to fully replace its human helpline, however, had been modified by the vendor, Cass",
+      "kind": "other",
+      "id": "F070",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        33
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The modification included an 'enhanced question and answer feature' which added generative capability to the system.",
+      "quote": "to include an 'enhanced ... non-generative form.",
+      "kind": "other",
+      "id": "F071",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Sharon Maxwell, a weight-inclusive consultant, reported that Tessa recommended weight loss, a calorie deficit of up to 1,000 calories a day, and weekly weigh-ins.",
+      "quote": "Sharon Maxwell, a weight-inclusive consultant who tested the chatbot, reported that Tessa had recommended weight loss, a calorie deficit of up to 1,000 calories a day, and weekly weigh-ins",
+      "kind": "attribution",
+      "id": "F072",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        34
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "In her account, these were the specific behaviors that had led to the development of her own eating disorder.",
+      "quote": "the specific behaviors, in her account, that had led to the development of her own eating disorder.",
+      "kind": "attribution",
+      "id": "F073",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        34
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "NEDA had received an internal warning in October 2022.",
+      "quote": "NEDA had, in fact, already received an internal warning: in October 2022",
+      "kind": "other",
+      "id": "F074",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        35
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "An eating disorder specialist had flagged screenshots of Tessa recommending 'healthy' snack substitution to a user in visible distress in October 2022.",
+      "quote": "an eating disorder specialist had flagged screenshots of Tessa recommending \"healthy\" snack substitution to a user in visible distress —",
+      "kind": "attribution",
+      "id": "F075",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        35
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "NEDA's initial public response to Maxwell's report was to call the claim false.",
+      "quote": "NEDA's initial public response to Maxwell's report was to call the claim false",
+      "kind": "attribution",
+      "id": "F076",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        36
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "NEDA deleted the statement after Maxwell produced her own screenshots.",
+      "quote": "before deleting that statement once she produced her own screenshots.",
+      "kind": "other",
+      "id": "F077",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        36
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "NEDA took Tessa offline at the end of May 2023.",
+      "quote": "NEDA took Tessa offline at the end of May 2023",
+      "kind": "date",
+      "id": "F078",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        37
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The takedown occurred less than a week after announcing the plan to replace the human helpline.",
+      "quote": "less than a week after announcing the plan to replace its human helpline.",
+      "kind": "other",
+      "id": "F079",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        37
+      ],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "NIOSH's hierarchy of controls was built for factory floors decades before language models.",
+      "quote": "and NIOSH's hierarchy of controls, built for factory floors decades before anyone was building language",
+      "kind": "other",
+      "id": "F080",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "The Dutch case is entangled with a difficult prior fraud problem the algorithm was built to solve.",
+      "quote": "the Dutch case in particular is entangled with a genuinely difficult prior fraud problem the algorithm was built to solve",
+      "kind": "other",
+      "id": "F081",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "The Tessa case is entangled with a real labor dispute that predates the chatbot entirely.",
+      "quote": "and the Tessa case is entangled with a real labor dispute that predates the chatbot entirely.",
+      "kind": "other",
+      "id": "F082",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "Mill's principle predicts this failure mode if taken as a design constraint.",
+      "quote": "Mill's principle predicts exactly this failure mode, if you take it seriously as a design constraint rather than a philosophical footnote",
+      "kind": "attribution",
+      "id": "F083",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "Mill built the harm principle around other-regarding conduct because that conduct requires a boundary.",
+      "quote": "he built the harm principle around other-regarding conduct specifically because that is the conduct that requires a boundary",
+      "kind": "quotation",
+      "id": "F084",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": true
+    },
+    {
+      "section": 9,
+      "statement": "An AI system with executive agency has no other kind of conduct besides other-regarding.",
+      "quote": "and an AI system with executive agency has no other kind.",
+      "kind": "other",
+      "id": "F085",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "The bill can come in the form of a resignation, a compensation fund, a chatbot pulled from service, or a bank stock falling about 21 percent after an AI failure is disclosed.",
+      "quote": "in a resignation, in a compensation fund, in a chatbot pulled from service within days of the announcement that it would replace a 24-year-old human helpline, or in a bank stock that one analysis finds falling about 21 percent, on average, after an AI failure is disclosed.",
+      "kind": "other",
+      "id": "F086",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    }
+  ],
+  "analysis": [
+    {
+      "section": 1,
+      "statement": "The argument is that 'our system is safe' is not a single claim.",
+      "quote": "If the argument so far ... you either have or don't",
+      "id": "A001",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Safety is a stack of distinguishable controls ranked by the cost to bypass them.",
+      "quote": "It's a stack of distinguishable ... to bypass them — and",
+      "id": "A002",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Elimination is the highest-leverage and cheapest-in-hindsight control.",
+      "quote": "Eliminate. The highest-leverage, cheapest-in-hindsight ... the exact substitution NEDA got backwards.",
+      "id": "A003",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Elimination means not building the capability that creates exposure.",
+      "quote": "Eliminate. The highest-leverage, cheapest-in-hindsight ... the exact substitution NEDA got backwards.",
+      "id": "A004",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The Dutch tax authority skipped the elimination layer.",
+      "quote": "This is also, not coincidentally, ... for human review.",
+      "id": "A005",
+      "uses": [
+        "F003",
+        "F045",
+        "F046",
+        "F047",
+        "F048",
+        "F049",
+        "F050",
+        "F051",
+        "F052",
+        "F053",
+        "F054",
+        "F055",
+        "F056",
+        "F057",
+        "F058",
+        "F059",
+        "F060",
+        "F061"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Substitution involves routing decisions to a lower-risk method.",
+      "quote": "Substitute. Where elimination isn't viable, ... the specific substitution failure inside the Tessa case.",
+      "id": "A006",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Lower-risk methods include smaller models, human steps, or narrower authority.",
+      "quote": "Substitute. Where elimination isn't viable, ... the specific substitution failure inside the Tessa case.",
+      "id": "A007",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Engineering involves building structural guardrails in the execution path.",
+      "quote": "Engineer. This is the layer ... structurally unavailable.",
+      "id": "A008",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Engineering controls include rate limits, confidence thresholds, circuit breakers, and kill switches.",
+      "quote": "Engineer. This is the layer ... structurally unavailable.",
+      "id": "A009",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "A correct engineering control makes the harmful path structurally unavailable without relying on human memory.",
+      "quote": "An engineering control, done correctly, ... makes the harmful path structurally unavailable.",
+      "id": "A010",
+      "uses": [
+        "A008"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Governance involves policy, review, and escalation paths.",
+      "quote": "Govern. Policy, documented review processes, ... before it reaches the person it could hurt.",
+      "id": "A011",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Governance is necessary but can be bypassed by engineers shipping retry loops.",
+      "quote": "Govern. Policy, documented review processes, ... before it reaches the person it could hurt.",
+      "id": "A012",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Redress is the last line of defense, involving compensation and correction.",
+      "quote": "Redress. The last resort, not ... as its main line of defense.",
+      "id": "A013",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Treating redress as a primary strategy is adopting the most expensive control.",
+      "quote": "Both were the right thing ... as its main line of defense.",
+      "id": "A014",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Procurement should focus on which layer of the hierarchy stops a specific harm scenario.",
+      "quote": "The procurement question this leaves ... quietly route around.",
+      "id": "A015",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "One should ask if a layer is enforced in the execution path or just written down.",
+      "quote": "don't ask a vendor whether ... quietly route around.",
+      "id": "A016",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "One should ask how the system reacts when behavior changes due to updates or fine-tuning.",
+      "quote": "Show me the point in ... the person it could hurt.",
+      "id": "A017",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "One should ask for an artifact rather than a policy document to prove safety.",
+      "quote": "All three require them to ... from different directions, because it",
+      "id": "A018",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The author admits the case studies are not clean natural experiments.",
+      "quote": "A caveat, and the actual ... the underlying policy or staffing decisions",
+      "id": "A019",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The author does not believe the case studies prove better architecture alone would have prevented harm.",
+      "quote": "I don't think either case ... would have prevented the harm.",
+      "id": "A020",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The author's defensible claim is that automation was not the mistake in the case studies.",
+      "quote": "What I think is defensible ... the mistake.",
+      "id": "A021",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The absence of a structural point to stop harmful output converted automation into catastrophe.",
+      "quote": "What converted a defensible automation ... the person on the other end.",
+      "id": "A022",
+      "uses": [
+        "F051"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Mill's principle predicts this failure mode because AI systems have other-regarding conduct.",
+      "quote": "Mill's principle predicts exactly this ... has no other kind.",
+      "id": "A023",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The thesis is that harm reduction is a load-bearing economic input for AI systems.",
+      "quote": "That's the thesis, stated plainly. ... rarely itemizes.",
+      "id": "A024",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Skipping harm-reduction architecture moves costs downstream to an eventual bill.",
+      "quote": "Skip the architecture that makes ... after an AI failure is disclosed.",
+      "id": "A025",
+      "uses": [
+        "A058"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Every writer in this series has used Mill for different purposes.",
+      "quote": "Every writer in this series so far has needed Mill for something different, which says something about how much load-bearing work is packed into a fairly short",
+      "id": "A026",
+      "uses": [
+        "F004",
+        "F007"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Mill's 19th-century career contains a significant amount of load-bearing work.",
+      "quote": "Every writer in this series so far has needed Mill for something different, which says something about how much load-bearing work is packed into a fairly short",
+      "id": "A027",
+      "uses": [
+        "F004",
+        "F007"
+      ],
+      "quote_found": true,
+      "untraced_numbers": [
+        "19"
+      ]
+    },
+    {
+      "section": 2,
+      "statement": "The version of Mill used in this piece is earlier, stricter, and more radical than the one used in the first piece.",
+      "quote": "This piece needs an earlier, stricter, and in some ways more radical Mill: the Mill of On Liberty, published in 1859, eleven years after the Principles and unmistakably the sharper instrument.",
+      "id": "A028",
+      "uses": [
+        "F004",
+        "F007"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Mill's claim is a specific and narrow one: harm to others is the only legitimate ground for restricting freedom of action.",
+      "quote": "This is not a vague gesture toward caution. It is a specific, narrow claim: harm to others is the only legitimate ground for restricting someone's freedom of action. Not offense. Not moral disapproval. Not even the person's own welfare, if the harm in question falls exclusively on themselves. Harm to others, and nothing",
+      "id": "A029",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Mill's principle excludes offense, moral disapproval, and even a person's own welfare if the harm is exclusively to themselves.",
+      "quote": "This is not a vague gesture toward caution. It is a specific, narrow claim: harm to others is the only legitimate ground for restricting someone's freedom of action. Not offense. Not moral disapproval. Not even the person's own welfare, if the harm in question falls exclusively on themselves. Harm to others, and nothing",
+      "id": "A030",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Two aspects of Mill's formulation are important when building systems around it, and both are often lost in modern usage.",
+      "quote": "Two things about this formulation matter enormously once you start trying to build systems around it, and both get lost in the way \"harm principle\" gets casually invoked today.",
+      "id": "A031",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Mill's principle is a boundary on power rather than a design specification.",
+      "quote": "First, Mill's principle is a boundary on power, not a design specification. It tells you when interference is justified. It does not tell you how to build the thing that's doing the interfering, or how to prevent the harm",
+      "id": "A032",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "The principle tells you when interference is justified but does not provide instructions on how to build the interfering mechanism or prevent harm.",
+      "quote": "First, Mill's principle is a boundary on power, not a design specification. It tells you when interference is justified. It does not tell you how to build the thing that's doing the interfering, or how to prevent the harm",
+      "id": "A033",
+      "uses": [
+        "A032"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "There is a gap between the justification for stopping someone and the mechanism that actually stops the harm.",
+      "quote": "That gap — between 'harm is ... Mill himself never had to",
+      "id": "A034",
+      "uses": [
+        "A033"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Mill did not have to close the gap between principle and mechanism because there were no automated systems making millions of decisions daily in 1859.",
+      "quote": "That gap — between 'harm is ... Mill himself never had to",
+      "id": "A035",
+      "uses": [
+        "F007",
+        "F008"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Mill draws a distinction between self-regarding conduct and other-regarding conduct.",
+      "quote": "Second, and this is the ... where it can be.⁶",
+      "id": "A036",
+      "uses": [
+        "F011",
+        "F012"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "The line between self-regarding and other-regarding conduct is clear for personal choices like smoking or gambling.",
+      "quote": "Second, and this is the ... where it can be.⁶",
+      "id": "A037",
+      "uses": [
+        "F011",
+        "F012"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Drawing this line is harder for systems like hiring algorithms, benefits models, or chatbots because their conduct is not self-regarding.",
+      "quote": "That line is clean in the case of a person choosing to smoke, drink, or gamble. It gets considerably harder to draw the moment you're talking about a system — a hiring algorithm, a benefits-eligibility model, a chatbot standing in for a crisis line — because the system's \"conduct\" isn't self-regarding by construction. It exists specifically to make decisions that land on other people.",
+      "id": "A038",
+      "uses": [
+        "F046"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "An AI system has no self-regarding sphere and every action it takes is other-regarding.",
+      "quote": "An AI system has no self-regarding sphere in Mill's sense at all. Every action it takes is, definitionally, other-regarding. Which means, run through Mill's own logic, every action an AI system takes is already inside the zone where interference — a boundary, a check, a human backstop — is not just permissible but exactly what his principle was",
+      "id": "A039",
+      "uses": [
+        "F011",
+        "F012"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Because AI actions are other-regarding, every action falls within the zone where Mill's principle requires interference or a check.",
+      "quote": "An AI system has no self-regarding sphere in Mill's sense at all. Every action it takes is, definitionally, other-regarding. Which means, run through Mill's own logic, every action an AI system takes is already inside the zone where interference — a boundary, a check, a human backstop — is not just permissible but exactly what his principle was",
+      "id": "A040",
+      "uses": [
+        "A039"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "For an autonomous system, the harm principle is a design requirement rather than an optional philosophy because the category of self-regarding conduct does not exist for systems acting for others.",
+      "quote": "That is the philosophical starting point, and it's worth sitting with before moving on: for an autonomous system specifically, the harm principle isn't a philosophy elective sitting alongside the \"real\" engineering work. It's closer to a design requirement, because the category of self-regarding conduct that Mill exempted from interference simply doesn't exist for a system acting on other people's behalf.",
+      "id": "A041",
+      "uses": [
+        "A039",
+        "A040"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Mill provided a boundary for harm reduction.",
+      "quote": "Mill gave the boundary.",
+      "id": "A042",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "It took over a century to build a repeatable practice from Mill's principle.",
+      "quote": "It took over a century for anyone to build a repeatable practice out of it, and the practice didn't come from philosophy departments.",
+      "id": "A043",
+      "uses": [
+        "A042"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "The Merseyside model became the template for the rest of the world.",
+      "quote": "In 1985, in Merseyside, England, the UK's first needle exchange opened, and the \"Merseyside model\" that came out of it — meet people where they are, reduce the harm of a behavior you cannot and will not eliminate, rather than demanding abstinence as the price of help — became the template the rest of the world eventually copied.",
+      "id": "A044",
+      "uses": [
+        "F017",
+        "F018"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Harm reduction operationalizes Mill's principle by intervening at the point of contact between behavior and harm.",
+      "quote": "Notice what's actually being invented here, underneath the specific context of drug use: a working method for operationalizing Mill's principle. You cannot eliminate every risk of harm in a population that will not stop the underlying behavior. So you build the intervention at the point of contact between the behavior and the harm",
+      "id": "A045",
+      "uses": [
+        "F015",
+        "F017",
+        "F021"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "This is a structural insight that transfers to any system where underlying activity cannot be eliminated but harm transmission can be redesigned.",
+      "quote": "That's a structural insight, not a moral one, and it transfers cleanly to any system, human or automated, where you cannot eliminate the underlying activity but you can redesign the specific point where harm actually gets transmitted.",
+      "id": "A046",
+      "uses": [
+        "A045"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "The NIOSH hierarchy of controls is almost exactly the architecture an AI system needs.",
+      "quote": "I'll come back to that hierarchy at the end of this piece, because it turns out to be almost exactly the architecture an AI system needs, decades before anyone was thinking about AI at all.",
+      "id": "A047",
+      "uses": [
+        "F026"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Harm reduction involves redesigning the point of contact between a system and a person to prevent harm.",
+      "quote": "What connects the syringe ... harm actually gets transmitted.",
+      "id": "A048",
+      "uses": [
+        "F015",
+        "F017",
+        "A045",
+        "F026"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Philosophy provides the reasoning for why harm reduction is right.",
+      "quote": "Philosophy tells you harm reduction is right.",
+      "id": "A049",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Economics explains why skipping harm reduction is expensive.",
+      "quote": "Economics tells you why skipping it is expensive — and",
+      "id": "A050",
+      "uses": [
+        "F028",
+        "F029"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "The expense of skipping harm reduction does not appear on the producer's balance sheet and grows while unpriced.",
+      "quote": "more, specifically, why the ... it goes unpriced.",
+      "id": "A051",
+      "uses": [
+        "F028",
+        "F029"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Markets produce too much harmful activity because the producer does not pay the full cost.",
+      "quote": "so the market, left alone, will produce too much of the harmful activity, because the party making the decision to produce more",
+      "id": "A052",
+      "uses": [
+        "F030",
+        "F028",
+        "F029"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "A Pigouvian tax forces producers to internalize externalities by making private and social costs equal.",
+      "quote": "was to force the producer to internalize the externality — to make the private cost and the social cost the same number, so the market's own price signal starts doing the work of discouraging the harm.",
+      "id": "A053",
+      "uses": [
+        "F031",
+        "F028",
+        "F029"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Private bargaining can reach an efficient outcome without a tax under certain conditions.",
+      "quote": "that under the right conditions, private bargaining between the parties can reach an efficient outcome without a tax at all.",
+      "id": "A054",
+      "uses": [
+        "F032",
+        "F033"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Coase's conditions for bargaining fail when the producer is an opaque algorithm and the affected party is unaware of the decision.",
+      "quote": "But Coase's own condition for private bargaining to work — that the parties can identify each other, negotiate, and enforce an agreement at low transaction cost — is precisely the condition that fails hardest when the \"producer\" is an opaque algorithmic system and the \"affected party\" is a person who often doesn't know they were the subject of a decision at all, let alone which system made it.",
+      "id": "A055",
+      "uses": [
+        "F032",
+        "F033"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Pigou's framing is more applicable to black box systems than Coase's.",
+      "quote": "Pigou's framing, not Coase's, is the one that survives contact with a black box.",
+      "id": "A056",
+      "uses": [
+        "F032",
+        "F027",
+        "F028",
+        "F029",
+        "F031"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "The value of a statistical life converts abstract harm into a concrete unit for budgets.",
+      "quote": "It converts the abstract wrongness of harm into the concrete unit an actual budget can",
+      "id": "A057",
+      "uses": [
+        "F036",
+        "F034",
+        "F035"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Combining Pigou and Viscusi shows that unarchitected harm is displaced onto downstream parties until it is forced back onto the builder's balance sheet.",
+      "quote": "Put Pigou and Viscusi ... on the balance sheet",
+      "id": "A058",
+      "uses": [
+        "F028",
+        "F036",
+        "F029",
+        "F031"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "The delay in harm appearing on a balance sheet is the mechanism that allows mispriced markets.",
+      "quote": "And because that displacement ... is the mechanism.",
+      "id": "A059",
+      "uses": [
+        "A058"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "This section rejoins the threads of the previous two pieces in the series.",
+      "quote": "Here's where this piece's thread rejoins the other two.",
+      "id": "A060",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Most systems marketed as autonomous do not meet Kant's second requirement of forming a judgment that leads to action without human approval.",
+      "quote": "The first piece in this series argued that most systems marketed as \"autonomous\" stop short of Kant's second requirement — they form a judgment, but a human still has to click approve before that judgment becomes an action.",
+      "id": "A061",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The reason people allow systems to cross the line from epistemic to executive agency is trust.",
+      "quote": "The second piece argued ... to operate there.",
+      "id": "A062",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "This piece addresses what happens once a system has executive agency and the trust to be relied upon.",
+      "quote": "This piece's contribution is what happens on the other side of that transfer, once the system does have executive agency, and it's the part of Mill's principle that gets skipped over fastest in practice",
+      "id": "A063",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Every action an AI system with executive agency takes is other-regarding by Mill's definition.",
+      "quote": "once the system does have executive agency, and it's the part of Mill's principle that gets skipped over fastest in practice: every action an AI system with executive agency takes is, by Mill's own definition, other-regarding.",
+      "id": "A064",
+      "uses": [
+        "F011",
+        "F012"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "There is no category of conduct that is solely the system's business because every action lands on someone else.",
+      "quote": "There is no category of \"the system's business alone\" — everything a deployed AI system does lands on someone else.",
+      "id": "A065",
+      "uses": [
+        "F011",
+        "F012"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The harm principle is a design requirement for autonomous systems rather than an optional ethical overlay.",
+      "quote": "Which means, run through ... is not just permissible but exactly what his principle was built to require.",
+      "id": "A066",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The useful question for deployers is identifying where in the pipeline a harm starts, which aligns with Mill's boundary and the needle-exchange insight.",
+      "quote": "The paper organizes 21 distinct mechanisms of harm into six categories — discrimination and exclusion, information hazards, misinformation, malicious use, harms from the human-AI interaction itself, and broader automation and socioeconomic harms — and its central methodological point is one every deployer should sit with: a harm's point of origin indicates which mitigations are appropriate, so the useful question is where in the pipeline a given harm starts.",
+      "id": "A067",
+      "uses": [
+        "F040",
+        "F010",
+        "F017",
+        "F018"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The NIST functions are designed as a continuous cycle rather than a one-time checklist.",
+      "quote": "Its four functions — Govern, Map, Measure, Manage — are explicitly designed as a continuous cycle rather than a one-time checklist",
+      "id": "A068",
+      "uses": [
+        "F042"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The EU AI Act's risk-tiered structure functions like a regulator performing a Pigouvian tax by assigning a price to harm tiers.",
+      "quote": "The Act's entire risk-tiered structure — unacceptable, high, limited, minimal — is, functionally, a regulator doing Pigou's job for you: assigning a price to the harm tier before the market gets the chance to underprice it on its own.",
+      "id": "A069",
+      "uses": [
+        "F044",
+        "F028",
+        "F029",
+        "F031"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The following two case studies demonstrate that harm can reach people before structural controls intervene.",
+      "quote": "None of this is abstract anymore. The two failures below come from different sectors and different years. In both, the harm reached people before any structural control stopped it.",
+      "id": "A070",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "The absence of a human judgment point turned an ability failure into an architectural one.",
+      "quote": "Once a family's application was flagged, the system triggered an \"all or nothing\" rule: full benefit suspension and full clawback of years of past payments, with no proportionality, no case-by-case discretion, and — this is the part that turns an ability failure into an architectural one — no structural point at which a human caseworker's judgment was required before the harm was inflicted.",
+      "id": "A071",
+      "uses": [
+        "F046",
+        "F050",
+        "F051"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "The failure occurred because the model's other-regarding conduct had no built-in interference point in its architecture.",
+      "quote": "Run this through the frameworks above and the failure sits precisely where Mill's principle and the DeepMind taxonomy would put it: the model's other-regarding conduct — every risk score it generated landed on a family that never consented to being scored — had no interference point built into its architecture at all.",
+      "id": "A072",
+      "uses": [
+        "F046",
+        "F051"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "The failure lacked every layer of a hierarchy of controls, including substitution, engineered thresholds, administrative human review, and redress.",
+      "quote": "Run this through the ... the harm was inflicted.",
+      "id": "A073",
+      "uses": [
+        "F046",
+        "F050",
+        "F051",
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The decision to close the helpline was made shortly after helpline staff voted to unionize.",
+      "quote": "a decision made shortly after helpline staff voted to unionize",
+      "id": "A074",
+      "uses": [
+        "F064"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "Generative capability was layered onto a system that had been validated in its earlier, non-generative form.",
+      "quote": "generative capability layered onto a system that had been validated in its earlier, non-generative form.",
+      "id": "A075",
+      "uses": [
+        "F071"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The failure of the chatbot became public within days.",
+      "quote": "Within days, the failure was public.",
+      "id": "A076",
+      "uses": [
+        "F078"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The advice to substitute snacks sits within the pattern of restriction-oriented language clinicians are trained to avoid.",
+      "quote": "advice that sits squarely inside the pattern of restriction-oriented language clinicians are trained to avoid with this population.",
+      "id": "A077",
+      "uses": [
+        "F075",
+        "F072",
+        "F073"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "This is a harm reduction failure where an organization designed to reduce harm deployed a system that reintroduced that harm while retiring a human helpline.",
+      "quote": "This is a harm reduction failure in the most literal sense the term can carry: an organization whose entire founding purpose was harm reduction for a specific, vulnerable population deployed a system that reintroduced exactly the harm it existed to prevent, and did so while retiring the human helpline that had served callers for 24 years.",
+      "id": "A078",
+      "uses": [
+        "F062",
+        "F064",
+        "F079"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "NEDA did not fail to govern Tessa because there was a clinically designed underlying program.",
+      "quote": "NEDA didn't fail to govern Tessa — there was, per their own account, a clinically designed underlying program.",
+      "id": "A079",
+      "uses": [
+        "F068"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The failure was that nobody re-substituted or re-engineered the system when the vendor upgraded it to a generative tool.",
+      "quote": "What failed was the layer above governance: nobody re-substituted or re-engineered the system when the vendor silently upgraded a validated, scripted tool into a generative one",
+      "id": "A080",
+      "uses": [
+        "F070",
+        "F071"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "There was no structural check between a user in distress asking a diet question and the system answering with diet advice.",
+      "quote": "and there was no structural check between \"user in distress asks a diet question\" and \"system answers with diet advice.",
+      "id": "A081",
+      "uses": [
+        "F051"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The internal October 2022 warning is the critical detail because the organization had information to stop the failure before it went public.",
+      "quote": "The internal October 2022 warning is the detail that matters most here, in the same way Boeing's undisclosed MCAS training gap mattered in the second piece of this series: the organization had the information needed to catch the failure before it went public",
+      "id": "A082",
+      "uses": [
+        "F074",
+        "F075"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The architecture lacked a point where that information was structurally required to stop the rollout.",
+      "quote": "the architecture had no point at which that information was structurally required to stop the rollout.",
+      "id": "A083",
+      "uses": [
+        "F075"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The claim that a system is safe is not a single binary claim.",
+      "quote": "If the argument so far ... don't have, any more than",
+      "id": "A084",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Safety is a stack of distinguishable controls ranked by the cost to bypass them.",
+      "quote": "It's a stack of distinguishable ... bypass them — and NIOSH's",
+      "id": "A085",
+      "uses": [
+        "A084"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The hierarchy of controls translates to AI without modification.",
+      "quote": "and NIOSH's hierarchy of controls, built for factory floors decades before anyone was building language",
+      "id": "A086",
+      "uses": [
+        "F080",
+        "F002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Elimination is the highest-leverage and cheapest-in-hindsight control.",
+      "quote": "Eliminate. The highest-leverage, cheapest-in-hindsight control is simply not building the capability that creates the exposure in the first place — not deploying a generative system into a role a scripted or human-staffed one already filled safely, the exact substitution NEDA got backwards.",
+      "id": "A087",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Elimination means not building the capability that creates exposure.",
+      "quote": "Eliminate. The highest-leverage, cheapest-in-hindsight control is simply not building the capability that creates the exposure in the",
+      "id": "A088",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "NEDA failed to use elimination by deploying a generative system into a role a scripted or human-staffed one filled safely.",
+      "quote": "This is also, not coincidentally, ... NEDA got backwards.",
+      "id": "A089",
+      "uses": [
+        "A087"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The Dutch tax authority skipped the elimination layer.",
+      "quote": "This is also, not coincidentally, ... NEDA got backwards.",
+      "id": "A090",
+      "uses": [
+        "A087"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The Dutch tax authority did not ask if full algorithmic clawback needed to exist as a capability versus a system for human review.",
+      "quote": "This is also, not coincidentally, ... NEDA got backwards.",
+      "id": "A091",
+      "uses": [
+        "A087"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Substitution involves routing decisions to a lower-risk method.",
+      "quote": "Substitute. Where elimination isn't ... a narrower scope of authority",
+      "id": "A092",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Lower-risk methods include smaller models, human steps, or narrower authority.",
+      "quote": "Substitute. Where elimination isn't ... a narrower scope of authority",
+      "id": "A093",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The Tessa case was a failure to reinsert a human step when a vendor automated it.",
+      "quote": "a constrained decision instead of a generative one; a human step reinserted at exactly the point a vendor quietly automated it, which is the specific substitution failure inside",
+      "id": "A094",
+      "uses": [
+        "A092"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Engineering involves structural guardrails in the execution path.",
+      "quote": "Engineer. This is the layer the second piece in this series called the fail-safe layer, and it's the one both failures above were missing entirely: structural guardrails built into the execution path itself — confidence thresholds below which a decision cannot auto-execute, rate limits on how much harm a single flawed decision can compound before a circuit breaker fires, a kill switch a caseworker",
+      "id": "A095",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Structural guardrails include rate limits, confidence thresholds, circuit breakers, and kill switches.",
+      "quote": "Engineer. This is the layer the second piece in this series called the fail-safe layer, and it's the one both failures above were missing entirely: structural guardrails built into the execution path itself — confidence thresholds below which a decision cannot auto-execute, rate limits on how much harm a single flawed decision can compound before a circuit breaker fires, a kill switch a caseworker",
+      "id": "A096",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Correct engineering makes a harmful path structurally unavailable rather than relying on rules.",
+      "quote": "An engineering control, done correctly, doesn't rely on anyone remembering to follow a rule. It makes the harmful path structurally unavailable.",
+      "id": "A097",
+      "uses": [
+        "A095"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Governance involves policy, review, and escalation paths.",
+      "quote": "Govern. Policy, documented review processes, escalation paths, the NIST RMF's four functions running as an actual operating cadence rather than a document filed once at launch. This layer matters and both organizations in this piece's case studies had some version of it on paper. But governance, as the second piece in this series put it about Boeing's manuals, is bypassable by the next engineer who ships a retry loop, or the next vendor who ships an \"enhanced\" feature update, without anyone above them ever finding out until the harm is already public.\n\nRedress. The last resort, not the first line of defense — compensation, correction, and disclosure once every earlier layer has already failed. This is where the Dutch government's €500 million compensation fund sits, and where Tessa's shutdown sits. Both were the right thing to do once harm had occurred. Neither is a substitute for the four layers above it, and an organization that treats redress as its primary harm-reduction strategy has, whether it intends to or not, adopted the single most expensive control in the entire hierarchy as its main line of defense.\n\nThe procurement question this leaves you with is the same shape as the last two pieces, and by now you can probably predict its structure: don't ask a vendor whether their system is safe — ask them to show you, for the specific harm scenario you're worried about, which layer of the hierarchy actually stops it, and whether that layer is enforced in the execution path or written down somewhere a rushed release can quietly",
+      "id": "A098",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Governance is bypassable by engineers shipping retry loops or vendors shipping feature updates.",
+      "quote": "But governance, as the second piece in this series put it about Boeing's manuals, is bypassable by the next engineer who ships a retry loop, or the next vendor who ships an \"enhanced\" feature update, without anyone above them ever finding out until the harm is already public.",
+      "id": "A099",
+      "uses": [
+        "A098"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Redress is the last line of defense, involving compensation and correction.",
+      "quote": "Redress. The last resort, not the first line of defense — compensation, correction, and disclosure once every earlier layer has already failed.",
+      "id": "A100",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Redress should not be used as a primary harm-reduction strategy.",
+      "quote": "Neither is a substitute for the four layers above it, and an organization that treats redress as its primary harm-reduction strategy has, whether it intends to or not, adopted the single most expensive control in the entire hierarchy as its main line of defense.",
+      "id": "A101",
+      "uses": [
+        "A100"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "An organization using redress as its main defense has adopted the most expensive control in the hierarchy.",
+      "quote": "Neither is a substitute for the four layers above it, and an organization that treats redress as its primary harm-reduction strategy has, whether it intends to or not, adopted the single most expensive control in the entire hierarchy as its main line of defense.",
+      "id": "A102",
+      "uses": [
+        "A100"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Procurement should focus on which layer of the hierarchy stops a specific harm scenario.",
+      "quote": "The procurement question this leaves you with is the same shape as the last two pieces, and by now you can probably predict its structure: don't ask a vendor whether their system is safe — ask them to show you, for the specific harm scenario you're worried about, which layer of the hierarchy actually stops it, and whether that layer is enforced in the execution path or written down somewhere a rushed release can quietly",
+      "id": "A103",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Buyers should ask if the control is enforced in the execution path or just written down.",
+      "quote": "The procurement question this leaves you with is the same shape as the last two pieces, and by now you can probably predict its structure: don't ask a vendor whether their system is safe — ask them to show you, for the specific harm scenario you're worried about, which layer of the hierarchy actually stops it, and whether that layer is enforced in the execution path or written down somewhere a rushed release can quietly",
+      "id": "A104",
+      "uses": [
+        "A103"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "One should demand proof of an architecture where harmful actions are structurally impossible.",
+      "quote": "Show me the point in your architecture where a harmful action becomes structurally impossible, not merely against policy. Show me what happens the first time your system's behavior changes — a vendor update, a fine-tune, a new feature — and tell me which layer of your hierarchy re-validates that change before it reaches the person it could hurt.",
+      "id": "A105",
+      "uses": [
+        "A008"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "One should demand to see how the hierarchy re-validates changes like vendor updates or fine-tuning.",
+      "quote": "Show me what happens the first time your system's behavior changes — a vendor update, a fine-tune, a new feature — and tell me which layer of your hierarchy re-validates that change before it reaches the person it could hurt.",
+      "id": "A106",
+      "uses": [
+        "A008"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Asking these questions does not require trusting a vendor's intentions.",
+      "quote": "None of those questions require you to trust the vendor's intentions. All three require them to point at an artifact, not a policy document — the same test the first two pieces in",
+      "id": "A107",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "These questions require vendors to point to an artifact rather than a policy document.",
+      "quote": "All three require them to point at an artifact, not a policy document — the same test the first two pieces in",
+      "id": "A108",
+      "uses": [
+        "A107"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The Dutch benefits scandal and the Tessa chatbot are not clean natural experiments.",
+      "quote": "The Dutch benefits scandal and the Tessa chatbot are not clean natural experiments",
+      "id": "A109",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The author does not have a study that isolates how much of each organization's total cost is attributable to missing harm-reduction architecture versus underlying policy or staffing decisions.",
+      "quote": "and I don't have a study that cleanly isolates how much of each organization's total cost is attributable specifically to the missing harm-reduction architecture versus the underlying policy or staffing decisions that sat beneath it",
+      "id": "A110",
+      "uses": [
+        "A109"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Neither case study proves that better architecture alone would have prevented the harm.",
+      "quote": "I don't think either case study proves that better architecture alone would have prevented the harm.",
+      "id": "A111",
+      "uses": [
+        "A109",
+        "A110",
+        "F081",
+        "F082"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "What is defensible is a narrower claim.",
+      "quote": "What I think is defensible is narrower, and it's",
+      "id": "A112",
+      "uses": [
+        "A111"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "In both cases, a real underlying problem existed.",
+      "quote": "In both cases, a real underlying problem existed",
+      "id": "A113",
+      "uses": [
+        "F081",
+        "F082"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Automating a response to these real problems was not the mistake.",
+      "quote": "and automating a response to that real problem was not, by itself, the mistake.",
+      "id": "A114",
+      "uses": [
+        "A113"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The absence of a structural point at which the system's harmful output was required to stop before reaching the person converted a defensible automation decision into a catastrophic one.",
+      "quote": "What converted a defensible automation decision into a catastrophic one, in both cases, was the absence of a structural point at which the system's harmful output was required to stop before it reached the person on the other end.",
+      "id": "A115",
+      "uses": [
+        "A113",
+        "A114"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "That is the thesis.",
+      "quote": "That's the thesis, stated plainly.",
+      "id": "A116",
+      "uses": [
+        "F083",
+        "F084",
+        "F085"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Harm reduction in an AI system is a load-bearing economic input that the business case for automation assumes but rarely itemizes.",
+      "quote": "Harm reduction in an AI system is not a compliance checkbox sitting downstream of the \"real\" architecture decisions — it is, like trust and like the boundary of autonomy itself, a load-bearing economic input the entire business case for automation assumes and rarely itemizes.",
+      "id": "A117",
+      "uses": [
+        "A058"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Skipping the architecture that makes harm structurally hard to cause does not make the cost disappear.",
+      "quote": "Skip the architecture that makes harm structurally hard to cause, and the cost doesn't disappear.",
+      "id": "A118",
+      "uses": [
+        "A058"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The cost moves downstream, unpriced and unowned, to a balance sheet that eventually presents the bill.",
+      "quote": "It moves downstream, unpriced and unowned, onto a balance sheet that eventually presents the bill",
+      "id": "A119",
+      "uses": [
+        "A118"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "This is the third piece in the Architecture as Strategy series.",
+      "quote": "This is the third piece in Architecture as Strategy",
+      "id": "A120",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "The series posits that design decisions inside an autonomous system are strategic decisions with attached dollar amounts.",
+      "quote": "the idea that the design ... they priced them that way",
+      "id": "A121",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "The first piece worked out where the boundary of autonomy must sit.",
+      "quote": "The first piece worked out where the boundary of autonomy has",
+      "id": "A122",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "The second piece worked out what must be built visibly and inspectably before a system can be trusted to operate.",
+      "quote": "The second worked out what has to be built, visibly and inspectably, before anyone should trust a system enough to let it operate there.",
+      "id": "A123",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "This piece works out what must be built to prevent hurting people on the other end of a decision.",
+      "quote": "This one worked out what has to be built so that operating there doesn't hurt the people on the other",
+      "id": "A124",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "Preventing harm is not a separate concern from autonomy or trust, but is a layer further in.",
+      "quote": "and why that isn't a separate concern from the first two, but the same one, one layer further in.",
+      "id": "A125",
+      "uses": [
+        "A122",
+        "A123",
+        "A124"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "Future pieces will test this framework against regulatory requirements, real incidents, and the limits of evidence.",
+      "quote": "Future pieces will keep testing this framework against real regulatory requirements, real incidents, and the honest limits of what the evidence can support",
+      "id": "A126",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    }
+  ],
+  "consistency": {
+    "relations": [
+      {
+        "quote": "In 2025, the AI Incident Database — the closest thing the field has to a public ledger of things going wrong — logged 362 documented AI incidents, up from 233 the year before.",
+        "expression": "362 - 233",
+        "stated": 129,
+        "quote_found": true,
+        "computed": 129,
+        "matches": true
+      },
+      {
+        "quote": "That's a 55 percent increase in a single year, tracked by Stanford's own AI Index team.",
+        "expression": "(362 - 233) / 233",
+        "stated": 55,
+        "quote_found": true,
+        "computed": 0.553648,
+        "matches": false
+      },
+      {
+        "quote": "A July 2026 survey of enterprise security and risk executives found that 43 percent of large organizations had absorbed $2 million or more in costs from AI-related incidents in the past twelve months alone",
+        "expression": "0.43 * 2000000",
+        "stated": null,
+        "quote_found": true,
+        "computed": 860000.0
+      },
+      {
+        "quote": "21 percent said their single worst incident cost $1 million or more on its own.",
+        "expression": "0.21 * 1000000",
+        "stated": null,
+        "quote_found": true,
+        "computed": 210000.0
+      },
+      {
+        "quote": "In banking specifically, one 2026 industry analysis of disclosed AI failures reports an average short-term cumulative abnormal return of roughly negative 21 percent",
+        "expression": "-0.21",
+        "stated": -21,
+        "quote_found": true,
+        "computed": -0.21,
+        "matches": false
+      },
+      {
+        "quote": "The first piece used Mill's 1848 Principles of Political Economy — specifically the chapter on the limits of laissez-faire — to establish when an outside party is entitled to intervene in someone else's autonomous decision-making. This piece needs an earlier, stricter, and in some ways more radical Mill: the Mill of On Liberty, published in 1859, eleven years after the Principles and unmistakably the sharper instrument.",
+        "expression": "1859 - 1848",
+        "stated": 11,
+        "quote_found": true,
+        "computed": 11,
+        "matches": true
+      },
+      {
+        "quote": "The modern harm reduction movement is usually dated to the early-to-mid 1980s, in direct response to the HIV/AIDS crisis among people who inject drugs.",
+        "expression": "1985 - 1980",
+        "stated": null,
+        "quote_found": true,
+        "computed": 5
+      },
+      {
+        "quote": "In 1984 in the Netherlands, the Junky Union began distributing sterile syringes in response to hepatitis B transmission — the first documented needle exchange.",
+        "expression": "1984 - 1980",
+        "stated": null,
+        "quote_found": true,
+        "computed": 4
+      },
+      {
+        "quote": "In 1985, in Merseyside, England, the UK's first needle exchange opened",
+        "expression": "1985 - 1980",
+        "stated": null,
+        "quote_found": true,
+        "computed": 5
+      },
+      {
+        "quote": "It took until 1998 for the U.S. Secretary of Health and Human Services to formally conclude that syringe exchange was both safe and effective — institutional recognition arriving more than a decade after the practice had already been saving lives on the ground.",
+        "expression": "1998 - 1985",
+        "stated": null,
+        "quote_found": true,
+        "computed": 13
+      },
+      {
+        "quote": "The EU AI Act's Article 5 outright bans a defined list of AI practices deemed unacceptable-risk, with fines up to €35 million or 7 percent of global turnover",
+        "expression": "0.07",
+        "stated": 7,
+        "quote_found": true,
+        "computed": 0.07,
+        "matches": false
+      },
+      {
+        "quote": "A 2020 parliamentary investigation, titled bluntly Ongekend Onrecht — \"Unprecedented Injustice\" — found that roughly 26,000 families had been wrongly accused, with average repayment demands of €20,000 to €60,000, no payment plans permitted, and, depending on the source, between 1,600 and 3,532 children removed from their homes into foster care after the financial devastation destabilized the household.",
+        "expression": "26000 * 20000",
+        "stated": null,
+        "quote_found": true,
+        "computed": 520000000
+      },
+      {
+        "quote": "The Dutch Data Protection Authority fined the tax authority €2.75 million in 2021 for the discriminatory processing of nationality data in its risk model, and a further €3.7 million in 2022 over a separate fraud-blacklist database.",
+        "expression": "2750000 + 3700000",
+        "stated": 6450000,
+        "quote_found": true,
+        "computed": 6450000,
+        "matches": true
+      },
+      {
+        "quote": "A €500 million compensation package followed, alongside a wave of further reporting that eventually put the total number of wrongly accused families as high as 35,000.",
+        "expression": "35000 - 26000",
+        "stated": 9000,
+        "quote_found": true,
+        "computed": 9000,
+        "matches": true
+      },
+      {
+        "quote": "The National Eating Disorders Association ran a national helpline for 24 years, fielding nearly 70,000 calls in its final year of full operation.",
+        "expression": "70000",
+        "stated": 70000,
+        "quote_found": true,
+        "computed": 70000,
+        "matches": true
+      },
+      {
+        "quote": "Tessa had originally been built by academic researchers, including Washington University psychiatry professor Dr. Ellen Fitzsimmons-Craft, as a narrow, rules-based prevention tool, and a 2021 study had found real, measured benefit in its original scripted form.",
+        "expression": "2021 - 1980",
+        "stated": null,
+        "quote_found": true,
+        "computed": 41
+      },
+      {
+        "quote": "Tessa had recommended weight loss, a calorie deficit of up to 1,000 calories a day, and weekly weigh-ins",
+        "expression": "1000",
+        "stated": 1000,
+        "quote_found": true,
+        "computed": 1000,
+        "matches": true
+      }
+    ],
+    "doubts": [
+      {
+        "quote": "A July 2026 survey of enterprise security and risk executives found that 43 percent of large organizations had absorbed $2 million or more in costs from AI-related incidents in the past twelve months alone; 21 percent said their single worst incident cost $1 million or more on its own.",
+        "doubt": "Check if the survey date of July 2026 is consistent with the current timeline or if it is a typo for a past year."
+      },
+      {
+        "quote": "In banking specifically, one 2026 industry analysis of disclosed AI failures reports an average short-term cumulative abnormal return of roughly negative 21 percent",
+        "doubt": "Check if the year 2026 is correct for this industry analysis."
+      }
+    ]
+  },
+  "images": [],
+  "needs_citation_marker": [
+    {
+      "section": 2,
+      "paragraph": "every writer in this series so far has needed mill for something diffe",
+      "sources": [
+        4,
+        5,
+        6
+      ],
+      "facts": [
+        "F007",
+        "F008"
+      ]
+    }
+  ],
+  "flags": [
+    "F001: quote not found word for word in the article: check it.",
+    "F002: quote not found word for word in the article: check it.",
+    "F003: quote not found word for word in the article: check it.",
+    "F004: quote not found word for word in the article: check it.",
+    "F005: quote not found word for word in the article: check it.",
+    "F006: quote not found word for word in the article: check it.",
+    "F007: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F008: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F009: sourced only at paragraph level (sources [4, 5]): please confirm.",
+    "F010: quote not found word for word in the article: check it.",
+    "F019: sourced only at paragraph level (sources [7, 8, 9, 10, 11]): please confirm.",
+    "F021: quote not found word for word in the article: check it.",
+    "F022: sourced only at paragraph level (sources [12, 13, 14]): please confirm.",
+    "F034: sourced only at paragraph level (sources [19, 20]): please confirm.",
+    "F035: quote not found word for word in the article: check it.",
+    "F039: sourced only at paragraph level (sources [21]): please confirm.",
+    "F041: sourced only at paragraph level (sources [22, 23]): please confirm.",
+    "F043: sourced only at paragraph level (sources [22, 23]): please confirm.",
+    "F045: quote not found word for word in the article: check it.",
+    "F046: quote not found word for word in the article: check it.",
+    "F050: sourced only at paragraph level (sources [24]): please confirm.",
+    "F051: sourced only at paragraph level (sources [24]): please confirm.",
+    "F052: sourced only at paragraph level (sources [25, 26, 27, 28, 29]): please confirm.",
+    "F053: sourced only at paragraph level (sources [25, 26, 27, 28, 29]): please confirm.",
+    "F054: sourced only at paragraph level (sources [25, 26, 27, 28, 29]): please confirm.",
+    "F054: a fact with a cause-and-effect word: split into fact + analysis.",
+    "F056: quote not found word for word in the article: check it.",
+    "F067: sourced only at paragraph level (sources [30, 31, 32, 33]): please confirm.",
+    "F071: quote not found word for word in the article: check it.",
+    "F080: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F081: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F082: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F083: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F084: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F084: a fact with a cause-and-effect word: split into fact + analysis.",
+    "F085: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F086: unsourced fact: add a source, mark as own analysis, or cut.",
+    "A001: quote not found word for word in the article: check it.",
+    "A002: quote not found word for word in the article: check it.",
+    "A003: quote not found word for word in the article: check it.",
+    "A004: quote not found word for word in the article: check it.",
+    "A005: quote not found word for word in the article: check it.",
+    "A006: quote not found word for word in the article: check it.",
+    "A007: quote not found word for word in the article: check it.",
+    "A008: quote not found word for word in the article: check it.",
+    "A009: quote not found word for word in the article: check it.",
+    "A010: quote not found word for word in the article: check it.",
+    "A011: quote not found word for word in the article: check it.",
+    "A012: quote not found word for word in the article: check it.",
+    "A013: quote not found word for word in the article: check it.",
+    "A014: quote not found word for word in the article: check it.",
+    "A015: quote not found word for word in the article: check it.",
+    "A016: quote not found word for word in the article: check it.",
+    "A017: quote not found word for word in the article: check it.",
+    "A018: quote not found word for word in the article: check it.",
+    "A019: quote not found word for word in the article: check it.",
+    "A020: quote not found word for word in the article: check it.",
+    "A021: quote not found word for word in the article: check it.",
+    "A022: quote not found word for word in the article: check it.",
+    "A023: quote not found word for word in the article: check it.",
+    "A024: quote not found word for word in the article: check it.",
+    "A025: quote not found word for word in the article: check it.",
+    "A027: number(s) 19 don't trace to a linked fact.",
+    "A034: quote not found word for word in the article: check it.",
+    "A035: quote not found word for word in the article: check it.",
+    "A036: quote not found word for word in the article: check it.",
+    "A037: quote not found word for word in the article: check it.",
+    "A048: quote not found word for word in the article: check it.",
+    "A051: quote not found word for word in the article: check it.",
+    "A058: quote not found word for word in the article: check it.",
+    "A059: quote not found word for word in the article: check it.",
+    "A062: quote not found word for word in the article: check it.",
+    "A066: quote not found word for word in the article: check it.",
+    "A073: quote not found word for word in the article: check it.",
+    "A084: quote not found word for word in the article: check it.",
+    "A085: quote not found word for word in the article: check it.",
+    "A089: quote not found word for word in the article: check it.",
+    "A090: quote not found word for word in the article: check it.",
+    "A091: quote not found word for word in the article: check it.",
+    "A092: quote not found word for word in the article: check it.",
+    "A093: quote not found word for word in the article: check it.",
+    "A121: quote not found word for word in the article: check it.",
+    "Arithmetic: (362 - 233) / 233 = 0.553648, but the article says 55 (\"That's a 55 percent increase in a single year, tracked by Stanford's own AI Inde\").",
+    "Arithmetic: -0.21 = -0.21, but the article says -21 (\"In banking specifically, one 2026 industry analysis of disclosed AI failures rep\").",
+    "Arithmetic: 0.07 = 0.07, but the article says 7 (\"The EU AI Act's Article 5 outright bans a defined list of AI practices deemed un\").",
+    "Doubt, to verify: Check if the survey date of July 2026 is consistent with the current timeline or if it is a typo for a past year. (\"A July 2026 survey of enterprise security and risk executives found that 43 perc\")",
+    "Doubt, to verify: Check if the year 2026 is correct for this industry analysis. (\"In banking specifically, one 2026 industry analysis of disclosed AI failures rep\")"
+  ],
+  "model_calls": {
+    "skeleton": {
+      "attempts": [
+        {
+          "seconds": 1399.8,
+          "load_s": 39.5,
+          "prompt_tokens": 10167,
+          "prompt_s": 1012.0,
+          "answer_tokens": 707,
+          "answer_s": 348.0,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-01": {
+      "attempts": [
+        {
+          "seconds": 1525.4,
+          "load_s": 0.0,
+          "prompt_tokens": 10314,
+          "prompt_s": 77.4,
+          "answer_tokens": 2686,
+          "answer_s": 1447.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-02": {
+      "attempts": [
+        {
+          "seconds": 1396.5,
+          "load_s": 0.0,
+          "prompt_tokens": 10319,
+          "prompt_s": 77.1,
+          "answer_tokens": 2511,
+          "answer_s": 1319.0,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-03": {
+      "attempts": [
+        {
+          "seconds": 1181.6,
+          "load_s": 0.0,
+          "prompt_tokens": 10323,
+          "prompt_s": 75.4,
+          "answer_tokens": 2086,
+          "answer_s": 1105.7,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-04": {
+      "attempts": [
+        {
+          "seconds": 1385.6,
+          "load_s": 0.0,
+          "prompt_tokens": 10324,
+          "prompt_s": 85.1,
+          "answer_tokens": 2273,
+          "answer_s": 1300.1,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-05": {
+      "attempts": [
+        {
+          "seconds": 1062.8,
+          "load_s": 0.0,
+          "prompt_tokens": 10316,
+          "prompt_s": 80.5,
+          "answer_tokens": 1832,
+          "answer_s": 981.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-06": {
+      "attempts": [
+        {
+          "seconds": 1084.4,
+          "load_s": 0.0,
+          "prompt_tokens": 10339,
+          "prompt_s": 82.6,
+          "answer_tokens": 1953,
+          "answer_s": 1001.3,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-07": {
+      "attempts": [
+        {
+          "seconds": 1539.9,
+          "load_s": 0.0,
+          "prompt_tokens": 10335,
+          "prompt_s": 83.0,
+          "answer_tokens": 2777,
+          "answer_s": 1456.4,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-08": {
+      "attempts": [
+        {
+          "seconds": 1351.8,
+          "load_s": 0.0,
+          "prompt_tokens": 10314,
+          "prompt_s": 71.7,
+          "answer_tokens": 2469,
+          "answer_s": 1279.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-09": {
+      "attempts": [
+        {
+          "seconds": 965.2,
+          "load_s": 0.0,
+          "prompt_tokens": 10316,
+          "prompt_s": 79.3,
+          "answer_tokens": 1714,
+          "answer_s": 885.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-10": {
+      "attempts": [
+        {
+          "seconds": 430.0,
+          "load_s": 0.0,
+          "prompt_tokens": 10314,
+          "prompt_s": 80.4,
+          "answer_tokens": 667,
+          "answer_s": 349.2,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "consistency": {
+      "attempts": [
+        {
+          "seconds": 992.3,
+          "load_s": 0.0,
+          "prompt_tokens": 10053,
+          "prompt_s": 153.9,
+          "answer_tokens": 1564,
+          "answer_s": 838.0,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "links": {
+      "attempts": [
+        {
+          "seconds": 2022.7,
+          "load_s": 0.0,
+          "prompt_tokens": 6200,
+          "prompt_s": 873.9,
+          "answer_tokens": 2575,
+          "answer_s": 1147.6,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    }
+  },
+  "model_seconds": 16338
+}
