@@ -1,0 +1,8392 @@
+{
+  "episode_id": "dd-ep02",
+  "run_id": "20261010-013452-datadomine",
+  "created": "2026-10-10T11:39:32",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "bm_fable",
+    "lang": "b",
+    "speed": 0.91,
+    "listen_model": "small.en"
+  },
+  "narration": {
+    "file": "narration.wav",
+    "folder": "factory/media/datadomine/ep02-the-architecture-of-harm-reduction/voice",
+    "seconds": 668.15,
+    "sample_rate": 48000,
+    "loudness_lufs": -16,
+    "sponsor_at": 269.025
+  },
+  "sections": [
+    {
+      "n": 1,
+      "name": "The Hook",
+      "sentences": 5,
+      "words": 105,
+      "start": 0.0,
+      "end": 44.35,
+      "wpm": 147
+    },
+    {
+      "n": 2,
+      "name": "The Diagnosis",
+      "sentences": 15,
+      "words": 201,
+      "start": 46.85,
+      "end": 137.125,
+      "wpm": 141
+    },
+    {
+      "n": 3,
+      "name": "The Framework",
+      "sentences": 18,
+      "words": 260,
+      "start": 139.625,
+      "end": 269.025,
+      "wpm": 126
+    },
+    {
+      "n": 4,
+      "name": "The Philosophy",
+      "sentences": 15,
+      "words": 244,
+      "start": 271.525,
+      "end": 383.875,
+      "wpm": 136
+    },
+    {
+      "n": 5,
+      "name": "The Economic Reality",
+      "sentences": 15,
+      "words": 207,
+      "start": 386.375,
+      "end": 485.45,
+      "wpm": 132
+    },
+    {
+      "n": 6,
+      "name": "Case Study 2",
+      "sentences": 13,
+      "words": 226,
+      "start": 487.95,
+      "end": 598.0,
+      "wpm": 128
+    },
+    {
+      "n": 7,
+      "name": "The Ending",
+      "sentences": 10,
+      "words": 157,
+      "start": 600.5,
+      "end": 668.15,
+      "wpm": 146
+    }
+  ],
+  "sentences": [
+    {
+      "id": "S01-01",
+      "section": 1,
+      "written": "On 1 January 2021, the Dutch Data Protection Authority fined the tax authority €2.75 million.",
+      "spoken": "On 1 January 2021, the Dutch Data Protection Authority fined the tax authority 2.75 million euros.",
+      "file": "S01-01.wav",
+      "start": 0.0,
+      "end": 9.05,
+      "seconds": 9.05,
+      "heard": "On 1 January 2021, the Dutch Data Protection Authority fined the tax authority €2.75 million.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "On",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "w": "1",
+          "start": 0.46,
+          "end": 0.68
+        },
+        {
+          "w": "January",
+          "start": 0.68,
+          "end": 1.14
+        },
+        {
+          "w": "2021,",
+          "start": 1.14,
+          "end": 2.0
+        },
+        {
+          "w": "the",
+          "start": 2.6,
+          "end": 2.64
+        },
+        {
+          "w": "Dutch",
+          "start": 2.64,
+          "end": 2.82
+        },
+        {
+          "w": "Data",
+          "start": 2.82,
+          "end": 3.14
+        },
+        {
+          "w": "Protection",
+          "start": 3.14,
+          "end": 3.6
+        },
+        {
+          "w": "Authority",
+          "start": 3.6,
+          "end": 4.3
+        },
+        {
+          "w": "fined",
+          "start": 4.3,
+          "end": 4.86
+        },
+        {
+          "w": "the",
+          "start": 4.86,
+          "end": 5.02
+        },
+        {
+          "w": "tax",
+          "start": 5.02,
+          "end": 5.28
+        },
+        {
+          "w": "authority",
+          "start": 5.28,
+          "end": 5.86
+        },
+        {
+          "w": "€2",
+          "start": 5.86,
+          "end": 6.3
+        },
+        {
+          "w": ".75",
+          "start": 6.3,
+          "end": 6.94
+        },
+        {
+          "w": "million.",
+          "start": 6.94,
+          "end": 7.48
+        }
+      ]
+    },
+    {
+      "id": "S01-02",
+      "section": 1,
+      "written": "The fine followed a scandal where a self-learning algorithm wrongly accused up to 35,000 families of fraud, leading to the resignation of Prime Minister Mark Rutte's entire cabinet.",
+      "spoken": "The fine followed a scandal where a self-learning algorithm wrongly accused up to 35,000 families of fraud, leading to the resignation of Prime Minister Mark Rutte's entire cabinet.",
+      "file": "S01-02.wav",
+      "start": 9.4,
+      "end": 21.675,
+      "seconds": 12.275,
+      "heard": "The fine followed a scandal where a self-learning algorithm wrongly accused up to 35,000 families of fraud, leading to the resignation of Prime Minister Mark Rutts' entire Cabinet.",
+      "match": 0.968,
+      "words": [
+        {
+          "w": "The",
+          "start": 9.4,
+          "end": 9.8
+        },
+        {
+          "w": "fine",
+          "start": 9.8,
+          "end": 10.06
+        },
+        {
+          "w": "followed",
+          "start": 10.06,
+          "end": 10.46
+        },
+        {
+          "w": "a",
+          "start": 10.46,
+          "end": 10.6
+        },
+        {
+          "w": "scandal",
+          "start": 10.6,
+          "end": 10.98
+        },
+        {
+          "w": "where",
+          "start": 10.98,
+          "end": 11.42
+        },
+        {
+          "w": "a",
+          "start": 11.42,
+          "end": 11.56
+        },
+        {
+          "w": "self",
+          "start": 11.56,
+          "end": 11.76
+        },
+        {
+          "w": "-learning",
+          "start": 11.76,
+          "end": 12.1
+        },
+        {
+          "w": "algorithm",
+          "start": 12.1,
+          "end": 12.74
+        },
+        {
+          "w": "wrongly",
+          "start": 12.74,
+          "end": 13.36
+        },
+        {
+          "w": "accused",
+          "start": 13.36,
+          "end": 13.9
+        },
+        {
+          "w": "up",
+          "start": 13.9,
+          "end": 14.18
+        },
+        {
+          "w": "to",
+          "start": 14.18,
+          "end": 14.38
+        },
+        {
+          "w": "35",
+          "start": 14.38,
+          "end": 14.76
+        },
+        {
+          "w": ",000",
+          "start": 14.76,
+          "end": 15.44
+        },
+        {
+          "w": "families",
+          "start": 15.44,
+          "end": 15.88
+        },
+        {
+          "w": "of",
+          "start": 15.88,
+          "end": 16.08
+        },
+        {
+          "w": "fraud,",
+          "start": 16.08,
+          "end": 16.44
+        },
+        {
+          "w": "leading",
+          "start": 16.98,
+          "end": 17.18
+        },
+        {
+          "w": "to",
+          "start": 17.18,
+          "end": 17.42
+        },
+        {
+          "w": "the",
+          "start": 17.42,
+          "end": 17.54
+        },
+        {
+          "w": "resignation",
+          "start": 17.54,
+          "end": 18.02
+        },
+        {
+          "w": "of",
+          "start": 18.02,
+          "end": 18.44
+        },
+        {
+          "w": "Prime",
+          "start": 18.44,
+          "end": 18.58
+        },
+        {
+          "w": "Minister",
+          "start": 18.58,
+          "end": 18.96
+        },
+        {
+          "w": "Mark",
+          "start": 18.96,
+          "end": 19.3
+        },
+        {
+          "w": "Rutts'",
+          "start": 19.3,
+          "end": 19.8
+        },
+        {
+          "w": "entire",
+          "start": 19.96,
+          "end": 20.3
+        },
+        {
+          "w": "Cabinet.",
+          "start": 20.3,
+          "end": 20.6
+        }
+      ]
+    },
+    {
+      "id": "S01-03",
+      "section": 1,
+      "written": "This video establishes why preventing harm in autonomous systems is a structural design problem rather than just a policy issue.",
+      "spoken": "This video establishes why preventing harm in autonomous systems is a structural design problem rather than just a policy issue.",
+      "file": "S01-03.wav",
+      "start": 22.025,
+      "end": 30.75,
+      "seconds": 8.725,
+      "heard": "This video establishes why preventing harm in autonomous systems is a structural design problem rather than just a policy issue.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 22.025,
+          "end": 22.505
+        },
+        {
+          "w": "video",
+          "start": 22.505,
+          "end": 22.825
+        },
+        {
+          "w": "establishes",
+          "start": 22.825,
+          "end": 23.485
+        },
+        {
+          "w": "why",
+          "start": 23.485,
+          "end": 23.825
+        },
+        {
+          "w": "preventing",
+          "start": 23.825,
+          "end": 24.205
+        },
+        {
+          "w": "harm",
+          "start": 24.205,
+          "end": 24.665
+        },
+        {
+          "w": "in",
+          "start": 24.665,
+          "end": 24.885
+        },
+        {
+          "w": "autonomous",
+          "start": 24.885,
+          "end": 25.305
+        },
+        {
+          "w": "systems",
+          "start": 25.305,
+          "end": 25.945
+        },
+        {
+          "w": "is",
+          "start": 25.945,
+          "end": 26.465
+        },
+        {
+          "w": "a",
+          "start": 26.465,
+          "end": 26.665
+        },
+        {
+          "w": "structural",
+          "start": 26.665,
+          "end": 26.965
+        },
+        {
+          "w": "design",
+          "start": 26.965,
+          "end": 27.425
+        },
+        {
+          "w": "problem",
+          "start": 27.425,
+          "end": 27.905
+        },
+        {
+          "w": "rather",
+          "start": 27.905,
+          "end": 28.465
+        },
+        {
+          "w": "than",
+          "start": 28.465,
+          "end": 28.785
+        },
+        {
+          "w": "just",
+          "start": 28.785,
+          "end": 28.945
+        },
+        {
+          "w": "a",
+          "start": 28.945,
+          "end": 29.125
+        },
+        {
+          "w": "policy",
+          "start": 29.125,
+          "end": 29.425
+        },
+        {
+          "w": "issue.",
+          "start": 29.425,
+          "end": 29.765
+        }
+      ]
+    },
+    {
+      "id": "S01-04",
+      "section": 1,
+      "written": "The crisis was not merely a result of bad data, but also a failure of the system's structural design.",
+      "spoken": "The crisis was not merely a result of bad data, but also a failure of the system's structural design.",
+      "file": "S01-04.wav",
+      "start": 31.1,
+      "end": 38.0,
+      "seconds": 6.9,
+      "heard": "The crisis was not merely a result of bad data, but also a failure of the system's structural design.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 31.1,
+          "end": 31.52
+        },
+        {
+          "w": "crisis",
+          "start": 31.52,
+          "end": 31.84
+        },
+        {
+          "w": "was",
+          "start": 31.84,
+          "end": 32.16
+        },
+        {
+          "w": "not",
+          "start": 32.16,
+          "end": 32.38
+        },
+        {
+          "w": "merely",
+          "start": 32.38,
+          "end": 32.66
+        },
+        {
+          "w": "a",
+          "start": 32.66,
+          "end": 32.82
+        },
+        {
+          "w": "result",
+          "start": 32.82,
+          "end": 33.14
+        },
+        {
+          "w": "of",
+          "start": 33.14,
+          "end": 33.36
+        },
+        {
+          "w": "bad",
+          "start": 33.36,
+          "end": 33.58
+        },
+        {
+          "w": "data,",
+          "start": 33.58,
+          "end": 34.02
+        },
+        {
+          "w": "but",
+          "start": 34.38,
+          "end": 34.54
+        },
+        {
+          "w": "also",
+          "start": 34.54,
+          "end": 34.8
+        },
+        {
+          "w": "a",
+          "start": 34.8,
+          "end": 34.96
+        },
+        {
+          "w": "failure",
+          "start": 34.96,
+          "end": 35.22
+        },
+        {
+          "w": "of",
+          "start": 35.22,
+          "end": 35.48
+        },
+        {
+          "w": "the",
+          "start": 35.48,
+          "end": 35.6
+        },
+        {
+          "w": "system's",
+          "start": 35.6,
+          "end": 36.04
+        },
+        {
+          "w": "structural",
+          "start": 36.04,
+          "end": 36.44
+        },
+        {
+          "w": "design.",
+          "start": 36.44,
+          "end": 36.96
+        }
+      ]
+    },
+    {
+      "id": "S01-05",
+      "section": 1,
+      "written": "The cost of this failure was not just a fine, but a total collapse of political trust.",
+      "spoken": "The cost of this failure was not just a fine, but a total collapse of political trust.",
+      "file": "S01-05.wav",
+      "start": 38.35,
+      "end": 44.35,
+      "seconds": 6.0,
+      "heard": "The cost of this failure was not just a fine, but a total collapse of political trust.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 38.35,
+          "end": 38.77
+        },
+        {
+          "w": "cost",
+          "start": 38.77,
+          "end": 38.97
+        },
+        {
+          "w": "of",
+          "start": 38.97,
+          "end": 39.15
+        },
+        {
+          "w": "this",
+          "start": 39.15,
+          "end": 39.29
+        },
+        {
+          "w": "failure",
+          "start": 39.29,
+          "end": 39.75
+        },
+        {
+          "w": "was",
+          "start": 39.75,
+          "end": 39.97
+        },
+        {
+          "w": "not",
+          "start": 39.97,
+          "end": 40.17
+        },
+        {
+          "w": "just",
+          "start": 40.17,
+          "end": 40.39
+        },
+        {
+          "w": "a",
+          "start": 40.39,
+          "end": 40.55
+        },
+        {
+          "w": "fine,",
+          "start": 40.55,
+          "end": 40.83
+        },
+        {
+          "w": "but",
+          "start": 41.27,
+          "end": 41.35
+        },
+        {
+          "w": "a",
+          "start": 41.35,
+          "end": 41.49
+        },
+        {
+          "w": "total",
+          "start": 41.49,
+          "end": 41.79
+        },
+        {
+          "w": "collapse",
+          "start": 41.79,
+          "end": 42.19
+        },
+        {
+          "w": "of",
+          "start": 42.19,
+          "end": 42.45
+        },
+        {
+          "w": "political",
+          "start": 42.45,
+          "end": 42.79
+        },
+        {
+          "w": "trust.",
+          "start": 42.79,
+          "end": 43.21
+        }
+      ]
+    },
+    {
+      "id": "S02-01",
+      "section": 2,
+      "written": "The Dutch case involves a fraud problem that the algorithm was built to solve.",
+      "spoken": "The Dutch case involves a fraud problem that the algorithm was built to solve.",
+      "file": "S02-01.wav",
+      "start": 46.85,
+      "end": 52.375,
+      "seconds": 5.525,
+      "heard": "The Dutch case involves a fraud problem that the algorithm was built to solve.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 46.85,
+          "end": 47.25
+        },
+        {
+          "w": "Dutch",
+          "start": 47.25,
+          "end": 47.47
+        },
+        {
+          "w": "case",
+          "start": 47.47,
+          "end": 47.77
+        },
+        {
+          "w": "involves",
+          "start": 47.77,
+          "end": 48.27
+        },
+        {
+          "w": "a",
+          "start": 48.27,
+          "end": 48.51
+        },
+        {
+          "w": "fraud",
+          "start": 48.51,
+          "end": 48.77
+        },
+        {
+          "w": "problem",
+          "start": 48.77,
+          "end": 49.27
+        },
+        {
+          "w": "that",
+          "start": 49.27,
+          "end": 49.67
+        },
+        {
+          "w": "the",
+          "start": 49.67,
+          "end": 49.79
+        },
+        {
+          "w": "algorithm",
+          "start": 49.79,
+          "end": 50.17
+        },
+        {
+          "w": "was",
+          "start": 50.17,
+          "end": 50.51
+        },
+        {
+          "w": "built",
+          "start": 50.51,
+          "end": 50.71
+        },
+        {
+          "w": "to",
+          "start": 50.71,
+          "end": 50.97
+        },
+        {
+          "w": "solve.",
+          "start": 50.97,
+          "end": 51.27
+        }
+      ]
+    },
+    {
+      "id": "S02-02",
+      "section": 2,
+      "written": "The Tessa case involves a labour dispute that predates the chatbot.",
+      "spoken": "The Tessa case involves a labour dispute that predates the chatbot.",
+      "file": "S02-02.wav",
+      "start": 52.725,
+      "end": 57.725,
+      "seconds": 5.0,
+      "heard": "The tesser case involves a labour dispute that predates the chatbot.",
+      "match": 0.909,
+      "words": [
+        {
+          "w": "The",
+          "start": 52.725,
+          "end": 53.145
+        },
+        {
+          "w": "tesser",
+          "start": 53.145,
+          "end": 53.485
+        },
+        {
+          "w": "case",
+          "start": 53.485,
+          "end": 53.705
+        },
+        {
+          "w": "involves",
+          "start": 53.705,
+          "end": 54.185
+        },
+        {
+          "w": "a",
+          "start": 54.185,
+          "end": 54.465
+        },
+        {
+          "w": "labour",
+          "start": 54.465,
+          "end": 54.745
+        },
+        {
+          "w": "dispute",
+          "start": 54.745,
+          "end": 55.225
+        },
+        {
+          "w": "that",
+          "start": 55.225,
+          "end": 55.645
+        },
+        {
+          "w": "predates",
+          "start": 55.645,
+          "end": 56.085
+        },
+        {
+          "w": "the",
+          "start": 56.085,
+          "end": 56.245
+        },
+        {
+          "w": "chatbot.",
+          "start": 56.245,
+          "end": 56.685
+        }
+      ]
+    },
+    {
+      "id": "S02-03",
+      "section": 2,
+      "written": "In both cases, a real underlying problem existed.",
+      "spoken": "In both cases, a real underlying problem existed.",
+      "file": "S02-03.wav",
+      "start": 58.075,
+      "end": 62.575,
+      "seconds": 4.5,
+      "heard": "In both cases, a real underlying problem existed.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "In",
+          "start": 58.075,
+          "end": 58.535
+        },
+        {
+          "w": "both",
+          "start": 58.535,
+          "end": 58.755
+        },
+        {
+          "w": "cases,",
+          "start": 58.755,
+          "end": 59.275
+        },
+        {
+          "w": "a",
+          "start": 59.595,
+          "end": 59.635
+        },
+        {
+          "w": "real",
+          "start": 59.635,
+          "end": 59.915
+        },
+        {
+          "w": "underlying",
+          "start": 59.915,
+          "end": 60.415
+        },
+        {
+          "w": "problem",
+          "start": 60.415,
+          "end": 60.895
+        },
+        {
+          "w": "existed.",
+          "start": 60.895,
+          "end": 61.475
+        }
+      ]
+    },
+    {
+      "id": "S02-04",
+      "section": 2,
+      "written": "Automating a response to these real problems was not the mistake.",
+      "spoken": "Automating a response to these real problems was not the mistake.",
+      "file": "S02-04.wav",
+      "start": 62.925,
+      "end": 67.95,
+      "seconds": 5.025,
+      "heard": "Automating a response to these real problems was not the mistake.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Automating",
+          "start": 62.925,
+          "end": 63.785
+        },
+        {
+          "w": "a",
+          "start": 63.785,
+          "end": 63.965
+        },
+        {
+          "w": "response",
+          "start": 63.965,
+          "end": 64.325
+        },
+        {
+          "w": "to",
+          "start": 64.325,
+          "end": 64.605
+        },
+        {
+          "w": "these",
+          "start": 64.605,
+          "end": 64.785
+        },
+        {
+          "w": "real",
+          "start": 64.785,
+          "end": 65.105
+        },
+        {
+          "w": "problems",
+          "start": 65.105,
+          "end": 65.645
+        },
+        {
+          "w": "was",
+          "start": 65.645,
+          "end": 66.085
+        },
+        {
+          "w": "not",
+          "start": 66.085,
+          "end": 66.305
+        },
+        {
+          "w": "the",
+          "start": 66.305,
+          "end": 66.445
+        },
+        {
+          "w": "mistake.",
+          "start": 66.445,
+          "end": 66.845
+        }
+      ]
+    },
+    {
+      "id": "S02-05",
+      "section": 2,
+      "written": "The case studies are not clean natural experiments.",
+      "spoken": "The case studies are not clean natural experiments.",
+      "file": "S02-05.wav",
+      "start": 68.3,
+      "end": 72.375,
+      "seconds": 4.075,
+      "heard": "The case studies are not clean natural experiments.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 68.3,
+          "end": 68.72
+        },
+        {
+          "w": "case",
+          "start": 68.72,
+          "end": 68.92
+        },
+        {
+          "w": "studies",
+          "start": 68.92,
+          "end": 69.34
+        },
+        {
+          "w": "are",
+          "start": 69.34,
+          "end": 69.6
+        },
+        {
+          "w": "not",
+          "start": 69.6,
+          "end": 69.74
+        },
+        {
+          "w": "clean",
+          "start": 69.74,
+          "end": 70.04
+        },
+        {
+          "w": "natural",
+          "start": 70.04,
+          "end": 70.52
+        },
+        {
+          "w": "experiments.",
+          "start": 70.52,
+          "end": 71.24
+        }
+      ]
+    },
+    {
+      "id": "S02-06",
+      "section": 2,
+      "written": "Better architecture alone might not have prevented the harm.",
+      "spoken": "Better architecture alone might not have prevented the harm.",
+      "file": "S02-06.wav",
+      "start": 72.725,
+      "end": 77.075,
+      "seconds": 4.35,
+      "heard": "Better architecture alone might not have prevented the harm.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Better",
+          "start": 72.725,
+          "end": 73.325
+        },
+        {
+          "w": "architecture",
+          "start": 73.325,
+          "end": 73.885
+        },
+        {
+          "w": "alone",
+          "start": 73.885,
+          "end": 74.365
+        },
+        {
+          "w": "might",
+          "start": 74.365,
+          "end": 74.745
+        },
+        {
+          "w": "not",
+          "start": 74.745,
+          "end": 74.985
+        },
+        {
+          "w": "have",
+          "start": 74.985,
+          "end": 75.145
+        },
+        {
+          "w": "prevented",
+          "start": 75.145,
+          "end": 75.505
+        },
+        {
+          "w": "the",
+          "start": 75.505,
+          "end": 75.725
+        },
+        {
+          "w": "harm.",
+          "start": 75.725,
+          "end": 76.005
+        }
+      ]
+    },
+    {
+      "id": "S02-07",
+      "section": 2,
+      "written": "The mistake was not the automation itself.",
+      "spoken": "The mistake was not the automation itself.",
+      "file": "S02-07.wav",
+      "start": 77.425,
+      "end": 81.075,
+      "seconds": 3.65,
+      "heard": "The mistake was not the automation itself.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 77.425,
+          "end": 77.825
+        },
+        {
+          "w": "mistake",
+          "start": 77.825,
+          "end": 78.225
+        },
+        {
+          "w": "was",
+          "start": 78.225,
+          "end": 78.525
+        },
+        {
+          "w": "not",
+          "start": 78.525,
+          "end": 78.725
+        },
+        {
+          "w": "the",
+          "start": 78.725,
+          "end": 78.885
+        },
+        {
+          "w": "automation",
+          "start": 78.885,
+          "end": 79.365
+        },
+        {
+          "w": "itself.",
+          "start": 79.365,
+          "end": 79.905
+        }
+      ]
+    },
+    {
+      "id": "S02-08",
+      "section": 2,
+      "written": "The failure occurred because there was no structural point at which the system's harmful output was required to stop before reaching the person.",
+      "spoken": "The failure occurred because there was no structural point at which the system's harmful output was required to stop before reaching the person.",
+      "file": "S02-08.wav",
+      "start": 81.425,
+      "end": 90.05,
+      "seconds": 8.625,
+      "heard": "The failure occurred because there was no structural point at which the system's harmful output was required to stop before reaching the person.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 81.425,
+          "end": 81.845
+        },
+        {
+          "w": "failure",
+          "start": 81.845,
+          "end": 82.205
+        },
+        {
+          "w": "occurred",
+          "start": 82.205,
+          "end": 82.605
+        },
+        {
+          "w": "because",
+          "start": 82.605,
+          "end": 82.965
+        },
+        {
+          "w": "there",
+          "start": 82.965,
+          "end": 83.125
+        },
+        {
+          "w": "was",
+          "start": 83.125,
+          "end": 83.225
+        },
+        {
+          "w": "no",
+          "start": 83.225,
+          "end": 83.425
+        },
+        {
+          "w": "structural",
+          "start": 83.425,
+          "end": 83.845
+        },
+        {
+          "w": "point",
+          "start": 83.845,
+          "end": 84.305
+        },
+        {
+          "w": "at",
+          "start": 84.305,
+          "end": 84.845
+        },
+        {
+          "w": "which",
+          "start": 84.845,
+          "end": 85.065
+        },
+        {
+          "w": "the",
+          "start": 85.065,
+          "end": 85.225
+        },
+        {
+          "w": "system's",
+          "start": 85.225,
+          "end": 85.625
+        },
+        {
+          "w": "harmful",
+          "start": 85.625,
+          "end": 85.925
+        },
+        {
+          "w": "output",
+          "start": 85.925,
+          "end": 86.425
+        },
+        {
+          "w": "was",
+          "start": 86.425,
+          "end": 86.685
+        },
+        {
+          "w": "required",
+          "start": 86.685,
+          "end": 87.105
+        },
+        {
+          "w": "to",
+          "start": 87.105,
+          "end": 87.325
+        },
+        {
+          "w": "stop",
+          "start": 87.325,
+          "end": 87.665
+        },
+        {
+          "w": "before",
+          "start": 87.665,
+          "end": 88.185
+        },
+        {
+          "w": "reaching",
+          "start": 88.185,
+          "end": 88.485
+        },
+        {
+          "w": "the",
+          "start": 88.485,
+          "end": 88.685
+        },
+        {
+          "w": "person.",
+          "start": 88.685,
+          "end": 89.005
+        }
+      ]
+    },
+    {
+      "id": "S02-09",
+      "section": 2,
+      "written": "This absence of a circuit breaker converted a defensible automation decision into a catastrophic one.",
+      "spoken": "This absence of a circuit breaker converted a defensible automation decision into a catastrophic one.",
+      "file": "S02-09.wav",
+      "start": 90.4,
+      "end": 97.6,
+      "seconds": 7.2,
+      "heard": "This absence of a circuit breaker converted a defensible automation decision into a catastrophic one.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 90.4,
+          "end": 90.9
+        },
+        {
+          "w": "absence",
+          "start": 90.9,
+          "end": 91.36
+        },
+        {
+          "w": "of",
+          "start": 91.36,
+          "end": 91.6
+        },
+        {
+          "w": "a",
+          "start": 91.6,
+          "end": 91.74
+        },
+        {
+          "w": "circuit",
+          "start": 91.74,
+          "end": 91.98
+        },
+        {
+          "w": "breaker",
+          "start": 91.98,
+          "end": 92.48
+        },
+        {
+          "w": "converted",
+          "start": 92.48,
+          "end": 93.14
+        },
+        {
+          "w": "a",
+          "start": 93.14,
+          "end": 93.44
+        },
+        {
+          "w": "defensible",
+          "start": 93.44,
+          "end": 93.96
+        },
+        {
+          "w": "automation",
+          "start": 93.96,
+          "end": 94.52
+        },
+        {
+          "w": "decision",
+          "start": 94.52,
+          "end": 95.0
+        },
+        {
+          "w": "into",
+          "start": 95.0,
+          "end": 95.54
+        },
+        {
+          "w": "a",
+          "start": 95.54,
+          "end": 95.7
+        },
+        {
+          "w": "catastrophic",
+          "start": 95.7,
+          "end": 96.16
+        },
+        {
+          "w": "one.",
+          "start": 96.16,
+          "end": 96.6
+        }
+      ]
+    },
+    {
+      "id": "S02-10",
+      "section": 2,
+      "written": "The Architect designs the logic, the Engineer builds the flow, and the Principal signs off on the deployment.",
+      "spoken": "The Architect designs the logic, the Engineer builds the flow, and the Principal signs off on the deployment.",
+      "file": "S02-10.wav",
+      "start": 97.95,
+      "end": 105.025,
+      "seconds": 7.075,
+      "heard": "The architect designs the logic, the engineer builds the flow, and the principal signs off on the deployment.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 97.95,
+          "end": 98.39
+        },
+        {
+          "w": "architect",
+          "start": 98.39,
+          "end": 98.77
+        },
+        {
+          "w": "designs",
+          "start": 98.77,
+          "end": 99.25
+        },
+        {
+          "w": "the",
+          "start": 99.25,
+          "end": 99.51
+        },
+        {
+          "w": "logic,",
+          "start": 99.51,
+          "end": 99.81
+        },
+        {
+          "w": "the",
+          "start": 100.29,
+          "end": 100.35
+        },
+        {
+          "w": "engineer",
+          "start": 100.35,
+          "end": 100.77
+        },
+        {
+          "w": "builds",
+          "start": 100.77,
+          "end": 101.11
+        },
+        {
+          "w": "the",
+          "start": 101.11,
+          "end": 101.35
+        },
+        {
+          "w": "flow,",
+          "start": 101.35,
+          "end": 101.65
+        },
+        {
+          "w": "and",
+          "start": 101.99,
+          "end": 102.13
+        },
+        {
+          "w": "the",
+          "start": 102.13,
+          "end": 102.25
+        },
+        {
+          "w": "principal",
+          "start": 102.25,
+          "end": 102.59
+        },
+        {
+          "w": "signs",
+          "start": 102.59,
+          "end": 103.01
+        },
+        {
+          "w": "off",
+          "start": 103.01,
+          "end": 103.25
+        },
+        {
+          "w": "on",
+          "start": 103.25,
+          "end": 103.43
+        },
+        {
+          "w": "the",
+          "start": 103.43,
+          "end": 103.51
+        },
+        {
+          "w": "deployment.",
+          "start": 103.51,
+          "end": 103.87
+        }
+      ]
+    },
+    {
+      "id": "S02-11",
+      "section": 2,
+      "written": "If the system lacks a structural mechanism to intercept errors, every role inherits the liability of the output.",
+      "spoken": "If the system lacks a structural mechanism to intercept errors, every role inherits the liability of the output.",
+      "file": "S02-11.wav",
+      "start": 105.375,
+      "end": 112.875,
+      "seconds": 7.5,
+      "heard": "If the system lacks a structural mechanism to intercept errors, every role inherits the liability of the output.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "If",
+          "start": 105.375,
+          "end": 105.815
+        },
+        {
+          "w": "the",
+          "start": 105.815,
+          "end": 105.955
+        },
+        {
+          "w": "system",
+          "start": 105.955,
+          "end": 106.295
+        },
+        {
+          "w": "lacks",
+          "start": 106.295,
+          "end": 106.535
+        },
+        {
+          "w": "a",
+          "start": 106.535,
+          "end": 107.135
+        },
+        {
+          "w": "structural",
+          "start": 107.135,
+          "end": 107.135
+        },
+        {
+          "w": "mechanism",
+          "start": 107.135,
+          "end": 107.635
+        },
+        {
+          "w": "to",
+          "start": 107.635,
+          "end": 107.955
+        },
+        {
+          "w": "intercept",
+          "start": 107.955,
+          "end": 108.375
+        },
+        {
+          "w": "errors,",
+          "start": 108.375,
+          "end": 108.855
+        },
+        {
+          "w": "every",
+          "start": 109.395,
+          "end": 109.555
+        },
+        {
+          "w": "role",
+          "start": 109.555,
+          "end": 109.875
+        },
+        {
+          "w": "inherits",
+          "start": 109.875,
+          "end": 110.475
+        },
+        {
+          "w": "the",
+          "start": 110.475,
+          "end": 110.635
+        },
+        {
+          "w": "liability",
+          "start": 110.635,
+          "end": 110.995
+        },
+        {
+          "w": "of",
+          "start": 110.995,
+          "end": 111.355
+        },
+        {
+          "w": "the",
+          "start": 111.355,
+          "end": 111.455
+        },
+        {
+          "w": "output.",
+          "start": 111.455,
+          "end": 111.855
+        }
+      ]
+    },
+    {
+      "id": "S02-12",
+      "section": 2,
+      "written": "The problem is not the intelligence of the model, but the lack of a structural constraint on its agency.",
+      "spoken": "The problem is not the intelligence of the model, but the lack of a structural constraint on its agency.",
+      "file": "S02-12.wav",
+      "start": 113.225,
+      "end": 119.8,
+      "seconds": 6.575,
+      "heard": "The problem is not the intelligence of the model but the lack of a structural constraint on its agency.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 113.225,
+          "end": 113.625
+        },
+        {
+          "w": "problem",
+          "start": 113.625,
+          "end": 113.905
+        },
+        {
+          "w": "is",
+          "start": 113.905,
+          "end": 114.185
+        },
+        {
+          "w": "not",
+          "start": 114.185,
+          "end": 114.385
+        },
+        {
+          "w": "the",
+          "start": 114.385,
+          "end": 114.525
+        },
+        {
+          "w": "intelligence",
+          "start": 114.525,
+          "end": 115.025
+        },
+        {
+          "w": "of",
+          "start": 115.025,
+          "end": 115.285
+        },
+        {
+          "w": "the",
+          "start": 115.285,
+          "end": 115.385
+        },
+        {
+          "w": "model",
+          "start": 115.385,
+          "end": 115.625
+        },
+        {
+          "w": "but",
+          "start": 115.625,
+          "end": 116.145
+        },
+        {
+          "w": "the",
+          "start": 116.145,
+          "end": 116.305
+        },
+        {
+          "w": "lack",
+          "start": 116.305,
+          "end": 116.545
+        },
+        {
+          "w": "of",
+          "start": 116.545,
+          "end": 116.725
+        },
+        {
+          "w": "a",
+          "start": 116.725,
+          "end": 116.805
+        },
+        {
+          "w": "structural",
+          "start": 116.805,
+          "end": 117.205
+        },
+        {
+          "w": "constraint",
+          "start": 117.205,
+          "end": 117.805
+        },
+        {
+          "w": "on",
+          "start": 117.805,
+          "end": 118.085
+        },
+        {
+          "w": "its",
+          "start": 118.085,
+          "end": 118.225
+        },
+        {
+          "w": "agency.",
+          "start": 118.225,
+          "end": 118.725
+        }
+      ]
+    },
+    {
+      "id": "S02-13",
+      "section": 2,
+      "written": "To solve this, the focus must shift from what the system can do to what the system is prevented from doing.",
+      "spoken": "To solve this, the focus must shift from what the system can do to what the system is prevented from doing.",
+      "file": "S02-13.wav",
+      "start": 120.15,
+      "end": 127.0,
+      "seconds": 6.85,
+      "heard": "To solve this, the focus must shift from what the system can do to what the system is prevented from doing.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "To",
+          "start": 120.15,
+          "end": 120.57
+        },
+        {
+          "w": "solve",
+          "start": 120.57,
+          "end": 120.81
+        },
+        {
+          "w": "this,",
+          "start": 120.81,
+          "end": 121.17
+        },
+        {
+          "w": "the",
+          "start": 121.43,
+          "end": 121.51
+        },
+        {
+          "w": "focus",
+          "start": 121.51,
+          "end": 121.77
+        },
+        {
+          "w": "must",
+          "start": 121.77,
+          "end": 122.05
+        },
+        {
+          "w": "shift",
+          "start": 122.05,
+          "end": 122.43
+        },
+        {
+          "w": "from",
+          "start": 122.43,
+          "end": 122.87
+        },
+        {
+          "w": "what",
+          "start": 122.87,
+          "end": 123.01
+        },
+        {
+          "w": "the",
+          "start": 123.01,
+          "end": 123.15
+        },
+        {
+          "w": "system",
+          "start": 123.15,
+          "end": 123.43
+        },
+        {
+          "w": "can",
+          "start": 123.43,
+          "end": 123.69
+        },
+        {
+          "w": "do",
+          "start": 123.69,
+          "end": 123.95
+        },
+        {
+          "w": "to",
+          "start": 123.95,
+          "end": 124.13
+        },
+        {
+          "w": "what",
+          "start": 124.13,
+          "end": 124.27
+        },
+        {
+          "w": "the",
+          "start": 124.27,
+          "end": 124.43
+        },
+        {
+          "w": "system",
+          "start": 124.43,
+          "end": 124.77
+        },
+        {
+          "w": "is",
+          "start": 124.77,
+          "end": 124.97
+        },
+        {
+          "w": "prevented",
+          "start": 124.97,
+          "end": 125.29
+        },
+        {
+          "w": "from",
+          "start": 125.29,
+          "end": 125.67
+        },
+        {
+          "w": "doing.",
+          "start": 125.67,
+          "end": 125.99
+        }
+      ]
+    },
+    {
+      "id": "S02-14",
+      "section": 2,
+      "written": "This requires a new way to categorise and implement safety.",
+      "spoken": "This requires a new way to categorise and implement safety.",
+      "file": "S02-14.wav",
+      "start": 127.35,
+      "end": 132.15,
+      "seconds": 4.8,
+      "heard": "This requires a new way to categorise and implement safety.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 127.35,
+          "end": 127.79
+        },
+        {
+          "w": "requires",
+          "start": 127.79,
+          "end": 128.23
+        },
+        {
+          "w": "a",
+          "start": 128.23,
+          "end": 128.47
+        },
+        {
+          "w": "new",
+          "start": 128.47,
+          "end": 128.65
+        },
+        {
+          "w": "way",
+          "start": 128.65,
+          "end": 128.87
+        },
+        {
+          "w": "to",
+          "start": 128.87,
+          "end": 129.09
+        },
+        {
+          "w": "categorise",
+          "start": 129.09,
+          "end": 129.71
+        },
+        {
+          "w": "and",
+          "start": 129.71,
+          "end": 130.11
+        },
+        {
+          "w": "implement",
+          "start": 130.11,
+          "end": 130.51
+        },
+        {
+          "w": "safety.",
+          "start": 130.51,
+          "end": 131.05
+        }
+      ]
+    },
+    {
+      "id": "S02-15",
+      "section": 2,
+      "written": "The following framework defines how to build these constraints.",
+      "spoken": "The following framework defines how to build these constraints.",
+      "file": "S02-15.wav",
+      "start": 132.5,
+      "end": 137.125,
+      "seconds": 4.625,
+      "heard": "The following framework defines how to build these constraints.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 132.5,
+          "end": 132.92
+        },
+        {
+          "w": "following",
+          "start": 132.92,
+          "end": 133.26
+        },
+        {
+          "w": "framework",
+          "start": 133.26,
+          "end": 133.8
+        },
+        {
+          "w": "defines",
+          "start": 133.8,
+          "end": 134.36
+        },
+        {
+          "w": "how",
+          "start": 134.36,
+          "end": 134.76
+        },
+        {
+          "w": "to",
+          "start": 134.76,
+          "end": 134.9
+        },
+        {
+          "w": "build",
+          "start": 134.9,
+          "end": 135.08
+        },
+        {
+          "w": "these",
+          "start": 135.08,
+          "end": 135.36
+        },
+        {
+          "w": "constraints.",
+          "start": 135.36,
+          "end": 135.9
+        }
+      ]
+    },
+    {
+      "id": "S03-01",
+      "section": 3,
+      "written": "The National Institute for Occupational Safety and Health, or NIOSH, uses a hierarchy of controls: a five-level method for reducing workplace hazards.",
+      "spoken": "The National Institute for Occupational Safety and Health, or NIOSH, uses a hierarchy of controls: a five-level method for reducing workplace hazards.",
+      "file": "S03-01.wav",
+      "start": 139.625,
+      "end": 150.2,
+      "seconds": 10.575,
+      "heard": "The National Institute for Occupational Safety and Health, or NIOSH, uses a hierarchy of controls, a five-level method for reducing workplace hazards.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 139.625,
+          "end": 140.025
+        },
+        {
+          "w": "National",
+          "start": 140.025,
+          "end": 140.345
+        },
+        {
+          "w": "Institute",
+          "start": 140.345,
+          "end": 140.985
+        },
+        {
+          "w": "for",
+          "start": 140.985,
+          "end": 141.285
+        },
+        {
+          "w": "Occupational",
+          "start": 141.285,
+          "end": 141.845
+        },
+        {
+          "w": "Safety",
+          "start": 141.845,
+          "end": 142.165
+        },
+        {
+          "w": "and",
+          "start": 142.165,
+          "end": 142.465
+        },
+        {
+          "w": "Health,",
+          "start": 142.465,
+          "end": 142.765
+        },
+        {
+          "w": "or",
+          "start": 143.205,
+          "end": 143.265
+        },
+        {
+          "w": "NIOSH,",
+          "start": 143.265,
+          "end": 144.145
+        },
+        {
+          "w": "uses",
+          "start": 144.345,
+          "end": 144.665
+        },
+        {
+          "w": "a",
+          "start": 144.665,
+          "end": 144.865
+        },
+        {
+          "w": "hierarchy",
+          "start": 144.865,
+          "end": 145.245
+        },
+        {
+          "w": "of",
+          "start": 145.245,
+          "end": 145.525
+        },
+        {
+          "w": "controls,",
+          "start": 145.525,
+          "end": 145.925
+        },
+        {
+          "w": "a",
+          "start": 146.625,
+          "end": 146.705
+        },
+        {
+          "w": "five",
+          "start": 146.705,
+          "end": 146.945
+        },
+        {
+          "w": "-level",
+          "start": 146.945,
+          "end": 147.145
+        },
+        {
+          "w": "method",
+          "start": 147.145,
+          "end": 147.565
+        },
+        {
+          "w": "for",
+          "start": 147.565,
+          "end": 147.845
+        },
+        {
+          "w": "reducing",
+          "start": 147.845,
+          "end": 148.185
+        },
+        {
+          "w": "workplace",
+          "start": 148.185,
+          "end": 148.725
+        },
+        {
+          "w": "hazards.",
+          "start": 148.725,
+          "end": 149.165
+        }
+      ]
+    },
+    {
+      "id": "S03-02",
+      "section": 3,
+      "written": "This hierarchy of controls was built for factory floors decades before language models existed.",
+      "spoken": "This hierarchy of controls was built for factory floors decades before language models existed.",
+      "file": "S03-02.wav",
+      "start": 150.55,
+      "end": 157.425,
+      "seconds": 6.875,
+      "heard": "This hierarchy of controls was built for factory floors decades before language models existed.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 150.55,
+          "end": 151.05
+        },
+        {
+          "w": "hierarchy",
+          "start": 151.05,
+          "end": 151.51
+        },
+        {
+          "w": "of",
+          "start": 151.51,
+          "end": 151.81
+        },
+        {
+          "w": "controls",
+          "start": 151.81,
+          "end": 152.23
+        },
+        {
+          "w": "was",
+          "start": 152.23,
+          "end": 152.59
+        },
+        {
+          "w": "built",
+          "start": 152.59,
+          "end": 152.87
+        },
+        {
+          "w": "for",
+          "start": 152.87,
+          "end": 153.11
+        },
+        {
+          "w": "factory",
+          "start": 153.11,
+          "end": 153.51
+        },
+        {
+          "w": "floors",
+          "start": 153.51,
+          "end": 153.83
+        },
+        {
+          "w": "decades",
+          "start": 153.83,
+          "end": 154.27
+        },
+        {
+          "w": "before",
+          "start": 154.27,
+          "end": 155.03
+        },
+        {
+          "w": "language",
+          "start": 155.03,
+          "end": 155.37
+        },
+        {
+          "w": "models",
+          "start": 155.37,
+          "end": 155.75
+        },
+        {
+          "w": "existed.",
+          "start": 155.75,
+          "end": 156.37
+        }
+      ]
+    },
+    {
+      "id": "S03-03",
+      "section": 3,
+      "written": "The hierarchy translates to AI almost without modification.",
+      "spoken": "The hierarchy translates to AI almost without modification.",
+      "file": "S03-03.wav",
+      "start": 157.775,
+      "end": 162.725,
+      "seconds": 4.95,
+      "heard": "The hierarchy translates to AI almost without modification.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 157.775,
+          "end": 158.175
+        },
+        {
+          "w": "hierarchy",
+          "start": 158.175,
+          "end": 158.595
+        },
+        {
+          "w": "translates",
+          "start": 158.595,
+          "end": 159.255
+        },
+        {
+          "w": "to",
+          "start": 159.255,
+          "end": 159.575
+        },
+        {
+          "w": "AI",
+          "start": 159.575,
+          "end": 159.875
+        },
+        {
+          "w": "almost",
+          "start": 159.875,
+          "end": 160.455
+        },
+        {
+          "w": "without",
+          "start": 160.455,
+          "end": 160.895
+        },
+        {
+          "w": "modification.",
+          "start": 160.895,
+          "end": 161.435
+        }
+      ]
+    },
+    {
+      "id": "S03-04",
+      "section": 3,
+      "written": "Safety is not a single binary claim.",
+      "spoken": "Safety is not a single binary claim.",
+      "file": "S03-04.wav",
+      "start": 163.075,
+      "end": 166.55,
+      "seconds": 3.475,
+      "heard": "Safety is not a single binary claim.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Safety",
+          "start": 163.075,
+          "end": 163.635
+        },
+        {
+          "w": "is",
+          "start": 163.635,
+          "end": 164.015
+        },
+        {
+          "w": "not",
+          "start": 164.015,
+          "end": 164.195
+        },
+        {
+          "w": "a",
+          "start": 164.195,
+          "end": 164.415
+        },
+        {
+          "w": "single",
+          "start": 164.415,
+          "end": 164.675
+        },
+        {
+          "w": "binary",
+          "start": 164.675,
+          "end": 165.075
+        },
+        {
+          "w": "claim.",
+          "start": 165.075,
+          "end": 165.515
+        }
+      ]
+    },
+    {
+      "id": "S03-05",
+      "section": 3,
+      "written": "Instead, safety is a stack of distinguishable controls ranked by the cost to bypass them.",
+      "spoken": "Instead, safety is a stack of distinguishable controls ranked by the cost to bypass them.",
+      "file": "S03-05.wav",
+      "start": 166.9,
+      "end": 173.65,
+      "seconds": 6.75,
+      "heard": "Instead, safety is a stack of distinguishable controls, ranked by the cost to bypass them.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Instead,",
+          "start": 166.9,
+          "end": 167.66
+        },
+        {
+          "w": "safety",
+          "start": 168.0,
+          "end": 168.12
+        },
+        {
+          "w": "is",
+          "start": 168.12,
+          "end": 168.46
+        },
+        {
+          "w": "a",
+          "start": 168.46,
+          "end": 168.62
+        },
+        {
+          "w": "stack",
+          "start": 168.62,
+          "end": 168.82
+        },
+        {
+          "w": "of",
+          "start": 168.82,
+          "end": 169.02
+        },
+        {
+          "w": "distinguishable",
+          "start": 169.02,
+          "end": 169.7
+        },
+        {
+          "w": "controls,",
+          "start": 169.7,
+          "end": 170.36
+        },
+        {
+          "w": "ranked",
+          "start": 170.72,
+          "end": 170.94
+        },
+        {
+          "w": "by",
+          "start": 170.94,
+          "end": 171.18
+        },
+        {
+          "w": "the",
+          "start": 171.18,
+          "end": 171.32
+        },
+        {
+          "w": "cost",
+          "start": 171.32,
+          "end": 171.62
+        },
+        {
+          "w": "to",
+          "start": 171.62,
+          "end": 171.98
+        },
+        {
+          "w": "bypass",
+          "start": 171.98,
+          "end": 172.3
+        },
+        {
+          "w": "them.",
+          "start": 172.3,
+          "end": 172.66
+        }
+      ]
+    },
+    {
+      "id": "S03-06",
+      "section": 3,
+      "written": "The first level is Eliminate.",
+      "spoken": "The first level is Eliminate.",
+      "file": "S03-06.wav",
+      "start": 174.0,
+      "end": 176.8,
+      "seconds": 2.8,
+      "heard": "The first level is Eliminate.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 174.0,
+          "end": 174.4
+        },
+        {
+          "w": "first",
+          "start": 174.4,
+          "end": 174.66
+        },
+        {
+          "w": "level",
+          "start": 174.66,
+          "end": 175.02
+        },
+        {
+          "w": "is",
+          "start": 175.02,
+          "end": 175.28
+        },
+        {
+          "w": "Eliminate.",
+          "start": 175.28,
+          "end": 175.86
+        }
+      ]
+    },
+    {
+      "id": "S03-07",
+      "section": 3,
+      "written": "Elimination is the highest-leverage and cheapest-in-hindsight control, because it means not building the capability that creates exposure.",
+      "spoken": "Elimination is the highest-leverage and cheapest-in-hindsight control, because it means not building the capability that creates exposure.",
+      "file": "S03-07.wav",
+      "start": 177.15,
+      "end": 186.125,
+      "seconds": 8.975,
+      "heard": "Elimination is the highest leverage and cheapest in hindsight control because it means not building the capability that creates exposure.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Elimination",
+          "start": 177.15,
+          "end": 178.09
+        },
+        {
+          "w": "is",
+          "start": 178.09,
+          "end": 178.47
+        },
+        {
+          "w": "the",
+          "start": 178.47,
+          "end": 178.63
+        },
+        {
+          "w": "highest",
+          "start": 178.63,
+          "end": 178.95
+        },
+        {
+          "w": "leverage",
+          "start": 178.95,
+          "end": 179.43
+        },
+        {
+          "w": "and",
+          "start": 179.43,
+          "end": 179.95
+        },
+        {
+          "w": "cheapest",
+          "start": 179.95,
+          "end": 180.25
+        },
+        {
+          "w": "in",
+          "start": 180.25,
+          "end": 180.51
+        },
+        {
+          "w": "hindsight",
+          "start": 180.51,
+          "end": 180.93
+        },
+        {
+          "w": "control",
+          "start": 180.93,
+          "end": 181.47
+        },
+        {
+          "w": "because",
+          "start": 181.47,
+          "end": 182.11
+        },
+        {
+          "w": "it",
+          "start": 182.11,
+          "end": 182.25
+        },
+        {
+          "w": "means",
+          "start": 182.25,
+          "end": 182.45
+        },
+        {
+          "w": "not",
+          "start": 182.45,
+          "end": 182.71
+        },
+        {
+          "w": "building",
+          "start": 182.71,
+          "end": 183.03
+        },
+        {
+          "w": "the",
+          "start": 183.03,
+          "end": 183.25
+        },
+        {
+          "w": "capability",
+          "start": 183.25,
+          "end": 183.67
+        },
+        {
+          "w": "that",
+          "start": 183.67,
+          "end": 184.17
+        },
+        {
+          "w": "creates",
+          "start": 184.17,
+          "end": 184.49
+        },
+        {
+          "w": "exposure.",
+          "start": 184.49,
+          "end": 184.97
+        }
+      ]
+    },
+    {
+      "id": "S03-08",
+      "section": 3,
+      "written": "The second level is Substitute.",
+      "spoken": "The second level is Substitute.",
+      "file": "S03-08.wav",
+      "start": 186.475,
+      "end": 189.55,
+      "seconds": 3.075,
+      "heard": "The second level is Substitute.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 186.475,
+          "end": 186.895
+        },
+        {
+          "w": "second",
+          "start": 186.895,
+          "end": 187.155
+        },
+        {
+          "w": "level",
+          "start": 187.155,
+          "end": 187.495
+        },
+        {
+          "w": "is",
+          "start": 187.495,
+          "end": 187.735
+        },
+        {
+          "w": "Substitute.",
+          "start": 187.735,
+          "end": 188.515
+        }
+      ]
+    },
+    {
+      "id": "S03-09",
+      "section": 3,
+      "written": "Substitution involves routing decisions to a lower-risk method, such as smaller models, human steps, or narrower authority.",
+      "spoken": "Substitution involves routing decisions to a lower-risk method, such as smaller models, human steps, or narrower authority.",
+      "file": "S03-09.wav",
+      "start": 189.9,
+      "end": 198.55,
+      "seconds": 8.65,
+      "heard": "Substitution involves routing decisions to a low-risk method, such as smaller models, human steps, or narrower authority.",
+      "match": 0.944,
+      "words": [
+        {
+          "w": "Substitution",
+          "start": 189.9,
+          "end": 190.86
+        },
+        {
+          "w": "involves",
+          "start": 190.86,
+          "end": 191.34
+        },
+        {
+          "w": "routing",
+          "start": 191.34,
+          "end": 191.78
+        },
+        {
+          "w": "decisions",
+          "start": 191.78,
+          "end": 192.22
+        },
+        {
+          "w": "to",
+          "start": 192.22,
+          "end": 192.56
+        },
+        {
+          "w": "a",
+          "start": 192.56,
+          "end": 192.68
+        },
+        {
+          "w": "low",
+          "start": 192.68,
+          "end": 192.84
+        },
+        {
+          "w": "-risk",
+          "start": 192.84,
+          "end": 193.06
+        },
+        {
+          "w": "method,",
+          "start": 193.06,
+          "end": 193.54
+        },
+        {
+          "w": "such",
+          "start": 193.96,
+          "end": 194.16
+        },
+        {
+          "w": "as",
+          "start": 194.16,
+          "end": 194.32
+        },
+        {
+          "w": "smaller",
+          "start": 194.32,
+          "end": 194.64
+        },
+        {
+          "w": "models,",
+          "start": 194.64,
+          "end": 195.14
+        },
+        {
+          "w": "human",
+          "start": 195.42,
+          "end": 195.62
+        },
+        {
+          "w": "steps,",
+          "start": 195.62,
+          "end": 196.04
+        },
+        {
+          "w": "or",
+          "start": 196.38,
+          "end": 196.48
+        },
+        {
+          "w": "narrower",
+          "start": 196.48,
+          "end": 196.82
+        },
+        {
+          "w": "authority.",
+          "start": 196.82,
+          "end": 197.5
+        }
+      ]
+    },
+    {
+      "id": "S03-10",
+      "section": 3,
+      "written": "The third level is Engineer.",
+      "spoken": "The third level is Engineer.",
+      "file": "S03-10.wav",
+      "start": 198.9,
+      "end": 201.725,
+      "seconds": 2.825,
+      "heard": "The third level is Engineer.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 198.9,
+          "end": 199.3
+        },
+        {
+          "w": "third",
+          "start": 199.3,
+          "end": 199.56
+        },
+        {
+          "w": "level",
+          "start": 199.56,
+          "end": 199.9
+        },
+        {
+          "w": "is",
+          "start": 199.9,
+          "end": 200.16
+        },
+        {
+          "w": "Engineer.",
+          "start": 200.16,
+          "end": 200.64
+        }
+      ]
+    },
+    {
+      "id": "S03-11",
+      "section": 3,
+      "written": "Engineering involves building structural guardrails in the execution path, such as rate limits, confidence thresholds, circuit breakers, and kill switches.",
+      "spoken": "Engineering involves building structural guardrails in the execution path, such as rate limits, confidence thresholds, circuit breakers, and kill switches.",
+      "file": "S03-11.wav",
+      "start": 202.075,
+      "end": 212.05,
+      "seconds": 9.975,
+      "heard": "Engineering involves building structural guardrails in the execution path, such as rate limits, confidence thresholds, circuit breakers and kill switches.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Engineering",
+          "start": 202.075,
+          "end": 202.935
+        },
+        {
+          "w": "involves",
+          "start": 202.935,
+          "end": 203.395
+        },
+        {
+          "w": "building",
+          "start": 203.395,
+          "end": 203.855
+        },
+        {
+          "w": "structural",
+          "start": 203.855,
+          "end": 204.355
+        },
+        {
+          "w": "guardrails",
+          "start": 204.355,
+          "end": 204.895
+        },
+        {
+          "w": "in",
+          "start": 204.895,
+          "end": 205.015
+        },
+        {
+          "w": "the",
+          "start": 205.015,
+          "end": 205.115
+        },
+        {
+          "w": "execution",
+          "start": 205.115,
+          "end": 205.515
+        },
+        {
+          "w": "path,",
+          "start": 205.515,
+          "end": 206.035
+        },
+        {
+          "w": "such",
+          "start": 206.455,
+          "end": 206.655
+        },
+        {
+          "w": "as",
+          "start": 206.655,
+          "end": 206.835
+        },
+        {
+          "w": "rate",
+          "start": 206.835,
+          "end": 207.055
+        },
+        {
+          "w": "limits,",
+          "start": 207.055,
+          "end": 207.495
+        },
+        {
+          "w": "confidence",
+          "start": 207.895,
+          "end": 208.215
+        },
+        {
+          "w": "thresholds,",
+          "start": 208.215,
+          "end": 208.815
+        },
+        {
+          "w": "circuit",
+          "start": 209.355,
+          "end": 209.535
+        },
+        {
+          "w": "breakers",
+          "start": 209.535,
+          "end": 210.055
+        },
+        {
+          "w": "and",
+          "start": 210.055,
+          "end": 210.375
+        },
+        {
+          "w": "kill",
+          "start": 210.375,
+          "end": 210.575
+        },
+        {
+          "w": "switches.",
+          "start": 210.575,
+          "end": 210.935
+        }
+      ]
+    },
+    {
+      "id": "S03-12",
+      "section": 3,
+      "written": "A correct engineering control makes the harmful path structurally unavailable, rather than relying on human memory or rules.",
+      "spoken": "A correct engineering control makes the harmful path structurally unavailable, rather than relying on human memory or rules.",
+      "file": "S03-12.wav",
+      "start": 212.4,
+      "end": 220.775,
+      "seconds": 8.375,
+      "heard": "A correct engineering control makes the harmful path structurally unavailable rather than relying on human memory or rules.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "A",
+          "start": 212.4,
+          "end": 212.8
+        },
+        {
+          "w": "correct",
+          "start": 212.8,
+          "end": 213.12
+        },
+        {
+          "w": "engineering",
+          "start": 213.12,
+          "end": 213.64
+        },
+        {
+          "w": "control",
+          "start": 213.64,
+          "end": 214.22
+        },
+        {
+          "w": "makes",
+          "start": 214.22,
+          "end": 214.64
+        },
+        {
+          "w": "the",
+          "start": 214.64,
+          "end": 214.84
+        },
+        {
+          "w": "harmful",
+          "start": 214.84,
+          "end": 215.1
+        },
+        {
+          "w": "path",
+          "start": 215.1,
+          "end": 215.46
+        },
+        {
+          "w": "structurally",
+          "start": 215.46,
+          "end": 216.14
+        },
+        {
+          "w": "unavailable",
+          "start": 216.14,
+          "end": 216.7
+        },
+        {
+          "w": "rather",
+          "start": 216.7,
+          "end": 217.48
+        },
+        {
+          "w": "than",
+          "start": 217.48,
+          "end": 217.78
+        },
+        {
+          "w": "relying",
+          "start": 217.78,
+          "end": 218.08
+        },
+        {
+          "w": "on",
+          "start": 218.08,
+          "end": 218.3
+        },
+        {
+          "w": "human",
+          "start": 218.3,
+          "end": 218.56
+        },
+        {
+          "w": "memory",
+          "start": 218.56,
+          "end": 218.98
+        },
+        {
+          "w": "or",
+          "start": 218.98,
+          "end": 219.34
+        },
+        {
+          "w": "rules.",
+          "start": 219.34,
+          "end": 219.68
+        }
+      ]
+    },
+    {
+      "id": "S03-13",
+      "section": 3,
+      "written": "The fourth level is Govern.",
+      "spoken": "The fourth level is Govern.",
+      "file": "S03-13.wav",
+      "start": 221.125,
+      "end": 223.775,
+      "seconds": 2.65,
+      "heard": "The fourth level is govern.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 221.125,
+          "end": 221.525
+        },
+        {
+          "w": "fourth",
+          "start": 221.525,
+          "end": 221.805
+        },
+        {
+          "w": "level",
+          "start": 221.805,
+          "end": 222.165
+        },
+        {
+          "w": "is",
+          "start": 222.165,
+          "end": 222.405
+        },
+        {
+          "w": "govern.",
+          "start": 222.405,
+          "end": 222.665
+        }
+      ]
+    },
+    {
+      "id": "S03-14",
+      "section": 3,
+      "written": "Governance involves policy, review, and escalation paths, but engineers can bypass these by shipping retry loops or vendors can bypass them with feature updates.",
+      "spoken": "Governance involves policy, review, and escalation paths, but engineers can bypass these by shipping retry loops or vendors can bypass them with feature updates.",
+      "file": "S03-14.wav",
+      "start": 224.125,
+      "end": 234.875,
+      "seconds": 10.75,
+      "heard": "Governance involves policy, review and escalation paths, but engineers can bypass these by shipping retry loops or vendors can bypass them with feature updates.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Governance",
+          "start": 224.125,
+          "end": 224.925
+        },
+        {
+          "w": "involves",
+          "start": 224.925,
+          "end": 225.325
+        },
+        {
+          "w": "policy,",
+          "start": 225.325,
+          "end": 225.925
+        },
+        {
+          "w": "review",
+          "start": 226.265,
+          "end": 226.505
+        },
+        {
+          "w": "and",
+          "start": 226.505,
+          "end": 226.745
+        },
+        {
+          "w": "escalation",
+          "start": 226.745,
+          "end": 227.145
+        },
+        {
+          "w": "paths,",
+          "start": 227.145,
+          "end": 227.785
+        },
+        {
+          "w": "but",
+          "start": 228.125,
+          "end": 228.345
+        },
+        {
+          "w": "engineers",
+          "start": 228.345,
+          "end": 228.745
+        },
+        {
+          "w": "can",
+          "start": 228.745,
+          "end": 229.125
+        },
+        {
+          "w": "bypass",
+          "start": 229.125,
+          "end": 229.485
+        },
+        {
+          "w": "these",
+          "start": 229.485,
+          "end": 229.825
+        },
+        {
+          "w": "by",
+          "start": 229.825,
+          "end": 230.045
+        },
+        {
+          "w": "shipping",
+          "start": 230.045,
+          "end": 230.385
+        },
+        {
+          "w": "retry",
+          "start": 230.385,
+          "end": 230.865
+        },
+        {
+          "w": "loops",
+          "start": 230.865,
+          "end": 231.065
+        },
+        {
+          "w": "or",
+          "start": 231.065,
+          "end": 231.305
+        },
+        {
+          "w": "vendors",
+          "start": 231.305,
+          "end": 231.645
+        },
+        {
+          "w": "can",
+          "start": 231.645,
+          "end": 232.205
+        },
+        {
+          "w": "bypass",
+          "start": 232.205,
+          "end": 232.565
+        },
+        {
+          "w": "them",
+          "start": 232.565,
+          "end": 232.845
+        },
+        {
+          "w": "with",
+          "start": 232.845,
+          "end": 233.065
+        },
+        {
+          "w": "feature",
+          "start": 233.065,
+          "end": 233.365
+        },
+        {
+          "w": "updates.",
+          "start": 233.365,
+          "end": 233.805
+        }
+      ]
+    },
+    {
+      "id": "S03-15",
+      "section": 3,
+      "written": "The final level is Redress.",
+      "spoken": "The final level is Redress.",
+      "file": "S03-15.wav",
+      "start": 235.225,
+      "end": 238.025,
+      "seconds": 2.8,
+      "heard": "The final level is redress.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 235.225,
+          "end": 235.645
+        },
+        {
+          "w": "final",
+          "start": 235.645,
+          "end": 235.965
+        },
+        {
+          "w": "level",
+          "start": 235.965,
+          "end": 236.305
+        },
+        {
+          "w": "is",
+          "start": 236.305,
+          "end": 236.565
+        },
+        {
+          "w": "redress.",
+          "start": 236.565,
+          "end": 236.945
+        }
+      ]
+    },
+    {
+      "id": "S03-16",
+      "section": 3,
+      "written": "Redress is the last line of defence, involving compensation and correction, but an organisation using redress as its main defence has adopted the most expensive control in the hierarchy.",
+      "spoken": "Redress is the last line of defence, involving compensation and correction, but an organisation using redress as its main defence has adopted the most expensive control in the hierarchy.",
+      "file": "S03-16.wav",
+      "start": 238.375,
+      "end": 250.775,
+      "seconds": 12.4,
+      "heard": "Redress is the last line of defence, involving compensation and correction, but an organisation using Redress as its main defence has adopted the most expensive control in the hierarchy.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Redress",
+          "start": 238.375,
+          "end": 239.075
+        },
+        {
+          "w": "is",
+          "start": 239.075,
+          "end": 239.375
+        },
+        {
+          "w": "the",
+          "start": 239.375,
+          "end": 239.555
+        },
+        {
+          "w": "last",
+          "start": 239.555,
+          "end": 239.795
+        },
+        {
+          "w": "line",
+          "start": 239.795,
+          "end": 240.095
+        },
+        {
+          "w": "of",
+          "start": 240.095,
+          "end": 240.255
+        },
+        {
+          "w": "defence,",
+          "start": 240.255,
+          "end": 240.655
+        },
+        {
+          "w": "involving",
+          "start": 241.115,
+          "end": 241.535
+        },
+        {
+          "w": "compensation",
+          "start": 241.535,
+          "end": 242.195
+        },
+        {
+          "w": "and",
+          "start": 242.195,
+          "end": 242.595
+        },
+        {
+          "w": "correction,",
+          "start": 242.595,
+          "end": 243.075
+        },
+        {
+          "w": "but",
+          "start": 243.595,
+          "end": 243.655
+        },
+        {
+          "w": "an",
+          "start": 243.655,
+          "end": 243.795
+        },
+        {
+          "w": "organisation",
+          "start": 243.795,
+          "end": 244.275
+        },
+        {
+          "w": "using",
+          "start": 244.275,
+          "end": 244.795
+        },
+        {
+          "w": "Redress",
+          "start": 244.795,
+          "end": 245.335
+        },
+        {
+          "w": "as",
+          "start": 245.335,
+          "end": 245.635
+        },
+        {
+          "w": "its",
+          "start": 245.635,
+          "end": 245.775
+        },
+        {
+          "w": "main",
+          "start": 245.775,
+          "end": 246.035
+        },
+        {
+          "w": "defence",
+          "start": 246.035,
+          "end": 246.495
+        },
+        {
+          "w": "has",
+          "start": 246.495,
+          "end": 247.035
+        },
+        {
+          "w": "adopted",
+          "start": 247.035,
+          "end": 247.435
+        },
+        {
+          "w": "the",
+          "start": 247.435,
+          "end": 247.655
+        },
+        {
+          "w": "most",
+          "start": 247.655,
+          "end": 247.815
+        },
+        {
+          "w": "expensive",
+          "start": 247.815,
+          "end": 248.375
+        },
+        {
+          "w": "control",
+          "start": 248.375,
+          "end": 248.935
+        },
+        {
+          "w": "in",
+          "start": 248.935,
+          "end": 249.175
+        },
+        {
+          "w": "the",
+          "start": 249.175,
+          "end": 249.275
+        },
+        {
+          "w": "hierarchy.",
+          "start": 249.275,
+          "end": 249.675
+        }
+      ]
+    },
+    {
+      "id": "S03-17",
+      "section": 3,
+      "written": "Procurement should focus on which layer of the hierarchy stops a specific harm scenario.",
+      "spoken": "Procurement should focus on which layer of the hierarchy stops a specific harm scenario.",
+      "file": "S03-17.wav",
+      "start": 251.125,
+      "end": 257.25,
+      "seconds": 6.125,
+      "heard": "Procurement should focus on which layer of the hierarchy stops a specific harm scenario.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Procurement",
+          "start": 251.125,
+          "end": 251.945
+        },
+        {
+          "w": "should",
+          "start": 251.945,
+          "end": 252.165
+        },
+        {
+          "w": "focus",
+          "start": 252.165,
+          "end": 252.505
+        },
+        {
+          "w": "on",
+          "start": 252.505,
+          "end": 252.745
+        },
+        {
+          "w": "which",
+          "start": 252.745,
+          "end": 252.925
+        },
+        {
+          "w": "layer",
+          "start": 252.925,
+          "end": 253.185
+        },
+        {
+          "w": "of",
+          "start": 253.185,
+          "end": 253.365
+        },
+        {
+          "w": "the",
+          "start": 253.365,
+          "end": 253.425
+        },
+        {
+          "w": "hierarchy",
+          "start": 253.425,
+          "end": 253.965
+        },
+        {
+          "w": "stops",
+          "start": 253.965,
+          "end": 254.625
+        },
+        {
+          "w": "a",
+          "start": 254.625,
+          "end": 254.825
+        },
+        {
+          "w": "specific",
+          "start": 254.825,
+          "end": 255.225
+        },
+        {
+          "w": "harm",
+          "start": 255.225,
+          "end": 255.585
+        },
+        {
+          "w": "scenario.",
+          "start": 255.585,
+          "end": 256.165
+        }
+      ]
+    },
+    {
+      "id": "S03-18",
+      "section": 3,
+      "written": "Buyers should ask if the control is enforced in the execution path or just written down, and demand to see how the hierarchy re-validates changes like vendor updates or fine-tuning.",
+      "spoken": "Buyers should ask if the control is enforced in the execution path or just written down, and demand to see how the hierarchy re-validates changes like vendor updates or fine-tuning.",
+      "file": "S03-18.wav",
+      "start": 257.6,
+      "end": 269.025,
+      "seconds": 11.425,
+      "heard": "Buyers should ask if the control is enforced in the execution path, or just written down, and demand to see how the hierarchy re-validates changes like vendor updates or fine-tuning.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Buyers",
+          "start": 257.6,
+          "end": 258.3
+        },
+        {
+          "w": "should",
+          "start": 258.3,
+          "end": 258.44
+        },
+        {
+          "w": "ask",
+          "start": 258.44,
+          "end": 258.66
+        },
+        {
+          "w": "if",
+          "start": 258.66,
+          "end": 258.88
+        },
+        {
+          "w": "the",
+          "start": 258.88,
+          "end": 259.02
+        },
+        {
+          "w": "control",
+          "start": 259.02,
+          "end": 259.4
+        },
+        {
+          "w": "is",
+          "start": 259.4,
+          "end": 259.6
+        },
+        {
+          "w": "enforced",
+          "start": 259.6,
+          "end": 260.02
+        },
+        {
+          "w": "in",
+          "start": 260.02,
+          "end": 260.28
+        },
+        {
+          "w": "the",
+          "start": 260.28,
+          "end": 260.36
+        },
+        {
+          "w": "execution",
+          "start": 260.36,
+          "end": 260.78
+        },
+        {
+          "w": "path,",
+          "start": 260.78,
+          "end": 261.2
+        },
+        {
+          "w": "or",
+          "start": 261.6,
+          "end": 261.66
+        },
+        {
+          "w": "just",
+          "start": 261.66,
+          "end": 261.84
+        },
+        {
+          "w": "written",
+          "start": 261.84,
+          "end": 262.12
+        },
+        {
+          "w": "down,",
+          "start": 262.12,
+          "end": 262.48
+        },
+        {
+          "w": "and",
+          "start": 263.0,
+          "end": 263.12
+        },
+        {
+          "w": "demand",
+          "start": 263.12,
+          "end": 263.42
+        },
+        {
+          "w": "to",
+          "start": 263.42,
+          "end": 263.66
+        },
+        {
+          "w": "see",
+          "start": 263.66,
+          "end": 263.82
+        },
+        {
+          "w": "how",
+          "start": 263.82,
+          "end": 264.0
+        },
+        {
+          "w": "the",
+          "start": 264.0,
+          "end": 264.12
+        },
+        {
+          "w": "hierarchy",
+          "start": 264.12,
+          "end": 264.54
+        },
+        {
+          "w": "re",
+          "start": 264.54,
+          "end": 264.92
+        },
+        {
+          "w": "-validates",
+          "start": 264.92,
+          "end": 265.42
+        },
+        {
+          "w": "changes",
+          "start": 265.42,
+          "end": 265.84
+        },
+        {
+          "w": "like",
+          "start": 265.84,
+          "end": 266.26
+        },
+        {
+          "w": "vendor",
+          "start": 266.26,
+          "end": 266.54
+        },
+        {
+          "w": "updates",
+          "start": 266.54,
+          "end": 267.02
+        },
+        {
+          "w": "or",
+          "start": 267.02,
+          "end": 267.52
+        },
+        {
+          "w": "fine",
+          "start": 267.52,
+          "end": 267.72
+        },
+        {
+          "w": "-tuning.",
+          "start": 267.72,
+          "end": 268.1
+        }
+      ]
+    },
+    {
+      "id": "S04-01",
+      "section": 4,
+      "written": "The first piece in this series used Mill's 1848 Principles of Political Economy.",
+      "spoken": "The first piece in this series used Mill's 1848 Principles of Political Economy.",
+      "file": "S04-01.wav",
+      "start": 271.525,
+      "end": 278.275,
+      "seconds": 6.75,
+      "heard": "The first piece in this series used Mill's 1848 Principles of Political Economy.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 271.525,
+          "end": 271.925
+        },
+        {
+          "w": "first",
+          "start": 271.925,
+          "end": 272.185
+        },
+        {
+          "w": "piece",
+          "start": 272.185,
+          "end": 272.485
+        },
+        {
+          "w": "in",
+          "start": 272.485,
+          "end": 272.645
+        },
+        {
+          "w": "this",
+          "start": 272.645,
+          "end": 272.785
+        },
+        {
+          "w": "series",
+          "start": 272.785,
+          "end": 273.185
+        },
+        {
+          "w": "used",
+          "start": 273.185,
+          "end": 273.905
+        },
+        {
+          "w": "Mill's",
+          "start": 273.905,
+          "end": 274.525
+        },
+        {
+          "w": "1848",
+          "start": 274.525,
+          "end": 275.525
+        },
+        {
+          "w": "Principles",
+          "start": 275.525,
+          "end": 275.865
+        },
+        {
+          "w": "of",
+          "start": 275.865,
+          "end": 276.345
+        },
+        {
+          "w": "Political",
+          "start": 276.345,
+          "end": 276.705
+        },
+        {
+          "w": "Economy.",
+          "start": 276.705,
+          "end": 277.185
+        }
+      ]
+    },
+    {
+      "id": "S04-02",
+      "section": 4,
+      "written": "This piece uses his 1859 work, On Liberty.",
+      "spoken": "This piece uses his 1859 work, On Liberty.",
+      "file": "S04-02.wav",
+      "start": 278.625,
+      "end": 283.425,
+      "seconds": 4.8,
+      "heard": "This piece uses his 1859 work on liberty.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 278.625,
+          "end": 279.125
+        },
+        {
+          "w": "piece",
+          "start": 279.125,
+          "end": 279.425
+        },
+        {
+          "w": "uses",
+          "start": 279.425,
+          "end": 279.805
+        },
+        {
+          "w": "his",
+          "start": 279.805,
+          "end": 280.025
+        },
+        {
+          "w": "1859",
+          "start": 280.025,
+          "end": 281.085
+        },
+        {
+          "w": "work",
+          "start": 281.085,
+          "end": 281.485
+        },
+        {
+          "w": "on",
+          "start": 281.485,
+          "end": 281.945
+        },
+        {
+          "w": "liberty.",
+          "start": 281.945,
+          "end": 282.245
+        }
+      ]
+    },
+    {
+      "id": "S04-03",
+      "section": 4,
+      "written": "John Stuart Mill produced significant work during the 19th century.",
+      "spoken": "John Stuart Mill produced significant work during the 19th century.",
+      "file": "S04-03.wav",
+      "start": 283.775,
+      "end": 289.075,
+      "seconds": 5.3,
+      "heard": "John Stuart Mill produced significant work during the 19th century.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "John",
+          "start": 283.775,
+          "end": 284.335
+        },
+        {
+          "w": "Stuart",
+          "start": 284.335,
+          "end": 284.655
+        },
+        {
+          "w": "Mill",
+          "start": 284.655,
+          "end": 284.975
+        },
+        {
+          "w": "produced",
+          "start": 284.975,
+          "end": 285.495
+        },
+        {
+          "w": "significant",
+          "start": 285.495,
+          "end": 286.035
+        },
+        {
+          "w": "work",
+          "start": 286.035,
+          "end": 286.535
+        },
+        {
+          "w": "during",
+          "start": 286.535,
+          "end": 286.895
+        },
+        {
+          "w": "the",
+          "start": 286.895,
+          "end": 287.055
+        },
+        {
+          "w": "19th",
+          "start": 287.055,
+          "end": 287.995
+        },
+        {
+          "w": "century.",
+          "start": 287.995,
+          "end": 287.995
+        }
+      ]
+    },
+    {
+      "id": "S04-04",
+      "section": 4,
+      "written": "On Liberty is built around one very simple principle.",
+      "spoken": "On Liberty is built around one very simple principle.",
+      "file": "S04-04.wav",
+      "start": 289.425,
+      "end": 294.125,
+      "seconds": 4.7,
+      "heard": "OnLiberty is built around one very simple principle.",
+      "match": 0.824,
+      "words": [
+        {
+          "w": "OnLiberty",
+          "start": 289.425,
+          "end": 290.325
+        },
+        {
+          "w": "is",
+          "start": 290.325,
+          "end": 290.545
+        },
+        {
+          "w": "built",
+          "start": 290.545,
+          "end": 290.805
+        },
+        {
+          "w": "around",
+          "start": 290.805,
+          "end": 291.265
+        },
+        {
+          "w": "one",
+          "start": 291.265,
+          "end": 291.645
+        },
+        {
+          "w": "very",
+          "start": 291.645,
+          "end": 292.065
+        },
+        {
+          "w": "simple",
+          "start": 292.065,
+          "end": 292.585
+        },
+        {
+          "w": "principle.",
+          "start": 292.585,
+          "end": 292.985
+        }
+      ]
+    },
+    {
+      "id": "S04-05",
+      "section": 4,
+      "written": "The core statement is that the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+      "spoken": "The core statement is that the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+      "file": "S04-05.wav",
+      "start": 294.475,
+      "end": 305.2,
+      "seconds": 10.725,
+      "heard": "The core statement is that the only purpose for which power can be rightfully exercised over any member of a civilized community against his will is to prevent harm to others.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 294.475,
+          "end": 294.895
+        },
+        {
+          "w": "core",
+          "start": 294.895,
+          "end": 295.115
+        },
+        {
+          "w": "statement",
+          "start": 295.115,
+          "end": 295.515
+        },
+        {
+          "w": "is",
+          "start": 295.515,
+          "end": 295.835
+        },
+        {
+          "w": "that",
+          "start": 295.835,
+          "end": 295.975
+        },
+        {
+          "w": "the",
+          "start": 295.975,
+          "end": 296.095
+        },
+        {
+          "w": "only",
+          "start": 296.095,
+          "end": 296.355
+        },
+        {
+          "w": "purpose",
+          "start": 296.355,
+          "end": 296.715
+        },
+        {
+          "w": "for",
+          "start": 296.715,
+          "end": 297.035
+        },
+        {
+          "w": "which",
+          "start": 297.035,
+          "end": 297.195
+        },
+        {
+          "w": "power",
+          "start": 297.195,
+          "end": 297.495
+        },
+        {
+          "w": "can",
+          "start": 297.495,
+          "end": 297.695
+        },
+        {
+          "w": "be",
+          "start": 297.695,
+          "end": 297.815
+        },
+        {
+          "w": "rightfully",
+          "start": 297.815,
+          "end": 298.175
+        },
+        {
+          "w": "exercised",
+          "start": 298.175,
+          "end": 298.795
+        },
+        {
+          "w": "over",
+          "start": 298.795,
+          "end": 299.275
+        },
+        {
+          "w": "any",
+          "start": 299.275,
+          "end": 299.555
+        },
+        {
+          "w": "member",
+          "start": 299.555,
+          "end": 299.835
+        },
+        {
+          "w": "of",
+          "start": 299.835,
+          "end": 300.015
+        },
+        {
+          "w": "a",
+          "start": 300.015,
+          "end": 300.135
+        },
+        {
+          "w": "civilized",
+          "start": 300.135,
+          "end": 300.495
+        },
+        {
+          "w": "community",
+          "start": 300.495,
+          "end": 301.095
+        },
+        {
+          "w": "against",
+          "start": 301.095,
+          "end": 301.835
+        },
+        {
+          "w": "his",
+          "start": 301.835,
+          "end": 302.075
+        },
+        {
+          "w": "will",
+          "start": 302.075,
+          "end": 302.395
+        },
+        {
+          "w": "is",
+          "start": 302.395,
+          "end": 302.915
+        },
+        {
+          "w": "to",
+          "start": 302.915,
+          "end": 303.055
+        },
+        {
+          "w": "prevent",
+          "start": 303.055,
+          "end": 303.315
+        },
+        {
+          "w": "harm",
+          "start": 303.315,
+          "end": 303.655
+        },
+        {
+          "w": "to",
+          "start": 303.655,
+          "end": 303.895
+        },
+        {
+          "w": "others.",
+          "start": 303.895,
+          "end": 304.115
+        }
+      ]
+    },
+    {
+      "id": "S04-06",
+      "section": 4,
+      "written": "Mill writes that a person's own physical or moral good is not sufficient warrant for interference over themselves.",
+      "spoken": "Mill writes that a person's own physical or moral good is not sufficient warrant for interference over themselves.",
+      "file": "S04-06.wav",
+      "start": 305.55,
+      "end": 313.175,
+      "seconds": 7.625,
+      "heard": "Mill writes that a person's own physical or moral good is not sufficient warrant for interference over themselves.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Mill",
+          "start": 305.55,
+          "end": 306.09
+        },
+        {
+          "w": "writes",
+          "start": 306.09,
+          "end": 306.41
+        },
+        {
+          "w": "that",
+          "start": 306.41,
+          "end": 306.69
+        },
+        {
+          "w": "a",
+          "start": 306.69,
+          "end": 306.77
+        },
+        {
+          "w": "person's",
+          "start": 306.77,
+          "end": 307.23
+        },
+        {
+          "w": "own",
+          "start": 307.23,
+          "end": 307.37
+        },
+        {
+          "w": "physical",
+          "start": 307.37,
+          "end": 307.83
+        },
+        {
+          "w": "or",
+          "start": 307.83,
+          "end": 308.13
+        },
+        {
+          "w": "moral",
+          "start": 308.13,
+          "end": 308.43
+        },
+        {
+          "w": "good",
+          "start": 308.43,
+          "end": 308.83
+        },
+        {
+          "w": "is",
+          "start": 308.83,
+          "end": 309.31
+        },
+        {
+          "w": "not",
+          "start": 309.31,
+          "end": 309.49
+        },
+        {
+          "w": "sufficient",
+          "start": 309.49,
+          "end": 309.95
+        },
+        {
+          "w": "warrant",
+          "start": 309.95,
+          "end": 310.35
+        },
+        {
+          "w": "for",
+          "start": 310.35,
+          "end": 310.75
+        },
+        {
+          "w": "interference",
+          "start": 310.75,
+          "end": 311.25
+        },
+        {
+          "w": "over",
+          "start": 311.25,
+          "end": 311.61
+        },
+        {
+          "w": "themselves.",
+          "start": 311.61,
+          "end": 312.03
+        }
+      ]
+    },
+    {
+      "id": "S04-07",
+      "section": 4,
+      "written": "Over his own body and mind, the individual is sovereign.",
+      "spoken": "Over his own body and mind, the individual is sovereign.",
+      "file": "S04-07.wav",
+      "start": 313.525,
+      "end": 317.925,
+      "seconds": 4.4,
+      "heard": "Over his own body and mind, the individual is sovereign.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Over",
+          "start": 313.525,
+          "end": 314.085
+        },
+        {
+          "w": "his",
+          "start": 314.085,
+          "end": 314.225
+        },
+        {
+          "w": "own",
+          "start": 314.225,
+          "end": 314.465
+        },
+        {
+          "w": "body",
+          "start": 314.465,
+          "end": 314.745
+        },
+        {
+          "w": "and",
+          "start": 314.745,
+          "end": 314.925
+        },
+        {
+          "w": "mind,",
+          "start": 314.925,
+          "end": 315.225
+        },
+        {
+          "w": "the",
+          "start": 315.525,
+          "end": 315.605
+        },
+        {
+          "w": "individual",
+          "start": 315.605,
+          "end": 316.025
+        },
+        {
+          "w": "is",
+          "start": 316.025,
+          "end": 316.365
+        },
+        {
+          "w": "sovereign.",
+          "start": 316.365,
+          "end": 316.745
+        }
+      ]
+    },
+    {
+      "id": "S04-08",
+      "section": 4,
+      "written": "This principle is a boundary on power rather than a design specification.",
+      "spoken": "This principle is a boundary on power rather than a design specification.",
+      "file": "S04-08.wav",
+      "start": 318.275,
+      "end": 323.825,
+      "seconds": 5.55,
+      "heard": "This principle is a boundary on power rather than a design specification.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 318.275,
+          "end": 318.795
+        },
+        {
+          "w": "principle",
+          "start": 318.795,
+          "end": 319.175
+        },
+        {
+          "w": "is",
+          "start": 319.175,
+          "end": 319.535
+        },
+        {
+          "w": "a",
+          "start": 319.535,
+          "end": 319.675
+        },
+        {
+          "w": "boundary",
+          "start": 319.675,
+          "end": 319.895
+        },
+        {
+          "w": "on",
+          "start": 319.895,
+          "end": 320.255
+        },
+        {
+          "w": "power",
+          "start": 320.255,
+          "end": 320.635
+        },
+        {
+          "w": "rather",
+          "start": 320.635,
+          "end": 321.195
+        },
+        {
+          "w": "than",
+          "start": 321.195,
+          "end": 321.475
+        },
+        {
+          "w": "a",
+          "start": 321.475,
+          "end": 321.575
+        },
+        {
+          "w": "design",
+          "start": 321.575,
+          "end": 321.895
+        },
+        {
+          "w": "specification.",
+          "start": 321.895,
+          "end": 322.515
+        }
+      ]
+    },
+    {
+      "id": "S04-09",
+      "section": 4,
+      "written": "It tells when interference is justified, but it does not provide instructions on how to build the mechanism that prevents harm.",
+      "spoken": "It tells when interference is justified, but it does not provide instructions on how to build the mechanism that prevents harm.",
+      "file": "S04-09.wav",
+      "start": 324.175,
+      "end": 332.2,
+      "seconds": 8.025,
+      "heard": "It tells when interference is justified, but it does not provide instructions on how to build the mechanism that prevents harm.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "It",
+          "start": 324.175,
+          "end": 324.595
+        },
+        {
+          "w": "tells",
+          "start": 324.595,
+          "end": 324.855
+        },
+        {
+          "w": "when",
+          "start": 324.855,
+          "end": 325.115
+        },
+        {
+          "w": "interference",
+          "start": 325.115,
+          "end": 325.615
+        },
+        {
+          "w": "is",
+          "start": 325.615,
+          "end": 325.975
+        },
+        {
+          "w": "justified,",
+          "start": 325.975,
+          "end": 326.555
+        },
+        {
+          "w": "but",
+          "start": 327.035,
+          "end": 327.215
+        },
+        {
+          "w": "it",
+          "start": 327.215,
+          "end": 327.315
+        },
+        {
+          "w": "does",
+          "start": 327.315,
+          "end": 327.415
+        },
+        {
+          "w": "not",
+          "start": 327.415,
+          "end": 327.635
+        },
+        {
+          "w": "provide",
+          "start": 327.635,
+          "end": 327.955
+        },
+        {
+          "w": "instructions",
+          "start": 327.955,
+          "end": 328.535
+        },
+        {
+          "w": "on",
+          "start": 328.535,
+          "end": 328.915
+        },
+        {
+          "w": "how",
+          "start": 328.915,
+          "end": 329.075
+        },
+        {
+          "w": "to",
+          "start": 329.075,
+          "end": 329.195
+        },
+        {
+          "w": "build",
+          "start": 329.195,
+          "end": 329.355
+        },
+        {
+          "w": "the",
+          "start": 329.355,
+          "end": 329.515
+        },
+        {
+          "w": "mechanism",
+          "start": 329.515,
+          "end": 329.955
+        },
+        {
+          "w": "that",
+          "start": 329.955,
+          "end": 330.395
+        },
+        {
+          "w": "prevents",
+          "start": 330.395,
+          "end": 330.755
+        },
+        {
+          "w": "harm.",
+          "start": 330.755,
+          "end": 331.155
+        }
+      ]
+    },
+    {
+      "id": "S04-10",
+      "section": 4,
+      "written": "Mill did not have to close the gap between principle and mechanism because there were no automated systems making millions of decisions daily in 1859.",
+      "spoken": "Mill did not have to close the gap between principle and mechanism because there were no automated systems making millions of decisions daily in 1859.",
+      "file": "S04-10.wav",
+      "start": 332.55,
+      "end": 343.0,
+      "seconds": 10.45,
+      "heard": "Mill did not have to close the gap between principle and mechanism because there were no automated systems making millions of decisions daily in 1859.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Mill",
+          "start": 332.55,
+          "end": 333.07
+        },
+        {
+          "w": "did",
+          "start": 333.07,
+          "end": 333.27
+        },
+        {
+          "w": "not",
+          "start": 333.27,
+          "end": 333.45
+        },
+        {
+          "w": "have",
+          "start": 333.45,
+          "end": 333.65
+        },
+        {
+          "w": "to",
+          "start": 333.65,
+          "end": 333.83
+        },
+        {
+          "w": "close",
+          "start": 333.83,
+          "end": 334.05
+        },
+        {
+          "w": "the",
+          "start": 334.05,
+          "end": 334.27
+        },
+        {
+          "w": "gap",
+          "start": 334.27,
+          "end": 334.49
+        },
+        {
+          "w": "between",
+          "start": 334.49,
+          "end": 334.85
+        },
+        {
+          "w": "principle",
+          "start": 334.85,
+          "end": 335.25
+        },
+        {
+          "w": "and",
+          "start": 335.25,
+          "end": 335.57
+        },
+        {
+          "w": "mechanism",
+          "start": 335.57,
+          "end": 336.07
+        },
+        {
+          "w": "because",
+          "start": 336.07,
+          "end": 336.79
+        },
+        {
+          "w": "there",
+          "start": 336.79,
+          "end": 336.99
+        },
+        {
+          "w": "were",
+          "start": 336.99,
+          "end": 337.09
+        },
+        {
+          "w": "no",
+          "start": 337.09,
+          "end": 337.31
+        },
+        {
+          "w": "automated",
+          "start": 337.31,
+          "end": 337.81
+        },
+        {
+          "w": "systems",
+          "start": 337.81,
+          "end": 338.47
+        },
+        {
+          "w": "making",
+          "start": 338.47,
+          "end": 339.05
+        },
+        {
+          "w": "millions",
+          "start": 339.05,
+          "end": 339.49
+        },
+        {
+          "w": "of",
+          "start": 339.49,
+          "end": 339.69
+        },
+        {
+          "w": "decisions",
+          "start": 339.69,
+          "end": 340.07
+        },
+        {
+          "w": "daily",
+          "start": 340.07,
+          "end": 340.55
+        },
+        {
+          "w": "in",
+          "start": 340.55,
+          "end": 341.03
+        },
+        {
+          "w": "1859.",
+          "start": 341.03,
+          "end": 341.95
+        }
+      ]
+    },
+    {
+      "id": "S04-11",
+      "section": 4,
+      "written": "Mill draws a distinction between self-regarding conduct and other-regarding conduct.",
+      "spoken": "Mill draws a distinction between self-regarding conduct and other-regarding conduct.",
+      "file": "S04-11.wav",
+      "start": 343.35,
+      "end": 349.275,
+      "seconds": 5.925,
+      "heard": "Mill draws a distinction between self-regarding conduct and other-regarding conduct.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Mill",
+          "start": 343.35,
+          "end": 343.91
+        },
+        {
+          "w": "draws",
+          "start": 343.91,
+          "end": 344.27
+        },
+        {
+          "w": "a",
+          "start": 344.27,
+          "end": 344.41
+        },
+        {
+          "w": "distinction",
+          "start": 344.41,
+          "end": 344.83
+        },
+        {
+          "w": "between",
+          "start": 344.83,
+          "end": 345.31
+        },
+        {
+          "w": "self",
+          "start": 345.31,
+          "end": 345.59
+        },
+        {
+          "w": "-regarding",
+          "start": 345.59,
+          "end": 345.99
+        },
+        {
+          "w": "conduct",
+          "start": 345.99,
+          "end": 346.53
+        },
+        {
+          "w": "and",
+          "start": 346.53,
+          "end": 347.07
+        },
+        {
+          "w": "other",
+          "start": 347.07,
+          "end": 347.33
+        },
+        {
+          "w": "-regarding",
+          "start": 347.33,
+          "end": 347.71
+        },
+        {
+          "w": "conduct.",
+          "start": 347.71,
+          "end": 348.25
+        }
+      ]
+    },
+    {
+      "id": "S04-12",
+      "section": 4,
+      "written": "For personal choices like smoking or gambling, the line is clear.",
+      "spoken": "For personal choices like smoking or gambling, the line is clear.",
+      "file": "S04-12.wav",
+      "start": 349.625,
+      "end": 354.65,
+      "seconds": 5.025,
+      "heard": "For personal choices like smoking or gambling, the line is clear.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "For",
+          "start": 349.625,
+          "end": 350.085
+        },
+        {
+          "w": "personal",
+          "start": 350.085,
+          "end": 350.485
+        },
+        {
+          "w": "choices",
+          "start": 350.485,
+          "end": 350.865
+        },
+        {
+          "w": "like",
+          "start": 350.865,
+          "end": 351.205
+        },
+        {
+          "w": "smoking",
+          "start": 351.205,
+          "end": 351.585
+        },
+        {
+          "w": "or",
+          "start": 351.585,
+          "end": 351.885
+        },
+        {
+          "w": "gambling,",
+          "start": 351.885,
+          "end": 352.285
+        },
+        {
+          "w": "the",
+          "start": 352.705,
+          "end": 352.765
+        },
+        {
+          "w": "line",
+          "start": 352.765,
+          "end": 352.985
+        },
+        {
+          "w": "is",
+          "start": 352.985,
+          "end": 353.205
+        },
+        {
+          "w": "clear.",
+          "start": 353.205,
+          "end": 353.545
+        }
+      ]
+    },
+    {
+      "id": "S04-13",
+      "section": 4,
+      "written": "However, drawing this line is harder for systems like hiring algorithms, benefits models, or chatbots, because their conduct is not self-regarding.",
+      "spoken": "However, drawing this line is harder for systems like hiring algorithms, benefits models, or chatbots, because their conduct is not self-regarding.",
+      "file": "S04-13.wav",
+      "start": 355.0,
+      "end": 364.8,
+      "seconds": 9.8,
+      "heard": "However, drawing this line is harder for systems like hiring algorithms, benefits models or chatbots because their conduct is not self-regarding.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "However,",
+          "start": 355.0,
+          "end": 355.64
+        },
+        {
+          "w": "drawing",
+          "start": 355.9,
+          "end": 356.14
+        },
+        {
+          "w": "this",
+          "start": 356.14,
+          "end": 356.36
+        },
+        {
+          "w": "line",
+          "start": 356.36,
+          "end": 356.62
+        },
+        {
+          "w": "is",
+          "start": 356.62,
+          "end": 356.84
+        },
+        {
+          "w": "harder",
+          "start": 356.84,
+          "end": 357.16
+        },
+        {
+          "w": "for",
+          "start": 357.16,
+          "end": 357.4
+        },
+        {
+          "w": "systems",
+          "start": 357.4,
+          "end": 357.74
+        },
+        {
+          "w": "like",
+          "start": 357.74,
+          "end": 358.06
+        },
+        {
+          "w": "hiring",
+          "start": 358.06,
+          "end": 358.48
+        },
+        {
+          "w": "algorithms,",
+          "start": 358.48,
+          "end": 359.08
+        },
+        {
+          "w": "benefits",
+          "start": 359.6,
+          "end": 359.86
+        },
+        {
+          "w": "models",
+          "start": 359.86,
+          "end": 360.24
+        },
+        {
+          "w": "or",
+          "start": 360.24,
+          "end": 360.78
+        },
+        {
+          "w": "chatbots",
+          "start": 360.78,
+          "end": 361.32
+        },
+        {
+          "w": "because",
+          "start": 361.32,
+          "end": 361.98
+        },
+        {
+          "w": "their",
+          "start": 361.98,
+          "end": 362.2
+        },
+        {
+          "w": "conduct",
+          "start": 362.2,
+          "end": 362.58
+        },
+        {
+          "w": "is",
+          "start": 362.58,
+          "end": 362.84
+        },
+        {
+          "w": "not",
+          "start": 362.84,
+          "end": 363.04
+        },
+        {
+          "w": "self",
+          "start": 363.04,
+          "end": 363.32
+        },
+        {
+          "w": "-regarding.",
+          "start": 363.32,
+          "end": 363.78
+        }
+      ]
+    },
+    {
+      "id": "S04-14",
+      "section": 4,
+      "written": "An AI system has no self-regarding sphere, and every action it takes is other-regarding.",
+      "spoken": "An AI system has no self-regarding sphere, and every action it takes is other-regarding.",
+      "file": "S04-14.wav",
+      "start": 365.15,
+      "end": 371.675,
+      "seconds": 6.525,
+      "heard": "An AI system has no self-regarding sphere, and every action it takes is other-regarding.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "An",
+          "start": 365.15,
+          "end": 365.59
+        },
+        {
+          "w": "AI",
+          "start": 365.59,
+          "end": 365.93
+        },
+        {
+          "w": "system",
+          "start": 365.93,
+          "end": 366.33
+        },
+        {
+          "w": "has",
+          "start": 366.33,
+          "end": 366.65
+        },
+        {
+          "w": "no",
+          "start": 366.65,
+          "end": 366.91
+        },
+        {
+          "w": "self",
+          "start": 366.91,
+          "end": 367.25
+        },
+        {
+          "w": "-regarding",
+          "start": 367.25,
+          "end": 367.67
+        },
+        {
+          "w": "sphere,",
+          "start": 367.67,
+          "end": 368.09
+        },
+        {
+          "w": "and",
+          "start": 368.53,
+          "end": 368.63
+        },
+        {
+          "w": "every",
+          "start": 368.63,
+          "end": 368.91
+        },
+        {
+          "w": "action",
+          "start": 368.91,
+          "end": 369.21
+        },
+        {
+          "w": "it",
+          "start": 369.21,
+          "end": 369.43
+        },
+        {
+          "w": "takes",
+          "start": 369.43,
+          "end": 369.69
+        },
+        {
+          "w": "is",
+          "start": 369.69,
+          "end": 369.91
+        },
+        {
+          "w": "other",
+          "start": 369.91,
+          "end": 370.15
+        },
+        {
+          "w": "-regarding.",
+          "start": 370.15,
+          "end": 370.59
+        }
+      ]
+    },
+    {
+      "id": "S04-15",
+      "section": 4,
+      "written": "Because every action falls within the zone where Mill's principle requires interference, the harm principle is a design requirement for autonomous systems rather than an optional ethical overlay.",
+      "spoken": "Because every action falls within the zone where Mill's principle requires interference, the harm principle is a design requirement for autonomous systems rather than an optional ethical overlay.",
+      "file": "S04-15.wav",
+      "start": 372.025,
+      "end": 383.875,
+      "seconds": 11.85,
+      "heard": "Because every action falls within the zone where Mill's principle requires interference, the harm principle is a design requirement for autonomous systems rather than an optional ethical overlay.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Because",
+          "start": 372.025,
+          "end": 372.545
+        },
+        {
+          "w": "every",
+          "start": 372.545,
+          "end": 372.885
+        },
+        {
+          "w": "action",
+          "start": 372.885,
+          "end": 373.265
+        },
+        {
+          "w": "falls",
+          "start": 373.265,
+          "end": 373.585
+        },
+        {
+          "w": "within",
+          "start": 373.585,
+          "end": 373.925
+        },
+        {
+          "w": "the",
+          "start": 373.925,
+          "end": 374.065
+        },
+        {
+          "w": "zone",
+          "start": 374.065,
+          "end": 374.265
+        },
+        {
+          "w": "where",
+          "start": 374.265,
+          "end": 374.565
+        },
+        {
+          "w": "Mill's",
+          "start": 374.565,
+          "end": 375.245
+        },
+        {
+          "w": "principle",
+          "start": 375.245,
+          "end": 375.245
+        },
+        {
+          "w": "requires",
+          "start": 375.245,
+          "end": 375.805
+        },
+        {
+          "w": "interference,",
+          "start": 375.805,
+          "end": 376.445
+        },
+        {
+          "w": "the",
+          "start": 377.145,
+          "end": 377.225
+        },
+        {
+          "w": "harm",
+          "start": 377.225,
+          "end": 377.425
+        },
+        {
+          "w": "principle",
+          "start": 377.425,
+          "end": 377.945
+        },
+        {
+          "w": "is",
+          "start": 377.945,
+          "end": 378.265
+        },
+        {
+          "w": "a",
+          "start": 378.265,
+          "end": 378.385
+        },
+        {
+          "w": "design",
+          "start": 378.385,
+          "end": 378.665
+        },
+        {
+          "w": "requirement",
+          "start": 378.665,
+          "end": 379.145
+        },
+        {
+          "w": "for",
+          "start": 379.145,
+          "end": 379.525
+        },
+        {
+          "w": "autonomous",
+          "start": 379.525,
+          "end": 379.985
+        },
+        {
+          "w": "systems",
+          "start": 379.985,
+          "end": 380.605
+        },
+        {
+          "w": "rather",
+          "start": 380.605,
+          "end": 381.225
+        },
+        {
+          "w": "than",
+          "start": 381.225,
+          "end": 381.485
+        },
+        {
+          "w": "an",
+          "start": 381.485,
+          "end": 381.605
+        },
+        {
+          "w": "optional",
+          "start": 381.605,
+          "end": 382.025
+        },
+        {
+          "w": "ethical",
+          "start": 382.025,
+          "end": 382.385
+        },
+        {
+          "w": "overlay.",
+          "start": 382.385,
+          "end": 382.885
+        }
+      ]
+    },
+    {
+      "id": "S05-01",
+      "section": 5,
+      "written": "Economics explains why skipping harm reduction is expensive.",
+      "spoken": "Economics explains why skipping harm reduction is expensive.",
+      "file": "S05-01.wav",
+      "start": 386.375,
+      "end": 391.475,
+      "seconds": 5.1,
+      "heard": "Economics explains why skipping harm reduction is expensive.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Economics",
+          "start": 386.375,
+          "end": 387.135
+        },
+        {
+          "w": "explains",
+          "start": 387.135,
+          "end": 387.755
+        },
+        {
+          "w": "why",
+          "start": 387.755,
+          "end": 388.175
+        },
+        {
+          "w": "skipping",
+          "start": 388.175,
+          "end": 388.455
+        },
+        {
+          "w": "harm",
+          "start": 388.455,
+          "end": 388.815
+        },
+        {
+          "w": "reduction",
+          "start": 388.815,
+          "end": 389.315
+        },
+        {
+          "w": "is",
+          "start": 389.315,
+          "end": 389.695
+        },
+        {
+          "w": "expensive.",
+          "start": 389.695,
+          "end": 390.155
+        }
+      ]
+    },
+    {
+      "id": "S05-02",
+      "section": 5,
+      "written": "The expense of skipping harm reduction grows while unpriced, though it does not appear on the producer's balance sheet.",
+      "spoken": "The expense of skipping harm reduction grows while unpriced, though it does not appear on the producer's balance sheet.",
+      "file": "S05-02.wav",
+      "start": 391.825,
+      "end": 399.05,
+      "seconds": 7.225,
+      "heard": "The expense of skipping harm reduction grows while unpriced, though it does not appear on the producer's balance sheet.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 391.825,
+          "end": 392.245
+        },
+        {
+          "w": "expense",
+          "start": 392.245,
+          "end": 392.645
+        },
+        {
+          "w": "of",
+          "start": 392.645,
+          "end": 392.845
+        },
+        {
+          "w": "skipping",
+          "start": 392.845,
+          "end": 393.125
+        },
+        {
+          "w": "harm",
+          "start": 393.125,
+          "end": 393.485
+        },
+        {
+          "w": "reduction",
+          "start": 393.485,
+          "end": 393.945
+        },
+        {
+          "w": "grows",
+          "start": 393.945,
+          "end": 394.345
+        },
+        {
+          "w": "while",
+          "start": 394.345,
+          "end": 394.685
+        },
+        {
+          "w": "unpriced,",
+          "start": 394.685,
+          "end": 395.285
+        },
+        {
+          "w": "though",
+          "start": 395.805,
+          "end": 395.885
+        },
+        {
+          "w": "it",
+          "start": 395.885,
+          "end": 395.985
+        },
+        {
+          "w": "does",
+          "start": 395.985,
+          "end": 396.085
+        },
+        {
+          "w": "not",
+          "start": 396.085,
+          "end": 396.285
+        },
+        {
+          "w": "appear",
+          "start": 396.285,
+          "end": 396.625
+        },
+        {
+          "w": "on",
+          "start": 396.625,
+          "end": 396.805
+        },
+        {
+          "w": "the",
+          "start": 396.805,
+          "end": 396.925
+        },
+        {
+          "w": "producer's",
+          "start": 396.925,
+          "end": 397.445
+        },
+        {
+          "w": "balance",
+          "start": 397.445,
+          "end": 397.665
+        },
+        {
+          "w": "sheet.",
+          "start": 397.665,
+          "end": 398.045
+        }
+      ]
+    },
+    {
+      "id": "S05-03",
+      "section": 5,
+      "written": "Markets produce too much harmful activity because the producer does not pay the full cost.",
+      "spoken": "Markets produce too much harmful activity because the producer does not pay the full cost.",
+      "file": "S05-03.wav",
+      "start": 399.4,
+      "end": 405.525,
+      "seconds": 6.125,
+      "heard": "Markets produce too much harmful activity because the producer does not pay the full cost.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Markets",
+          "start": 399.4,
+          "end": 400.08
+        },
+        {
+          "w": "produce",
+          "start": 400.08,
+          "end": 400.5
+        },
+        {
+          "w": "too",
+          "start": 400.5,
+          "end": 400.76
+        },
+        {
+          "w": "much",
+          "start": 400.76,
+          "end": 400.96
+        },
+        {
+          "w": "harmful",
+          "start": 400.96,
+          "end": 401.32
+        },
+        {
+          "w": "activity",
+          "start": 401.32,
+          "end": 401.94
+        },
+        {
+          "w": "because",
+          "start": 401.94,
+          "end": 402.56
+        },
+        {
+          "w": "the",
+          "start": 402.56,
+          "end": 402.72
+        },
+        {
+          "w": "producer",
+          "start": 402.72,
+          "end": 403.06
+        },
+        {
+          "w": "does",
+          "start": 403.06,
+          "end": 403.34
+        },
+        {
+          "w": "not",
+          "start": 403.34,
+          "end": 403.56
+        },
+        {
+          "w": "pay",
+          "start": 403.56,
+          "end": 403.78
+        },
+        {
+          "w": "the",
+          "start": 403.78,
+          "end": 403.9
+        },
+        {
+          "w": "full",
+          "start": 403.9,
+          "end": 404.1
+        },
+        {
+          "w": "cost.",
+          "start": 404.1,
+          "end": 404.4
+        }
+      ]
+    },
+    {
+      "id": "S05-04",
+      "section": 5,
+      "written": "In 1920, Arthur Pigou wrote The Economics of Welfare.",
+      "spoken": "In 1920, Arthur Pigou wrote The Economics of Welfare.",
+      "file": "S05-04.wav",
+      "start": 405.875,
+      "end": 410.775,
+      "seconds": 4.9,
+      "heard": "In 1920, Arthur Pigou wrote The Economics of Welfare.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "In",
+          "start": 405.875,
+          "end": 406.315
+        },
+        {
+          "w": "1920,",
+          "start": 406.315,
+          "end": 407.155
+        },
+        {
+          "w": "Arthur",
+          "start": 407.655,
+          "end": 407.795
+        },
+        {
+          "w": "Pigou",
+          "start": 407.795,
+          "end": 408.175
+        },
+        {
+          "w": "wrote",
+          "start": 408.175,
+          "end": 408.395
+        },
+        {
+          "w": "The",
+          "start": 408.395,
+          "end": 408.575
+        },
+        {
+          "w": "Economics",
+          "start": 408.575,
+          "end": 408.935
+        },
+        {
+          "w": "of",
+          "start": 408.935,
+          "end": 409.295
+        },
+        {
+          "w": "Welfare.",
+          "start": 409.295,
+          "end": 409.655
+        }
+      ]
+    },
+    {
+      "id": "S05-05",
+      "section": 5,
+      "written": "Pigou's text formalised the economic definition of a negative externality.",
+      "spoken": "Pigou's text formalised the economic definition of a negative externality.",
+      "file": "S05-05.wav",
+      "start": 411.125,
+      "end": 417.0,
+      "seconds": 5.875,
+      "heard": "Pigou's text formalized the economic definition of a negative externality.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Pigou's",
+          "start": 411.125,
+          "end": 411.865
+        },
+        {
+          "w": "text",
+          "start": 411.865,
+          "end": 412.225
+        },
+        {
+          "w": "formalized",
+          "start": 412.225,
+          "end": 412.905
+        },
+        {
+          "w": "the",
+          "start": 412.905,
+          "end": 413.065
+        },
+        {
+          "w": "economic",
+          "start": 413.065,
+          "end": 413.565
+        },
+        {
+          "w": "definition",
+          "start": 413.565,
+          "end": 414.125
+        },
+        {
+          "w": "of",
+          "start": 414.125,
+          "end": 414.685
+        },
+        {
+          "w": "a",
+          "start": 414.685,
+          "end": 414.785
+        },
+        {
+          "w": "negative",
+          "start": 414.785,
+          "end": 415.125
+        },
+        {
+          "w": "externality.",
+          "start": 415.125,
+          "end": 415.945
+        }
+      ]
+    },
+    {
+      "id": "S05-06",
+      "section": 5,
+      "written": "A negative externality is a cost an activity imposes on a third party that does not appear in the producer's price.",
+      "spoken": "A negative externality is a cost an activity imposes on a third party that does not appear in the producer's price.",
+      "file": "S05-06.wav",
+      "start": 417.35,
+      "end": 425.65,
+      "seconds": 8.3,
+      "heard": "A negative externality is a cost and activity imposes on a third party that does not appear in the producer's price.",
+      "match": 0.952,
+      "words": [
+        {
+          "w": "A",
+          "start": 417.35,
+          "end": 417.77
+        },
+        {
+          "w": "negative",
+          "start": 417.77,
+          "end": 418.09
+        },
+        {
+          "w": "externality",
+          "start": 418.09,
+          "end": 418.87
+        },
+        {
+          "w": "is",
+          "start": 418.87,
+          "end": 419.25
+        },
+        {
+          "w": "a",
+          "start": 419.25,
+          "end": 419.39
+        },
+        {
+          "w": "cost",
+          "start": 419.39,
+          "end": 419.67
+        },
+        {
+          "w": "and",
+          "start": 419.67,
+          "end": 419.97
+        },
+        {
+          "w": "activity",
+          "start": 419.97,
+          "end": 420.49
+        },
+        {
+          "w": "imposes",
+          "start": 420.49,
+          "end": 421.23
+        },
+        {
+          "w": "on",
+          "start": 421.23,
+          "end": 421.49
+        },
+        {
+          "w": "a",
+          "start": 421.49,
+          "end": 421.63
+        },
+        {
+          "w": "third",
+          "start": 421.63,
+          "end": 421.83
+        },
+        {
+          "w": "party",
+          "start": 421.83,
+          "end": 422.33
+        },
+        {
+          "w": "that",
+          "start": 422.33,
+          "end": 422.79
+        },
+        {
+          "w": "does",
+          "start": 422.79,
+          "end": 422.93
+        },
+        {
+          "w": "not",
+          "start": 422.93,
+          "end": 423.15
+        },
+        {
+          "w": "appear",
+          "start": 423.15,
+          "end": 423.47
+        },
+        {
+          "w": "in",
+          "start": 423.47,
+          "end": 423.67
+        },
+        {
+          "w": "the",
+          "start": 423.67,
+          "end": 423.81
+        },
+        {
+          "w": "producer's",
+          "start": 423.81,
+          "end": 424.31
+        },
+        {
+          "w": "price.",
+          "start": 424.31,
+          "end": 424.53
+        }
+      ]
+    },
+    {
+      "id": "S05-07",
+      "section": 5,
+      "written": "Pigou used industrial smoke as an example.",
+      "spoken": "Pigou used industrial smoke as an example.",
+      "file": "S05-07.wav",
+      "start": 426.0,
+      "end": 430.15,
+      "seconds": 4.15,
+      "heard": "Pigou used industrial smoke as an example.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Pigou",
+          "start": 426.0,
+          "end": 426.64
+        },
+        {
+          "w": "used",
+          "start": 426.64,
+          "end": 427.0
+        },
+        {
+          "w": "industrial",
+          "start": 427.0,
+          "end": 427.6
+        },
+        {
+          "w": "smoke",
+          "start": 427.6,
+          "end": 428.04
+        },
+        {
+          "w": "as",
+          "start": 428.04,
+          "end": 428.44
+        },
+        {
+          "w": "an",
+          "start": 428.44,
+          "end": 428.54
+        },
+        {
+          "w": "example.",
+          "start": 428.54,
+          "end": 429.02
+        }
+      ]
+    },
+    {
+      "id": "S05-08",
+      "section": 5,
+      "written": "The Pigouvian tax was Pigou's proposed fix.",
+      "spoken": "The Pigouvian tax was Pigou's proposed fix.",
+      "file": "S05-08.wav",
+      "start": 430.5,
+      "end": 434.525,
+      "seconds": 4.025,
+      "heard": "The Pigouvian tax was Pigou's proposed fix.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 430.5,
+          "end": 430.9
+        },
+        {
+          "w": "Pigouvian",
+          "start": 430.9,
+          "end": 431.38
+        },
+        {
+          "w": "tax",
+          "start": 431.38,
+          "end": 431.68
+        },
+        {
+          "w": "was",
+          "start": 431.68,
+          "end": 432.02
+        },
+        {
+          "w": "Pigou's",
+          "start": 432.02,
+          "end": 432.52
+        },
+        {
+          "w": "proposed",
+          "start": 432.52,
+          "end": 432.86
+        },
+        {
+          "w": "fix.",
+          "start": 432.86,
+          "end": 433.3
+        }
+      ]
+    },
+    {
+      "id": "S05-09",
+      "section": 5,
+      "written": "Ronald Coase argued in 1960 that externalities are reciprocal.",
+      "spoken": "Ronald Coase argued in 1960 that externalities are reciprocal.",
+      "file": "S05-09.wav",
+      "start": 434.875,
+      "end": 440.575,
+      "seconds": 5.7,
+      "heard": "Ronald Coase argued in 1960 that externalities are reciprocal.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Ronald",
+          "start": 434.875,
+          "end": 435.555
+        },
+        {
+          "w": "Coase",
+          "start": 435.555,
+          "end": 435.975
+        },
+        {
+          "w": "argued",
+          "start": 435.975,
+          "end": 436.375
+        },
+        {
+          "w": "in",
+          "start": 436.375,
+          "end": 436.635
+        },
+        {
+          "w": "1960",
+          "start": 436.635,
+          "end": 437.355
+        },
+        {
+          "w": "that",
+          "start": 437.355,
+          "end": 438.015
+        },
+        {
+          "w": "externalities",
+          "start": 438.015,
+          "end": 438.775
+        },
+        {
+          "w": "are",
+          "start": 438.775,
+          "end": 439.015
+        },
+        {
+          "w": "reciprocal.",
+          "start": 439.015,
+          "end": 439.435
+        }
+      ]
+    },
+    {
+      "id": "S05-10",
+      "section": 5,
+      "written": "Coase's conditions for bargaining fail when the producer is an opaque algorithm and the affected party is unaware of the decision.",
+      "spoken": "Coase's conditions for bargaining fail when the producer is an opaque algorithm and the affected party is unaware of the decision.",
+      "file": "S05-10.wav",
+      "start": 440.925,
+      "end": 449.55,
+      "seconds": 8.625,
+      "heard": "Coase's conditions for bargaining fail when the producer is an opaque algorithm and the affected party is unaware of the decision.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Coase's",
+          "start": 440.925,
+          "end": 441.645
+        },
+        {
+          "w": "conditions",
+          "start": 441.645,
+          "end": 442.105
+        },
+        {
+          "w": "for",
+          "start": 442.105,
+          "end": 442.425
+        },
+        {
+          "w": "bargaining",
+          "start": 442.425,
+          "end": 442.785
+        },
+        {
+          "w": "fail",
+          "start": 442.785,
+          "end": 443.245
+        },
+        {
+          "w": "when",
+          "start": 443.245,
+          "end": 443.665
+        },
+        {
+          "w": "the",
+          "start": 443.665,
+          "end": 443.785
+        },
+        {
+          "w": "producer",
+          "start": 443.785,
+          "end": 444.105
+        },
+        {
+          "w": "is",
+          "start": 444.105,
+          "end": 444.445
+        },
+        {
+          "w": "an",
+          "start": 444.445,
+          "end": 444.565
+        },
+        {
+          "w": "opaque",
+          "start": 444.565,
+          "end": 444.905
+        },
+        {
+          "w": "algorithm",
+          "start": 444.905,
+          "end": 445.505
+        },
+        {
+          "w": "and",
+          "start": 445.505,
+          "end": 446.085
+        },
+        {
+          "w": "the",
+          "start": 446.085,
+          "end": 446.185
+        },
+        {
+          "w": "affected",
+          "start": 446.185,
+          "end": 446.525
+        },
+        {
+          "w": "party",
+          "start": 446.525,
+          "end": 447.045
+        },
+        {
+          "w": "is",
+          "start": 447.045,
+          "end": 447.385
+        },
+        {
+          "w": "unaware",
+          "start": 447.385,
+          "end": 447.765
+        },
+        {
+          "w": "of",
+          "start": 447.765,
+          "end": 447.985
+        },
+        {
+          "w": "the",
+          "start": 447.985,
+          "end": 448.085
+        },
+        {
+          "w": "decision.",
+          "start": 448.085,
+          "end": 448.485
+        }
+      ]
+    },
+    {
+      "id": "S05-11",
+      "section": 5,
+      "written": "Pigou's framing is more applicable to black box systems than Coase's.",
+      "spoken": "Pigou's framing is more applicable to black box systems than Coase's.",
+      "file": "S05-11.wav",
+      "start": 449.9,
+      "end": 455.1,
+      "seconds": 5.2,
+      "heard": "PIGU's framing is more applicable to black box systems than COSIS.",
+      "match": 0.818,
+      "words": [
+        {
+          "w": "PIGU's",
+          "start": 449.9,
+          "end": 450.62
+        },
+        {
+          "w": "framing",
+          "start": 450.62,
+          "end": 450.94
+        },
+        {
+          "w": "is",
+          "start": 450.94,
+          "end": 451.28
+        },
+        {
+          "w": "more",
+          "start": 451.28,
+          "end": 451.48
+        },
+        {
+          "w": "applicable",
+          "start": 451.48,
+          "end": 451.82
+        },
+        {
+          "w": "to",
+          "start": 451.82,
+          "end": 452.16
+        },
+        {
+          "w": "black",
+          "start": 452.16,
+          "end": 452.36
+        },
+        {
+          "w": "box",
+          "start": 452.36,
+          "end": 452.62
+        },
+        {
+          "w": "systems",
+          "start": 452.62,
+          "end": 453.04
+        },
+        {
+          "w": "than",
+          "start": 453.04,
+          "end": 453.54
+        },
+        {
+          "w": "COSIS.",
+          "start": 453.54,
+          "end": 454.06
+        }
+      ]
+    },
+    {
+      "id": "S05-12",
+      "section": 5,
+      "written": "W. Kip Viscusi has done decades of work on the value of a statistical life.",
+      "spoken": "W. Kip Viscusi has done decades of work on the value of a statistical life.",
+      "file": "S05-12.wav",
+      "start": 455.45,
+      "end": 461.575,
+      "seconds": 6.125,
+      "heard": "WKIP viscousi has done decades of work on the value of a statistical life.",
+      "match": 0.828,
+      "words": [
+        {
+          "w": "WKIP",
+          "start": 455.45,
+          "end": 456.45
+        },
+        {
+          "w": "viscousi",
+          "start": 456.45,
+          "end": 457.13
+        },
+        {
+          "w": "has",
+          "start": 457.13,
+          "end": 457.45
+        },
+        {
+          "w": "done",
+          "start": 457.45,
+          "end": 457.65
+        },
+        {
+          "w": "decades",
+          "start": 457.65,
+          "end": 457.97
+        },
+        {
+          "w": "of",
+          "start": 457.97,
+          "end": 458.23
+        },
+        {
+          "w": "work",
+          "start": 458.23,
+          "end": 458.43
+        },
+        {
+          "w": "on",
+          "start": 458.43,
+          "end": 458.59
+        },
+        {
+          "w": "the",
+          "start": 458.59,
+          "end": 458.69
+        },
+        {
+          "w": "value",
+          "start": 458.69,
+          "end": 459.09
+        },
+        {
+          "w": "of",
+          "start": 459.09,
+          "end": 459.51
+        },
+        {
+          "w": "a",
+          "start": 459.51,
+          "end": 459.59
+        },
+        {
+          "w": "statistical",
+          "start": 459.59,
+          "end": 460.03
+        },
+        {
+          "w": "life.",
+          "start": 460.03,
+          "end": 460.51
+        }
+      ]
+    },
+    {
+      "id": "S05-13",
+      "section": 5,
+      "written": "Viscusi's method infers the value of risk by looking at compensation demands for dangerous jobs.",
+      "spoken": "Viscusi's method infers the value of risk by looking at compensation demands for dangerous jobs.",
+      "file": "S05-13.wav",
+      "start": 461.925,
+      "end": 468.925,
+      "seconds": 7.0,
+      "heard": "ViscuC's method infers the value of risk by looking at compensation demands for dangerous jobs.",
+      "match": 0.933,
+      "words": [
+        {
+          "w": "ViscuC's",
+          "start": 461.925,
+          "end": 462.785
+        },
+        {
+          "w": "method",
+          "start": 462.785,
+          "end": 463.145
+        },
+        {
+          "w": "infers",
+          "start": 463.145,
+          "end": 463.725
+        },
+        {
+          "w": "the",
+          "start": 463.725,
+          "end": 463.905
+        },
+        {
+          "w": "value",
+          "start": 463.905,
+          "end": 464.185
+        },
+        {
+          "w": "of",
+          "start": 464.185,
+          "end": 464.365
+        },
+        {
+          "w": "risk",
+          "start": 464.365,
+          "end": 464.705
+        },
+        {
+          "w": "by",
+          "start": 464.705,
+          "end": 465.165
+        },
+        {
+          "w": "looking",
+          "start": 465.165,
+          "end": 465.425
+        },
+        {
+          "w": "at",
+          "start": 465.425,
+          "end": 465.605
+        },
+        {
+          "w": "compensation",
+          "start": 465.605,
+          "end": 466.085
+        },
+        {
+          "w": "demands",
+          "start": 466.085,
+          "end": 466.645
+        },
+        {
+          "w": "for",
+          "start": 466.645,
+          "end": 466.965
+        },
+        {
+          "w": "dangerous",
+          "start": 466.965,
+          "end": 467.385
+        },
+        {
+          "w": "jobs.",
+          "start": 467.385,
+          "end": 467.845
+        }
+      ]
+    },
+    {
+      "id": "S05-14",
+      "section": 5,
+      "written": "The value of a statistical life in the United States is roughly $10 million.",
+      "spoken": "The value of a statistical life in the United States is roughly 10 million dollars.",
+      "file": "S05-14.wav",
+      "start": 469.275,
+      "end": 475.3,
+      "seconds": 6.025,
+      "heard": "The value of a statistical life in the United States is roughly $10 million.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 469.275,
+          "end": 469.695
+        },
+        {
+          "w": "value",
+          "start": 469.695,
+          "end": 470.035
+        },
+        {
+          "w": "of",
+          "start": 470.035,
+          "end": 470.215
+        },
+        {
+          "w": "a",
+          "start": 470.215,
+          "end": 470.315
+        },
+        {
+          "w": "statistical",
+          "start": 470.315,
+          "end": 470.735
+        },
+        {
+          "w": "life",
+          "start": 470.735,
+          "end": 471.195
+        },
+        {
+          "w": "in",
+          "start": 471.195,
+          "end": 471.435
+        },
+        {
+          "w": "the",
+          "start": 471.435,
+          "end": 471.515
+        },
+        {
+          "w": "United",
+          "start": 471.515,
+          "end": 471.755
+        },
+        {
+          "w": "States",
+          "start": 471.755,
+          "end": 472.355
+        },
+        {
+          "w": "is",
+          "start": 472.355,
+          "end": 472.795
+        },
+        {
+          "w": "roughly",
+          "start": 472.795,
+          "end": 473.155
+        },
+        {
+          "w": "$10",
+          "start": 473.155,
+          "end": 473.495
+        },
+        {
+          "w": "million.",
+          "start": 473.495,
+          "end": 473.835
+        }
+      ]
+    },
+    {
+      "id": "S05-15",
+      "section": 5,
+      "written": "Combining Pigou and Viscusi shows that unarchitected harm is displaced onto downstream parties until it is forced back onto the builder's balance sheet.",
+      "spoken": "Combining Pigou and Viscusi shows that unarchitected harm is displaced onto downstream parties until it is forced back onto the builder's balance sheet.",
+      "file": "S05-15.wav",
+      "start": 475.65,
+      "end": 485.45,
+      "seconds": 9.8,
+      "heard": "Combining Piggu and Viscusi shows that unarchitected harm is displaced onto downstream parties until it is forced back onto the builder's balance sheet.",
+      "match": 0.957,
+      "words": [
+        {
+          "w": "Combining",
+          "start": 475.65,
+          "end": 476.45
+        },
+        {
+          "w": "Piggu",
+          "start": 476.45,
+          "end": 476.81
+        },
+        {
+          "w": "and",
+          "start": 476.81,
+          "end": 476.97
+        },
+        {
+          "w": "Viscusi",
+          "start": 476.97,
+          "end": 477.53
+        },
+        {
+          "w": "shows",
+          "start": 477.53,
+          "end": 477.97
+        },
+        {
+          "w": "that",
+          "start": 477.97,
+          "end": 478.35
+        },
+        {
+          "w": "unarchitected",
+          "start": 478.35,
+          "end": 479.19
+        },
+        {
+          "w": "harm",
+          "start": 479.19,
+          "end": 479.47
+        },
+        {
+          "w": "is",
+          "start": 479.47,
+          "end": 479.75
+        },
+        {
+          "w": "displaced",
+          "start": 479.75,
+          "end": 480.17
+        },
+        {
+          "w": "onto",
+          "start": 480.17,
+          "end": 480.47
+        },
+        {
+          "w": "downstream",
+          "start": 480.47,
+          "end": 481.01
+        },
+        {
+          "w": "parties",
+          "start": 481.01,
+          "end": 481.67
+        },
+        {
+          "w": "until",
+          "start": 481.67,
+          "end": 482.31
+        },
+        {
+          "w": "it",
+          "start": 482.31,
+          "end": 482.41
+        },
+        {
+          "w": "is",
+          "start": 482.41,
+          "end": 482.55
+        },
+        {
+          "w": "forced",
+          "start": 482.55,
+          "end": 482.77
+        },
+        {
+          "w": "back",
+          "start": 482.77,
+          "end": 483.09
+        },
+        {
+          "w": "onto",
+          "start": 483.09,
+          "end": 483.33
+        },
+        {
+          "w": "the",
+          "start": 483.33,
+          "end": 483.49
+        },
+        {
+          "w": "builder's",
+          "start": 483.49,
+          "end": 483.87
+        },
+        {
+          "w": "balance",
+          "start": 483.87,
+          "end": 484.09
+        },
+        {
+          "w": "sheet.",
+          "start": 484.09,
+          "end": 484.47
+        }
+      ]
+    },
+    {
+      "id": "S06-01",
+      "section": 6,
+      "written": "The National Eating Disorders Association operated a national helpline for 24 years.",
+      "spoken": "The National Eating Disorders Association operated a national helpline for 24 years.",
+      "file": "S06-01.wav",
+      "start": 487.95,
+      "end": 494.8,
+      "seconds": 6.85,
+      "heard": "The National Eating Disorders Association operated a national helpline for 24 years.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 487.95,
+          "end": 488.35
+        },
+        {
+          "w": "National",
+          "start": 488.35,
+          "end": 488.73
+        },
+        {
+          "w": "Eating",
+          "start": 488.73,
+          "end": 489.09
+        },
+        {
+          "w": "Disorders",
+          "start": 489.09,
+          "end": 489.53
+        },
+        {
+          "w": "Association",
+          "start": 489.53,
+          "end": 490.35
+        },
+        {
+          "w": "operated",
+          "start": 490.35,
+          "end": 491.29
+        },
+        {
+          "w": "a",
+          "start": 491.29,
+          "end": 491.57
+        },
+        {
+          "w": "national",
+          "start": 491.57,
+          "end": 491.93
+        },
+        {
+          "w": "helpline",
+          "start": 491.93,
+          "end": 492.51
+        },
+        {
+          "w": "for",
+          "start": 492.51,
+          "end": 492.79
+        },
+        {
+          "w": "24",
+          "start": 492.79,
+          "end": 493.17
+        },
+        {
+          "w": "years.",
+          "start": 493.17,
+          "end": 493.67
+        }
+      ]
+    },
+    {
+      "id": "S06-02",
+      "section": 6,
+      "written": "In its final year of full operation, the helpline fielded nearly 70,000 calls.",
+      "spoken": "In its final year of full operation, the helpline fielded nearly 70,000 calls.",
+      "file": "S06-02.wav",
+      "start": 495.15,
+      "end": 501.425,
+      "seconds": 6.275,
+      "heard": "In its final year of full operation, the helpline fielded nearly 70,000 calls.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "In",
+          "start": 495.15,
+          "end": 495.59
+        },
+        {
+          "w": "its",
+          "start": 495.59,
+          "end": 495.73
+        },
+        {
+          "w": "final",
+          "start": 495.73,
+          "end": 496.07
+        },
+        {
+          "w": "year",
+          "start": 496.07,
+          "end": 496.37
+        },
+        {
+          "w": "of",
+          "start": 496.37,
+          "end": 496.55
+        },
+        {
+          "w": "full",
+          "start": 496.55,
+          "end": 496.75
+        },
+        {
+          "w": "operation,",
+          "start": 496.75,
+          "end": 497.31
+        },
+        {
+          "w": "the",
+          "start": 497.83,
+          "end": 497.85
+        },
+        {
+          "w": "helpline",
+          "start": 497.85,
+          "end": 498.29
+        },
+        {
+          "w": "fielded",
+          "start": 498.29,
+          "end": 498.69
+        },
+        {
+          "w": "nearly",
+          "start": 498.69,
+          "end": 499.05
+        },
+        {
+          "w": "70",
+          "start": 499.05,
+          "end": 499.49
+        },
+        {
+          "w": ",000",
+          "start": 499.49,
+          "end": 499.91
+        },
+        {
+          "w": "calls.",
+          "start": 499.91,
+          "end": 500.27
+        }
+      ]
+    },
+    {
+      "id": "S06-03",
+      "section": 6,
+      "written": "In spring 2023, NEDA announced it was closing the human-staffed helpline.",
+      "spoken": "In spring 2023, NEDA announced it was closing the human-staffed helpline.",
+      "file": "S06-03.wav",
+      "start": 501.775,
+      "end": 508.0,
+      "seconds": 6.225,
+      "heard": "In spring 2023, NADA announced it was closing the human-staffed helpline.",
+      "match": 0.929,
+      "words": [
+        {
+          "w": "In",
+          "start": 501.775,
+          "end": 502.195
+        },
+        {
+          "w": "spring",
+          "start": 502.195,
+          "end": 502.495
+        },
+        {
+          "w": "2023,",
+          "start": 502.495,
+          "end": 503.555
+        },
+        {
+          "w": "NADA",
+          "start": 503.975,
+          "end": 504.475
+        },
+        {
+          "w": "announced",
+          "start": 504.475,
+          "end": 504.915
+        },
+        {
+          "w": "it",
+          "start": 504.915,
+          "end": 505.135
+        },
+        {
+          "w": "was",
+          "start": 505.135,
+          "end": 505.255
+        },
+        {
+          "w": "closing",
+          "start": 505.255,
+          "end": 505.595
+        },
+        {
+          "w": "the",
+          "start": 505.595,
+          "end": 505.795
+        },
+        {
+          "w": "human",
+          "start": 505.795,
+          "end": 506.055
+        },
+        {
+          "w": "-staffed",
+          "start": 506.055,
+          "end": 506.535
+        },
+        {
+          "w": "helpline.",
+          "start": 506.535,
+          "end": 506.995
+        }
+      ]
+    },
+    {
+      "id": "S06-04",
+      "section": 6,
+      "written": "NEDA leadership stated that rising call volume and wait times drove the change, not the unionisation vote.",
+      "spoken": "NEDA leadership stated that rising call volume and wait times drove the change, not the unionisation vote.",
+      "file": "S06-04.wav",
+      "start": 508.35,
+      "end": 516.15,
+      "seconds": 7.8,
+      "heard": "NADA leadership stated that rising call volume and wait times drove the change, not the unionisation vote.",
+      "match": 0.941,
+      "words": [
+        {
+          "w": "NADA",
+          "start": 508.35,
+          "end": 509.17
+        },
+        {
+          "w": "leadership",
+          "start": 509.17,
+          "end": 509.63
+        },
+        {
+          "w": "stated",
+          "start": 509.63,
+          "end": 510.27
+        },
+        {
+          "w": "that",
+          "start": 510.27,
+          "end": 510.63
+        },
+        {
+          "w": "rising",
+          "start": 510.63,
+          "end": 510.99
+        },
+        {
+          "w": "call",
+          "start": 510.99,
+          "end": 511.33
+        },
+        {
+          "w": "volume",
+          "start": 511.33,
+          "end": 511.71
+        },
+        {
+          "w": "and",
+          "start": 511.71,
+          "end": 511.93
+        },
+        {
+          "w": "wait",
+          "start": 511.93,
+          "end": 512.15
+        },
+        {
+          "w": "times",
+          "start": 512.15,
+          "end": 512.55
+        },
+        {
+          "w": "drove",
+          "start": 512.55,
+          "end": 512.85
+        },
+        {
+          "w": "the",
+          "start": 512.85,
+          "end": 513.09
+        },
+        {
+          "w": "change,",
+          "start": 513.09,
+          "end": 513.49
+        },
+        {
+          "w": "not",
+          "start": 513.85,
+          "end": 514.09
+        },
+        {
+          "w": "the",
+          "start": 514.09,
+          "end": 514.25
+        },
+        {
+          "w": "unionisation",
+          "start": 514.25,
+          "end": 514.69
+        },
+        {
+          "w": "vote.",
+          "start": 514.69,
+          "end": 515.11
+        }
+      ]
+    },
+    {
+      "id": "S06-05",
+      "section": 6,
+      "written": "NEDA directed people to a chatbot named Tessa instead.",
+      "spoken": "NEDA directed people to a chatbot named Tessa instead.",
+      "file": "S06-05.wav",
+      "start": 516.5,
+      "end": 521.625,
+      "seconds": 5.125,
+      "heard": "NEDA directed people to a chatbot named Tessa instead.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "NEDA",
+          "start": 516.5,
+          "end": 517.46
+        },
+        {
+          "w": "directed",
+          "start": 517.46,
+          "end": 517.9
+        },
+        {
+          "w": "people",
+          "start": 517.9,
+          "end": 518.36
+        },
+        {
+          "w": "to",
+          "start": 518.36,
+          "end": 518.66
+        },
+        {
+          "w": "a",
+          "start": 518.66,
+          "end": 518.8
+        },
+        {
+          "w": "chatbot",
+          "start": 518.8,
+          "end": 519.2
+        },
+        {
+          "w": "named",
+          "start": 519.2,
+          "end": 519.58
+        },
+        {
+          "w": "Tessa",
+          "start": 519.58,
+          "end": 519.96
+        },
+        {
+          "w": "instead.",
+          "start": 519.96,
+          "end": 520.56
+        }
+      ]
+    },
+    {
+      "id": "S06-06",
+      "section": 6,
+      "written": "Tessa was originally a narrow, rules-based prevention tool built by academic researchers, including Washington University psychiatry professor Dr. Ellen Fitzsimmons-Craft.",
+      "spoken": "Tessa was originally a narrow, rules-based prevention tool built by academic researchers, including Washington University psychiatry professor Dr. Ellen Fitzsimmons-Craft.",
+      "file": "S06-06.wav",
+      "start": 521.975,
+      "end": 533.9,
+      "seconds": 11.925,
+      "heard": "TESSA was originally a narrow, rules-based prevention tool built by academic researchers, including Washington University psychiatry Professor Dr. Ellen Fitzsimmons-Craft.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "TESSA",
+          "start": 521.975,
+          "end": 522.635
+        },
+        {
+          "w": "was",
+          "start": 522.635,
+          "end": 522.775
+        },
+        {
+          "w": "originally",
+          "start": 522.775,
+          "end": 523.255
+        },
+        {
+          "w": "a",
+          "start": 523.255,
+          "end": 523.575
+        },
+        {
+          "w": "narrow,",
+          "start": 523.575,
+          "end": 524.015
+        },
+        {
+          "w": "rules",
+          "start": 524.355,
+          "end": 524.675
+        },
+        {
+          "w": "-based",
+          "start": 524.675,
+          "end": 524.955
+        },
+        {
+          "w": "prevention",
+          "start": 524.955,
+          "end": 525.495
+        },
+        {
+          "w": "tool",
+          "start": 525.495,
+          "end": 525.935
+        },
+        {
+          "w": "built",
+          "start": 525.935,
+          "end": 526.275
+        },
+        {
+          "w": "by",
+          "start": 526.275,
+          "end": 526.535
+        },
+        {
+          "w": "academic",
+          "start": 526.535,
+          "end": 527.015
+        },
+        {
+          "w": "researchers,",
+          "start": 527.015,
+          "end": 527.635
+        },
+        {
+          "w": "including",
+          "start": 528.175,
+          "end": 528.555
+        },
+        {
+          "w": "Washington",
+          "start": 528.555,
+          "end": 528.995
+        },
+        {
+          "w": "University",
+          "start": 528.995,
+          "end": 529.775
+        },
+        {
+          "w": "psychiatry",
+          "start": 529.775,
+          "end": 530.515
+        },
+        {
+          "w": "Professor",
+          "start": 530.515,
+          "end": 531.195
+        },
+        {
+          "w": "Dr.",
+          "start": 531.195,
+          "end": 531.535
+        },
+        {
+          "w": "Ellen",
+          "start": 531.795,
+          "end": 531.915
+        },
+        {
+          "w": "Fitzsimmons",
+          "start": 531.915,
+          "end": 532.575
+        },
+        {
+          "w": "-Craft.",
+          "start": 532.575,
+          "end": 532.835
+        }
+      ]
+    },
+    {
+      "id": "S06-07",
+      "section": 6,
+      "written": "The version NEDA deployed had been modified by the vendor, Cass, with an enhanced question and answer feature that added generative capability.",
+      "spoken": "The version NEDA deployed had been modified by the vendor, Cass, with an enhanced question and answer feature that added generative capability.",
+      "file": "S06-07.wav",
+      "start": 534.25,
+      "end": 543.875,
+      "seconds": 9.625,
+      "heard": "The version NEDA deployed had been modified by the vendor, CAS, with an enhanced question and answer feature that added generative capability.",
+      "match": 0.955,
+      "words": [
+        {
+          "w": "The",
+          "start": 534.25,
+          "end": 534.65
+        },
+        {
+          "w": "version",
+          "start": 534.65,
+          "end": 535.01
+        },
+        {
+          "w": "NEDA",
+          "start": 535.01,
+          "end": 535.73
+        },
+        {
+          "w": "deployed",
+          "start": 535.73,
+          "end": 536.11
+        },
+        {
+          "w": "had",
+          "start": 536.11,
+          "end": 536.41
+        },
+        {
+          "w": "been",
+          "start": 536.41,
+          "end": 536.55
+        },
+        {
+          "w": "modified",
+          "start": 536.55,
+          "end": 536.97
+        },
+        {
+          "w": "by",
+          "start": 536.97,
+          "end": 537.27
+        },
+        {
+          "w": "the",
+          "start": 537.27,
+          "end": 537.37
+        },
+        {
+          "w": "vendor,",
+          "start": 537.37,
+          "end": 537.65
+        },
+        {
+          "w": "CAS,",
+          "start": 538.13,
+          "end": 538.17
+        },
+        {
+          "w": "with",
+          "start": 538.67,
+          "end": 538.83
+        },
+        {
+          "w": "an",
+          "start": 538.83,
+          "end": 538.95
+        },
+        {
+          "w": "enhanced",
+          "start": 538.95,
+          "end": 539.31
+        },
+        {
+          "w": "question",
+          "start": 539.31,
+          "end": 539.85
+        },
+        {
+          "w": "and",
+          "start": 539.85,
+          "end": 540.11
+        },
+        {
+          "w": "answer",
+          "start": 540.11,
+          "end": 540.41
+        },
+        {
+          "w": "feature",
+          "start": 540.41,
+          "end": 540.83
+        },
+        {
+          "w": "that",
+          "start": 540.83,
+          "end": 541.29
+        },
+        {
+          "w": "added",
+          "start": 541.29,
+          "end": 541.57
+        },
+        {
+          "w": "generative",
+          "start": 541.57,
+          "end": 542.19
+        },
+        {
+          "w": "capability.",
+          "start": 542.19,
+          "end": 542.63
+        }
+      ]
+    },
+    {
+      "id": "S06-08",
+      "section": 6,
+      "written": "Weight-inclusive consultant Sharon Maxwell reported that Tessa recommended weight loss, weekly weigh-ins, and a calorie deficit of up to 1,000 calories a day.",
+      "spoken": "Weight-inclusive consultant Sharon Maxwell reported that Tessa recommended weight loss, weekly weigh-ins, and a calorie deficit of up to 1,000 calories a day.",
+      "file": "S06-08.wav",
+      "start": 544.225,
+      "end": 554.975,
+      "seconds": 10.75,
+      "heard": "Weight-inclusive consultant Sharon Maxwell reported that Tessa recommended weight loss, weekly weigh-ins, and a calorie deficit of up to 1,000 calories a day.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Weight",
+          "start": 544.225,
+          "end": 544.765
+        },
+        {
+          "w": "-inclusive",
+          "start": 544.765,
+          "end": 545.205
+        },
+        {
+          "w": "consultant",
+          "start": 545.205,
+          "end": 545.865
+        },
+        {
+          "w": "Sharon",
+          "start": 545.865,
+          "end": 546.245
+        },
+        {
+          "w": "Maxwell",
+          "start": 546.245,
+          "end": 546.805
+        },
+        {
+          "w": "reported",
+          "start": 546.805,
+          "end": 547.525
+        },
+        {
+          "w": "that",
+          "start": 547.525,
+          "end": 547.865
+        },
+        {
+          "w": "Tessa",
+          "start": 547.865,
+          "end": 548.145
+        },
+        {
+          "w": "recommended",
+          "start": 548.145,
+          "end": 548.685
+        },
+        {
+          "w": "weight",
+          "start": 548.685,
+          "end": 549.045
+        },
+        {
+          "w": "loss,",
+          "start": 549.045,
+          "end": 549.405
+        },
+        {
+          "w": "weekly",
+          "start": 549.985,
+          "end": 550.205
+        },
+        {
+          "w": "weigh",
+          "start": 550.205,
+          "end": 550.485
+        },
+        {
+          "w": "-ins,",
+          "start": 550.485,
+          "end": 550.665
+        },
+        {
+          "w": "and",
+          "start": 551.145,
+          "end": 551.205
+        },
+        {
+          "w": "a",
+          "start": 551.205,
+          "end": 551.305
+        },
+        {
+          "w": "calorie",
+          "start": 551.305,
+          "end": 551.585
+        },
+        {
+          "w": "deficit",
+          "start": 551.585,
+          "end": 552.005
+        },
+        {
+          "w": "of",
+          "start": 552.005,
+          "end": 552.305
+        },
+        {
+          "w": "up",
+          "start": 552.305,
+          "end": 552.405
+        },
+        {
+          "w": "to",
+          "start": 552.405,
+          "end": 552.585
+        },
+        {
+          "w": "1",
+          "start": 552.585,
+          "end": 552.785
+        },
+        {
+          "w": ",000",
+          "start": 552.785,
+          "end": 553.205
+        },
+        {
+          "w": "calories",
+          "start": 553.205,
+          "end": 553.545
+        },
+        {
+          "w": "a",
+          "start": 553.545,
+          "end": 553.825
+        },
+        {
+          "w": "day.",
+          "start": 553.825,
+          "end": 554.005
+        }
+      ]
+    },
+    {
+      "id": "S06-09",
+      "section": 6,
+      "written": "These were the specific behaviours that had led to the development of her own eating disorder.",
+      "spoken": "These were the specific behaviours that had led to the development of her own eating disorder.",
+      "file": "S06-09.wav",
+      "start": 555.325,
+      "end": 561.65,
+      "seconds": 6.325,
+      "heard": "These were the specific behaviours that had led to the development of her own eating disorder.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "These",
+          "start": 555.325,
+          "end": 555.865
+        },
+        {
+          "w": "were",
+          "start": 555.865,
+          "end": 556.085
+        },
+        {
+          "w": "the",
+          "start": 556.085,
+          "end": 556.205
+        },
+        {
+          "w": "specific",
+          "start": 556.205,
+          "end": 556.685
+        },
+        {
+          "w": "behaviours",
+          "start": 556.685,
+          "end": 557.245
+        },
+        {
+          "w": "that",
+          "start": 557.245,
+          "end": 557.765
+        },
+        {
+          "w": "had",
+          "start": 557.765,
+          "end": 557.865
+        },
+        {
+          "w": "led",
+          "start": 557.865,
+          "end": 558.045
+        },
+        {
+          "w": "to",
+          "start": 558.045,
+          "end": 558.225
+        },
+        {
+          "w": "the",
+          "start": 558.225,
+          "end": 558.325
+        },
+        {
+          "w": "development",
+          "start": 558.325,
+          "end": 558.745
+        },
+        {
+          "w": "of",
+          "start": 558.745,
+          "end": 559.205
+        },
+        {
+          "w": "her",
+          "start": 559.205,
+          "end": 559.325
+        },
+        {
+          "w": "own",
+          "start": 559.325,
+          "end": 559.625
+        },
+        {
+          "w": "eating",
+          "start": 559.625,
+          "end": 560.045
+        },
+        {
+          "w": "disorder.",
+          "start": 560.045,
+          "end": 560.525
+        }
+      ]
+    },
+    {
+      "id": "S06-10",
+      "section": 6,
+      "written": "An eating disorder specialist had flagged screenshots of Tessa recommending healthy snack substitutions to a user in distress in October 2022.",
+      "spoken": "An eating disorder specialist had flagged screenshots of Tessa recommending healthy snack substitutions to a user in distress in October 2022.",
+      "file": "S06-10.wav",
+      "start": 562.0,
+      "end": 572.75,
+      "seconds": 10.75,
+      "heard": "An eating disorder specialist had flagged screenshots of Tessa recommending healthy snack substitutions to a user in distress in October 2022.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "An",
+          "start": 562.0,
+          "end": 562.44
+        },
+        {
+          "w": "eating",
+          "start": 562.44,
+          "end": 562.7
+        },
+        {
+          "w": "disorder",
+          "start": 562.7,
+          "end": 563.14
+        },
+        {
+          "w": "specialist",
+          "start": 563.14,
+          "end": 563.72
+        },
+        {
+          "w": "had",
+          "start": 563.72,
+          "end": 564.18
+        },
+        {
+          "w": "flagged",
+          "start": 564.18,
+          "end": 564.48
+        },
+        {
+          "w": "screenshots",
+          "start": 564.48,
+          "end": 565.08
+        },
+        {
+          "w": "of",
+          "start": 565.08,
+          "end": 565.36
+        },
+        {
+          "w": "Tessa",
+          "start": 565.36,
+          "end": 565.74
+        },
+        {
+          "w": "recommending",
+          "start": 565.74,
+          "end": 566.54
+        },
+        {
+          "w": "healthy",
+          "start": 566.54,
+          "end": 567.06
+        },
+        {
+          "w": "snack",
+          "start": 567.06,
+          "end": 567.44
+        },
+        {
+          "w": "substitutions",
+          "start": 567.44,
+          "end": 568.36
+        },
+        {
+          "w": "to",
+          "start": 568.36,
+          "end": 568.78
+        },
+        {
+          "w": "a",
+          "start": 568.78,
+          "end": 568.92
+        },
+        {
+          "w": "user",
+          "start": 568.92,
+          "end": 569.18
+        },
+        {
+          "w": "in",
+          "start": 569.18,
+          "end": 569.4
+        },
+        {
+          "w": "distress",
+          "start": 569.4,
+          "end": 569.8
+        },
+        {
+          "w": "in",
+          "start": 569.8,
+          "end": 570.46
+        },
+        {
+          "w": "October",
+          "start": 570.46,
+          "end": 570.78
+        },
+        {
+          "w": "2022.",
+          "start": 570.78,
+          "end": 571.58
+        }
+      ]
+    },
+    {
+      "id": "S06-11",
+      "section": 6,
+      "written": "NEDA did not fail to govern Tessa because there was a clinically designed underlying programme.",
+      "spoken": "NEDA did not fail to govern Tessa because there was a clinically designed underlying programme.",
+      "file": "S06-11.wav",
+      "start": 573.1,
+      "end": 579.725,
+      "seconds": 6.625,
+      "heard": "NEDA did not fail to govern TESSA because there was a clinically designed underlying program.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "NEDA",
+          "start": 573.1,
+          "end": 574.08
+        },
+        {
+          "w": "did",
+          "start": 574.08,
+          "end": 574.26
+        },
+        {
+          "w": "not",
+          "start": 574.26,
+          "end": 574.44
+        },
+        {
+          "w": "fail",
+          "start": 574.44,
+          "end": 574.72
+        },
+        {
+          "w": "to",
+          "start": 574.72,
+          "end": 574.94
+        },
+        {
+          "w": "govern",
+          "start": 574.94,
+          "end": 575.18
+        },
+        {
+          "w": "TESSA",
+          "start": 575.18,
+          "end": 575.72
+        },
+        {
+          "w": "because",
+          "start": 575.72,
+          "end": 576.2
+        },
+        {
+          "w": "there",
+          "start": 576.2,
+          "end": 576.4
+        },
+        {
+          "w": "was",
+          "start": 576.4,
+          "end": 576.52
+        },
+        {
+          "w": "a",
+          "start": 576.52,
+          "end": 576.7
+        },
+        {
+          "w": "clinically",
+          "start": 576.7,
+          "end": 576.88
+        },
+        {
+          "w": "designed",
+          "start": 576.88,
+          "end": 577.52
+        },
+        {
+          "w": "underlying",
+          "start": 577.52,
+          "end": 578.08
+        },
+        {
+          "w": "program.",
+          "start": 578.08,
+          "end": 578.68
+        }
+      ]
+    },
+    {
+      "id": "S06-12",
+      "section": 6,
+      "written": "The failure occurred because no one re-engineered the system when the vendor upgraded it to a generative tool.",
+      "spoken": "The failure occurred because no one re-engineered the system when the vendor upgraded it to a generative tool.",
+      "file": "S06-12.wav",
+      "start": 580.075,
+      "end": 587.2,
+      "seconds": 7.125,
+      "heard": "The failure occurred because no one re-engineered the system when the vendor upgraded it to a generative tool.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 580.075,
+          "end": 580.475
+        },
+        {
+          "w": "failure",
+          "start": 580.475,
+          "end": 580.855
+        },
+        {
+          "w": "occurred",
+          "start": 580.855,
+          "end": 581.255
+        },
+        {
+          "w": "because",
+          "start": 581.255,
+          "end": 581.655
+        },
+        {
+          "w": "no",
+          "start": 581.655,
+          "end": 581.875
+        },
+        {
+          "w": "one",
+          "start": 581.875,
+          "end": 582.055
+        },
+        {
+          "w": "re",
+          "start": 582.055,
+          "end": 582.275
+        },
+        {
+          "w": "-engineered",
+          "start": 582.275,
+          "end": 582.695
+        },
+        {
+          "w": "the",
+          "start": 582.695,
+          "end": 582.855
+        },
+        {
+          "w": "system",
+          "start": 582.855,
+          "end": 583.235
+        },
+        {
+          "w": "when",
+          "start": 583.235,
+          "end": 583.715
+        },
+        {
+          "w": "the",
+          "start": 583.715,
+          "end": 583.815
+        },
+        {
+          "w": "vendor",
+          "start": 583.815,
+          "end": 584.075
+        },
+        {
+          "w": "upgraded",
+          "start": 584.075,
+          "end": 584.655
+        },
+        {
+          "w": "it",
+          "start": 584.655,
+          "end": 584.975
+        },
+        {
+          "w": "to",
+          "start": 584.975,
+          "end": 585.175
+        },
+        {
+          "w": "a",
+          "start": 585.175,
+          "end": 585.275
+        },
+        {
+          "w": "generative",
+          "start": 585.275,
+          "end": 585.815
+        },
+        {
+          "w": "tool.",
+          "start": 585.815,
+          "end": 586.115
+        }
+      ]
+    },
+    {
+      "id": "S06-13",
+      "section": 6,
+      "written": "This was a harm reduction failure where an organisation designed to reduce harm deployed a system that reintroduced that harm while retiring a human helpline.",
+      "spoken": "This was a harm reduction failure where an organisation designed to reduce harm deployed a system that reintroduced that harm while retiring a human helpline.",
+      "file": "S06-13.wav",
+      "start": 587.55,
+      "end": 598.0,
+      "seconds": 10.45,
+      "heard": "This was a harm reduction failure where an organization designed to reduce harm deployed a system that reintroduced that harm while retiring a human helpline.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 587.55,
+          "end": 587.99
+        },
+        {
+          "w": "was",
+          "start": 587.99,
+          "end": 588.13
+        },
+        {
+          "w": "a",
+          "start": 588.13,
+          "end": 588.29
+        },
+        {
+          "w": "harm",
+          "start": 588.29,
+          "end": 588.53
+        },
+        {
+          "w": "reduction",
+          "start": 588.53,
+          "end": 589.01
+        },
+        {
+          "w": "failure",
+          "start": 589.01,
+          "end": 589.55
+        },
+        {
+          "w": "where",
+          "start": 589.55,
+          "end": 589.97
+        },
+        {
+          "w": "an",
+          "start": 589.97,
+          "end": 590.09
+        },
+        {
+          "w": "organization",
+          "start": 590.09,
+          "end": 590.61
+        },
+        {
+          "w": "designed",
+          "start": 590.61,
+          "end": 591.19
+        },
+        {
+          "w": "to",
+          "start": 591.19,
+          "end": 591.43
+        },
+        {
+          "w": "reduce",
+          "start": 591.43,
+          "end": 591.69
+        },
+        {
+          "w": "harm",
+          "start": 591.69,
+          "end": 592.17
+        },
+        {
+          "w": "deployed",
+          "start": 592.17,
+          "end": 592.87
+        },
+        {
+          "w": "a",
+          "start": 592.87,
+          "end": 593.09
+        },
+        {
+          "w": "system",
+          "start": 593.09,
+          "end": 593.47
+        },
+        {
+          "w": "that",
+          "start": 593.47,
+          "end": 593.85
+        },
+        {
+          "w": "reintroduced",
+          "start": 593.85,
+          "end": 594.57
+        },
+        {
+          "w": "that",
+          "start": 594.57,
+          "end": 594.73
+        },
+        {
+          "w": "harm",
+          "start": 594.73,
+          "end": 595.09
+        },
+        {
+          "w": "while",
+          "start": 595.09,
+          "end": 595.53
+        },
+        {
+          "w": "retiring",
+          "start": 595.53,
+          "end": 596.01
+        },
+        {
+          "w": "a",
+          "start": 596.01,
+          "end": 596.27
+        },
+        {
+          "w": "human",
+          "start": 596.27,
+          "end": 596.49
+        },
+        {
+          "w": "helpline.",
+          "start": 596.49,
+          "end": 597.07
+        }
+      ]
+    },
+    {
+      "id": "S07-01",
+      "section": 7,
+      "written": "The 2021 fine issued by the Dutch Data Protection Authority was not just a penalty for a data error.",
+      "spoken": "The 2021 fine issued by the Dutch Data Protection Authority was not just a penalty for a data error.",
+      "file": "S07-01.wav",
+      "start": 600.5,
+      "end": 608.5,
+      "seconds": 8.0,
+      "heard": "The 2021 fine issued by the Dutch Data Protection Authority was not just a penalty for a data error.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 600.5,
+          "end": 600.9
+        },
+        {
+          "w": "2021",
+          "start": 600.9,
+          "end": 601.54
+        },
+        {
+          "w": "fine",
+          "start": 601.54,
+          "end": 602.32
+        },
+        {
+          "w": "issued",
+          "start": 602.32,
+          "end": 602.86
+        },
+        {
+          "w": "by",
+          "start": 602.86,
+          "end": 603.14
+        },
+        {
+          "w": "the",
+          "start": 603.14,
+          "end": 603.3
+        },
+        {
+          "w": "Dutch",
+          "start": 603.3,
+          "end": 603.52
+        },
+        {
+          "w": "Data",
+          "start": 603.52,
+          "end": 603.84
+        },
+        {
+          "w": "Protection",
+          "start": 603.84,
+          "end": 604.34
+        },
+        {
+          "w": "Authority",
+          "start": 604.34,
+          "end": 605.0
+        },
+        {
+          "w": "was",
+          "start": 605.0,
+          "end": 605.6
+        },
+        {
+          "w": "not",
+          "start": 605.6,
+          "end": 605.8
+        },
+        {
+          "w": "just",
+          "start": 605.8,
+          "end": 606.0
+        },
+        {
+          "w": "a",
+          "start": 606.0,
+          "end": 606.16
+        },
+        {
+          "w": "penalty",
+          "start": 606.16,
+          "end": 606.44
+        },
+        {
+          "w": "for",
+          "start": 606.44,
+          "end": 606.82
+        },
+        {
+          "w": "a",
+          "start": 606.82,
+          "end": 606.94
+        },
+        {
+          "w": "data",
+          "start": 606.94,
+          "end": 607.14
+        },
+        {
+          "w": "error.",
+          "start": 607.14,
+          "end": 607.48
+        }
+      ]
+    },
+    {
+      "id": "S07-02",
+      "section": 7,
+      "written": "It was the financial manifestation of a system that had failed to account for the cost of the harm it caused.",
+      "spoken": "It was the financial manifestation of a system that had failed to account for the cost of the harm it caused.",
+      "file": "S07-02.wav",
+      "start": 608.85,
+      "end": 615.7,
+      "seconds": 6.85,
+      "heard": "It was the financial manifestation of a system that had failed to account for the cost of the harm it caused.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "It",
+          "start": 608.85,
+          "end": 609.27
+        },
+        {
+          "w": "was",
+          "start": 609.27,
+          "end": 609.39
+        },
+        {
+          "w": "the",
+          "start": 609.39,
+          "end": 609.57
+        },
+        {
+          "w": "financial",
+          "start": 609.57,
+          "end": 610.03
+        },
+        {
+          "w": "manifestation",
+          "start": 610.03,
+          "end": 610.73
+        },
+        {
+          "w": "of",
+          "start": 610.73,
+          "end": 611.15
+        },
+        {
+          "w": "a",
+          "start": 611.15,
+          "end": 611.31
+        },
+        {
+          "w": "system",
+          "start": 611.31,
+          "end": 611.69
+        },
+        {
+          "w": "that",
+          "start": 611.69,
+          "end": 612.17
+        },
+        {
+          "w": "had",
+          "start": 612.17,
+          "end": 612.29
+        },
+        {
+          "w": "failed",
+          "start": 612.29,
+          "end": 612.55
+        },
+        {
+          "w": "to",
+          "start": 612.55,
+          "end": 612.77
+        },
+        {
+          "w": "account",
+          "start": 612.77,
+          "end": 613.09
+        },
+        {
+          "w": "for",
+          "start": 613.09,
+          "end": 613.35
+        },
+        {
+          "w": "the",
+          "start": 613.35,
+          "end": 613.45
+        },
+        {
+          "w": "cost",
+          "start": 613.45,
+          "end": 613.65
+        },
+        {
+          "w": "of",
+          "start": 613.65,
+          "end": 613.89
+        },
+        {
+          "w": "the",
+          "start": 613.89,
+          "end": 613.97
+        },
+        {
+          "w": "harm",
+          "start": 613.97,
+          "end": 614.17
+        },
+        {
+          "w": "it",
+          "start": 614.17,
+          "end": 614.31
+        },
+        {
+          "w": "caused.",
+          "start": 614.31,
+          "end": 614.69
+        }
+      ]
+    },
+    {
+      "id": "S07-03",
+      "section": 7,
+      "written": "Whether the consequence is a 21 percent drop in bank stock or the resignation of a Prime Minister, the bill eventually arrives.",
+      "spoken": "Whether the consequence is a 21 percent drop in bank stock or the resignation of a Prime Minister, the bill eventually arrives.",
+      "file": "S07-03.wav",
+      "start": 616.05,
+      "end": 624.5,
+      "seconds": 8.45,
+      "heard": "Whether the consequence is a 21% drop in bank stock or the resignation of a prime minister, the bill eventually arrives.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Whether",
+          "start": 616.05,
+          "end": 616.53
+        },
+        {
+          "w": "the",
+          "start": 616.53,
+          "end": 616.73
+        },
+        {
+          "w": "consequence",
+          "start": 616.73,
+          "end": 617.23
+        },
+        {
+          "w": "is",
+          "start": 617.23,
+          "end": 617.49
+        },
+        {
+          "w": "a",
+          "start": 617.49,
+          "end": 617.61
+        },
+        {
+          "w": "21",
+          "start": 617.61,
+          "end": 618.03
+        },
+        {
+          "w": "%",
+          "start": 618.03,
+          "end": 618.37
+        },
+        {
+          "w": "drop",
+          "start": 618.37,
+          "end": 618.71
+        },
+        {
+          "w": "in",
+          "start": 618.71,
+          "end": 618.97
+        },
+        {
+          "w": "bank",
+          "start": 618.97,
+          "end": 619.19
+        },
+        {
+          "w": "stock",
+          "start": 619.19,
+          "end": 619.55
+        },
+        {
+          "w": "or",
+          "start": 619.55,
+          "end": 619.99
+        },
+        {
+          "w": "the",
+          "start": 619.99,
+          "end": 620.09
+        },
+        {
+          "w": "resignation",
+          "start": 620.09,
+          "end": 620.53
+        },
+        {
+          "w": "of",
+          "start": 620.53,
+          "end": 620.89
+        },
+        {
+          "w": "a",
+          "start": 620.89,
+          "end": 621.01
+        },
+        {
+          "w": "prime",
+          "start": 621.01,
+          "end": 621.19
+        },
+        {
+          "w": "minister,",
+          "start": 621.19,
+          "end": 621.65
+        },
+        {
+          "w": "the",
+          "start": 622.17,
+          "end": 622.25
+        },
+        {
+          "w": "bill",
+          "start": 622.25,
+          "end": 622.43
+        },
+        {
+          "w": "eventually",
+          "start": 622.43,
+          "end": 622.93
+        },
+        {
+          "w": "arrives.",
+          "start": 622.93,
+          "end": 623.45
+        }
+      ]
+    },
+    {
+      "id": "S07-04",
+      "section": 7,
+      "written": "Skipping the architecture that makes harm structurally difficult to cause does not make the cost disappear.",
+      "spoken": "Skipping the architecture that makes harm structurally difficult to cause does not make the cost disappear.",
+      "file": "S07-04.wav",
+      "start": 624.85,
+      "end": 631.475,
+      "seconds": 6.625,
+      "heard": "Skipping the architecture that makes harm structurally difficult to cause does not make the cost disappear.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Skipping",
+          "start": 624.85,
+          "end": 625.51
+        },
+        {
+          "w": "the",
+          "start": 625.51,
+          "end": 625.69
+        },
+        {
+          "w": "architecture",
+          "start": 625.69,
+          "end": 626.15
+        },
+        {
+          "w": "that",
+          "start": 626.15,
+          "end": 626.57
+        },
+        {
+          "w": "makes",
+          "start": 626.57,
+          "end": 626.77
+        },
+        {
+          "w": "harm",
+          "start": 626.77,
+          "end": 627.05
+        },
+        {
+          "w": "structurally",
+          "start": 627.05,
+          "end": 627.69
+        },
+        {
+          "w": "difficult",
+          "start": 627.69,
+          "end": 628.03
+        },
+        {
+          "w": "to",
+          "start": 628.03,
+          "end": 628.25
+        },
+        {
+          "w": "cause",
+          "start": 628.25,
+          "end": 628.63
+        },
+        {
+          "w": "does",
+          "start": 628.63,
+          "end": 629.07
+        },
+        {
+          "w": "not",
+          "start": 629.07,
+          "end": 629.27
+        },
+        {
+          "w": "make",
+          "start": 629.27,
+          "end": 629.49
+        },
+        {
+          "w": "the",
+          "start": 629.49,
+          "end": 629.65
+        },
+        {
+          "w": "cost",
+          "start": 629.65,
+          "end": 629.89
+        },
+        {
+          "w": "disappear.",
+          "start": 629.89,
+          "end": 630.41
+        }
+      ]
+    },
+    {
+      "id": "S07-05",
+      "section": 7,
+      "written": "Harm reduction is a load-bearing economic input that the business case for automation assumes but rarely itemises.",
+      "spoken": "Harm reduction is a load-bearing economic input that the business case for automation assumes but rarely itemises.",
+      "file": "S07-05.wav",
+      "start": 631.825,
+      "end": 640.0,
+      "seconds": 8.175,
+      "heard": "Harm reduction is a load-bearing economic input that the business case for automation assumes but rarely itemizes.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "Harm",
+          "start": 631.825,
+          "end": 632.385
+        },
+        {
+          "w": "reduction",
+          "start": 632.385,
+          "end": 632.745
+        },
+        {
+          "w": "is",
+          "start": 632.745,
+          "end": 633.205
+        },
+        {
+          "w": "a",
+          "start": 633.205,
+          "end": 633.385
+        },
+        {
+          "w": "load",
+          "start": 633.385,
+          "end": 633.625
+        },
+        {
+          "w": "-bearing",
+          "start": 633.625,
+          "end": 633.925
+        },
+        {
+          "w": "economic",
+          "start": 633.925,
+          "end": 634.445
+        },
+        {
+          "w": "input",
+          "start": 634.445,
+          "end": 635.025
+        },
+        {
+          "w": "that",
+          "start": 635.025,
+          "end": 635.545
+        },
+        {
+          "w": "the",
+          "start": 635.545,
+          "end": 635.645
+        },
+        {
+          "w": "business",
+          "start": 635.645,
+          "end": 635.925
+        },
+        {
+          "w": "case",
+          "start": 635.925,
+          "end": 636.205
+        },
+        {
+          "w": "for",
+          "start": 636.205,
+          "end": 636.445
+        },
+        {
+          "w": "automation",
+          "start": 636.445,
+          "end": 636.905
+        },
+        {
+          "w": "assumes",
+          "start": 636.905,
+          "end": 637.385
+        },
+        {
+          "w": "but",
+          "start": 637.385,
+          "end": 637.945
+        },
+        {
+          "w": "rarely",
+          "start": 637.945,
+          "end": 638.245
+        },
+        {
+          "w": "itemizes.",
+          "start": 638.245,
+          "end": 638.865
+        }
+      ]
+    },
+    {
+      "id": "S07-06",
+      "section": 7,
+      "written": "This is the third piece in the Architecture as Strategy series.",
+      "spoken": "This is the third piece in the Architecture as Strategy series.",
+      "file": "S07-06.wav",
+      "start": 640.35,
+      "end": 645.225,
+      "seconds": 4.875,
+      "heard": "This is the third piece in the architecture as strategy series.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "This",
+          "start": 640.35,
+          "end": 640.85
+        },
+        {
+          "w": "is",
+          "start": 640.85,
+          "end": 641.05
+        },
+        {
+          "w": "the",
+          "start": 641.05,
+          "end": 641.23
+        },
+        {
+          "w": "third",
+          "start": 641.23,
+          "end": 641.49
+        },
+        {
+          "w": "piece",
+          "start": 641.49,
+          "end": 641.77
+        },
+        {
+          "w": "in",
+          "start": 641.77,
+          "end": 641.97
+        },
+        {
+          "w": "the",
+          "start": 641.97,
+          "end": 642.07
+        },
+        {
+          "w": "architecture",
+          "start": 642.07,
+          "end": 642.55
+        },
+        {
+          "w": "as",
+          "start": 642.55,
+          "end": 643.11
+        },
+        {
+          "w": "strategy",
+          "start": 643.11,
+          "end": 643.51
+        },
+        {
+          "w": "series.",
+          "start": 643.51,
+          "end": 644.05
+        }
+      ]
+    },
+    {
+      "id": "S07-07",
+      "section": 7,
+      "written": "The Architect must ask: is the system designed to make harm structurally hard to cause?",
+      "spoken": "The Architect must ask: is the system designed to make harm structurally hard to cause?",
+      "file": "S07-07.wav",
+      "start": 645.575,
+      "end": 651.7,
+      "seconds": 6.125,
+      "heard": "The architect must ask, is the system designed to make harm structurally hard to cause?",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 645.575,
+          "end": 645.995
+        },
+        {
+          "w": "architect",
+          "start": 645.995,
+          "end": 646.415
+        },
+        {
+          "w": "must",
+          "start": 646.415,
+          "end": 646.775
+        },
+        {
+          "w": "ask,",
+          "start": 646.775,
+          "end": 647.155
+        },
+        {
+          "w": "is",
+          "start": 647.715,
+          "end": 647.755
+        },
+        {
+          "w": "the",
+          "start": 647.755,
+          "end": 647.895
+        },
+        {
+          "w": "system",
+          "start": 647.895,
+          "end": 648.175
+        },
+        {
+          "w": "designed",
+          "start": 648.175,
+          "end": 648.535
+        },
+        {
+          "w": "to",
+          "start": 648.535,
+          "end": 648.755
+        },
+        {
+          "w": "make",
+          "start": 648.755,
+          "end": 648.915
+        },
+        {
+          "w": "harm",
+          "start": 648.915,
+          "end": 649.215
+        },
+        {
+          "w": "structurally",
+          "start": 649.215,
+          "end": 649.835
+        },
+        {
+          "w": "hard",
+          "start": 649.835,
+          "end": 650.075
+        },
+        {
+          "w": "to",
+          "start": 650.075,
+          "end": 650.295
+        },
+        {
+          "w": "cause?",
+          "start": 650.295,
+          "end": 650.615
+        }
+      ]
+    },
+    {
+      "id": "S07-08",
+      "section": 7,
+      "written": "The Engineer must ask: are the safety constraints part of the deployment logic?",
+      "spoken": "The Engineer must ask: are the safety constraints part of the deployment logic?",
+      "file": "S07-08.wav",
+      "start": 652.05,
+      "end": 657.7,
+      "seconds": 5.65,
+      "heard": "The engineer must ask, are the safety constraints part of the deployment logic?",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 652.05,
+          "end": 652.47
+        },
+        {
+          "w": "engineer",
+          "start": 652.47,
+          "end": 652.95
+        },
+        {
+          "w": "must",
+          "start": 652.95,
+          "end": 653.29
+        },
+        {
+          "w": "ask,",
+          "start": 653.29,
+          "end": 653.73
+        },
+        {
+          "w": "are",
+          "start": 654.21,
+          "end": 654.25
+        },
+        {
+          "w": "the",
+          "start": 654.25,
+          "end": 654.37
+        },
+        {
+          "w": "safety",
+          "start": 654.37,
+          "end": 654.71
+        },
+        {
+          "w": "constraints",
+          "start": 654.71,
+          "end": 655.25
+        },
+        {
+          "w": "part",
+          "start": 655.25,
+          "end": 655.59
+        },
+        {
+          "w": "of",
+          "start": 655.59,
+          "end": 655.73
+        },
+        {
+          "w": "the",
+          "start": 655.73,
+          "end": 655.83
+        },
+        {
+          "w": "deployment",
+          "start": 655.83,
+          "end": 656.17
+        },
+        {
+          "w": "logic?",
+          "start": 656.17,
+          "end": 656.61
+        }
+      ]
+    },
+    {
+      "id": "S07-09",
+      "section": 7,
+      "written": "The Principal must ask if the business has priced the risk of the system's agency?",
+      "spoken": "The Principal must ask if the business has priced the risk of the system's agency?",
+      "file": "S07-09.wav",
+      "start": 658.05,
+      "end": 663.675,
+      "seconds": 5.625,
+      "heard": "The principal must ask if the business has priced the risk of the system's agency.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 658.05,
+          "end": 658.45
+        },
+        {
+          "w": "principal",
+          "start": 658.45,
+          "end": 658.73
+        },
+        {
+          "w": "must",
+          "start": 658.73,
+          "end": 659.07
+        },
+        {
+          "w": "ask",
+          "start": 659.07,
+          "end": 659.49
+        },
+        {
+          "w": "if",
+          "start": 659.49,
+          "end": 659.89
+        },
+        {
+          "w": "the",
+          "start": 659.89,
+          "end": 659.99
+        },
+        {
+          "w": "business",
+          "start": 659.99,
+          "end": 660.29
+        },
+        {
+          "w": "has",
+          "start": 660.29,
+          "end": 660.53
+        },
+        {
+          "w": "priced",
+          "start": 660.53,
+          "end": 660.79
+        },
+        {
+          "w": "the",
+          "start": 660.79,
+          "end": 661.05
+        },
+        {
+          "w": "risk",
+          "start": 661.05,
+          "end": 661.27
+        },
+        {
+          "w": "of",
+          "start": 661.27,
+          "end": 661.61
+        },
+        {
+          "w": "the",
+          "start": 661.61,
+          "end": 661.71
+        },
+        {
+          "w": "system's",
+          "start": 661.71,
+          "end": 662.09
+        },
+        {
+          "w": "agency.",
+          "start": 662.09,
+          "end": 662.59
+        }
+      ]
+    },
+    {
+      "id": "S07-10",
+      "section": 7,
+      "written": "The investigation continues in the next episode. [NEXT EPISODE]",
+      "spoken": "The investigation continues in the next episode.",
+      "file": "S07-10.wav",
+      "start": 664.025,
+      "end": 668.15,
+      "seconds": 4.125,
+      "heard": "The investigation continues in the next episode.",
+      "match": 1.0,
+      "words": [
+        {
+          "w": "The",
+          "start": 664.025,
+          "end": 664.465
+        },
+        {
+          "w": "investigation",
+          "start": 664.465,
+          "end": 665.065
+        },
+        {
+          "w": "continues",
+          "start": 665.065,
+          "end": 665.805
+        },
+        {
+          "w": "in",
+          "start": 665.805,
+          "end": 666.145
+        },
+        {
+          "w": "the",
+          "start": 666.145,
+          "end": 666.245
+        },
+        {
+          "w": "next",
+          "start": 666.245,
+          "end": 666.505
+        },
+        {
+          "w": "episode.",
+          "start": 666.505,
+          "end": 667.065
+        }
+      ]
+    }
+  ],
+  "flags": [
+    "S04-04: heard differently (82% match): \"on liberty\" heard as \"onliberty\"",
+    "S05-11: heard differently (82% match): \"pigou's\" heard as \"pigu's\"; \"coase's\" heard as \"cosis\"",
+    "S05-12: heard differently (83% match): \"w kip viscusi\" heard as \"wkip viscousi\"",
+    "Stand-in voice (bm_fable): this narration is for timing and review, not for publishing."
+  ]
+}
