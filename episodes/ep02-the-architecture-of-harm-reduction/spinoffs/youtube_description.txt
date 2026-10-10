@@ -1,0 +1,39 @@
+This video establishes why preventing harm in autonomous systems is a structural design problem rather than a policy issue. It examines how architectural decisions dictate the economic and social costs of AI failure.
+
+The full essay: [SUBSTACK URL]
+
+CHAPTERS (provisional; final times come from the finished video)
+0:00 The cost of failure
+0:45 The automation trap
+2:11 A hierarchy of controls
+5:03 The boundary of harm
+6:47 Pricing the externality
+8:16 The chatbot failure
+9:53 Architecture as strategy
+
+SOURCES
+1. The Craft of AI (note 24) on the 2020 "Ongekend Onrecht" ("Unprecedented Injustice") report, which gives more than 1,600 cases of children removed by youth-protection services; Museum of Failure, "Dutch Benefits Scandal," which gives at least 3,532 children placed in foster care. museumoffailure.com https://museumoffailure.com/exhibition/toeslagenaffaire-dutch-benefits-scandal
+2. Museum of Failure, "Dutch Benefits Scandal," on families who lost homes and jobs and on reported suicides. museumoffailure.com https://museumoffailure.com/exhibition/toeslagenaffaire-dutch-benefits-scandal
+3. Clifford Chance, "Dutch government fraud scandal leads to record-breaking GDPR fine" (2022): the Dutch DPA fined the tax authority €2.75 million in 2021 over the self-learning risk-profiling algorithm and €3.7 million in 2022 over the separate FSV fraud-blacklist database. cliffordchance.com https://cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2022/04/dutch-government-fraud-scandal-leads-to-record-breaking-gdpr-fin.html
+4. Yahoo News/PA Media, "Dutch government resigns over childcare scandal" (Jan 2021). news.yahoo.com https://news.yahoo.com/dutch-government-resigns-over-childcare-161953709.html
+5. AI Tax Administration, "The toeslagenaffaire (Dutch Childcare Allowance Scandal)," citing an estimated 35,000 affected parents and the subsequent €500M compensation package. taxadmin.ai https://taxadmin.ai/taxadminai-toeslagenaffaire/
+6. CDC/NIOSH, "Hierarchy of Controls", five levels: elimination, substitution, engineering controls, administrative controls, personal protective equipment, ranked from most to least effective. cdc.gov https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html
+7. Mill, J.S. (1859). On Liberty, Ch. 1. Full text: Online Library of Liberty / Social Sci LibreTexts. socialsci.libretexts.org https://socialsci.libretexts.org/Courses/Western_Washington_University/Introduction_to_Political_Theory_I/01:_Readings/1.11:_John_Stuart_Mill__Excerpts_from_On_Liberty_1859
+8. Mill, J.S. (1859), On Liberty, Ch. 1, as cited in Online Library of Liberty, "J.S. Mill's great principle was that 'over himself, over his own body and mind, the individual is sovereign.'" oll.libertyfund.org https://oll.libertyfund.org/quotes/j-s-mill-s-great-principle-was-that-over-himself-over-his-own-body-and-mind-the-individual-is-sovereign-1859
+9. Pigou, A.C. (1920). The Economics of Welfare. Macmillan, as discussed in IMF Finance & Development, "Back to Basics: What Are Externalities?" imf.org https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities
+10. IMF Finance & Development, "Back to Basics: What Are Externalities?", same article as note 15, on Pigou's smoke example and the divergence of private and social cost. imf.org https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities
+11. Cato Institute, "The Threat of Externalities", on the Pigouvian tax as a corrective mechanism for negative externalities. cato.org https://www.cato.org/regulation/fall-2021/threat-externalities
+12. Coase, R. (1960). "The Problem of Social Cost." Journal of Law and Economics, 3, 1–44, as discussed in "Rethinking Externalities: From Pigou to Coase and Beyond." ailaw.llc https://www.ailaw.llc/post/rethinking-externalities-from-pigou-to-coase-and-beyond
+13. Kniesner, T.J. & Viscusi, W.K. (2019). "The Value of a Statistical Life." Oxford Research Encyclopedia of Economics and Finance, current U.S. VSL estimates around $10 million. oxfordre.com https://oxfordre.com/economics/economics/view/10.1093/acrefore/9780190625979.001.0001/acrefore-9780190625979-e-138
+14. Viscusi, W.K. (2018). Pricing Lives: Guideposts for a Safer Society. Princeton University Press, on the VSL's adoption into federal cost-benefit regulatory analysis following Executive Order 12291. press.princeton.edu https://press.princeton.edu/books/hardcover/9780691179216/pricing-lives
+15. Psychiatrist.com, "NEDA Suspends AI Chatbot for Giving Harmful Eating Disorder Advice" (2023), citing NPR reporting that NEDA's human helpline fielded nearly 70,000 calls in its final year. psychiatrist.com https://www.psychiatrist.com/news/neda-suspends-ai-chatbot-for-giving-harmful-eating-disorder-advice/
+16. CBS News, "Eating disorder helpline shuts down AI chatbot that gave bad advice" (2023), on the helpline closure following a staff unionization vote and NEDA's stated rationale of call volume and wait times. cbsnews.com https://cbsnews.com/news/eating-disorder-helpline-chatbot-disabled
+17. NPR, "Chatbot that offered bad advice for eating disorders taken down" (June 8, 2023), on Tessa's original design and its 2021 effectiveness study. npr.org https://www.npr.org/sections/health-shots/2023/06/08/1180838096/an-eating-disorders-chatbot-offered-dieting-advice-raising-fears-about-ai-in-hea
+18. NPR, "Chatbot that offered bad advice for eating disorders taken down" (June 8, 2023), note 32, quoting Cass founder Michiel Rauws on the 2022 "systems upgrade" and "enhanced question and answer feature." [no link]
+19. Fortune, "National Eating Disorder Association shuts down A.I. chatbot" (May 31, 2023), quoting Sharon Maxwell. fortune.com https://fortune.com/well/2023/05/31/neda-ai-chatbot-harmful-advice
+20. NPR, "Chatbot that offered bad advice for eating disorders taken down" (June 8, 2023), note 32, on October 2022 screenshots passed to NEDA by Monika Ostroff of the Multi-Service Eating Disorders Association. [no link]
+
+CREDITS
+[CREDITS: filled at publish-prep from assets.csv]
+
+[SPONSOR: placeholder, removed if there is no sponsor]

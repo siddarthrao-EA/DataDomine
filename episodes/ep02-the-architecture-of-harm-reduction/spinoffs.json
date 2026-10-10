@@ -1,0 +1,1183 @@
+{
+  "episode_id": "dd-ep02",
+  "run_id": "20261010-013452-datadomine",
+  "created": "2026-10-10T11:21:00",
+  "canonical_url": "[SUBSTACK URL]",
+  "ideas": [
+    {
+      "id": "I1",
+      "takeaway": "Safety is not a single binary claim but a stack of distinguishable controls ranked by the cost to bypass them.",
+      "facts": [],
+      "analysis": [
+        "A001",
+        "A002",
+        "A084",
+        "A085"
+      ],
+      "linkedin_fit": 4,
+      "x_fit": 5
+    },
+    {
+      "id": "I2",
+      "takeaway": "Elimination is the highest-leverage and cheapest control because it involves not building the capability that creates exposure.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A003",
+        "A004",
+        "A087",
+        "A088"
+      ],
+      "linkedin_fit": 5,
+      "x_fit": 4
+    },
+    {
+      "id": "I3",
+      "takeaway": "Treating redress as a primary strategy is adopting the most expensive control in the hierarchy of controls.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A013",
+        "A014",
+        "A101",
+        "A102"
+      ],
+      "linkedin_fit": 5,
+      "x_fit": 3
+    },
+    {
+      "id": "I4",
+      "takeaway": "Skipping harm-reduction architecture does not make costs disappear; it moves them downstream to a balance sheet that eventually presents the bill.",
+      "facts": [
+        "F028",
+        "F029"
+      ],
+      "analysis": [
+        "A025",
+        "A051",
+        "A058",
+        "A118",
+        "A119"
+      ],
+      "linkedin_fit": 5,
+      "x_fit": 2
+    },
+    {
+      "id": "I5",
+      "takeaway": "The absence of a structural point to stop harmful output converts automation into catastrophe.",
+      "facts": [
+        "F051"
+      ],
+      "analysis": [
+        "A022",
+        "A071",
+        "A115"
+      ],
+      "linkedin_fit": 5,
+      "x_fit": 4
+    },
+    {
+      "id": "I6",
+      "takeaway": "Every action an AI system with executive agency takes is other-regarding because it has no self-regarding sphere.",
+      "facts": [
+        "F011",
+        "F012"
+      ],
+      "analysis": [
+        "A039",
+        "A040",
+        "A064",
+        "A065"
+      ],
+      "linkedin_fit": 3,
+      "x_fit": 5
+    },
+    {
+      "id": "I7",
+      "takeaway": "Procurement should focus on whether a control is enforced in the execution path or just written down in a policy document.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A015",
+        "A016",
+        "A103",
+        "A104",
+        "A108"
+      ],
+      "linkedin_fit": 5,
+      "x_fit": 4
+    },
+    {
+      "id": "I8",
+      "takeaway": "A failure in harm reduction occurs when an organisation fails to re-engineer or re-substitute a system after a vendor updates it with new capabilities.",
+      "facts": [
+        "F070",
+        "F071"
+      ],
+      "analysis": [
+        "A075",
+        "A080",
+        "A094"
+      ],
+      "linkedin_fit": 4,
+      "x_fit": 5
+    }
+  ],
+  "picks": {
+    "linkedin": [
+      "I4",
+      "I2",
+      "I5",
+      "I3"
+    ],
+    "x": [
+      "I6",
+      "I8",
+      "I1",
+      "I2"
+    ]
+  },
+  "posts": [
+    {
+      "id": "linkedin-01",
+      "platform": "linkedin",
+      "kind": "idea",
+      "idea": "I4",
+      "facts": [
+        "F028",
+        "F029"
+      ],
+      "analysis": [
+        "A025",
+        "A051",
+        "A058",
+        "A118",
+        "A119"
+      ],
+      "text": "Skipping harm-reduction architecture does not make costs disappear; it moves them downstream to a balance sheet that eventually presents the bill.\n\nWhen you bypass the architecture required to make harm structurally hard to cause, the expense does not vanish. Instead, the cost moves downstream, unpriced and unowned. \n\nThis follows the economic principle of a negative externality, where an activity imposes a cost on a third party that is not reflected in the producer's price. Because these costs do not appear on your immediate balance sheet, they can grow while they remain unpriced.\n\nBy combining these economic principles, it becomes clear that unarchitected harm is simply displaced onto downstream parties. This displacement continues until the cost is forced back onto the builder's balance sheet. \n\nYou must decide whether to invest in architectural safeguards now or pay the accumulated bill later.\n\nThe full essay: [SUBSTACK URL]",
+      "first_reply": null,
+      "words": 139,
+      "chars": 910
+    },
+    {
+      "id": "linkedin-02",
+      "platform": "linkedin",
+      "kind": "idea",
+      "idea": "I2",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A003",
+        "A004",
+        "A087",
+        "A088"
+      ],
+      "text": "Elimination is the most effective and cost-efficient way to control risk.\n\nRisk management often focuses on engineering complex safeguards or implementing governance frameworks to manage existing exposures. However, the hierarchy of control begins with elimination. This approach removes the risk entirely by choosing not to build the specific capability that creates the exposure in the first place.\n\nBy opting not to develop a high-risk feature or integrate a volatile data stream, you avoid the long-term costs of monitoring, securing, and redressing failures. It is a decision made at the architectural level rather than a reactive measure taken after a system is in production.\n\nWhen evaluating new system requirements, you must decide if the potential business value outweighs the permanent cost of managing the resulting risk. You can choose to engineer a solution, or you can choose to eliminate the exposure by deciding not to build it.\n\nThe full essay: [SUBSTACK URL]",
+      "first_reply": null,
+      "words": 146,
+      "chars": 945
+    },
+    {
+      "id": "linkedin-03",
+      "platform": "linkedin",
+      "kind": "idea",
+      "idea": "I5",
+      "facts": [
+        "F051"
+      ],
+      "analysis": [
+        "A022",
+        "A071",
+        "A115"
+      ],
+      "text": "The absence of a structural point to stop harmful output converts automation into catastrophe.\n\nWhen a system lacks proportionality or case-by-case discretion, it cannot account for nuance. Without a structural point for human caseworker judgement before harm is inflicted, the system operates without a safety valve. This absence of a human judgement point turns an ability failure into an architectural one.\n\nAn automation decision remains defensible only if there is a mechanism to intercept errors. If the system's harmful output is required to stop before reaching the person, the risk is managed. Without that intervention point, the architecture itself becomes the source of the failure.\n\nYou must decide whether your current system architecture includes a mandatory pause for human oversight, or if you are deploying automation that lacks the capacity to stop itself.\n\nThe full essay: [SUBSTACK URL]",
+      "first_reply": null,
+      "words": 133,
+      "chars": 875
+    },
+    {
+      "id": "linkedin-04",
+      "platform": "linkedin",
+      "kind": "idea",
+      "idea": "I3",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A013",
+        "A014",
+        "A101",
+        "A102"
+      ],
+      "text": "Treating redress as a primary strategy means you are adopting the most expensive control in the hierarchy of controls.\n\nThe hierarchy of controls consists of Eliminate, Substitute, Engineer, Govern, and Redress. Redress is the final line of defence, involving compensation and correction after a failure has occurred. \n\nWhen you rely on redress as a main defence, you are choosing the most costly way to manage risk. It is a reactive measure that addresses the consequences of an error rather than the cause. \n\nRedress should not be used as a primary harm-reduction strategy. Using it as a substitute for engineering or governing your systems increases your long-term liability and operational costs. \n\nYou must decide whether to invest in preventing failures through better architecture or to accept the high cost of compensating for them after they happen.\n\nThe full essay: [SUBSTACK URL]",
+      "first_reply": null,
+      "words": 135,
+      "chars": 858
+    },
+    {
+      "id": "linkedin-video",
+      "platform": "linkedin",
+      "kind": "video",
+      "idea": null,
+      "facts": [
+        "F056"
+      ],
+      "analysis": [
+        "A117",
+        "A118",
+        "A119",
+        "A125",
+        "A116",
+        "A121"
+      ],
+      "text": "This video establishes that preventing harm in autonomous systems is a structural design problem rather than a policy issue.\n\nWhen the Dutch Data Protection Authority fined the tax authority €2.75 million in 2021, it was the financial manifestation of a system that failed to account for the cost of the harm it caused. \n\nFor those signing off on production systems, harm reduction is a load-bearing economic input. Skipping the architecture that makes harm structurally difficult to cause does not make the cost disappear. Instead, the cost moves downstream to a balance sheet that eventually presents the bill. \n\nIntegrating harm reduction into the structural architecture of AI systems is a necessary economic and design requirement, not an optional ethical consideration.\n\nThe full video: [VIDEO URL]",
+      "first_reply": null,
+      "words": 119,
+      "chars": 775
+    },
+    {
+      "id": "x-01",
+      "platform": "x",
+      "kind": "idea",
+      "idea": "I6",
+      "facts": [],
+      "analysis": [
+        "A039",
+        "A040",
+        "A064",
+        "A065"
+      ],
+      "text": "An AI system with executive agency has no self-regarding sphere. Because every action it takes is other-regarding, every action falls within the zone where Mill's principle requires interference or a check.",
+      "first_reply": "The full essay: [SUBSTACK URL]",
+      "words": 31,
+      "chars": 206
+    },
+    {
+      "id": "x-02",
+      "platform": "x",
+      "kind": "idea",
+      "idea": "I8",
+      "facts": [
+        "F071"
+      ],
+      "analysis": [
+        "A075",
+        "A080",
+        "A094"
+      ],
+      "text": "Harm reduction fails when an organisation does not re-engineer or re-substitute a system after a vendor adds new capabilities. In the Tessa case, generative capability was layered onto a system validated in its earlier, non-generative form.",
+      "first_reply": "The full essay: [SUBSTACK URL]",
+      "words": 36,
+      "chars": 240
+    },
+    {
+      "id": "x-03",
+      "platform": "x",
+      "kind": "idea",
+      "idea": "I1",
+      "facts": [],
+      "analysis": [
+        "A084",
+        "A085"
+      ],
+      "text": "Safety is not a single binary claim. It is a stack of distinguishable controls, ranked by the cost required to bypass them.",
+      "first_reply": "The full essay: [SUBSTACK URL]",
+      "words": 22,
+      "chars": 123
+    },
+    {
+      "id": "x-04",
+      "platform": "x",
+      "kind": "idea",
+      "idea": "I2",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A003",
+        "A004",
+        "A087",
+        "A088"
+      ],
+      "text": "Elimination is the highest-leverage and cheapest control. It works by not building the capability that creates exposure in the first place. In the hierarchy of control, it sits above substitute, engineer, govern, and redress.",
+      "first_reply": "The full essay: [SUBSTACK URL]",
+      "words": 34,
+      "chars": 225
+    },
+    {
+      "id": "x-video",
+      "platform": "x",
+      "kind": "video",
+      "idea": null,
+      "facts": [],
+      "analysis": [
+        "A116",
+        "A117",
+        "A118",
+        "A124",
+        "A125"
+      ],
+      "text": "Preventing harm in autonomous systems is a structural design problem, not just a policy issue. Integrating harm reduction into architecture is a necessary economic requirement. Skipping this design does not make the cost disappear.",
+      "first_reply": "The full video: [VIDEO URL]",
+      "words": 34,
+      "chars": 231
+    }
+  ],
+  "untouched_parts": [],
+  "blog": {
+    "plan": {
+      "argument": "Integrating harm reduction into the structural architecture of AI systems is a necessary economic and design requirement rather than an optional ethical consideration.",
+      "title": "The cost of unarchitected harm. Why safety is a structural requirement.",
+      "deck": "Automation is not the mistake in failed AI deployments. The mistake is the absence of a structural point where harmful output is stopped before it reaches the user.",
+      "sections": [
+        {
+          "heading": "The gap between principle and mechanism",
+          "purpose": "Establish that AI actions are inherently 'other-regarding' and require structural interference.",
+          "paragraphs": 2,
+          "facts": [
+            "F010",
+            "F011",
+            "F012"
+          ],
+          "analysis": [
+            "A036",
+            "A039",
+            "A040",
+            "A041"
+          ],
+          "words": 130
+        },
+        {
+          "heading": "The hierarchy of controls",
+          "purpose": "Introduce the NIOSH framework as the architectural template for AI safety.",
+          "paragraphs": 3,
+          "facts": [
+            "F001",
+            "F002",
+            "F003",
+            "F026"
+          ],
+          "analysis": [
+            "A002",
+            "A003",
+            "A008",
+            "A010"
+          ],
+          "words": 195
+        },
+        {
+          "heading": "When automation becomes catastrophe",
+          "purpose": "Use the Dutch childcare scandal to show the cost of skipping the elimination and engineering layers.",
+          "paragraphs": 4,
+          "facts": [
+            "F046",
+            "F047",
+            "F048",
+            "F050",
+            "F051",
+            "F052"
+          ],
+          "analysis": [
+            "A005",
+            "A022",
+            "A071",
+            "A073"
+          ],
+          "words": 260
+        },
+        {
+          "heading": "The economics of displaced risk",
+          "purpose": "Explain why skipping architectural safety moves costs downstream to an eventual bill.",
+          "paragraphs": 3,
+          "facts": [
+            "F028",
+            "F029",
+            "F036"
+          ],
+          "analysis": [
+            "A051",
+            "A058",
+            "A117",
+            "A118"
+          ],
+          "words": 195
+        }
+      ],
+      "stats": [
+        {
+          "number": "€20,000",
+          "label": "average repayment demanded from wrongly accused families",
+          "fact": "F053"
+        },
+        {
+          "number": "$10 million",
+          "label": "the value of a statistical life in the United States",
+          "fact": "F036"
+        },
+        {
+          "number": "26,000",
+          "label": "families wrongly accused in the Dutch scandal",
+          "fact": "F052"
+        }
+      ],
+      "stats_after": 3,
+      "finding_after": 3,
+      "figure_after": 3,
+      "finding": {
+        "text": "The absence of a structural point to stop harmful output converted automation into catastrophe.",
+        "source_label": "Ongekend Onrecht, 2020",
+        "fact": "F052",
+        "omit": ""
+      },
+      "action": {
+        "header": "Architectural procurement checklist",
+        "paragraphs": 2,
+        "facts": [
+          "F003"
+        ],
+        "analysis": [
+          "A103",
+          "A104",
+          "A105",
+          "A108"
+        ],
+        "words": 130
+      },
+      "figure": {
+        "label": "The AI Hierarchy of Controls",
+        "describes": "A pyramid showing Eliminate, Substitute, Engineer, Govern, and Redress as ranked layers of control."
+      }
+    },
+    "parts": [
+      {
+        "n": 1,
+        "paragraphs": [
+          {
+            "text": "John Stuart Mill establishes that power can only be rightfully exercised over a member of a community against their will to prevent harm to others. While an individual remains sovereign over their own body and mind, their own physical or moral good is not a sufficient warrant for interference. This creates a distinction between self-regarding conduct and conduct that affects others.",
+            "facts": [
+              "F010",
+              "F011",
+              "F012"
+            ],
+            "analysis": [
+              "A036"
+            ]
+          },
+          {
+            "text": "An AI system possesses no self-regarding sphere, meaning every action it takes is other-regarding. Because every output falls within the zone where Mill's principle requires a check, you must treat harm reduction as a structural design requirement. When you ask a vendor for an autonomous solution, you are asking for a system that lacks the capacity for self-regarding conduct.",
+            "facts": [],
+            "analysis": [
+              "A039",
+              "A040",
+              "A041"
+            ]
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "paragraphs": [
+          {
+            "text": "You can adapt a decades-old industrial framework to solve this architectural problem. The NIOSH hierarchy of controls was built for factory floors long before the arrival of language models. This five-level method for reducing workplace hazards translates to AI almost without modification.",
+            "facts": [
+              "F001",
+              "F026"
+            ],
+            "analysis": [
+              "A002"
+            ]
+          },
+          {
+            "text": "The hierarchy consists of five distinct levels: Eliminate, Substitute, Engineer, Govern, and Redress. Safety is a stack of these distinguishable controls, ranked by the cost required to bypass them. Elimination represents the highest-leverage and cheapest control when viewed in hindsight.",
+            "facts": [
+              "F003"
+            ],
+            "analysis": [
+              "A002",
+              "A003"
+            ]
+          },
+          {
+            "text": "When you ask a vendor for a solution, you must look for engineering controls. These involve building structural guardrails directly into the execution path. A correct engineering control makes the harmful path structurally unavailable without relying on human memory.",
+            "facts": [],
+            "analysis": [
+              "A008",
+              "A010"
+            ]
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "paragraphs": [
+          {
+            "text": "The Dutch Tax and Customs Administration provides a clear example of what happens when automation lacks structural guardrails. The authority used a self-learning risk-classification algorithm to flag suspected fraud in childcare benefits applications. This system treated small, common paperwork errors with the same weight as evidence of actual organised fraud rings.",
+            "facts": [
+              "F046",
+              "F047"
+            ],
+            "analysis": [
+              "A005"
+            ]
+          },
+          {
+            "text": "The model used dual nationality as an input variable. Once an application was flagged, the system triggered an all or nothing rule of full benefit suspension and full clawback of past payments. There was no proportionality and no structural point for human caseworker judgement before harm was inflicted.",
+            "facts": [
+              "F048",
+              "F050",
+              "F051"
+            ],
+            "analysis": []
+          },
+          {
+            "text": "A 2020 parliamentary investigation titled Ongekend Onrecht found that roughly 26,000 families had been wrongly accused. This failure lacked every layer of a hierarchy of controls, including substitution, engineered thresholds, administrative human review, and redress. The absence of a structural point to stop harmful output converted automation into catastrophe.",
+            "facts": [
+              "F052"
+            ],
+            "analysis": [
+              "A073",
+              "A022"
+            ]
+          },
+          {
+            "text": "When you sign off on a system, you are not just buying an efficiency tool. You are deciding where the risk is held. In this case, the absence of a human judgement point turned an ability failure into an architectural one.",
+            "facts": [],
+            "analysis": [
+              "A071"
+            ]
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "paragraphs": [
+          {
+            "text": "Skipping the architecture that makes harm structurally hard to cause does not make the cost disappear. Instead, the expense of skipping harm reduction does not appear on the producer's balance sheet and grows while unpriced. Harm reduction in an AI system is a load-bearing economic input that the business case for automation assumes but rarely itemises.",
+            "facts": [],
+            "analysis": [
+              "A051",
+              "A117",
+              "A118"
+            ]
+          },
+          {
+            "text": "Arthur Pigou's text formalised the economic definition of a negative externality. This is a cost an activity imposes on a third party that does not appear in the producer's price. When you deploy unarchitected systems, you are often displacing these costs onto downstream parties until they are forced back onto the builder's balance sheet.",
+            "facts": [
+              "F028",
+              "F029"
+            ],
+            "analysis": [
+              "A058"
+            ]
+          },
+          {
+            "text": "The scale of these externalised costs can be immense. In the United States, the value of a statistical life is roughly $10 million. When designing or signing off on a system, you must ask your vendor how they price the prevention of such outcomes.",
+            "facts": [
+              "F036"
+            ],
+            "analysis": []
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "paragraphs": [
+          {
+            "text": "When evaluating a new system, you must move beyond policy documents. Use the hierarchy of controls to identify where a specific harm scenario is stopped: Eliminate, Substitute, Engineer, Govern, or Redress. Ask your vendor to demonstrate which layer of this hierarchy is active in their design.",
+            "facts": [
+              "F003"
+            ],
+            "analysis": [
+              "A103"
+            ]
+          },
+          {
+            "text": "Demand proof that controls are enforced within the execution path rather than just being written down. You should seek an architecture where harmful actions are structurally impossible. This requires vendors to present a technical artifact instead of a compliance statement.",
+            "facts": [],
+            "analysis": [
+              "A104",
+              "A105",
+              "A108"
+            ]
+          }
+        ]
+      }
+    ],
+    "words": 670,
+    "sources": [
+      5,
+      14,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      19,
+      15
+    ],
+    "facts": [
+      "F001",
+      "F003",
+      "F010",
+      "F011",
+      "F012",
+      "F026",
+      "F028",
+      "F029",
+      "F036",
+      "F046",
+      "F047",
+      "F048",
+      "F050",
+      "F051",
+      "F052",
+      "F053"
+    ],
+    "page": "spinoffs/blog.html"
+  },
+  "youtube": {
+    "titles": [
+      {
+        "text": "35,000 families. €2.75 million. Why AI harm reduction is an architectural requirement",
+        "facts": [
+          "F061",
+          "F056"
+        ]
+      },
+      {
+        "text": "24 years. 70,000 calls. Why chatbot deployment is a design problem",
+        "facts": [
+          "F062",
+          "F063"
+        ]
+      },
+      {
+        "text": "21%. $10 million. Why preventing AI harm is an economic necessity",
+        "facts": [
+          "F086",
+          "F036"
+        ]
+      }
+    ],
+    "hook_lines": [
+      {
+        "text": "This video establishes why preventing harm in autonomous systems is a structural design problem rather than a policy issue. It examines how architectural decisions dictate the economic and social costs of AI failure.",
+        "facts": []
+      }
+    ],
+    "tags": [
+      "AI architecture",
+      "autonomous systems",
+      "risk management",
+      "AI safety",
+      "system design",
+      "negative externalities",
+      "hierarchy of controls",
+      "algorithmic accountability",
+      "AI governance",
+      "business strategy"
+    ],
+    "chapters": [
+      {
+        "time": "0:00",
+        "name": "The cost of failure"
+      },
+      {
+        "time": "0:45",
+        "name": "The automation trap"
+      },
+      {
+        "time": "2:11",
+        "name": "A hierarchy of controls"
+      },
+      {
+        "time": "5:03",
+        "name": "The boundary of harm"
+      },
+      {
+        "time": "6:47",
+        "name": "Pricing the externality"
+      },
+      {
+        "time": "8:16",
+        "name": "The chatbot failure"
+      },
+      {
+        "time": "9:53",
+        "name": "Architecture as strategy"
+      }
+    ],
+    "sources": [
+      {
+        "n": 25,
+        "text": "The Craft of AI (note 24) on the 2020 \"Ongekend Onrecht\" (\"Unprecedented Injustice\") report, which gives more than 1,600 cases of children removed by youth-protection services; Museum of Failure, \"Dutch Benefits Scandal,\" which gives at least 3,532 children placed in foster care. museumoffailure.com",
+        "urls": [
+          "https://museumoffailure.com/exhibition/toeslagenaffaire-dutch-benefits-scandal"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 26,
+        "text": "Museum of Failure, \"Dutch Benefits Scandal,\" on families who lost homes and jobs and on reported suicides. museumoffailure.com",
+        "urls": [
+          "https://museumoffailure.com/exhibition/toeslagenaffaire-dutch-benefits-scandal"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 27,
+        "text": "Clifford Chance, \"Dutch government fraud scandal leads to record-breaking GDPR fine\" (2022): the Dutch DPA fined the tax authority €2.75 million in 2021 over the self-learning risk-profiling algorithm and €3.7 million in 2022 over the separate FSV fraud-blacklist database. cliffordchance.com",
+        "urls": [
+          "https://cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2022/04/dutch-government-fraud-scandal-leads-to-record-breaking-gdpr-fin.html"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 28,
+        "text": "Yahoo News/PA Media, \"Dutch government resigns over childcare scandal\" (Jan 2021). news.yahoo.com",
+        "urls": [
+          "https://news.yahoo.com/dutch-government-resigns-over-childcare-161953709.html"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 29,
+        "text": "AI Tax Administration, \"The toeslagenaffaire (Dutch Childcare Allowance Scandal),\" citing an estimated 35,000 affected parents and the subsequent €500M compensation package. taxadmin.ai",
+        "urls": [
+          "https://taxadmin.ai/taxadminai-toeslagenaffaire/"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 14,
+        "text": "CDC/NIOSH, \"Hierarchy of Controls\" — five levels: elimination, substitution, engineering controls, administrative controls, personal protective equipment, ranked from most to least effective. cdc.gov",
+        "urls": [
+          "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 4,
+        "text": "Mill, J.S. (1859). On Liberty, Ch. 1. Full text: Online Library of Liberty / Social Sci LibreTexts. socialsci.libretexts.org",
+        "urls": [
+          "https://socialsci.libretexts.org/Courses/Western_Washington_University/Introduction_to_Political_Theory_I/01:_Readings/1.11:_John_Stuart_Mill__Excerpts_from_On_Liberty_1859"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 5,
+        "text": "Mill, J.S. (1859), On Liberty, Ch. 1, as cited in Online Library of Liberty, \"J.S. Mill's great principle was that 'over himself, over his own body and mind, the individual is sovereign.'\" oll.libertyfund.org",
+        "urls": [
+          "https://oll.libertyfund.org/quotes/j-s-mill-s-great-principle-was-that-over-himself-over-his-own-body-and-mind-the-individual-is-sovereign-1859"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 15,
+        "text": "Pigou, A.C. (1920). The Economics of Welfare. Macmillan, as discussed in IMF Finance & Development, \"Back to Basics: What Are Externalities?\" imf.org",
+        "urls": [
+          "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 16,
+        "text": "IMF Finance & Development, \"Back to Basics: What Are Externalities?\", same article as note 15, on Pigou's smoke example and the divergence of private and social cost. imf.org",
+        "urls": [
+          "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 17,
+        "text": "Cato Institute, \"The Threat of Externalities\" — on the Pigouvian tax as a corrective mechanism for negative externalities. cato.org",
+        "urls": [
+          "https://www.cato.org/regulation/fall-2021/threat-externalities"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 18,
+        "text": "Coase, R. (1960). \"The Problem of Social Cost.\" Journal of Law and Economics, 3, 1–44, as discussed in \"Rethinking Externalities: From Pigou to Coase and Beyond.\" ailaw.llc",
+        "urls": [
+          "https://www.ailaw.llc/post/rethinking-externalities-from-pigou-to-coase-and-beyond"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 19,
+        "text": "Kniesner, T.J. & Viscusi, W.K. (2019). \"The Value of a Statistical Life.\" Oxford Research Encyclopedia of Economics and Finance — current U.S. VSL estimates around $10 million. oxfordre.com",
+        "urls": [
+          "https://oxfordre.com/economics/economics/view/10.1093/acrefore/9780190625979.001.0001/acrefore-9780190625979-e-138"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 20,
+        "text": "Viscusi, W.K. (2018). Pricing Lives: Guideposts for a Safer Society. Princeton University Press, on the VSL's adoption into federal cost-benefit regulatory analysis following Executive Order 12291. press.princeton.edu",
+        "urls": [
+          "https://press.princeton.edu/books/hardcover/9780691179216/pricing-lives"
+        ],
+        "link": "couldn't check (the site answered 403)"
+      },
+      {
+        "n": 30,
+        "text": "Psychiatrist.com, \"NEDA Suspends AI Chatbot for Giving Harmful Eating Disorder Advice\" (2023), citing NPR reporting that NEDA's human helpline fielded nearly 70,000 calls in its final year. psychiatrist.com",
+        "urls": [
+          "https://www.psychiatrist.com/news/neda-suspends-ai-chatbot-for-giving-harmful-eating-disorder-advice/"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 31,
+        "text": "CBS News, \"Eating disorder helpline shuts down AI chatbot that gave bad advice\" (2023), on the helpline closure following a staff unionization vote and NEDA's stated rationale of call volume and wait times. cbsnews.com",
+        "urls": [
+          "https://cbsnews.com/news/eating-disorder-helpline-chatbot-disabled"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 32,
+        "text": "NPR, \"Chatbot that offered bad advice for eating disorders taken down\" (June 8, 2023), on Tessa's original design and its 2021 effectiveness study. npr.org",
+        "urls": [
+          "https://www.npr.org/sections/health-shots/2023/06/08/1180838096/an-eating-disorders-chatbot-offered-dieting-advice-raising-fears-about-ai-in-hea"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 33,
+        "text": "NPR, \"Chatbot that offered bad advice for eating disorders taken down\" (June 8, 2023), note 32, quoting Cass founder Michiel Rauws on the 2022 \"systems upgrade\" and \"enhanced question and answer feature.\"",
+        "urls": [],
+        "link": "no link"
+      },
+      {
+        "n": 34,
+        "text": "Fortune, \"National Eating Disorder Association shuts down A.I. chatbot\" (May 31, 2023), quoting Sharon Maxwell. fortune.com",
+        "urls": [
+          "https://fortune.com/well/2023/05/31/neda-ai-chatbot-harmful-advice"
+        ],
+        "link": "ok"
+      },
+      {
+        "n": 35,
+        "text": "NPR, \"Chatbot that offered bad advice for eating disorders taken down\" (June 8, 2023), note 32, on October 2022 screenshots passed to NEDA by Monika Ostroff of the Multi-Service Eating Disorders Association.",
+        "urls": [],
+        "link": "no link"
+      }
+    ],
+    "description": "spinoffs/youtube_description.txt"
+  },
+  "flags": [
+    "x-04: \"leverage\" appears; check it is literal, not figurative",
+    "Blog part 2: the part is 121 words in 3 paragraphs; it was planned at about 195 words in 3 paragraphs",
+    "Blog part 2: \"leverage\" appears; check it is literal, not figurative",
+    "Blog part 3: the part is 189 words in 4 paragraphs; it was planned at about 260 words in 4 paragraphs",
+    "Blog part 5: the part is 86 words in 2 paragraphs; it was planned at about 130 words in 2 paragraphs",
+    "Blog: The blog is 670 words; the target is 800 to 1200.",
+    "Blog: The blog page has a figure placeholder: it is not ready to upload until the redrawn figure is in.",
+    "YouTube metadata: still failing a check after 3 attempts: there must be 2 or 3 hook lines",
+    "YouTube metadata: Source 33: no link",
+    "YouTube metadata: Source 35: no link",
+    "YouTube metadata: 6 source link(s) could not be checked automatically (the sites refuse automatic visits): sources 5, 15, 16, 17, 19, 20. Open each by hand once.",
+    "YouTube metadata: No canonical_url in the episode's metadata.yaml: the essay link is a placeholder everywhere.",
+    "[VIDEO URL] is a placeholder in the video posts and the blog until the video is live."
+  ],
+  "model_calls": {
+    "spinoffs-ideas": {
+      "attempts": [
+        {
+          "seconds": 1881.1,
+          "load_s": 39.3,
+          "prompt_tokens": 9271,
+          "prompt_s": 1380.5,
+          "answer_tokens": 996,
+          "answer_s": 461.1,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-linkedin-01": {
+      "attempts": [
+        {
+          "seconds": 537.5,
+          "load_s": 0.0,
+          "prompt_tokens": 3251,
+          "prompt_s": 430.8,
+          "answer_tokens": 270,
+          "answer_s": 105.8,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-linkedin-02": {
+      "attempts": [
+        {
+          "seconds": 156.1,
+          "load_s": 0.0,
+          "prompt_tokens": 3158,
+          "prompt_s": 17.3,
+          "answer_tokens": 283,
+          "answer_s": 138.6,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-linkedin-03": {
+      "attempts": [
+        {
+          "seconds": 123.5,
+          "load_s": 0.0,
+          "prompt_tokens": 3169,
+          "prompt_s": 19.7,
+          "answer_tokens": 225,
+          "answer_s": 103.7,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 118.5,
+          "load_s": 0.0,
+          "prompt_tokens": 3212,
+          "prompt_s": 13.2,
+          "answer_tokens": 226,
+          "answer_s": 105.2,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-linkedin-04": {
+      "attempts": [
+        {
+          "seconds": 109.3,
+          "load_s": 0.0,
+          "prompt_tokens": 3162,
+          "prompt_s": 17.3,
+          "answer_tokens": 216,
+          "answer_s": 91.9,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 133.1,
+          "load_s": 0.0,
+          "prompt_tokens": 3204,
+          "prompt_s": 12.9,
+          "answer_tokens": 277,
+          "answer_s": 120.2,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-x-01": {
+      "attempts": [
+        {
+          "seconds": 81.6,
+          "load_s": 0.0,
+          "prompt_tokens": 3113,
+          "prompt_s": 40.1,
+          "answer_tokens": 97,
+          "answer_s": 41.4,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-x-02": {
+      "attempts": [
+        {
+          "seconds": 66.0,
+          "load_s": 0.0,
+          "prompt_tokens": 3096,
+          "prompt_s": 21.6,
+          "answer_tokens": 108,
+          "answer_s": 44.3,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-x-03": {
+      "attempts": [
+        {
+          "seconds": 39.8,
+          "load_s": 0.0,
+          "prompt_tokens": 3043,
+          "prompt_s": 23.1,
+          "answer_tokens": 66,
+          "answer_s": 16.6,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-x-04": {
+      "attempts": [
+        {
+          "seconds": 66.7,
+          "load_s": 0.0,
+          "prompt_tokens": 3053,
+          "prompt_s": 29.7,
+          "answer_tokens": 113,
+          "answer_s": 37.0,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-linkedin-video": {
+      "attempts": [
+        {
+          "seconds": 217.3,
+          "load_s": 0.0,
+          "prompt_tokens": 3686,
+          "prompt_s": 128.5,
+          "answer_tokens": 239,
+          "answer_s": 88.7,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-x-video": {
+      "attempts": [
+        {
+          "seconds": 173.0,
+          "load_s": 0.0,
+          "prompt_tokens": 3656,
+          "prompt_s": 124.1,
+          "answer_tokens": 104,
+          "answer_s": 48.7,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-blog-plan": {
+      "attempts": [
+        {
+          "seconds": 1651.5,
+          "load_s": 0.0,
+          "prompt_tokens": 9744,
+          "prompt_s": 1168.8,
+          "answer_tokens": 981,
+          "answer_s": 482.3,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-blog-01": {
+      "attempts": [
+        {
+          "seconds": 281.1,
+          "load_s": 0.0,
+          "prompt_tokens": 3445,
+          "prompt_s": 174.4,
+          "answer_tokens": 266,
+          "answer_s": 105.6,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-blog-02": {
+      "attempts": [
+        {
+          "seconds": 212.0,
+          "load_s": 0.0,
+          "prompt_tokens": 3426,
+          "prompt_s": 85.4,
+          "answer_tokens": 311,
+          "answer_s": 126.5,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-blog-03": {
+      "attempts": [
+        {
+          "seconds": 260.7,
+          "load_s": 0.0,
+          "prompt_tokens": 3512,
+          "prompt_s": 95.1,
+          "answer_tokens": 435,
+          "answer_s": 165.6,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-blog-04": {
+      "attempts": [
+        {
+          "seconds": 307.2,
+          "load_s": 0.0,
+          "prompt_tokens": 3442,
+          "prompt_s": 174.5,
+          "answer_tokens": 341,
+          "answer_s": 132.6,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-blog-05": {
+      "attempts": [
+        {
+          "seconds": 165.4,
+          "load_s": 0.0,
+          "prompt_tokens": 3397,
+          "prompt_s": 83.8,
+          "answer_tokens": 209,
+          "answer_s": 81.5,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "spinoffs-metadata": {
+      "attempts": [
+        {
+          "seconds": 425.0,
+          "load_s": 0.0,
+          "prompt_tokens": 4243,
+          "prompt_s": 284.9,
+          "answer_tokens": 344,
+          "answer_s": 139.9,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 138.3,
+          "load_s": 0.0,
+          "prompt_tokens": 4275,
+          "prompt_s": 11.8,
+          "answer_tokens": 323,
+          "answer_s": 126.3,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 133.2,
+          "load_s": 0.0,
+          "prompt_tokens": 4275,
+          "prompt_s": 0.7,
+          "answer_tokens": 324,
+          "answer_s": 132.4,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": [
+        "there must be 2 or 3 hook lines"
+      ]
+    }
+  },
+  "model_seconds": 7278
+}
