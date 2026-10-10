@@ -1,0 +1,2202 @@
+{
+  "episode_id": "dd-ep02",
+  "run_id": "20261010-013452-datadomine",
+  "created": "2026-10-10T09:19:11",
+  "thesis": "Integrating harm reduction into the structural architecture of AI systems is a necessary economic and design requirement rather than an optional ethical consideration.",
+  "title": "26,000 families. €500 million. Why AI harm reduction is an architectural requirement.",
+  "promise": "This video will establish why preventing harm in autonomous systems is a structural design problem rather than just a policy issue.",
+  "order_reason": "",
+  "hooks": [
+    {
+      "id": "H001",
+      "event_date": "2021",
+      "event": "The Dutch Data Protection Authority fined the tax authority €2.75 million for discriminatory processing of nationality data.",
+      "opening": "On 1 January 2021, the Dutch Data Protection Authority fined the tax authority €2.75 million.",
+      "consequence": "The fine followed a scandal where a self-learning algorithm wrongly accused up to 35,000 families of fraud, leading to the resignation of Prime Minister Mark Rutte's entire cabinet.",
+      "ruled_out": "The crisis was not merely a result of bad data, but also a failure of the system's structural design.",
+      "bridge": "The cost of this failure was not just a fine, but a total collapse of political trust.",
+      "facts": [
+        "F056",
+        "F058",
+        "F061"
+      ]
+    },
+    {
+      "id": "H002",
+      "event_date": "2023",
+      "event": "NEDA took its Tessa chatbot offline in May 2023.",
+      "opening": "In May 2023, the National Eating Disorders Association took its Tessa chatbot offline.",
+      "consequence": "The decision followed reports that the generative version of the tool was recommending harmful behaviours, such as extreme calorie deficits, to users in distress.",
+      "ruled_out": "The failure was not only caused by the generative update, but by the lack of structural guardrails in the new architecture.",
+      "bridge": "This incident highlights the gap between a tool that works and a tool that is safe.",
+      "facts": [
+        "F064",
+        "F070",
+        "F071",
+        "F072",
+        "F078"
+      ]
+    },
+    {
+      "id": "H003",
+      "event_date": "1965",
+      "event": "Ralph Nader published his book Unsafe at Any Speed.",
+      "opening": "In 1965, Ralph Nader published Unsafe at Any Speed.",
+      "consequence": "The book criticised the American auto industry for prioritising style over safety and spurred the National Traffic and Motor Vehicle Safety Act of 1966.",
+      "ruled_out": "The shift in regulation was not merely a reaction to a book, but a response to a fundamental misalignment in industrial priorities.",
+      "bridge": "Today, a similar misalignment is occurring between the speed of AI deployment and the architecture of harm reduction.",
+      "facts": [
+        "F023",
+        "F024"
+      ]
+    }
+  ],
+  "chosen_hook": "H001",
+  "why": "The Dutch childcare scandal provides the highest stakes, involving government resignation, massive compensation, and clear economic consequences.",
+  "sections": [
+    {
+      "n": 1,
+      "name": "The Hook",
+      "chapter": "The cost of failure",
+      "kind": "hook",
+      "purpose": "Establish the high stakes using the Dutch scandal.",
+      "words": 120,
+      "analysis": [
+        "A005",
+        "A025",
+        "A071"
+      ],
+      "facts": [
+        "F045",
+        "F046",
+        "F047",
+        "F048",
+        "F049",
+        "F050",
+        "F051",
+        "F052",
+        "F053",
+        "F054",
+        "F055",
+        "F056",
+        "F057",
+        "F058",
+        "F059",
+        "F060",
+        "F061"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "The Diagnosis",
+      "chapter": "The automation trap",
+      "kind": "body",
+      "purpose": "Explain why automation without structural intervention leads to catastrophe.",
+      "words": 250,
+      "analysis": [
+        "A019",
+        "A020",
+        "A021",
+        "A113",
+        "A114",
+        "A115"
+      ],
+      "facts": [
+        "F081",
+        "F082"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "The Framework",
+      "chapter": "A hierarchy of controls",
+      "kind": "framework",
+      "purpose": "Introduce the NIOSH hierarchy and its application to AI.",
+      "words": 300,
+      "analysis": [
+        "A002",
+        "A003",
+        "A004",
+        "A006",
+        "A007",
+        "A008",
+        "A009",
+        "A010",
+        "A011",
+        "A012",
+        "A013",
+        "A014",
+        "A015",
+        "A016",
+        "A017",
+        "A018",
+        "A084",
+        "A085",
+        "A086",
+        "A087",
+        "A088",
+        "A092",
+        "A093",
+        "A095",
+        "A096",
+        "A097",
+        "A098",
+        "A099",
+        "A100",
+        "A101",
+        "A102",
+        "A103",
+        "A104",
+        "A105",
+        "A106",
+        "A107",
+        "A108"
+      ],
+      "facts": [
+        "F001",
+        "F002",
+        "F003",
+        "F026",
+        "F080"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "The Philosophy",
+      "chapter": "The boundary of harm",
+      "kind": "body",
+      "purpose": "Use Mill's principle to explain why AI requires structural interference.",
+      "words": 250,
+      "analysis": [
+        "A023",
+        "A026",
+        "A027",
+        "A028",
+        "A029",
+        "A030",
+        "A031",
+        "A032",
+        "A033",
+        "A034",
+        "A035",
+        "A036",
+        "A037",
+        "A038",
+        "A039",
+        "A040",
+        "A041",
+        "A042",
+        "A043",
+        "A049",
+        "A064",
+        "A065",
+        "A066"
+      ],
+      "facts": [
+        "F004",
+        "F007",
+        "F008",
+        "F009",
+        "F010",
+        "F011",
+        "F012"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "The Economic Reality",
+      "chapter": "Pricing the externality",
+      "kind": "body",
+      "purpose": "Explain the economic cost of skipping harm reduction.",
+      "words": 200,
+      "analysis": [
+        "A050",
+        "A051",
+        "A052",
+        "A053",
+        "A054",
+        "A055",
+        "A056",
+        "A057",
+        "A058",
+        "A059"
+      ],
+      "facts": [
+        "F027",
+        "F028",
+        "F029",
+        "F030",
+        "F031",
+        "F032",
+        "F033",
+        "F034",
+        "F035",
+        "F036",
+        "F037",
+        "F038"
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Case Study 2",
+      "chapter": "The chatbot failure",
+      "kind": "case",
+      "purpose": "Apply the framework to the NEDA/Tessa case.",
+      "words": 200,
+      "analysis": [
+        "A074",
+        "A075",
+        "A076",
+        "A077",
+        "A078",
+        "A079",
+        "A080",
+        "A081",
+        "A082",
+        "A083",
+        "A089",
+        "A094"
+      ],
+      "facts": [
+        "F062",
+        "F063",
+        "F064",
+        "F065",
+        "F066",
+        "F067",
+        "F068",
+        "F069",
+        "F070",
+        "F071",
+        "F072",
+        "F073",
+        "F074",
+        "F075",
+        "F076",
+        "F077",
+        "F078",
+        "F079"
+      ]
+    },
+    {
+      "n": 7,
+      "name": "The Ending",
+      "chapter": "Architecture as strategy",
+      "kind": "ending",
+      "purpose": "Reflect on the business implications and bookend the opening.",
+      "words": 150,
+      "analysis": [
+        "A116",
+        "A117",
+        "A118",
+        "A119",
+        "A120",
+        "A121",
+        "A122",
+        "A123",
+        "A124",
+        "A125",
+        "A126"
+      ],
+      "facts": [
+        "F083",
+        "F084",
+        "F085",
+        "F086"
+      ]
+    }
+  ],
+  "sponsor_after": 3,
+  "sentences": [
+    {
+      "id": "S01-01",
+      "section": 1,
+      "text": "On 1 January 2021, the Dutch Data Protection Authority fined the tax authority €2.75 million.",
+      "facts": [
+        "F056"
+      ],
+      "analysis": [],
+      "beat": "hook",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "The fine of €2.75 million issued by the Dutch Data Protection Authority"
+      },
+      "words": 20
+    },
+    {
+      "id": "S01-02",
+      "section": 1,
+      "text": "The fine followed a scandal where a self-learning algorithm wrongly accused up to 35,000 families of fraud, leading to the resignation of Prime Minister Mark Rutte's entire cabinet.",
+      "facts": [
+        "F058",
+        "F061"
+      ],
+      "analysis": [],
+      "beat": "hook",
+      "visual": {
+        "kind": "evidence",
+        "show": "number",
+        "what": "35,000 families"
+      },
+      "words": 29
+    },
+    {
+      "id": "S01-03",
+      "section": 1,
+      "text": "This video establishes why preventing harm in autonomous systems is a structural design problem rather than just a policy issue.",
+      "facts": [],
+      "analysis": [],
+      "beat": "promise",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The video's central thesis"
+      },
+      "words": 20
+    },
+    {
+      "id": "S01-04",
+      "section": 1,
+      "text": "The crisis was not merely a result of bad data, but also a failure of the system's structural design.",
+      "facts": [],
+      "analysis": [
+        "A071"
+      ],
+      "beat": "hook",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "A conceptual diagram of system architecture"
+      },
+      "words": 19
+    },
+    {
+      "id": "S01-05",
+      "section": 1,
+      "text": "The cost of this failure was not just a fine, but a total collapse of political trust.",
+      "facts": [
+        "F056",
+        "F058"
+      ],
+      "analysis": [],
+      "beat": "hook",
+      "visual": {
+        "kind": "tone",
+        "show": "person_or_place",
+        "what": "The Dutch government"
+      },
+      "words": 17
+    },
+    {
+      "id": "S02-01",
+      "section": 2,
+      "text": "The Dutch case involves a fraud problem that the algorithm was built to solve.",
+      "facts": [
+        "F081"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "person_or_place",
+        "what": "The Dutch tax authority building"
+      },
+      "words": 14
+    },
+    {
+      "id": "S02-02",
+      "section": 2,
+      "text": "The Tessa case involves a labour dispute that predates the chatbot.",
+      "facts": [
+        "F082"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "person_or_place",
+        "what": "A union protest sign"
+      },
+      "words": 11
+    },
+    {
+      "id": "S02-03",
+      "section": 2,
+      "text": "In both cases, a real underlying problem existed.",
+      "facts": [],
+      "analysis": [
+        "A113"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Underlying problems"
+      },
+      "words": 8
+    },
+    {
+      "id": "S02-04",
+      "section": 2,
+      "text": "Automating a response to these real problems was not the mistake.",
+      "facts": [],
+      "analysis": [
+        "A114"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Automation decision"
+      },
+      "words": 11
+    },
+    {
+      "id": "S02-05",
+      "section": 2,
+      "text": "The case studies are not clean natural experiments.",
+      "facts": [],
+      "analysis": [
+        "A019"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Complexity of cases"
+      },
+      "words": 8
+    },
+    {
+      "id": "S02-06",
+      "section": 2,
+      "text": "Better architecture alone might not have prevented the harm.",
+      "facts": [],
+      "analysis": [
+        "A020"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "Architecture vs harm"
+      },
+      "words": 9
+    },
+    {
+      "id": "S02-07",
+      "section": 2,
+      "text": "The mistake was not the automation itself.",
+      "facts": [],
+      "analysis": [
+        "A021"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The core mistake"
+      },
+      "words": 7
+    },
+    {
+      "id": "S02-08",
+      "section": 2,
+      "text": "The failure occurred because there was no structural point at which the system's harmful output was required to stop before reaching the person.",
+      "facts": [],
+      "analysis": [
+        "A115"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "System flow without a stop point"
+      },
+      "words": 23
+    },
+    {
+      "id": "S02-09",
+      "section": 2,
+      "text": "This absence of a circuit breaker converted a defensible automation decision into a catastrophic one.",
+      "facts": [],
+      "analysis": [
+        "A115"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "The conversion from defensible to catastrophic"
+      },
+      "words": 15
+    },
+    {
+      "id": "S02-10",
+      "section": 2,
+      "text": "The Architect designs the logic, the Engineer builds the flow, and the Principal signs off on the deployment.",
+      "facts": [],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The three roles"
+      },
+      "words": 18
+    },
+    {
+      "id": "S02-11",
+      "section": 2,
+      "text": "If the system lacks a structural mechanism to intercept errors, every role inherits the liability of the output.",
+      "facts": [],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "Liability flow"
+      },
+      "words": 18
+    },
+    {
+      "id": "S02-12",
+      "section": 2,
+      "text": "The problem is not the intelligence of the model, but the lack of a structural constraint on its agency.",
+      "facts": [],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Intelligence vs constraint"
+      },
+      "words": 19
+    },
+    {
+      "id": "S02-13",
+      "section": 2,
+      "text": "To solve this, the focus must shift from what the system can do to what the system is prevented from doing.",
+      "facts": [],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Shift in focus"
+      },
+      "words": 21
+    },
+    {
+      "id": "S02-14",
+      "section": 2,
+      "text": "This requires a new way to categorise and implement safety.",
+      "facts": [],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "New categorisation"
+      },
+      "words": 10
+    },
+    {
+      "id": "S02-15",
+      "section": 2,
+      "text": "The following framework defines how to build these constraints.",
+      "facts": [],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The framework introduction"
+      },
+      "words": 9
+    },
+    {
+      "id": "S03-01",
+      "section": 3,
+      "text": "The National Institute for Occupational Safety and Health, or NIOSH, uses a hierarchy of controls: a five-level method for reducing workplace hazards.",
+      "facts": [
+        "F026"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The NIOSH hierarchy diagram"
+      },
+      "words": 22
+    },
+    {
+      "id": "S03-02",
+      "section": 3,
+      "text": "This hierarchy of controls was built for factory floors decades before language models existed.",
+      "facts": [
+        "F001",
+        "F080"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "person_or_place",
+        "what": "A factory floor"
+      },
+      "words": 14
+    },
+    {
+      "id": "S03-03",
+      "section": 3,
+      "text": "The hierarchy translates to AI almost without modification.",
+      "facts": [
+        "F002"
+      ],
+      "analysis": [
+        "A086"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A comparison of factory controls and AI controls"
+      },
+      "words": 8
+    },
+    {
+      "id": "S03-04",
+      "section": 3,
+      "text": "Safety is not a single binary claim.",
+      "facts": [],
+      "analysis": [
+        "A084"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The word 'Safe' with a strike-through"
+      },
+      "words": 7
+    },
+    {
+      "id": "S03-05",
+      "section": 3,
+      "text": "Instead, safety is a stack of distinguishable controls ranked by the cost to bypass them.",
+      "facts": [],
+      "analysis": [
+        "A085"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A vertical stack of five control layers"
+      },
+      "words": 15
+    },
+    {
+      "id": "S03-06",
+      "section": 3,
+      "text": "The first level is Eliminate.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A087"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": ""
+      },
+      "words": 5
+    },
+    {
+      "id": "S03-07",
+      "section": 3,
+      "text": "Elimination is the highest-leverage and cheapest-in-hindsight control, because it means not building the capability that creates exposure.",
+      "facts": [],
+      "analysis": [
+        "A087",
+        "A088"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Definition of Elimination"
+      },
+      "words": 17
+    },
+    {
+      "id": "S03-08",
+      "section": 3,
+      "text": "The second level is Substitute.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A092"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": ""
+      },
+      "words": 5
+    },
+    {
+      "id": "S03-09",
+      "section": 3,
+      "text": "Substitution involves routing decisions to a lower-risk method, such as smaller models, human steps, or narrower authority.",
+      "facts": [],
+      "analysis": [
+        "A092",
+        "A093"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Examples of lower-risk methods"
+      },
+      "words": 17
+    },
+    {
+      "id": "S03-10",
+      "section": 3,
+      "text": "The third level is Engineer.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A095"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": ""
+      },
+      "words": 5
+    },
+    {
+      "id": "S03-11",
+      "section": 3,
+      "text": "Engineering involves building structural guardrails in the execution path, such as rate limits, confidence thresholds, circuit breakers, and kill switches.",
+      "facts": [],
+      "analysis": [
+        "A095",
+        "A096"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "List of engineering controls"
+      },
+      "words": 20
+    },
+    {
+      "id": "S03-12",
+      "section": 3,
+      "text": "A correct engineering control makes the harmful path structurally unavailable, rather than relying on human memory or rules.",
+      "facts": [],
+      "analysis": [
+        "A010",
+        "A097"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A flow chart showing a blocked path"
+      },
+      "words": 18
+    },
+    {
+      "id": "S03-13",
+      "section": 3,
+      "text": "The fourth level is Govern.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A098"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": ""
+      },
+      "words": 5
+    },
+    {
+      "id": "S03-14",
+      "section": 3,
+      "text": "Governance involves policy, review, and escalation paths, but engineers can bypass these by shipping retry loops or vendors can bypass them with feature updates.",
+      "facts": [],
+      "analysis": [
+        "A098",
+        "A099"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A flowchart showing a bypass of a policy gate"
+      },
+      "words": 24
+    },
+    {
+      "id": "S03-15",
+      "section": 3,
+      "text": "The final level is Redress.",
+      "facts": [
+        "F003"
+      ],
+      "analysis": [
+        "A100"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": ""
+      },
+      "words": 5
+    },
+    {
+      "id": "S03-16",
+      "section": 3,
+      "text": "Redress is the last line of defence, involving compensation and correction, but an organisation using redress as its main defence has adopted the most expensive control in the hierarchy.",
+      "facts": [],
+      "analysis": [
+        "A100",
+        "A101",
+        "A102"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Cost implications of redress"
+      },
+      "words": 29
+    },
+    {
+      "id": "S03-17",
+      "section": 3,
+      "text": "Procurement should focus on which layer of the hierarchy stops a specific harm scenario.",
+      "facts": [],
+      "analysis": [
+        "A103"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Procurement focus"
+      },
+      "words": 14
+    },
+    {
+      "id": "S03-18",
+      "section": 3,
+      "text": "Buyers should ask if the control is enforced in the execution path or just written down, and demand to see how the hierarchy re-validates changes like vendor updates or fine-tuning.",
+      "facts": [],
+      "analysis": [
+        "A104",
+        "A106"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Questions for buyers"
+      },
+      "words": 30
+    },
+    {
+      "id": "S04-01",
+      "section": 4,
+      "text": "The first piece in this series used Mill's 1848 Principles of Political Economy.",
+      "facts": [
+        "F004"
+      ],
+      "analysis": [
+        "A026"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Principles of Political Economy, 1848"
+      },
+      "words": 14
+    },
+    {
+      "id": "S04-02",
+      "section": 4,
+      "text": "This piece uses his 1859 work, On Liberty.",
+      "facts": [
+        "F007",
+        "F008"
+      ],
+      "analysis": [
+        "A026"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "On Liberty, 1859"
+      },
+      "words": 9
+    },
+    {
+      "id": "S04-03",
+      "section": 4,
+      "text": "John Stuart Mill produced significant work during the 19th century.",
+      "facts": [],
+      "analysis": [
+        "A027"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "person_or_place",
+        "what": "A portrait of J.S. Mill"
+      },
+      "words": 10
+    },
+    {
+      "id": "S04-04",
+      "section": 4,
+      "text": "On Liberty is built around one very simple principle.",
+      "facts": [
+        "F009"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "On Liberty"
+      },
+      "words": 9
+    },
+    {
+      "id": "S04-05",
+      "section": 4,
+      "text": "The core statement is that the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+      "facts": [
+        "F010"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "quotation",
+        "what": "The harm principle"
+      },
+      "words": 31
+    },
+    {
+      "id": "S04-06",
+      "section": 4,
+      "text": "Mill writes that a person's own physical or moral good is not sufficient warrant for interference over themselves.",
+      "facts": [
+        "F011"
+      ],
+      "analysis": [
+        "A030"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "quotation",
+        "what": "Mill on individual welfare"
+      },
+      "words": 18
+    },
+    {
+      "id": "S04-07",
+      "section": 4,
+      "text": "Over his own body and mind, the individual is sovereign.",
+      "facts": [
+        "F012"
+      ],
+      "analysis": [
+        "A030"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "quotation",
+        "what": "Mill on individual sovereignty"
+      },
+      "words": 10
+    },
+    {
+      "id": "S04-08",
+      "section": 4,
+      "text": "This principle is a boundary on power rather than a design specification.",
+      "facts": [],
+      "analysis": [
+        "A032"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "A boundary line"
+      },
+      "words": 12
+    },
+    {
+      "id": "S04-09",
+      "section": 4,
+      "text": "It tells when interference is justified, but it does not provide instructions on how to build the mechanism that prevents harm.",
+      "facts": [],
+      "analysis": [
+        "A033",
+        "A034"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "The gap between justification and mechanism"
+      },
+      "words": 21
+    },
+    {
+      "id": "S04-10",
+      "section": 4,
+      "text": "Mill did not have to close the gap between principle and mechanism because there were no automated systems making millions of decisions daily in 1859.",
+      "facts": [],
+      "analysis": [
+        "A035"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "timeline",
+        "what": "1859"
+      },
+      "words": 26
+    },
+    {
+      "id": "S04-11",
+      "section": 4,
+      "text": "Mill draws a distinction between self-regarding conduct and other-regarding conduct.",
+      "facts": [],
+      "analysis": [
+        "A036"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "Self-regarding vs other-regarding conduct"
+      },
+      "words": 10
+    },
+    {
+      "id": "S04-12",
+      "section": 4,
+      "text": "For personal choices like smoking or gambling, the line is clear.",
+      "facts": [],
+      "analysis": [
+        "A037"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Self-regarding examples"
+      },
+      "words": 11
+    },
+    {
+      "id": "S04-13",
+      "section": 4,
+      "text": "However, drawing this line is harder for systems like hiring algorithms, benefits models, or chatbots, because their conduct is not self-regarding.",
+      "facts": [],
+      "analysis": [
+        "A038"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Other-regarding system examples"
+      },
+      "words": 21
+    },
+    {
+      "id": "S04-14",
+      "section": 4,
+      "text": "An AI system has no self-regarding sphere, and every action it takes is other-regarding.",
+      "facts": [],
+      "analysis": [
+        "A039",
+        "A064",
+        "A065"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "AI conduct as exclusively other-regarding"
+      },
+      "words": 14
+    },
+    {
+      "id": "S04-15",
+      "section": 4,
+      "text": "Because every action falls within the zone where Mill's principle requires interference, the harm principle is a design requirement for autonomous systems rather than an optional ethical overlay.",
+      "facts": [],
+      "analysis": [
+        "A040",
+        "A041",
+        "A066"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "The intersection of AI action and the harm principle"
+      },
+      "words": 28
+    },
+    {
+      "id": "S05-01",
+      "section": 5,
+      "text": "Economics explains why skipping harm reduction is expensive.",
+      "facts": [],
+      "analysis": [
+        "A050"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The heading: The Economic Reality"
+      },
+      "words": 8
+    },
+    {
+      "id": "S05-02",
+      "section": 5,
+      "text": "The expense of skipping harm reduction grows while unpriced, though it does not appear on the producer's balance sheet.",
+      "facts": [],
+      "analysis": [
+        "A051"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "chart",
+        "what": "A growing cost curve vs a flat balance sheet"
+      },
+      "words": 19
+    },
+    {
+      "id": "S05-03",
+      "section": 5,
+      "text": "Markets produce too much harmful activity because the producer does not pay the full cost.",
+      "facts": [],
+      "analysis": [
+        "A052"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "chart",
+        "what": "A graph showing production levels exceeding social optimum"
+      },
+      "words": 15
+    },
+    {
+      "id": "S05-04",
+      "section": 5,
+      "text": "In 1920, Arthur Pigou wrote The Economics of Welfare.",
+      "facts": [
+        "F027"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The title page of The Economics of Welfare, 1920"
+      },
+      "words": 10
+    },
+    {
+      "id": "S05-05",
+      "section": 5,
+      "text": "Pigou's text formalised the economic definition of a negative externality.",
+      "facts": [
+        "F028"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "The definition of negative externality"
+      },
+      "words": 10
+    },
+    {
+      "id": "S05-06",
+      "section": 5,
+      "text": "A negative externality is a cost an activity imposes on a third party that does not appear in the producer's price.",
+      "facts": [
+        "F029"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A flow diagram showing costs moving from a producer to a third party"
+      },
+      "words": 21
+    },
+    {
+      "id": "S05-07",
+      "section": 5,
+      "text": "Pigou used industrial smoke as an example.",
+      "facts": [
+        "F030"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "person_or_place",
+        "what": "Industrial smoke"
+      },
+      "words": 7
+    },
+    {
+      "id": "S05-08",
+      "section": 5,
+      "text": "The Pigouvian tax was Pigou's proposed fix.",
+      "facts": [
+        "F031"
+      ],
+      "analysis": [
+        "A053"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "The term: Pigouvian tax"
+      },
+      "words": 7
+    },
+    {
+      "id": "S05-09",
+      "section": 5,
+      "text": "Ronald Coase argued in 1960 that externalities are reciprocal.",
+      "facts": [
+        "F032",
+        "F033"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The Problem of Social Cost, 1960"
+      },
+      "words": 10
+    },
+    {
+      "id": "S05-10",
+      "section": 5,
+      "text": "Coase's conditions for bargaining fail when the producer is an opaque algorithm and the affected party is unaware of the decision.",
+      "facts": [],
+      "analysis": [
+        "A055"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "A diagram of an opaque algorithm and an unaware party"
+      },
+      "words": 21
+    },
+    {
+      "id": "S05-11",
+      "section": 5,
+      "text": "Pigou's framing is more applicable to black box systems than Coase's.",
+      "facts": [],
+      "analysis": [
+        "A056"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Comparison of Pigou and Coase frameworks"
+      },
+      "words": 11
+    },
+    {
+      "id": "S05-12",
+      "section": 5,
+      "text": "W. Kip Viscusi has done decades of work on the value of a statistical life.",
+      "facts": [
+        "F034"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "The value of a statistical life"
+      },
+      "words": 15
+    },
+    {
+      "id": "S05-13",
+      "section": 5,
+      "text": "Viscusi's method infers the value of risk by looking at compensation demands for dangerous jobs.",
+      "facts": [
+        "F035"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "A diagram showing compensation demands and risk"
+      },
+      "words": 15
+    },
+    {
+      "id": "S05-14",
+      "section": 5,
+      "text": "The value of a statistical life in the United States is roughly $10 million.",
+      "facts": [
+        "F036"
+      ],
+      "analysis": [
+        "A057"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "number",
+        "what": "$10 million"
+      },
+      "words": 15
+    },
+    {
+      "id": "S05-15",
+      "section": 5,
+      "text": "Combining Pigou and Viscusi shows that unarchitected harm is displaced onto downstream parties until it is forced back onto the builder's balance sheet.",
+      "facts": [],
+      "analysis": [
+        "A058",
+        "A059"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "chart",
+        "what": "A timeline showing the delay of harm appearing on a balance sheet"
+      },
+      "words": 23
+    },
+    {
+      "id": "S06-01",
+      "section": 6,
+      "text": "The National Eating Disorders Association operated a national helpline for 24 years.",
+      "facts": [
+        "F062"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "The duration of the NEDA helpline"
+      },
+      "words": 12
+    },
+    {
+      "id": "S06-02",
+      "section": 6,
+      "text": "In its final year of full operation, the helpline fielded nearly 70,000 calls.",
+      "facts": [
+        "F063"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "number",
+        "what": "70,000 calls"
+      },
+      "words": 14
+    },
+    {
+      "id": "S06-03",
+      "section": 6,
+      "text": "In spring 2023, NEDA announced it was closing the human-staffed helpline.",
+      "facts": [
+        "F064"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "timeline",
+        "what": "Spring 2023 announcement"
+      },
+      "words": 12
+    },
+    {
+      "id": "S06-04",
+      "section": 6,
+      "text": "NEDA leadership stated that rising call volume and wait times drove the change, not the unionisation vote.",
+      "facts": [
+        "F065"
+      ],
+      "analysis": [
+        "A074"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The NEDA leadership statement"
+      },
+      "words": 17
+    },
+    {
+      "id": "S06-05",
+      "section": 6,
+      "text": "NEDA directed people to a chatbot named Tessa instead.",
+      "facts": [
+        "F066"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "The name Tessa"
+      },
+      "words": 9
+    },
+    {
+      "id": "S06-06",
+      "section": 6,
+      "text": "Tessa was originally a narrow, rules-based prevention tool built by academic researchers, including Washington University psychiatry professor Dr. Ellen Fitzsimmons-Craft.",
+      "facts": [
+        "F067",
+        "F068",
+        "F069"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The original design and research origins of Tessa"
+      },
+      "words": 20
+    },
+    {
+      "id": "S06-07",
+      "section": 6,
+      "text": "The version NEDA deployed had been modified by the vendor, Cass, with an enhanced question and answer feature that added generative capability.",
+      "facts": [
+        "F070",
+        "F071"
+      ],
+      "analysis": [
+        "A075"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "diagram",
+        "what": "The addition of generative capability to the rules-based system"
+      },
+      "words": 22
+    },
+    {
+      "id": "S06-08",
+      "section": 6,
+      "text": "Weight-inclusive consultant Sharon Maxwell reported that Tessa recommended weight loss, weekly weigh-ins, and a calorie deficit of up to 1,000 calories a day.",
+      "facts": [
+        "F072"
+      ],
+      "analysis": [
+        "A077"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "The specific chatbot recommendations"
+      },
+      "words": 24
+    },
+    {
+      "id": "S06-09",
+      "section": 6,
+      "text": "These were the specific behaviours that had led to the development of her own eating disorder.",
+      "facts": [
+        "F073"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "person_or_place",
+        "what": "The personal impact of the advice"
+      },
+      "words": 16
+    },
+    {
+      "id": "S06-10",
+      "section": 6,
+      "text": "An eating disorder specialist had flagged screenshots of Tessa recommending healthy snack substitutions to a user in distress in October 2022.",
+      "facts": [
+        "F075"
+      ],
+      "analysis": [
+        "A082"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The internal warning from October 2022"
+      },
+      "words": 22
+    },
+    {
+      "id": "S06-11",
+      "section": 6,
+      "text": "NEDA did not fail to govern Tessa because there was a clinically designed underlying programme.",
+      "facts": [],
+      "analysis": [
+        "A079"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The existence of the original clinical programme"
+      },
+      "words": 15
+    },
+    {
+      "id": "S06-12",
+      "section": 6,
+      "text": "The failure occurred because no one re-engineered the system when the vendor upgraded it to a generative tool.",
+      "facts": [],
+      "analysis": [
+        "A080",
+        "A081",
+        "A083",
+        "A089",
+        "A094"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "timeline",
+        "what": "The vendor upgrade vs the lack of re-engineering"
+      },
+      "words": 18
+    },
+    {
+      "id": "S06-13",
+      "section": 6,
+      "text": "This was a harm reduction failure where an organisation designed to reduce harm deployed a system that reintroduced that harm while retiring a human helpline.",
+      "facts": [],
+      "analysis": [
+        "A078"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The contradiction in the harm reduction mission"
+      },
+      "words": 25
+    },
+    {
+      "id": "S07-01",
+      "section": 7,
+      "text": "The 2021 fine issued by the Dutch Data Protection Authority was not just a penalty for a data error.",
+      "facts": [
+        "F056"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "document",
+        "what": "The fine issued by the Dutch Data Protection Authority"
+      },
+      "words": 20
+    },
+    {
+      "id": "S07-02",
+      "section": 7,
+      "text": "It was the financial manifestation of a system that had failed to account for the cost of the harm it caused.",
+      "facts": [],
+      "analysis": [
+        "A119"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The cost of harm moving downstream"
+      },
+      "words": 21
+    },
+    {
+      "id": "S07-03",
+      "section": 7,
+      "text": "Whether the consequence is a 21 percent drop in bank stock or the resignation of a Prime Minister, the bill eventually arrives.",
+      "facts": [
+        "F058",
+        "F086"
+      ],
+      "analysis": [],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "number",
+        "what": "21 percent stock drop and the resignation of Mark Rutte"
+      },
+      "words": 22
+    },
+    {
+      "id": "S07-04",
+      "section": 7,
+      "text": "Skipping the architecture that makes harm structurally difficult to cause does not make the cost disappear.",
+      "facts": [],
+      "analysis": [
+        "A118"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "diagram",
+        "what": "The relationship between architecture and cost"
+      },
+      "words": 16
+    },
+    {
+      "id": "S07-05",
+      "section": 7,
+      "text": "Harm reduction is a load-bearing economic input that the business case for automation assumes but rarely itemises.",
+      "facts": [],
+      "analysis": [
+        "A117"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "Harm reduction as an unitemised economic input"
+      },
+      "words": 17
+    },
+    {
+      "id": "S07-06",
+      "section": 7,
+      "text": "This is the third piece in the Architecture as Strategy series.",
+      "facts": [],
+      "analysis": [
+        "A120"
+      ],
+      "beat": "none",
+      "visual": {
+        "kind": "evidence",
+        "show": "text",
+        "what": "Architecture as Strategy series"
+      },
+      "words": 11
+    },
+    {
+      "id": "S07-07",
+      "section": 7,
+      "text": "The Architect must ask: is the system designed to make harm structurally hard to cause?",
+      "facts": [],
+      "analysis": [
+        "A124"
+      ],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The question for the Architect"
+      },
+      "words": 15
+    },
+    {
+      "id": "S07-08",
+      "section": 7,
+      "text": "The Engineer must ask: are the safety constraints part of the deployment logic?",
+      "facts": [],
+      "analysis": [],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The question for the Engineer"
+      },
+      "words": 13
+    },
+    {
+      "id": "S07-09",
+      "section": 7,
+      "text": "The Principal must ask if the business has priced the risk of the system's agency?",
+      "facts": [],
+      "analysis": [
+        "A121"
+      ],
+      "beat": "role_question",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The Principal's question"
+      },
+      "words": 15
+    },
+    {
+      "id": "S07-10",
+      "section": 7,
+      "text": "The investigation continues in the next episode. [NEXT EPISODE]",
+      "facts": [],
+      "analysis": [
+        "A126"
+      ],
+      "beat": "next_episode",
+      "visual": {
+        "kind": "tone",
+        "show": "text",
+        "what": "The next episode"
+      },
+      "words": 7
+    }
+  ],
+  "words": 1400,
+  "minutes": 10.0,
+  "edits": {
+    "accepted": [
+      {
+        "sentence": "S01-03",
+        "action": "replace",
+        "text": "This video establishes why preventing harm in autonomous systems is a structural design problem rather than just a policy issue.",
+        "facts": [],
+        "analysis": [],
+        "visual": {
+          "kind": "tone",
+          "show": "text",
+          "what": "The video's central thesis"
+        },
+        "reason": "Removes the 'This video will...' filler to follow the promise technique.",
+        "old": "This video will establish why preventing harm in autonomous systems is a structural design problem rather than just a policy issue."
+      },
+      {
+        "sentence": "S02-01",
+        "action": "replace",
+        "text": "The Dutch case involves a fraud problem that the algorithm was built to solve.",
+        "facts": [
+          "F081"
+        ],
+        "analysis": [],
+        "visual": {
+          "kind": "tone",
+          "show": "person_or_place",
+          "what": "The Dutch tax authority building"
+        },
+        "reason": "Uses a more direct 'actor, verb, object' structure and removes 'is entangled with'.",
+        "old": "The Dutch case is entangled with a difficult prior fraud problem the algorithm was built to solve."
+      },
+      {
+        "sentence": "S02-02",
+        "action": "replace",
+        "text": "The Tessa case involves a labour dispute that predates the chatbot.",
+        "facts": [
+          "F082"
+        ],
+        "analysis": [],
+        "visual": {
+          "kind": "tone",
+          "show": "person_or_place",
+          "what": "A union protest sign"
+        },
+        "reason": "Simplifies the sentence for better rhythm and clarity.",
+        "old": "The Tessa case is entangled with a real labour dispute that predates the chatbot entirely."
+      },
+      {
+        "sentence": "S03-01",
+        "action": "replace",
+        "text": "The National Institute for Occupational Safety and Health, or NIOSH, uses a hierarchy of controls: a five-level method for reducing workplace hazards.",
+        "facts": [
+          "F026"
+        ],
+        "analysis": [],
+        "visual": {
+          "kind": "evidence",
+          "show": "document",
+          "what": "The NIOSH hierarchy diagram"
+        },
+        "reason": "Uses a colon instead of a comma to introduce the definition, improving clarity.",
+        "old": "The National Institute for Occupational Safety and Health, or NIOSH, uses a hierarchy of controls, which is a five-level method for reducing workplace hazards."
+      },
+      {
+        "sentence": "S03-14",
+        "action": "replace",
+        "text": "Governance involves policy, review, and escalation paths, but engineers can bypass these by shipping retry loops or vendors can bypass them with feature updates.",
+        "facts": [],
+        "analysis": [
+          "A098",
+          "A099"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "diagram",
+          "what": "A flowchart showing a bypass of a policy gate"
+        },
+        "reason": "Replaces abstract nouns with active actors (engineers and vendors) to follow the 'who did what' rule.",
+        "old": "Governance involves policy, review, and escalation paths, but it is bypassable by engineers shipping retry loops or vendors shipping feature updates."
+      },
+      {
+        "sentence": "S04-03",
+        "action": "replace",
+        "text": "John Stuart Mill produced significant work during the 19th century.",
+        "facts": [],
+        "analysis": [
+          "A027"
+        ],
+        "visual": {
+          "kind": "tone",
+          "show": "person_or_place",
+          "what": "A portrait of J.S. Mill"
+        },
+        "reason": "Removes the non-clinical 'load-bearing work' metaphor.",
+        "old": "Mill's 19th-century career contains a significant amount of load-bearing work."
+      },
+      {
+        "sentence": "S05-02",
+        "action": "replace",
+        "text": "The expense of skipping harm reduction grows while unpriced, though it does not appear on the producer's balance sheet.",
+        "facts": [],
+        "analysis": [
+          "A051"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "chart",
+          "what": "A growing cost curve vs a flat balance sheet"
+        },
+        "reason": "Improves sentence rhythm and removes the 'does not... and grows' clunky structure.",
+        "old": "The expense of skipping harm reduction does not appear on the producer's balance sheet and grows while unpriced."
+      },
+      {
+        "sentence": "S06-04",
+        "action": "replace",
+        "text": "NEDA leadership stated that rising call volume and wait times drove the change, not the unionisation vote.",
+        "facts": [
+          "F065"
+        ],
+        "analysis": [
+          "A074"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "document",
+          "what": "The NEDA leadership statement"
+        },
+        "reason": "Uses a more direct, clinical structure.",
+        "old": "The leadership stated that rising call volume and wait times drove the change, rather than the unionisation vote."
+      },
+      {
+        "sentence": "S06-08",
+        "action": "replace",
+        "text": "Weight-inclusive consultant Sharon Maxwell reported that Tessa recommended weight loss, weekly weigh-ins, and a calorie deficit of up to 1,000 calories a day.",
+        "facts": [
+          "F072"
+        ],
+        "analysis": [
+          "A077"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "text",
+          "what": "The specific chatbot recommendations"
+        },
+        "reason": "Ensures the human detail is presented as a direct report of fact.",
+        "old": "Weight-inclusive consultant Sharon Maxwell reported that Tessa recommended weight loss, weekly weigh-ins, and a calorie deficit of up to 1,000 calories a day."
+      },
+      {
+        "sentence": "S06-12",
+        "action": "replace",
+        "text": "The failure occurred because no one re-engineered the system when the vendor upgraded it to a generative tool.",
+        "facts": [],
+        "analysis": [
+          "A080",
+          "A081",
+          "A083",
+          "A089",
+          "A094"
+        ],
+        "visual": {
+          "kind": "evidence",
+          "show": "timeline",
+          "what": "The vendor upgrade vs the lack of re-engineering"
+        },
+        "reason": "Removes the 'The failure was that' filler for a more direct subject-verb structure.",
+        "old": "The failure was that nobody re-engineered the system when the vendor upgraded it to a generative tool."
+      },
+      {
+        "sentence": "S07-07",
+        "action": "replace",
+        "text": "The Architect must ask: is the system designed to make harm structurally hard to cause?",
+        "facts": [],
+        "analysis": [
+          "A124"
+        ],
+        "visual": {
+          "kind": "tone",
+          "show": "text",
+          "what": "The question for the Architect"
+        },
+        "reason": "Uses a colon to introduce the question, following punctuation rules and improving impact.",
+        "old": "The Architect must ask if the system is designed to make harm structurally hard to cause?"
+      },
+      {
+        "sentence": "S07-08",
+        "action": "replace",
+        "text": "The Engineer must ask: are the safety constraints part of the deployment logic?",
+        "facts": [],
+        "analysis": [],
+        "visual": {
+          "kind": "tone",
+          "show": "text",
+          "what": "The question for the Engineer"
+        },
+        "reason": "Uses a colon to introduce the question for consistency and rhythm.",
+        "old": "The Engineer must ask if the safety constraints are part of the deployment logic?"
+      }
+    ],
+    "rejected": []
+  },
+  "flags": [
+    "Plan: the sections do not follow the article's order of ideas and the plan gives no reason: check the order",
+    "Section 1 (The Hook): still failing a check after 3 attempts: \"On 1 January 2021, the Dutch Data Protection Autho…\" states \"1\", which is not in the facts it is tagged with",
+    "Section 1 (The Hook): name \"January\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): the visual hint \"1. Eliminate\" named a number that is not in the sentence's facts; Python cleared the hint",
+    "Section 3 (The Framework): the visual hint \"2. Substitute\" named a number that is not in the sentence's facts; Python cleared the hint",
+    "Section 3 (The Framework): the visual hint \"3. Engineer\" named a number that is not in the sentence's facts; Python cleared the hint",
+    "Section 3 (The Framework): the visual hint \"4. Govern\" named a number that is not in the sentence's facts; Python cleared the hint",
+    "Section 3 (The Framework): the visual hint \"5. Redress\" named a number that is not in the sentence's facts; Python cleared the hint",
+    "Section 3 (The Framework): name \"Health\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): name \"Institute\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): name \"National\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): name \"Safety\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): \"leverage\" appears; check it is literal, not figurative",
+    "Section 3 (The Framework): name \"Health\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): name \"Institute\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): name \"National\" is not in the facts this sentence is tagged with",
+    "Section 3 (The Framework): name \"Safety\" is not in the facts this sentence is tagged with",
+    "Section 4 (The Philosophy): 31-word sentence (longer than one breath)",
+    "Section 4 (The Philosophy): name \"Stuart\" is not in the facts this sentence is tagged with"
+  ],
+  "model_calls": {
+    "script-plan": {
+      "attempts": [
+        {
+          "seconds": 2710.6,
+          "load_s": 40.1,
+          "prompt_tokens": 9672,
+          "prompt_s": 1309.1,
+          "answer_tokens": 2686,
+          "answer_s": 1361.3,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "script-section-01": {
+      "attempts": [
+        {
+          "seconds": 704.8,
+          "load_s": 0.0,
+          "prompt_tokens": 4008,
+          "prompt_s": 517.5,
+          "answer_tokens": 573,
+          "answer_s": 186.2,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 215.5,
+          "load_s": 0.0,
+          "prompt_tokens": 4062,
+          "prompt_s": 16.5,
+          "answer_tokens": 561,
+          "answer_s": 198.9,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 202.9,
+          "load_s": 0.0,
+          "prompt_tokens": 4062,
+          "prompt_s": 0.8,
+          "answer_tokens": 563,
+          "answer_s": 201.9,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": [
+        "\"On 1 January 2021, the Dutch Data Protection Autho…\" states \"1\", which is not in the facts it is tagged with"
+      ]
+    },
+    "script-section-02": {
+      "attempts": [
+        {
+          "seconds": 943.3,
+          "load_s": 0.0,
+          "prompt_tokens": 3477,
+          "prompt_s": 445.5,
+          "answer_tokens": 1312,
+          "answer_s": 497.8,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 656.6,
+          "load_s": 0.0,
+          "prompt_tokens": 3522,
+          "prompt_s": 153.2,
+          "answer_tokens": 1359,
+          "answer_s": 503.3,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "script-section-03": {
+      "attempts": [
+        {
+          "seconds": 948.5,
+          "load_s": 0.0,
+          "prompt_tokens": 4125,
+          "prompt_s": 227.9,
+          "answer_tokens": 1911,
+          "answer_s": 720.4,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "script-section-04": {
+      "attempts": [
+        {
+          "seconds": 836.4,
+          "load_s": 0.0,
+          "prompt_tokens": 4090,
+          "prompt_s": 216.9,
+          "answer_tokens": 1629,
+          "answer_s": 618.2,
+          "done_reason": "stop"
+        },
+        {
+          "seconds": 764.9,
+          "load_s": 0.0,
+          "prompt_tokens": 4146,
+          "prompt_s": 157.0,
+          "answer_tokens": 1623,
+          "answer_s": 607.8,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "script-section-05": {
+      "attempts": [
+        {
+          "seconds": 780.8,
+          "load_s": 0.0,
+          "prompt_tokens": 3817,
+          "prompt_s": 191.7,
+          "answer_tokens": 1574,
+          "answer_s": 588.3,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "script-section-06": {
+      "attempts": [
+        {
+          "seconds": 800.3,
+          "load_s": 0.0,
+          "prompt_tokens": 4072,
+          "prompt_s": 223.7,
+          "answer_tokens": 1476,
+          "answer_s": 576.4,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "script-section-07": {
+      "attempts": [
+        {
+          "seconds": 587.2,
+          "load_s": 0.0,
+          "prompt_tokens": 3901,
+          "prompt_s": 199.7,
+          "answer_tokens": 1013,
+          "answer_s": 386.3,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    },
+    "script-editor": {
+      "attempts": [
+        {
+          "seconds": 1347.1,
+          "load_s": 0.0,
+          "prompt_tokens": 6601,
+          "prompt_s": 581.4,
+          "answer_tokens": 1705,
+          "answer_s": 765.5,
+          "done_reason": "stop"
+        }
+      ],
+      "problems": []
+    }
+  }
+}
