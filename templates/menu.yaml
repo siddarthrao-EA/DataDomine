@@ -30,7 +30,7 @@ templates:
     use: 'A claim in words: the argument, a finding, a phrase that should land. Text is one sentence taken from the narration. Title is an optional short heading.'
     needs: nothing
     title: [optional, 40]
-    text: [required, 160]
+    text: [required, 200]
     items: [0, 0]
     max_s: 14
   number:
@@ -45,7 +45,7 @@ templates:
   event:
     tool: manim
     pick: model
-    use: 'An actor''s dated action, or a short sequence. For one event: text is the date as shown ("October 2, 2023", "2018") and title is who did what. For a sequence: leave text empty and give 2 to 6 items written "date: event", every date from the facts; title is the heading.'
+    use: 'An actor''s dated action, or a short sequence. For one event: text is the date as shown ("October 2, 2023", "2018") and title is who did what, with no items. For a sequence: leave text empty and give 2 to 6 items written "date: event", every date from the facts; title is the heading.'
     needs: facts
     title: [required, 90]
     text: [optional, 24]
@@ -70,7 +70,7 @@ templates:
   process:
     tool: manim
     pick: model
-    use: 'Steps, a path, a gate, a block or a bypass, in order. Each item is one step written "Step | short tag line". Optional text, for a gate or a bypass: "gate after 2: Human gate; bypass 1 to 3: No review".'
+    use: 'Steps, a path, a gate, a block or a bypass, in order. Each item is one step written "Name | tag line", where the name is the step itself in one to three words and the tag line is a few words of detail, for example "Clause | contract text" and "Model | scores risk". Never use the word Step as the name, and do not number the items. Optional text, for a gate or a bypass: "gate after 2: Human gate; bypass 1 to 3: No review".'
     needs: nothing
     title: [required, 60]
     text: [optional, 120]
@@ -78,15 +78,15 @@ templates:
   structure:
     tool: manim
     pick: model
-    use: 'What sits where and what talks to what. Each item is one zone written "Zone name: part, part, part" (two or three zones, up to four parts each). Optional text "gate: Human gate" puts a gate on the line between the first two zones. Do not use it for a plain list of phrases.'
+    use: 'What sits where and what talks to what. Each item is one zone written "Zone name: part, part, part" (one to three zones, up to four parts each). Optional text "gate: Human gate" puts a gate on the line between the first two zones. Do not use it for a plain list of phrases.'
     needs: nothing
     title: [required, 60]
     text: [optional, 60]
-    items: [2, 3]
+    items: [1, 3]
   ranking:
     tool: manim
     pick: model
-    use: 'Ranked levels or layers, in the article''s order. Each item is "Level | one line". Optional text names the two ends: "most effective | least effective".'
+    use: 'Ranked levels or layers, in the article''s order. Each item is "Name | one line", where the name is the level itself, for example "Eliminate | Do not build the capability". Never use the word Level as the name, and do not number the items. Optional text names the two ends: "most effective | least effective".'
     needs: nothing
     title: [required, 60]
     text: [optional, 60]
