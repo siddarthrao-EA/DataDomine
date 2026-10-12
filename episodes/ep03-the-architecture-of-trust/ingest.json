@@ -1,0 +1,4312 @@
+{
+  "episode_id": "dd-ep03",
+  "run_id": "20261012-132230-datadomine",
+  "model": "gemma4:26b",
+  "created": "2026-10-12T21:53:14",
+  "exact_tokens": 10522,
+  "thesis": "Trust is a critical, economic precondition for the successful deployment of autonomous systems that must be built into their technical architecture through measurable ability, verifiable integrity, and structural benevolence.",
+  "sections": [
+    {
+      "title": "The Architecture of Trust",
+      "purpose": "Introduces the gap between AI usage and trust, using autonomous vehicle data to argue that trust is a measurable economic quantity tied to system architecture."
+    },
+    {
+      "title": "Where trust starts: an accepted vulnerability",
+      "purpose": "Explores the philosophical foundations of trust, defining it as an accepted vulnerability involving discretion and the potential for betrayal."
+    },
+    {
+      "title": "From persons to systems: Luhmann’s shift",
+      "purpose": "Applies systems theory to explain how trust functions as a mechanism to reduce complexity in large-scale, un-auditable systems."
+    },
+    {
+      "title": "The economic theory: trust as a priced input, not a mood",
+      "purpose": "Connects trust to economic growth and transaction costs, arguing that it is a fundamental input that enables organizational scale."
+    },
+    {
+      "title": "Extending the argument to autonomous systems",
+      "purpose": "Synthesizes philosophy and economics to argue that trust is the mechanism that makes the transfer of executive agency to machines affordable."
+    },
+    {
+      "title": "Cruise, 2023 — the sensor failed and so did the disclosure.",
+      "purpose": "Analyzes the Cruise robotaxi incident as a combination of an ability failure and a catastrophic integrity failure."
+    },
+    {
+      "title": "Boeing, 2018–2019 — a system with real authority and no visible boundary.",
+      "purpose": "Examines the Boeing 737 MAX crashes as an example of an ability failure compounded by an organizational integrity failure."
+    },
+    {
+      "title": "The architecture of trust",
+      "purpose": "Proposes a technical framework for building trust through three architectural layers: measurement (ability), audit (integrity), and fail-safe (benevolence)."
+    },
+    {
+      "title": "A caveat, and the actual thesis",
+      "purpose": "Refines the argument by noting that while technical failures are recoverable, the breach of the integrity layer is what creates existential economic costs."
+    },
+    {
+      "title": "A note from the author.",
+      "purpose": "Provides context for the article as part of a larger series on architecture as strategy."
+    }
+  ],
+  "cases": [
+    {
+      "name": "KPMG and University of Melbourne AI study",
+      "tag": "real",
+      "section": "The Architecture of Trust"
+    },
+    {
+      "name": "AAA autonomous-vehicle survey",
+      "tag": "real",
+      "section": "The Architecture of Trust"
+    },
+    {
+      "name": "General Motors robotaxi incident",
+      "tag": "real",
+      "section": "The Architecture of Trust"
+    },
+    {
+      "name": "Cruise robotaxi incident",
+      "tag": "real",
+      "section": "Cruise, 2023 — the sensor failed and so did the disclosure."
+    },
+    {
+      "name": "Boeing 737 MAX MCAS failures",
+      "tag": "real",
+      "section": "Boeing, 2018–2019 — a system with real authority and no visible boundary."
+    }
+  ],
+  "facts": [
+    {
+      "section": 1,
+      "statement": "Roger Mayer, James Davis, and David Schoorman published a paper in the Academy of Management Review in 1995 titled 'An Integrative Model of Organizational Trust'.",
+      "quote": "Roger Mayer, James Davis, and ... Academy of Management Review, 1995.",
+      "kind": "attribution",
+      "id": "F001",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "The 1995 paper breaks trustworthiness down into three independent antecedents: ability, benevolence, and integrity.",
+      "quote": "Roger Mayer, James Davis, and David Schoorman’s 1995 paper in the Academy of Management Review, “An Integrative Model of Organizational Trust,” is among the most cited papers in the trust literature for good reason: it breaks trustworthiness down into three independent antecedents — ability, benevolence, and integrity.",
+      "kind": "other",
+      "id": "F002",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "Ability is defined as whether the trusted party has the skills and competence to do the specific thing being asked of it.",
+      "quote": "Ability is whether the trusted party has the skills and competence to do the specific thing being asked of it.",
+      "kind": "other",
+      "id": "F003",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "Integrity is defined as whether the trusted party adheres consistently and verifiably to principles the trustor finds acceptable.",
+      "quote": "Integrity is whether the trusted party adheres, consistently and verifiably, to principles the trustor finds acceptable — does it do what it",
+      "kind": "other",
+      "id": "F004",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "Benevolence is defined as whether the trusted party is oriented toward the trustor's good rather than only its own.",
+      "quote": "Benevolence is whether the trusted party is, beyond mere contractual obligation, oriented toward the trustor’s good rather than only its own.",
+      "kind": "other",
+      "id": "F005",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "Mayer et al. state that these three antecedents are independent.",
+      "quote": "Mayer et al. are explicit that these are independent",
+      "kind": "other",
+      "id": "F006",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 1,
+      "statement": "The EU AI Act's Article 14 requires human oversight for high-risk systems.",
+      "quote": "It’s the kill switch, the escalation path, the human-oversight gate the EU AI Act’s Article 14 requires for high-risk systems — the design",
+      "kind": "other",
+      "id": "F007",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced",
+      "sources": [
+        42
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Modern philosophy came late to trust as a subject in its own right.",
+      "quote": "Modern philosophy came surprisingly late to trust as a subject in its own right.",
+      "kind": "attribution",
+      "id": "F008",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        4
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Annette Baier published a paper titled “Trust and Antitrust” in Ethics in 1986.",
+      "quote": "Annette Baier’s 1986 paper “Trust and Antitrust,” published in Ethics, is widely",
+      "kind": "attribution",
+      "id": "F009",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        4
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Baier noted that prior moral philosophy mostly ignored trust in favor of studying relationships between formally equal, autonomous contracting parties.",
+      "quote": "she opens by noting that moral philosophy up to that point had mostly ignored the concept, preferring to study relationships between formally equal, autonomous contracting parties, and had",
+      "kind": "attribution",
+      "id": "F010",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        4
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Baier defines trust as “accepted vulnerability to another’s power to harm one.”",
+      "quote": "Trust, for Baier, is “accepted vulnerability to another’s power to harm one,” a",
+      "kind": "quotation",
+      "id": "F011",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        5
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Baier treats the power to harm as inseparable from the power to look after one's good.",
+      "quote": "a power she treats as inseparable from the power to look after some aspect of one’s good.",
+      "kind": "attribution",
+      "id": "F012",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        5
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "Richard Holton's 1994 gloss is the standard citation for the idea that trust is present when the failure mode is betrayal.",
+      "quote": "Philosophers after Baier — Richard Holton’s 1994 gloss is the standard citation — formalized this as the defining test: trust is present wherever the failure mode is betrayal rather than mere let-down.",
+      "kind": "attribution",
+      "id": "F013",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        6
+      ],
+      "split": false
+    },
+    {
+      "section": 2,
+      "statement": "McKnight, Carter, Thatcher, and Clay published a 2011 paper in ACM Transactions on Management Information Systems regarding trust in specific technology.",
+      "quote": "A parallel literature in information systems — McKnight, Carter, Thatcher, and Clay’s 2011 paper in ACM Transactions on Management Information Systems is the standard citation — builds out a “trust in a specific technology” construct precisely because Baier’s interpersonal vocabulary (goodwill, discretion, betrayal) doesn’t map cleanly onto an artifact that has no intentions of its own.",
+      "kind": "attribution",
+      "id": "F014",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        7
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "Niklas Luhmann wrote the book Trust and Power in 1968.",
+      "quote": "the more useful thinker is the German sociologist Niklas Luhmann, whose 1968 book Trust and Power reframes the entire question in systems-theoretic terms.",
+      "kind": "attribution",
+      "id": "F015",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "Luhmann defines trust functionally as a mechanism for reducing complexity.",
+      "quote": "Luhmann’s central move is to define trust functionally rather than psychologically: trust is a mechanism for reducing complexity.",
+      "kind": "quotation",
+      "id": "F016",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        8
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "Luhmann distinguishes between personal trust and system trust.",
+      "quote": "Crucially, Luhmann distinguishes personal trust — trust in a specific known individual, built through repeated interaction — from system trust",
+      "kind": "other",
+      "id": "F017",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        9
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "Personal trust is trust in a specific known individual built through repeated interaction.",
+      "quote": "personal trust — trust in a specific known individual, built through repeated interaction —",
+      "kind": "other",
+      "id": "F018",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        9
+      ],
+      "split": false
+    },
+    {
+      "section": 3,
+      "statement": "System trust is trust in a functioning apparatus whose internal workings are unknown and un-evaluatable.",
+      "quote": "system trust: trust in a functioning apparatus (a currency, a legal system, an airline) whose specific internal workings you’ve never seen and couldn’t evaluate if you tried.",
+      "kind": "other",
+      "id": "F019",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        9
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Kenneth Arrow provided a foundational modern statement on economic trust.",
+      "quote": "The foundational modern statement is Kenneth Arrow’s, and it appears in two places worth citing together.",
+      "kind": "attribution",
+      "id": "F020",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        10,
+        11
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Kenneth Arrow wrote a paper titled 'Gifts and Exchanges' in 1972.",
+      "quote": "In his 1972 paper “Gifts and Exchanges",
+      "kind": "attribution",
+      "id": "F021",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        10
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Arrow claimed that virtually every commercial transaction carries an element of trust.",
+      "quote": "Arrow makes the claim in its starkest form: virtually every commercial transaction carries an element of trust within it",
+      "kind": "quotation",
+      "id": "F022",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        10
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Arrow argued that much of the world's economic backwardness can be explained by a lack of mutual confidence.",
+      "quote": "Arrow makes the claim in its starkest form: virtually every commercial transaction carries an element of trust within it",
+      "kind": "attribution",
+      "id": "F023",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        10
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Kenneth Arrow wrote 'The Limits of Organization' in 1974.",
+      "quote": "Two years later, in The Limits of Organization (1974)",
+      "kind": "attribution",
+      "id": "F024",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Arrow stated that trust functions as an important lubricant of a social system.",
+      "quote": "he restated the mechanism more concretely: trust functions as “an important lubricant of a social system",
+      "kind": "quotation",
+      "id": "F025",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Arrow observed that trust is not a commodity that can be straightforwardly purchased.",
+      "quote": "and, in the same passage, Arrow makes an observation that will matter later: trust is not a commodity you can straightforwardly buy, because the very act of having to purchase assurance is evidence that you don’t yet have the thing you’re purchasing.",
+      "kind": "attribution",
+      "id": "F026",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Frank Knight is an adjacent thinker to Arrow.",
+      "quote": "Frank Knight, whom I leaned on heavily in the first piece of this series, is adjacent here too",
+      "kind": "attribution",
+      "id": "F027",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        12
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Oliver Williamson published a paper in the Journal of Law and Economics in 1993 titled 'Calculativeness, Trust, and Economic Organization'.",
+      "quote": "That’s Oliver Williamson, whose transaction cost economics — laid out across a career of work, most directly in his 1993 Journal of Law and Economics paper “Calculativeness, Trust, and Economic Organization”",
+      "kind": "attribution",
+      "id": "F028",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        12
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Williamson's transaction cost economics treats trust as a variable determining spending on contracting, monitoring, and enforcement.",
+      "quote": "That’s Oliver Williamson, whose transaction cost economics — laid out across a career of work, most directly in his 1993 Journal of Law and Economics paper “Calculativeness, Trust, and Economic Organization” — treats trust as the variable that determines how much an organization has to spend on contracting, monitoring, and enforcement to get a counterparty to do what it says it will do.",
+      "kind": "attribution",
+      "id": "F029",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        12
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Stephen Knack and Philip Keefer published a paper in the Quarterly Journal of Economics in 1997 titled 'Does Social Capital Have an Economic Payoff?'.",
+      "quote": "The cross-country empirical case is Stephen Knack and Philip Keefer’s 1997 paper in the Quarterly Journal of Economics, “Does Social Capital Have an Economic Payoff?”",
+      "kind": "attribution",
+      "id": "F030",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        13
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Knack and Keefer used trust measures from the World Values Survey across 29 market economies.",
+      "quote": "Using trust measures from the World Values Survey across 29 market economies",
+      "kind": "attribution",
+      "id": "F031",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        13
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Knack and Keefer found that generalized trust is positively associated with economic growth and investment.",
+      "quote": "they find that generalized trust is strongly and positively associated with economic growth and investment —",
+      "kind": "attribution",
+      "id": "F032",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        13
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Knack and Keefer found that formal group membership shows no comparable relationship to growth.",
+      "quote": "while formal group membership, the version of “social capital” Robert Putnam had emphasized, shows no comparable relationship.",
+      "kind": "attribution",
+      "id": "F033",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        13
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Francis Fukuyama wrote the book 'Trust: The Social Virtues and the Creation of Prosperity' in 1995.",
+      "quote": "Francis Fukuyama’s 1995 book Trust: The Social Virtues and the Creation of Prosperity",
+      "kind": "attribution",
+      "id": "F034",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Fukuyama's central claim is that a society's radius of trust shapes the types of firms it can build.",
+      "quote": "Fukuyama’s central claim is that a society’s default “radius of trust” — how far trust extends beyond the immediate family, by default, before you need contracts and enforcement to substitute for it — shapes the kind of firms that society is capable of building.",
+      "kind": "attribution",
+      "id": "F035",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Fukuyama claims low-trust societies tend to produce smaller, family-controlled firms.",
+      "quote": "Low-trust societies, in his account, tend to produce smaller, family-controlled firms because trust doesn’t extend reliably past kinship",
+      "kind": "attribution",
+      "id": "F036",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "section": 4,
+      "statement": "Fukuyama claims high-trust societies can sustain large, professionally managed, widely-owned corporations.",
+      "quote": "high-trust societies can sustain the large, professionally managed, widely-owned corporations that built the 20th century’s biggest economies, precisely because strangers are willing to extend each other discretion without needing to be family to do it.",
+      "kind": "attribution",
+      "id": "F037",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        14
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "The first piece argued via Kant that genuine autonomy requires an agent forming its own judgment through reasoning (epistemic agency).",
+      "quote": "The first piece argued, via Kant, that genuine autonomy requires two things: an agent forming its own judgment through reasoning (epistemic agency)",
+      "kind": "attribution",
+      "id": "F038",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "The first piece argued that genuine autonomy requires an agent acting on its judgment (executive agency).",
+      "quote": "The first piece argued, via Kant, that genuine autonomy requires two things: an agent forming its own judgment through reasoning (epistemic agency)",
+      "kind": "attribution",
+      "id": "F039",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "In most enterprise systems, a human still has to click approve.",
+      "quote": "The first piece argued, via Kant, that genuine autonomy requires two things: an agent forming its own judgment through reasoning (epistemic agency), and then actually acting on that judgment (executive agency) — and that the gap most enterprise “autonomous” systems never close is the second one. A human still has to",
+      "kind": "other",
+      "id": "F040",
+      "quote_found": true,
+      "in_section": true,
+      "status": "unsourced",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "Sixty-six percent of people use AI regularly.",
+      "quote": "The KPMG data from ... use it regularly. That",
+      "kind": "number",
+      "id": "F041",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "Forty-six percent of people are willing to trust AI.",
+      "quote": "The KPMG data from ... use it regularly. That",
+      "kind": "number",
+      "id": "F042",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "Sixty-six percent of respondents rely on AI output without evaluating its accuracy.",
+      "quote": "The same study found that 66 percent of respondents rely on AI output without evaluating its accuracy",
+      "kind": "number",
+      "id": "F043",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        15
+      ],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "Fifty-six percent of respondents report having made mistakes at work because of AI.",
+      "quote": "The same study found that 66 percent of respondents rely on AI output without evaluating its accuracy",
+      "kind": "number",
+      "id": "F044",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        15
+      ],
+      "split": true
+    },
+    {
+      "section": 5,
+      "statement": "In 2022, fifteen percent of American drivers said they’d trust a fully self-driving car.",
+      "quote": "And the AAA data on autonomous vehicles shows you what the snap looks like in real time, at industry scale, driven by a single company’s failure. Fifteen percent trust in 2022, nine percent in 2023 — the year of the Cruise incident — recovering only to thirteen percent by 2025, still below where the industry started.^(2,3) Notice what this data point actually demonstrates: trust in autonomous systems is not merely correlated with individual companies’ performance, it is a shared industry resource that one firm’s failure can deplete for everyone operating in the same category. Arrow, in a different context, described trust as a species of externality — a value that gets produced or destroyed collectively, priced by no single transaction.¹⁶ An autonomous vehicle company’s trust failure imposes a cost on every other autonomous vehicle company operating in the same public perception space, whether or not they made the same mistake. That is not how a normal product recall works. It is exactly how trust — as a public, shared, systemic good — is supposed to behave under Luhmann’s framework, and it means the economic stakes of a trust failure in an autonomous system are categorically larger than the stakes of an ordinary product defect.\n\n[Chart: share of U.S. drivers who would trust riding in a self-driving vehicle, 15 percent in 2022, 9 in 2023, 9 in 2024, 13 in 2025.]\n\nFigure 6. Share of U.S. drivers who say they would trust riding in a self-driving vehicle, 2022 to 2025. Source: AAA annual autonomous vehicle surveys (footnotes 2 and 3).\n\nThis has happened before. Two real failures.\n\nCruise, 2023 — the sensor failed and so did the disclosure.\n\nOn October 2, 2023, a pedestrian in San Francisco was struck by a human-driven vehicle and thrown into the path of a Cruise robotaxi. The autonomous vehicle braked, but its perception system failed to register that a person was pinned beneath it, and as it attempted to pull over it dragged her roughly 20 feet.¹⁷\n\nThat alone is an ability failure in the Baier/Mayer-Davis-Schoorman sense I’ll formalize in the next section — the system’s competence didn’t match the situation. What turned it into a full trust collapse, rather than a contained safety incident, was what happened next. California’s DMV found that Cruise had withheld roughly seven seconds of video showing the vehicle dragging the woman, submitting reports that omitted the dragging entirely.¹⁸ A third-party investigation by the law firm Quinn Emanuel later found that more than 100 Cruise employees — including senior leadership and legal counsel — knew the vehicle had dragged the victim, and none of them disclosed it in meetings the very next day with the mayor’s office, NHTSA, and the DMV.¹⁹ The investigation’s own language described a culture of weak leadership, errors of judgment, poor coordination, and an adversarial stance toward regulators.¹⁹ That is not an ability failure anymore. That is an integrity failure — the system, and the organization operating it, did not do what it represented itself as doing.\n\nThe consequences moved fast and touched every stakeholder group. California suspended Cruise’s operating permits within three weeks of the incident.²⁰ CEO and co-founder Kyle Vogt resigned in November, writing to staff that he took responsibility for the company’s situation; co-founder Dan Kan and nine additional executives across legal, policy, and commercial operations departed within weeks.^(20,21) Cruise laid off 900 employees — 24 percent of its workforce — in December, and paused robotaxi operations nationwide.^(22,23) The company later admitted to making false statements to federal regulators and agreed to pay a $500,000 fine as part of a criminal resolution; a separate California Public Utilities Commission investigation settled for a further $112,500.²⁴ By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely, after reported losses to the parent company exceeding $10 billion.²⁵\n\n[Timeline of the Cruise incident from October 2, 2023 to December 2024.]\n\nFigure 7. Cruise, October 2023 to December 2024: an ability failure on day one, an integrity failure on day two, and consequences that compounded for fourteen months. Sources: footnotes 17 to 25.\n\nCustomers and the public bore a cost that outlasted the company itself: the AAA data already cited shows trust in autonomous vehicles cratering industry-wide, not just for Cruise, in the year of",
+      "kind": "number",
+      "id": "F045",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "In 2023, trust in autonomous vehicles was nine percent.",
+      "quote": "And the AAA data on autonomous vehicles shows you what the snap looks like in real time, at industry scale, driven by a single company’s failure. Fifteen percent trust in 2022, nine percent in 2023 — the year of the Cruise incident — recovering only to thirteen percent by 2025, still below where the industry started.^(2,3) Notice what this data point actually demonstrates: trust in autonomous systems is not merely correlated with individual companies’ performance, it is a shared industry resource that one firm’s failure can deplete for everyone operating in the same category. Arrow, in a different context, described trust as a species of externality — a value that gets produced or destroyed collectively, priced by no single transaction.¹⁶ An autonomous vehicle company’s trust failure imposes a cost on every other autonomous vehicle company operating in the same public perception space, whether or not they made the same mistake. That is not how a normal product recall works. It is exactly how trust — as a public, shared, systemic good — is supposed to behave under Luhmann’s framework, and it means the economic stakes of a trust failure in an autonomous system are categorically larger than the stakes of an ordinary product defect.\n\n[Chart: share of U.S. drivers who would trust riding in a self-driving vehicle, 15 percent in 2022, 9 in 2023, 9 in 2024, 13 in 2025.]\n\nFigure 6. Share of U.S. drivers who say they would trust riding in a self-driving vehicle, 2022 to 2025. Source: AAA annual autonomous vehicle surveys (footnotes 2 and 3).\n\nThis has happened before. Two real failures.\n\nCruise, 2023 — the sensor failed and so did the disclosure.\n\nOn October 2, 2023, a pedestrian in San Francisco was struck by a human-driven vehicle and thrown into the path of a Cruise robotaxi. The autonomous vehicle braked, but its perception system failed to register that a person was pinned beneath it, and as it attempted to pull over it dragged her roughly 20 feet.¹⁷\n\nThat alone is an ability failure in the Baier/Mayer-Davis-Schoorman sense I’ll formalize in the next section — the system’s competence didn’t match the situation. What turned it into a full trust collapse, rather than a contained safety incident, was what happened next. California’s DMV found that Cruise had withheld roughly seven seconds of video showing the vehicle dragging the woman, submitting reports that omitted the dragging entirely.¹⁸ A third-party investigation by the law firm Quinn Emanuel later found that more than 100 Cruise employees — including senior leadership and legal counsel — knew the vehicle had dragged the victim, and none of them disclosed it in meetings the very next day with the mayor’s office, NHTSA, and the DMV.¹⁹ The investigation’s own language described a culture of weak leadership, errors of judgment, poor coordination, and an adversarial stance toward regulators.¹⁹ That is not an ability failure anymore. That is an integrity failure — the system, and the organization operating it, did not do what it represented itself as doing.\n\nThe consequences moved fast and touched every stakeholder group. California suspended Cruise’s operating permits within three weeks of the incident.²⁰ CEO and co-founder Kyle Vogt resigned in November, writing to staff that he took responsibility for the company’s situation; co-founder Dan Kan and nine additional executives across legal, policy, and commercial operations departed within weeks.^(20,21) Cruise laid off 900 employees — 24 percent of its workforce — in December, and paused robotaxi operations nationwide.^(22,23) The company later admitted to making false statements to federal regulators and agreed to pay a $500,000 fine as part of a criminal resolution; a separate California Public Utilities Commission investigation settled for a further $112,500.²⁴ By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely, after reported losses to the parent company exceeding $10 billion.²⁵\n\n[Timeline of the Cruise incident from October 2, 2023 to December 2024.]\n\nFigure 7. Cruise, October 2023 to December 2024: an ability failure on day one, an integrity failure on day two, and consequences that compounded for fourteen months. Sources: footnotes 17 to 25.\n\nCustomers and the public bore a cost that outlasted the company itself: the AAA data already cited shows trust in autonomous vehicles cratering industry-wide, not just for Cruise, in the year of",
+      "kind": "number",
+      "id": "F046",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "By 2025, trust in autonomous vehicles recovered to thirteen percent.",
+      "quote": "And the AAA data on autonomous vehicles shows you what the snap looks like in real time, at industry scale, driven by a single company’s failure. Fifteen percent trust in 2022, nine percent in 2023 — the year of the Cruise incident — recovering only to thirteen percent by 2025, still below where the industry started.^(2,3) Notice what this data point actually demonstrates: trust in autonomous systems is not merely correlated with individual companies’ performance, it is a shared industry resource that one firm’s failure can deplete for everyone operating in the same category. Arrow, in a different context, described trust as a species of externality — a value that gets produced or destroyed collectively, priced by no single transaction.¹⁶ An autonomous vehicle company’s trust failure imposes a cost on every other autonomous vehicle company operating in the same public perception space, whether or not they made the same mistake. That is not how a normal product recall works. It is exactly how trust — as a public, shared, systemic good — is supposed to behave under Luhmann’s framework, and it means the economic stakes of a trust failure in an autonomous system are categorically larger than the stakes of an ordinary product defect.\n\n[Chart: share of U.S. drivers who would trust riding in a self-driving vehicle, 15 percent in 2022, 9 in 2023, 9 in 2024, 13 in 2025.]\n\nFigure 6. Share of U.S. drivers who say they would trust riding in a self-driving vehicle, 2022 to 2025. Source: AAA annual autonomous vehicle surveys (footnotes 2 and 3).\n\nThis has happened before. Two real failures.\n\nCruise, 2023 — the sensor failed and so did the disclosure.\n\nOn October 2, 2023, a pedestrian in San Francisco was struck by a human-driven vehicle and thrown into the path of a Cruise robotaxi. The autonomous vehicle braked, but its perception system failed to register that a person was pinned beneath it, and as it attempted to pull over it dragged her roughly 20 feet.¹⁷\n\nThat alone is an ability failure in the Baier/Mayer-Davis-Schoorman sense I’ll formalize in the next section — the system’s competence didn’t match the situation. What turned it into a full trust collapse, rather than a contained safety incident, was what happened next. California’s DMV found that Cruise had withheld roughly seven seconds of video showing the vehicle dragging the woman, submitting reports that omitted the dragging entirely.¹⁸ A third-party investigation by the law firm Quinn Emanuel later found that more than 100 Cruise employees — including senior leadership and legal counsel — knew the vehicle had dragged the victim, and none of them disclosed it in meetings the very next day with the mayor’s office, NHTSA, and the DMV.¹⁹ The investigation’s own language described a culture of weak leadership, errors of judgment, poor coordination, and an adversarial stance toward regulators.¹⁹ That is not an ability failure anymore. That is an integrity failure — the system, and the organization operating it, did not do what it represented itself as doing.\n\nThe consequences moved fast and touched every stakeholder group. California suspended Cruise’s operating permits within three weeks of the incident.²⁰ CEO and co-founder Kyle Vogt resigned in November, writing to staff that he took responsibility for the company’s situation; co-founder Dan Kan and nine additional executives across legal, policy, and commercial operations departed within weeks.^(20,21) Cruise laid off 900 employees — 24 percent of its workforce — in December, and paused robotaxi operations nationwide.^(22,23) The company later admitted to making false statements to federal regulators and agreed to pay a $500,000 fine as part of a criminal resolution; a separate California Public Utilities Commission investigation settled for a further $112,500.²⁴ By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely, after reported losses to the parent company exceeding $10 billion.²⁵\n\n[Timeline of the Cruise incident from October 2, 2023 to December 2024.]\n\nFigure 7. Cruise, October 2023 to December 2024: an ability failure on day one, an integrity failure on day two, and consequences that compounded for fourteen months. Sources: footnotes 17 to 25.\n\nCustomers and the public bore a cost that outlasted the company itself: the AAA data already cited shows trust in autonomous vehicles cratering industry-wide, not just for Cruise, in the year of",
+      "kind": "number",
+      "id": "F047",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 5,
+      "statement": "Arrow described trust as a species of externality.",
+      "quote": "Notice what this data point actually demonstrates: trust in autonomous systems is not merely correlated with individual companies’ performance, it is a shared industry resource that one firm’s failure can deplete for everyone operating in",
+      "kind": "attribution",
+      "id": "F048",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        2,
+        3,
+        16
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The incident occurred on October 2, 2023.",
+      "quote": "On October 2, 2023, a pedestrian in San Francisco was struck by a human-driven vehicle and thrown into the path of a Cruise robotaxi.",
+      "kind": "date",
+      "id": "F049",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        17
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "A pedestrian in San Francisco was struck by a human-driven vehicle and thrown into the path of a Cruise robotaxi.",
+      "quote": "On October 2, 2023, a pedestrian in San Francisco was struck by a human-driven vehicle and thrown into the path of a Cruise robotaxi.",
+      "kind": "other",
+      "id": "F050",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        17
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The autonomous vehicle braked.",
+      "quote": "The autonomous vehicle braked, ... a Cruise robotaxi.",
+      "kind": "other",
+      "id": "F051",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The perception system failed to register that a person was pinned beneath the vehicle.",
+      "quote": "The autonomous vehicle braked, ... a Cruise robotaxi.",
+      "kind": "other",
+      "id": "F052",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The vehicle dragged the person roughly 20 feet as it attempted to pull over.",
+      "quote": "The autonomous vehicle braked, ... a Cruise robotaxi.",
+      "kind": "other",
+      "id": "F053",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "California’s DMV found that Cruise withheld roughly seven seconds of video showing the vehicle dragging the woman.",
+      "quote": "California’s DMV found that Cruise had withheld roughly seven seconds of video showing the vehicle dragging the woman",
+      "kind": "attribution",
+      "id": "F054",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        18
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Cruise submitted reports that omitted the dragging entirely.",
+      "quote": "California’s DMV found that Cruise had withheld roughly seven seconds of video showing the vehicle dragging the woman",
+      "kind": "other",
+      "id": "F055",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        18
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "A third-party investigation by the law firm Quinn Emanuel found that more than 100 Cruise employees knew the vehicle had dragged the victim.",
+      "quote": "A third-party investigation by the law firm Quinn Emanuel later found that more than 100 Cruise employees — including senior leadership and legal counsel — knew the vehicle had dragged the victim",
+      "kind": "attribution",
+      "id": "F056",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        19
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The employees included senior leadership and legal counsel.",
+      "quote": "A third-party investigation by the law firm Quinn Emanuel later found that more than 100 Cruise employees — including senior leadership and legal counsel — knew the vehicle had dragged the victim",
+      "kind": "other",
+      "id": "F057",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        19
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "None of these employees disclosed the incident in meetings the next day with the mayor’s office, NHTSA, and the DMV.",
+      "quote": "A third-party investigation by the law firm Quinn Emanuel later found that more than 100 Cruise employees — including senior leadership and legal counsel — knew the vehicle had dragged the victim",
+      "kind": "other",
+      "id": "F058",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        19
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The Quinn Emanuel investigation described a culture of weak leadership, errors of judgment, poor coordination, and an adversarial stance toward regulators.",
+      "quote": "The investigation’s own language described a culture of weak leadership, errors of judgment, poor coordination, and an adversarial stance toward regulators.",
+      "kind": "attribution",
+      "id": "F059",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        19
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "California suspended Cruise’s operating permits within three weeks of the incident.",
+      "quote": "California suspended Cruise’s operating permits within three weeks of the incident.",
+      "kind": "named_event",
+      "id": "F060",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        20
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "CEO and co-founder Kyle Vogt resigned in November.",
+      "quote": "CEO and co-founder Kyle Vogt resigned in November",
+      "kind": "named_event",
+      "id": "F061",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        20,
+        21
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "In his resignation, Kyle Vogt wrote to staff that he took responsibility for the company’s situation.",
+      "quote": "CEO and co-founder Kyle Vogt resigned in November",
+      "kind": "attribution",
+      "id": "F062",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        20,
+        21
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Co-founder Dan Kan and nine additional executives across legal, policy, and commercial operations departed within weeks.",
+      "quote": "CEO and co-founder Kyle Vogt resigned in November",
+      "kind": "other",
+      "id": "F063",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        20,
+        21
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Cruise laid off 900 employees, which was 24 percent of its workforce, in December.",
+      "quote": "Cruise laid off 900 employees — 24 percent of its workforce — in December",
+      "kind": "number",
+      "id": "F064",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        22,
+        23
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Cruise paused robotaxi operations nationwide.",
+      "quote": "Cruise laid off 900 employees — 24 percent of its workforce — in December",
+      "kind": "other",
+      "id": "F065",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        22,
+        23
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The company admitted to making false statements to federal regulators.",
+      "quote": "The company later admitted to making false statements to federal regulators",
+      "kind": "attribution",
+      "id": "F066",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "The company agreed to pay a $500,000 fine as part of a criminal resolution.",
+      "quote": "The company later admitted to making false statements to federal regulators",
+      "kind": "number",
+      "id": "F067",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "A separate California Public Utilities Commission investigation settled for $112,500.",
+      "quote": "The company later admitted to making false statements to federal regulators",
+      "kind": "number",
+      "id": "F068",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        24
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely.",
+      "quote": "By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely",
+      "kind": "other",
+      "id": "F069",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Reported losses to the parent company exceeded $10 billion.",
+      "quote": "By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely",
+      "kind": "number",
+      "id": "F070",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        25
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "AAA data shows trust in autonomous vehicles cratered industry-wide in the year of the incident.",
+      "quote": "Customers and the public bore a cost that outlasted the company itself",
+      "kind": "other",
+      "id": "F071",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        2
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Shareholders in General Motors absorbed a multi-billion-dollar write-down on a business unit.",
+      "quote": "Customers and the public bore a cost that outlasted the company itself",
+      "kind": "number",
+      "id": "F072",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        2
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Most employees lost their jobs at a rate of nearly one in four.",
+      "quote": "Customers and the public bore a cost that outlasted the company itself",
+      "kind": "other",
+      "id": "F073",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        2
+      ],
+      "split": false
+    },
+    {
+      "section": 6,
+      "statement": "Forbes' robotics coverage summarized that adding the cover-up to the accident makes it reasonable to stop trusting the company's account of events.",
+      "quote": "Customers and the public bore a cost that outlasted the company itself",
+      "kind": "attribution",
+      "id": "F074",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        2
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Boeing’s 737 MAX incorporated the Maneuvering Characteristics Augmentation System (MCAS).",
+      "quote": "Boeing’s 737 MAX incorporated a new automated flight-control system, the Maneuvering Characteristics Augmentation System, designed to compensate for how the plane’s larger, repositioned engines changed its handling characteristics.",
+      "kind": "other",
+      "id": "F075",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        27
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "MCAS could repeatedly push the aircraft’s nose down automatically under certain conditions.",
+      "quote": "MCAS could, under certain conditions, repeatedly push the aircraft’s nose down automatically, based on data from a single angle-of-attack sensor — a design that gave a piece of automated software real executive authority over the aircraft with no redundant check on the one sensor it relied on.",
+      "kind": "other",
+      "id": "F076",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        27
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "MCAS acted based on data from a single angle-of-attack sensor.",
+      "quote": "MCAS could, under certain conditions, repeatedly push the aircraft’s nose down automatically, based on data from a single angle-of-attack sensor — a design that gave a piece of automated software real executive authority over the aircraft with no redundant check on the one sensor it relied on.",
+      "kind": "other",
+      "id": "F077",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        27
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Lion Air Flight 610 crashed into the Java Sea on October 29, 2018.",
+      "quote": "On October 29, 2018, Lion Air Flight 610 crashed into the Java Sea after MCAS repeatedly activated based on erroneous sensor data, killing all 189 aboard.",
+      "kind": "date",
+      "id": "F078",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        28
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Lion Air Flight 610 crashed after MCAS repeatedly activated based on erroneous sensor data.",
+      "quote": "On October 29, 2018, Lion Air Flight 610 crashed into the Java Sea after MCAS repeatedly activated based on erroneous sensor data, killing all 189 aboard.",
+      "kind": "other",
+      "id": "F079",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        28
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "189 people died in the Lion Air Flight 610 crash.",
+      "quote": "On October 29, 2018, Lion Air Flight 610 crashed into the Java Sea after MCAS repeatedly activated based on erroneous sensor data, killing all 189 aboard.",
+      "kind": "number",
+      "id": "F080",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        28
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Ethiopian Airlines Flight 302 crashed on March 10, 2019.",
+      "quote": "On March 10, 2019, Ethiopian Airlines Flight 302 crashed under near-identical circumstances, killing all 157 aboard.",
+      "kind": "date",
+      "id": "F081",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        29
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Ethiopian Airlines Flight 302 crashed under near-identical circumstances to the Lion Air crash.",
+      "quote": "On March 10, 2019, Ethiopian Airlines Flight 302 crashed under near-identical circumstances, killing all 157 aboard.",
+      "kind": "other",
+      "id": "F082",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        29
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "157 people died in the Ethiopian Airlines Flight 302 crash.",
+      "quote": "On March 10, 2019, Ethiopian Airlines Flight 302 crashed under near-identical circumstances, killing all 157 aboard.",
+      "kind": "number",
+      "id": "F083",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        29
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The two crashes killed a total of 346 people.",
+      "quote": "Combined, the two crashes killed 346 people and triggered a 20-month worldwide grounding of the aircraft — the longest in U.S. aviation history.",
+      "kind": "number",
+      "id": "F084",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        30
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The crashes triggered a 20-month worldwide grounding of the aircraft.",
+      "quote": "Combined, the two crashes killed 346 people and triggered a 20-month worldwide grounding of the aircraft — the longest in U.S. aviation history.",
+      "kind": "other",
+      "id": "F085",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        30
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The aircraft grounding was the longest in U.S. aviation history.",
+      "quote": "Combined, the two crashes killed 346 people and triggered a 20-month worldwide grounding of the aircraft — the longest in U.S. aviation history.",
+      "kind": "other",
+      "id": "F086",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        30
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Congressional and Department of Justice investigations found Boeing had not described MCAS in flight manuals.",
+      "quote": "But congressional and Department of Justice investigations subsequently found something closer to Cruise’s failure mode layered on top of it. Boeing had not described MCAS in the aircraft’s flight manuals, and most pilots flying the plane didn’t know the system existed.",
+      "kind": "attribution",
+      "id": "F087",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        31
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Most pilots flying the plane were unaware the MCAS system existed.",
+      "quote": "But congressional and Department of Justice investigations subsequently found something closer to Cruise’s failure mode layered on top of it. Boeing had not described MCAS in the aircraft’s flight manuals, and most pilots flying the plane didn’t know the system existed.",
+      "kind": "other",
+      "id": "F088",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        31
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Internal company documents showed employees discussed removing MCAS references from training materials to avoid disclosure issues.",
+      "quote": "Internal company documents, surfaced in ... training and certification timelines.",
+      "kind": "attribution",
+      "id": "F089",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "A December 2020 Senate committee report found Boeing and FAA officials established a pre-determined outcome for MCAS re-certification testing.",
+      "quote": "A December 2020 Senate committee report found that Boeing and FAA officials had, in the committee’s words, established a pre-determined outcome for MCAS’s re-certification testing, and that Boeing officials had inappropriately coached test pilots during simulator sessions.",
+      "kind": "attribution",
+      "id": "F090",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        33
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Boeing officials inappropriately coached test pilots during simulator sessions, according to the Senate committee report.",
+      "quote": "A December 2020 Senate committee report found that Boeing and FAA officials had, in the committee’s words, established a pre-determined outcome for MCAS’s re-certification testing, and that Boeing officials had inappropriately coached test pilots during simulator sessions.",
+      "kind": "attribution",
+      "id": "F091",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        33
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Boeing entered a $2.5 billion deferred prosecution agreement with the Department of Justice in January 2021.",
+      "quote": "The financial reckoning was larger than almost any corporate safety failure on record. Boeing entered a $2.5 billion deferred prosecution agreement with the Department of Justice in January 2021, covering a criminal fine, a $500 million victim compensation fund, and $1.77 billion owed to airline customers for the grounding.",
+      "kind": "other",
+      "id": "F092",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        34
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The DOJ agreement included a $500 million victim compensation fund and $1.77 billion for airline customers.",
+      "quote": "The financial reckoning was larger than almost any corporate safety failure on record. Boeing entered a $2.5 billion deferred prosecution agreement with the Department of Justice in January 2021, covering a criminal fine, a $500 million victim compensation fund, and $1.77 billion owed to airline customers for the grounding.",
+      "kind": "number",
+      "id": "F093",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        34
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Boeing paid a $200 million SEC fine for misleading investors about aircraft safety.",
+      "quote": "It separately paid a $200 million SEC fine for misleading investors about the aircraft’s safety.",
+      "kind": "other",
+      "id": "F094",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        35
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Total costs from crashes and grounding have been estimated at more than $20 billion.",
+      "quote": "Total costs from the crashes ... legal settlements, have been estimated",
+      "kind": "number",
+      "id": "F095",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Boeing’s stock fell as much as 13 percent following the second crash.",
+      "quote": "Boeing’s stock fell as much ... after the second crash,",
+      "kind": "number",
+      "id": "F096",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "The stock drop erased roughly $25–$28 billion in market value within days.",
+      "quote": "Boeing’s stock fell as much as 13 percent — its steepest one-day drop since the day markets reopened after September 11, 2001 — in the immediate aftermath of the second crash, erasing roughly $25–28 billion in market value within days.",
+      "kind": "other",
+      "id": "F097",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        37,
+        38
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "UBS and Credit Suisse analysts estimated that revelations about test pilot knowledge could cost shareholders up to $53 billion.",
+      "quote": "Analysts at UBS and Credit Suisse subsequently estimated that revelations about what Boeing’s own test pilots had known could cost shareholders as much as $53 billion in total value.",
+      "kind": "attribution",
+      "id": "F098",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        39
+      ],
+      "split": false
+    },
+    {
+      "section": 7,
+      "statement": "Boeing test pilot Mark Forkner was criminally charged in 2021 for allegedly deceiving the FAA.",
+      "quote": "Employee accountability reached the individual level: Boeing test pilot Mark Forkner was criminally charged in 2021 for allegedly deceiving the FAA about MCAS during certification — the first individual charged in the case.",
+      "kind": "named_event",
+      "id": "F099",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        40
+      ],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "Roger Mayer, James Davis, and David Schoorman published a paper in the Academy of Management Review in 1995 titled “An Integrative Model of Organizational Trust.”",
+      "quote": "Roger Mayer, James Davis, and ... Academy of Management Review, 1995.",
+      "kind": "attribution",
+      "id": "F100",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "The 1995 paper breaks trustworthiness down into three independent antecedents: ability, benevolence, and integrity.",
+      "quote": "Roger Mayer, James Davis, and ... Academy of Management Review, 1995.",
+      "kind": "other",
+      "id": "F101",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "Ability is defined as whether the trusted party has the skills and competence to do the specific thing being asked of it.",
+      "quote": "Ability is whether the trusted party has the skills and competence to do the specific thing being asked of it.",
+      "kind": "other",
+      "id": "F102",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "Integrity is defined as whether the trusted party adheres consistently and verifiably to principles the trustor finds acceptable.",
+      "quote": "Integrity is whether the trusted party adheres, consistently and verifiably, to principles the trustor finds acceptable — does it do what it",
+      "kind": "other",
+      "id": "F103",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "Benevolence is defined as whether the trusted party is oriented toward the trustor’s good rather than only its own.",
+      "quote": "Benevolence is whether the trusted party is, beyond mere contractual obligation, oriented toward the trustor’s good rather than only its own.",
+      "kind": "other",
+      "id": "F104",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "Mayer et al. state that these three antecedents are independent.",
+      "quote": "Mayer et al. are explicit that these are independent",
+      "kind": "other",
+      "id": "F105",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        41
+      ],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "Article 14 of the EU AI Act requires human oversight for high-risk systems.",
+      "quote": "It’s the kill switch, the escalation path, the human-oversight gate the EU AI Act’s Article 14 requires for high-risk systems — the design",
+      "kind": "other",
+      "id": "F106",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        42
+      ],
+      "split": false
+    },
+    {
+      "section": 8,
+      "statement": "Baier's framework predicts that betrayal costs more than disappointment because it breaks the expectation of goodwill that makes relationships efficient.",
+      "quote": "Baier’s framework predicts exactly this ... make the relationship efficient to",
+      "kind": "quotation",
+      "id": "F107",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": true
+    },
+    {
+      "section": 8,
+      "statement": "Arrow stated that trust is not a commodity that can be easily bought back once its absence is priced in, because the need to buy it back proves it is missing.",
+      "quote": "Arrow’s version of the same point, stated as economics rather than ethics: trust is not a commodity you can buy back easily once its absence has been priced in, because needing to buy it back is itself evidence you don’t yet have it.",
+      "kind": "quotation",
+      "id": "F108",
+      "quote_found": true,
+      "in_section": false,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": true
+    },
+    {
+      "section": 9,
+      "statement": "Both cases involved genuine technical failures alongside disclosure failures.",
+      "quote": "The Cruise and Boeing cases are not clean natural experiments — both involved genuine technical failures alongside the disclosure failures",
+      "kind": "other",
+      "id": "F109",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        43
+      ],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "Correlation between the AAA trust data and the Cruise incident is strongly suggestive of causation.",
+      "quote": "Correlation between the AAA trust data and the Cruise incident is strongly suggestive of causation",
+      "kind": "attribution",
+      "id": "F110",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        43
+      ],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "The timing and industry statements attribute the trust decline to the Cruise incident.",
+      "quote": "given the timing, and ... the Cruise incident specifically",
+      "kind": "other",
+      "id": "F111",
+      "quote_found": false,
+      "in_section": false,
+      "status": "quote not found",
+      "sources": [],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "The author does not have a study that isolates the counterfactual.",
+      "quote": "but I don’t have a study that isolates the counterfactual.",
+      "kind": "other",
+      "id": "F112",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        43
+      ],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "Baier’s framework predicts that betrayal costs more than disappointment.",
+      "quote": "Baier’s framework predicts exactly this asymmetry: betrayal costs more than disappointment",
+      "kind": "attribution",
+      "id": "F113",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced (paragraph)",
+      "sources": [
+        11
+      ],
+      "split": false
+    },
+    {
+      "section": 9,
+      "statement": "Arrow stated that trust is not a commodity you can buy back easily once its absence is priced in.",
+      "quote": "Arrow’s version of the same point, stated as economics rather than ethics: trust is not a commodity you can buy back easily once its absence has been priced in",
+      "kind": "attribution",
+      "id": "F114",
+      "quote_found": true,
+      "in_section": true,
+      "status": "sourced",
+      "sources": [
+        11
+      ],
+      "split": false
+    }
+  ],
+  "analysis": [
+    {
+      "section": 1,
+      "statement": "Trust in an autonomous system is not a single quantity but is composed of distinguishable parts that fail independently.",
+      "quote": "If the argument so far holds, trust in an autonomous system isn’t a single quantity you either have or don’t. It’s composed of distinguishable parts, and the parts fail independently — which is",
+      "id": "A001",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The Cruise and Boeing case studies demonstrate that trust components fail independently.",
+      "quote": "If the argument so far holds, trust in an autonomous system isn’t a single quantity you either have or don’t. It’s composed of distinguishable parts, and the parts fail independently — which is",
+      "id": "A002",
+      "uses": [
+        "A001",
+        "F050",
+        "F075"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "A party can be highly competent but untrustworthy if its integrity or benevolence is questioned.",
+      "quote": "Mayer et al. are explicit that these are independent: a party can be highly competent and still be untrustworthy if its integrity or benevolence is in",
+      "id": "A003",
+      "uses": [
+        "F002",
+        "F003",
+        "F004",
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Cruise and Boeing demonstrate that ability failures can be recoverable engineering problems, while integrity failures make incidents catastrophic.",
+      "quote": "Mayer et al. are explicit that these are independent: a party can be highly competent and still be untrustworthy if its integrity or benevolence is in question, which is exactly what Cruise and Boeing demonstrate — the ability failures in both cases were real, but recoverable engineering problems; it was the integrity failures layered on top that made both incidents catastrophic rather than merely serious.",
+      "id": "A004",
+      "uses": [
+        "A003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The three dimensions of trust can be translated into specific architectural requirements for an autonomous system.",
+      "quote": "Translate the three dimensions into what an autonomous system’s architecture actually has to make visible, and you get something that looks less like a values",
+      "id": "A005",
+      "uses": [
+        "F002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Architecturally, ability is a measurement layer consisting of confidence scores, calibration curves, uptime, accuracy SLAs, and monitoring dashboards.",
+      "quote": "Ability, architecturally, is a measurement layer. It’s the confidence scores, the calibration curves, the uptime and accuracy SLAs, the monitoring dashboards that make a system’s competence a",
+      "id": "A006",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Ability is demonstrated where a decision is converted into a trackable statistic.",
+      "quote": "This is the layer Knight’s risk/uncertainty distinction — from the first piece in this series — lives inside: ability is demonstrated precisely where a decision has been converted into a priceable, trackable statistic.",
+      "id": "A007",
+      "uses": [
+        "A006"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Architecturally, integrity is an audit layer consisting of immutable decision logs and explainability outputs.",
+      "quote": "Integrity, architecturally, is an audit layer. It’s the immutable decision logs, the explainability outputs, the structural guarantee that what the system actually did in production matches what it was represented as",
+      "id": "A008",
+      "uses": [
+        "F004"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "An integrity layer makes the gap between actual behavior and documentation structurally impossible to hide.",
+      "quote": "An integrity layer, built correctly, makes that gap structurally impossible to hide — because the audit trail exists independent of whoever might prefer it not to.",
+      "id": "A009",
+      "uses": [
+        "A008"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Architecturally, benevolence is a fail-safe layer consisting of kill switches, escalation paths, and human-oversight gates.",
+      "quote": "Benevolence, architecturally, is a fail-safe layer. It’s the kill switch, the escalation path, the human-oversight gate the EU AI Act’s Article 14 requires for high-risk systems — the design commitment that the system’s authority is bounded not just by what it’s capable of doing, but by what someone other than its own operator can stop it from doing.",
+      "id": "A010",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The benevolence layer ensures a system's authority is bounded by something other than its own operator.",
+      "quote": "It’s the kill switch, the escalation path, the human-oversight gate the EU AI Act’s Article 14 requires for high-risk systems — the design commitment that the system’s authority is bounded not just by what it’s capable of doing, but by what someone other than its own operator can stop it from doing.",
+      "id": "A011",
+      "uses": [
+        "A010",
+        "F007"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "A written safety policy is not the same as an architecture that makes following that policy the only structurally possible outcome.",
+      "quote": "A written safety policy that says “this system defers to a human under uncertain conditions” is not the same claim as an architecture that makes deferring the only structurally possible outcome under those conditions — and the difference between the two is not philosophical, it’s the difference between Cruise’s internal safety culture (which existed, on paper) and Cruise’s actual behavior in the 24 hours after October 2, 2023 (which didn’t reflect it). The same is true of Boeing’s manuals: the absence of MCAS from pilot documentation was, functionally, an integrity-layer failure enacted through an information architecture decision, not a rogue individual’s mistake.\n\nSo the procurement question this piece leaves you with, in the same spirit as the first: don’t ask a vendor whether their system is trustworthy — every vendor will say yes, and they may even believe it. Ask instead, for each of the three dimensions:\n\n  Show me the metric that makes your system’s ability checkable in production, not just at launch. Show me the audit trail that makes a gap between your documentation and your system’s actual behavior structurally visible, not something I have to take your word for. Show me the specific point in your architecture where the system’s authority is bounded by something other than its own judgment, and show me that boundary is enforced in code, not in a policy document someone downstream could quietly stop following.",
+      "id": "A012",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The difference between a policy and an architectural enforcement is the difference between Cruise's paper safety culture and its actual behavior after October 2, 2023.",
+      "quote": "A written safety policy that says “this system defers to a human under uncertain conditions” is not the same claim as an architecture that makes deferring the only structurally possible outcome under those conditions — and the difference between the two is not philosophical, it’s the difference between Cruise’s internal safety culture (which existed, on paper) and Cruise’s actual behavior in the 24 hours after October 2, 2023 (which didn’t reflect it). The same is true of Boeing’s manuals: the absence of MCAS from pilot documentation was, functionally, an integrity-layer failure enacted through an information architecture decision, not a rogue individual’s mistake.\n\nSo the procurement question this piece leaves you with, in the same spirit as the first: don’t ask a vendor whether their system is trustworthy — every vendor will say yes, and they may even believe it. Ask instead, for each of the three dimensions:\n\n  Show me the metric that makes your system’s ability checkable in production, not just at launch. Show me the audit trail that makes a gap between your documentation and your system’s actual behavior structurally visible, not something I have to take your word for. Show me the specific point in your architecture where the system’s authority is bounded by something other than its own judgment, and show me that boundary is enforced in code, not in a policy document someone downstream could quietly stop following.",
+      "id": "A013",
+      "uses": [
+        "A012",
+        "F049"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The absence of MCAS from Boeing's pilot documentation was an integrity-layer failure caused by an information architecture decision.",
+      "quote": "The same is true of Boeing’s manuals: the absence of MCAS from pilot documentation was, functionally, an integrity-layer failure enacted through an information architecture decision, not a rogue individual’s mistake.\n\nSo the procurement question this piece leaves you with, in the same spirit as the first: don’t ask a vendor whether their system is trustworthy — every vendor will say yes, and they may even believe it. Ask instead, for each of the three dimensions:\n\n  Show me the metric that makes your system’s ability checkable in production, not just at launch. Show me the audit trail that makes a gap between your documentation and your system’s actual behavior structurally visible, not something I have to take your word for. Show me the specific point in your architecture where the system’s authority is bounded by something other than its own judgment, and show me that boundary is enforced in code, not in a policy document someone downstream could quietly stop following.",
+      "id": "A014",
+      "uses": [
+        "F075",
+        "F087",
+        "F088",
+        "F089"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "When procuring autonomous systems, one should ask for artifacts that prove ability, integrity, and benevolence rather than asking if a vendor is trustworthy.",
+      "quote": "So, the procurement question this ... vendor to show an artifact.",
+      "id": "A015",
+      "uses": [
+        "A006",
+        "A008",
+        "A010"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "The author's thesis is that an autonomous system's economics depend on trust as a load-bearing input.",
+      "quote": "A caveat, and the actual thesis\n\nI want to be careful not to overclaim here, in the same way I tried to be careful in the first piece. The Cruise and Boeing cases are not clean natural experiments — both involved genuine technical failures alongside the disclosure failures, and it’s not possible to cleanly isolate how much of the total cost in either case is attributable to the trust breach specifically versus the underlying safety failure it sat on top of. Correlation between the AAA trust data and the Cruise incident is strongly suggestive of causation, given the timing and the industry’s own public statements attributing the decline to exactly that event, but I don’t have a study that isolates the counterfactual.⁴³\n\nWhat I think is defensible is narrower and, I’d argue, more useful: in both cases, the ability failure alone — a sensor limitation, a design flaw — was the kind of engineering problem serious companies recover from routinely. What converted a recoverable failure into an existential one, in both cases, was that the integrity layer either didn’t exist or was actively defeated by the people responsible for it. Baier’s framework predicts exactly this asymmetry: betrayal costs more than disappointment, because betrayal breaks the expectation of goodwill that made the relationship efficient to begin with, and once that expectation breaks, every future transaction reverts to needing the expensive verification trust was supposed to make unnecessary. Arrow’s version of the same point, stated as economics rather than ethics: trust is not a commodity you can buy back easily once its absence has been priced in, because needing to buy it back is itself evidence you don’t yet have it.¹¹\n\nThat’s the thesis, restated plainly. An autonomous system’s economics depend on trust the same way they depend on capital or compute — not as a value statement layered on afterward, but as a load-bearing input the entire business case assumes and rarely itemizes.",
+      "id": "A016",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 1,
+      "statement": "Skipping the architecture that makes trust inspectable does not avoid costs; it merely defers them to the balance sheet.",
+      "quote": "Skip the architecture that makes that trust inspectable, and you haven’t avoided the cost. You’ve deferred it, unpriced and unowned, onto a balance sheet that will eventually present the bill — in a write-down, in a grounding order, in a fine, or in an entire industry’s AAA survey number cut nearly in half by one company’s decision not to disclose seven",
+      "id": "A017",
+      "uses": [
+        "A016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Baier's paper is widely considered the work that opened the field of trust.",
+      "quote": "Annette Baier’s 1986 paper “Trust and Antitrust,” published in Ethics, is widely",
+      "id": "A018",
+      "uses": [
+        "F009"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Prior moral philosophy had little to say about asymmetric relationships where trust is most important.",
+      "quote": "and had correspondingly little to say about the asymmetric relationships — parent and child, patient and doctor, citizen and institution — where trust actually does its",
+      "id": "A019",
+      "uses": [
+        "F010"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Baier's definition of trust is precise and relevant to debates about trusting machines.",
+      "quote": "Baier’s definition is precise, and it’s worth sitting with because almost every subsequent debate about “trusting a machine” runs directly through it.",
+      "id": "A020",
+      "uses": [
+        "F011"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Three outcomes from Baier's definition are significant when applied to systems.",
+      "quote": "Three things fall out of that definition that matter enormously once you start applying it to systems rather",
+      "id": "A021",
+      "uses": [
+        "F011"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Trust requires discretion.",
+      "quote": "First, trust requires discretion.",
+      "id": "A022",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "A vending machine is relied upon rather than trusted because it lacks the latitude for interpretive judgment.",
+      "quote": "You don’t trust a vending machine — you rely on it. It has no latitude to decide how to treat the coin you put in it; it either dispenses or it doesn’t, and there’s no interpretive judgment in between",
+      "id": "A023",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Trust occurs when discretion is handed over a valued thing where the other party's actions cannot be fully monitored.",
+      "quote": "Trust, in Baier’s sense, only enters once you’ve handed something discretion over a thing you value — a decision-space the other party could use well or badly, and you can’t fully monitor which.",
+      "id": "A024",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Trust can be betrayed, which is distinct from mere disappointment.",
+      "quote": "Second, and this is the sharper point, trust can be betrayed, not merely disappointed.",
+      "id": "A025",
+      "uses": [
+        "F011"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "A vending machine eating a coin is a disappointment of probability, whereas a doctor's negligence is a betrayal of an expectation of goodwill.",
+      "quote": "If a vending machine eats your coin, you’re annoyed — a probability didn’t go your way. If a doctor you trusted with your health turns out to have been negligent, something worse than an unlucky draw has happened: an expectation of goodwill, not just",
+      "id": "A026",
+      "uses": [
+        "F011"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Trust is necessary because humans are not self-sufficient.",
+      "quote": "Third — and this is the part that should make anyone deploying an autonomous system sit up — Baier argues trust is necessary precisely because we are not self-sufficient.",
+      "id": "A027",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Discretion is handed to others because full verification is too costly or impossible.",
+      "quote": "We hand discretion to doctors, pilots, and institutions not because we’ve fully verified their goodwill, but because verifying it in full would cost more than the relationship is worth, and often more than we’re capable of doing at all.",
+      "id": "A028",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Trust is a precondition that makes transactions with unmonitorable parties possible.",
+      "quote": "That is, trust is not a nice-to-have layered on top of an otherwise-complete transaction. It is the thing that makes transactions with parties we can’t fully monitor possible in the first place.",
+      "id": "A029",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "Applying interpersonal trust vocabulary to software is a contested issue.",
+      "quote": "Does any of this coherently ... is this contested, and I",
+      "id": "A030",
+      "uses": [],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "The author argues that while systems lack intentions, discretion and vulnerability remain real.",
+      "quote": "My own view, which I’ll build toward across this piece, is that the mapping is not direct — a system cannot have goodwill — but the discretion and the vulnerability are real regardless of whether the thing on the other end",
+      "id": "A031",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 2,
+      "statement": "The question of goodwill lands on the organization responsible for the system rather than the model itself.",
+      "quote": "What changes is where the goodwill question actually lands: not on the system, but on the organization that built, deployed, and continues to operate it. You don’t trust the model. You trust the architecture and the people accountable for it, mediated through",
+      "id": "A032",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Baier's frame is fundamentally interpersonal, involving two people, a valued thing, and a relationship.",
+      "quote": "Baier’s frame is fundamentally interpersonal — two people, a valued thing, a relationship.",
+      "id": "A033",
+      "uses": [
+        "F011"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "An autonomous system stands in for thousands of individually un-auditable decisions at a scale interpersonal relationships were not built to handle.",
+      "quote": "But an autonomous system isn’t standing in for one person’s judgment; it’s standing in for thousands of individually un-auditable decisions, made at a scale no interpersonal relationship was ever built to handle.",
+      "id": "A034",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Trust allows people to act by bracketing uncertainty rather than eliminating it.",
+      "quote": "Luhmann’s argument is that trust is the device that lets you act anyway — not by eliminating the uncertainty, but by letting you bracket it, treat it as settled enough to build on, so you can get on with the decision actually in front of you.",
+      "id": "A035",
+      "uses": [
+        "F016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "System trust enables modern economies to function at a scale impossible for personal trust alone.",
+      "quote": "System trust is what lets modern economies function at a scale personal trust alone could never reach.",
+      "id": "A036",
+      "uses": [
+        "F019"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Autonomous systems operate within the frame of system trust.",
+      "quote": "This is the frame an autonomous system actually operates in, and it’s worth being precise about why it’s not the same problem as interpersonal trust.",
+      "id": "A037",
+      "uses": [
+        "F019"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Users of a robotaxi or AI-driven insurance do not personally inspect the engineers or training data.",
+      "quote": "Nobody using a robotaxi has met the engineers who wrote its perception stack. Nobody approving an AI-driven insurance denial has personally reviewed the model’s training data.",
+      "id": "A038",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Trust is extended to the entire system, including sensors, code, oversight, and the organization.",
+      "quote": "What they’re extending trust to — whether they think of it this way or not — is the system: the sensors, the code, the escalation paths, the regulatory oversight, and the organization standing behind all of it, bundled into a single black box they’re choosing to rely on without being able to inspect its insides.",
+      "id": "A039",
+      "uses": [
+        "A038"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Bundling components into a black box is the only way complex systems can be used.",
+      "quote": "Luhmann’s insight is that this bundling is not a shortcut people take because they’re lazy. It’s the only way complex systems get used at all — the alternative to system trust isn’t more careful personal verification, it’s simply non-adoption.",
+      "id": "A040",
+      "uses": [
+        "A039"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "When an autonomous system fails publicly, the complexity-reduction function of trust breaks.",
+      "quote": "That reframing matters because it tells you exactly what breaks when an autonomous system fails publicly. It isn’t merely that one transaction went badly. It’s that the complexity-reduction function itself stops working",
+      "id": "A041",
+      "uses": [
+        "F016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 3,
+      "statement": "Public failures cause people to re-evaluate uncertainty from scratch, which is what the system was designed to avoid.",
+      "quote": "It’s that the complexity-reduction function itself stops working — people can no longer bracket the uncertainty, so they start re-evaluating from scratch, at exactly the scale the system was built to make unnecessary.",
+      "id": "A042",
+      "uses": [
+        "A041"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Philosophy defines what trust is, while economics explains why it is expensive to lack it.",
+      "quote": "Philosophy tells you what ... not a mood",
+      "id": "A043",
+      "uses": [
+        "F020",
+        "F025"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "The necessity of purchasing assurance is evidence that trust has not yet been established.",
+      "quote": "and, in the same passage, Arrow makes an observation that will matter later: trust is not a commodity you can straightforwardly buy, because the very act of having to purchase assurance is evidence that you don’t yet have the thing you’re purchasing.",
+      "id": "A044",
+      "uses": [
+        "F026"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Low trust leads to longer contracts, more audit functions, and more collateral.",
+      "quote": "Where trust is low, ... what it says it will do.",
+      "id": "A045",
+      "uses": [
+        "F029"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "High trust reduces verification costs without changing the underlying risk.",
+      "quote": "Where trust is high, those costs evaporate — not because the underlying risk changed, but because the cost of verifying the risk did.",
+      "id": "A046",
+      "uses": [
+        "F029"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "Trust is an economic mechanism that lowers transaction costs, correlates with national growth, and determines organizational scale.",
+      "quote": "Put the three together and you get a genuinely economic — not sentimental — claim: trust lowers the transaction cost of every exchange it touches, it correlates measurably with growth at the level of nations, and it determines the scale at which an economic actor is even capable of operating.",
+      "id": "A047",
+      "uses": [
+        "F022",
+        "F025",
+        "F029",
+        "F032",
+        "F035"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "A firm that must verify everything is constrained in its ability to scale.",
+      "quote": "A firm that has to verify everything is a firm that cannot scale past what one person can personally check.",
+      "id": "A048",
+      "uses": [
+        "F029"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 4,
+      "statement": "The entire economic case for automation depends on the trust question.",
+      "quote": "That is exactly the constraint an autonomous system exists to remove — which is precisely why the trust question around it is not a footnote. It’s the thing the entire economic case for automation depends on.",
+      "id": "A049",
+      "uses": [
+        "A047"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The two threads of this series meet here.",
+      "quote": "Here is where the two threads of this",
+      "id": "A050",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The gap most enterprise autonomous systems never close is executive agency.",
+      "quote": "The first piece argued, via Kant, that genuine autonomy requires two things: an agent forming its own judgment through reasoning (epistemic agency)",
+      "id": "A051",
+      "uses": [
+        "F038",
+        "F039"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The reason a human clicks approve or refuses to is trust.",
+      "quote": "What that piece didn’t dwell on is why the human clicks approve, or refuses to. The honest",
+      "id": "A052",
+      "uses": [
+        "F040"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Deciding to let a system move from epistemic to executive agency is an act of accepting vulnerability to a party whose discretion cannot be fully verified.",
+      "quote": "Every time a person or an organization decides to let a system move from epistemic to executive agency — to let it act, not just recommend — they are doing exactly what Baier describes: accepting vulnerability to a party whose discretion they cannot fully verify, because",
+      "id": "A053",
+      "uses": [
+        "F011",
+        "F038",
+        "F039"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Verifying discretion exhaustively would defeat the purpose of automating.",
+      "quote": "Every time a person or an organization decides to let a system move from epistemic to executive agency — to let it act, not just recommend — they are doing exactly what Baier describes: accepting vulnerability to a party whose discretion they cannot fully verify, because",
+      "id": "A054",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Deciding to let a system act is bracketing a complexity that cannot be personally audited.",
+      "quote": "And they’re doing exactly what Luhmann describes: bracketing a complexity they can’t personally audit, trusting the",
+      "id": "A055",
+      "uses": [
+        "F016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Trust in an autonomous system is not a compliance requirement or a philosophical nicety.",
+      "quote": "This is why trust in an autonomous system is not a compliance requirement or a philosophical nicety sitting on",
+      "id": "A056",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Trust is the mechanism that makes the Kantian transfer of executive agency affordable.",
+      "quote": "This is why trust in an autonomous system is not a compliance requirement or a philosophical nicety sitting on",
+      "id": "A057",
+      "uses": [
+        "F038",
+        "F039"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Without trust, every autonomous decision reverts to requiring human verification, which converts the system into expensive automation with an autonomous label.",
+      "quote": "Without it, every “autonomous” decision reverts to requiring human verification at the point of action — which converts the system back into expensive automation wearing an autonomous label",
+      "id": "A058",
+      "uses": [
+        "F040"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Trust is the precondition for being allowed to build an autonomous system at a scale that makes the economics work.",
+      "quote": "Trust is not the reward for building a good autonomous system. It is the precondition for being allowed to build one at all, at the scale that makes the economics work.",
+      "id": "A059",
+      "uses": [
+        "A047"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The gap between regular use and willingness to trust represents people extending system trust reluctantly.",
+      "quote": "That gap is people ... without high trust—the exact",
+      "id": "A060",
+      "uses": [
+        "F041",
+        "F042"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "High dependence without high trust is a configuration that snaps when something goes publicly wrong.",
+      "quote": "That is not evidence ... without high trust—the exact",
+      "id": "A061",
+      "uses": [
+        "F043",
+        "F044"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The AAA data shows that trust in autonomous vehicles cratered industry-wide due to the Cruise incident.",
+      "quote": "And the AAA data on autonomous vehicles shows you what the snap looks like in real time, at industry scale, driven by a single company’s failure. Fifteen percent trust in 2022, nine percent in 2023 — the year of the Cruise incident — recovering only to thirteen percent by 2025, still below where the industry started.^(2,3) Notice what this data point actually demonstrates: trust in autonomous systems is not merely correlated with individual companies’ performance, it is a shared industry resource that one firm’s failure can deplete for everyone operating in the same category. Arrow, in a different context, described trust as a species of externality — a value that gets produced or destroyed collectively, priced by no single transaction.¹⁶ An autonomous vehicle company’s trust failure imposes a cost on every other autonomous vehicle company operating in the same public perception space, whether or not they made the same mistake. That is not how a normal product recall works. It is exactly how trust — as a public, shared, systemic good — is supposed to behave under Luhmann’s framework, and it means the economic stakes of a trust failure in an autonomous system are categorically larger than the stakes of an ordinary product defect.\n\n[Chart: share of U.S. drivers who would trust riding in a self-driving vehicle, 15 percent in 2022, 9 in 2023, 9 in 2024, 13 in 2025.]\n\nFigure 6. Share of U.S. drivers who say they would trust riding in a self-driving vehicle, 2022 to 2025. Source: AAA annual autonomous vehicle surveys (footnotes 2 and 3).\n\nThis has happened before. Two real failures.\n\nCruise, 2023 — the sensor failed and so did the disclosure.\n\nOn October 2, 2023, a pedestrian in San Francisco was struck by a human-driven vehicle and thrown into the path of a Cruise robotaxi. The autonomous vehicle braked, but its perception system failed to register that a person was pinned beneath it, and as it attempted to pull over it dragged her roughly 20 feet.¹⁷\n\nThat alone is an ability failure in the Baier/Mayer-Davis-Schoorman sense I’ll formalize in the next section — the system’s competence didn’t match the situation. What turned it into a full trust collapse, rather than a contained safety incident, was what happened next. California’s DMV found that Cruise had withheld roughly seven seconds of video showing the vehicle dragging the woman, submitting reports that omitted the dragging entirely.¹⁸ A third-party investigation by the law firm Quinn Emanuel later found that more than 100 Cruise employees — including senior leadership and legal counsel — knew the vehicle had dragged the victim, and none of them disclosed it in meetings the very next day with the mayor’s office, NHTSA, and the DMV.¹⁹ The investigation’s own language described a culture of weak leadership, errors of judgment, poor coordination, and an adversarial stance toward regulators.¹⁹ That is not an ability failure anymore. That is an integrity failure — the system, and the organization operating it, did not do what it represented itself as doing.\n\nThe consequences moved fast and touched every stakeholder group. California suspended Cruise’s operating permits within three weeks of the incident.²⁰ CEO and co-founder Kyle Vogt resigned in November, writing to staff that he took responsibility for the company’s situation; co-founder Dan Kan and nine additional executives across legal, policy, and commercial operations departed within weeks.^(20,21) Cruise laid off 900 employees — 24 percent of its workforce — in December, and paused robotaxi operations nationwide.^(22,23) The company later admitted to making false statements to federal regulators and agreed to pay a $500,000 fine as part of a criminal resolution; a separate California Public Utilities Commission investigation settled for a further $112,500.²⁴ By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely, after reported losses to the parent company exceeding $10 billion.²⁵\n\n[Timeline of the Cruise incident from October 2, 2023 to December 2024.]\n\nFigure 7. Cruise, October 2023 to December 2024: an ability failure on day one, an integrity failure on day two, and consequences that compounded for fourteen months. Sources: footnotes 17 to 25.\n\nCustomers and the public bore a cost that outlasted the company itself: the AAA data already cited shows trust in autonomous vehicles cratering industry-wide, not just for Cruise, in the year of",
+      "id": "A062",
+      "uses": [
+        "F045",
+        "F046",
+        "F047"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "Trust in autonomous systems is a shared industry resource that one firm's failure can deplete for everyone.",
+      "quote": "Notice what this data point actually demonstrates: trust in autonomous systems is not merely correlated with individual companies’ performance, it is a shared industry resource that one firm’s failure can deplete for everyone operating in",
+      "id": "A063",
+      "uses": [
+        "F045",
+        "F046",
+        "F047"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "An autonomous vehicle company's trust failure imposes a cost on all other companies in the same public perception space.",
+      "quote": "An autonomous vehicle company’s trust failure imposes a cost on every other autonomous vehicle company operating in the same public perception space, whether or not they made the same mistake. That",
+      "id": "A064",
+      "uses": [
+        "A063",
+        "F048"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 5,
+      "statement": "The economic stakes of a trust failure in an autonomous system are larger than those of an ordinary product defect.",
+      "quote": "That is not how ... the same mistake. That",
+      "id": "A065",
+      "uses": [
+        "A064"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "This was an ability failure in the Baier/Mayer-Davis-Schoorman sense because the system's competence did not match the situation.",
+      "quote": "That alone is an ability failure in the Baier/Mayer-Davis-Schoorman sense I’ll formalize in the next section — the system’s competence didn’t match the situation.",
+      "id": "A066",
+      "uses": [
+        "F052",
+        "F053"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "The failure became a full trust collapse because of what happened after the accident.",
+      "quote": "What turned it into a full trust collapse, rather than a contained safety incident, was what happened next.",
+      "id": "A067",
+      "uses": [
+        "F050",
+        "F052",
+        "F053"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "This was an integrity failure because the system and organization did not do what they represented themselves as doing.",
+      "quote": "That is not an ability failure anymore. That is an integrity failure — the system, and the organization operating it, did not do what it represented itself as doing.",
+      "id": "A068",
+      "uses": [
+        "F056",
+        "F058",
+        "F059"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "The consequences of the failure moved quickly and affected every stakeholder group.",
+      "quote": "The consequences moved fast and touched every stakeholder group.",
+      "id": "A069",
+      "uses": [
+        "F060",
+        "F061",
+        "F063",
+        "F064",
+        "F065",
+        "F067",
+        "F068",
+        "F069",
+        "F070",
+        "F072",
+        "F073"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "Customers and the public bore a cost that lasted longer than the company itself.",
+      "quote": "Customers and the public bore a cost that outlasted the company itself",
+      "id": "A070",
+      "uses": [
+        "F060",
+        "F061",
+        "F063",
+        "F064",
+        "F069",
+        "F070"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 6,
+      "statement": "An accident alone is a less severe position than having a cover-up.",
+      "quote": "Customers and the public bore a cost that outlasted the company itself",
+      "id": "A071",
+      "uses": [
+        "F074"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "MCAS was designed to compensate for how the plane's larger, repositioned engines changed its handling.",
+      "quote": "Boeing’s 737 MAX incorporated a new automated flight-control system, the Maneuvering Characteristics Augmentation System, designed to compensate for how the plane’s larger, repositioned engines changed its handling characteristics.",
+      "id": "A072",
+      "uses": [
+        "F075"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The design gave automated software real executive authority with no redundant check on its single sensor.",
+      "quote": "MCAS could, under certain conditions, repeatedly push the aircraft’s nose down automatically, based on data from a single angle-of-attack sensor — a design that gave a piece of automated software real executive authority over the aircraft with no redundant check on the one sensor it relied on.",
+      "id": "A073",
+      "uses": [
+        "F076",
+        "F077"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The technical root cause was an ability failure because the architecture was not built to the standard its authority demanded.",
+      "quote": "This is where the ability/integrity distinction becomes stark. The technical root cause — a single point of sensor failure feeding a system with authority to override pilot input — was an ability failure: the architecture wasn’t built to the standard its authority demanded.",
+      "id": "A074",
+      "uses": [
+        "F076",
+        "F077"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "Boeing's actions constituted an integrity failure by concealing the boundaries of a system's authority from those meant to check it.",
+      "quote": "That is not a sensor problem. That is an organization concealing the boundaries of a system’s authority from the very people who were supposed to be able to check it — precisely the integrity failure Baier’s framework predicts is worse than a competence failure, because it breaks the expectation of goodwill, not just the expectation of skill.",
+      "id": "A075",
+      "uses": [
+        "F087",
+        "F089",
+        "F090",
+        "F091"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "The financial reckoning for Boeing was larger than any other corporate safety failure on record.",
+      "quote": "The financial reckoning was larger than almost any corporate safety failure on record.",
+      "id": "A076",
+      "uses": [
+        "F092",
+        "F094",
+        "F095"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "Both Cruise and Boeing experienced the same two failure modes: an initial ability failure followed by a catastrophic integrity failure.",
+      "quote": "Set side by side, Cruise and Boeing cover the same two failure modes from two different industries, five years apart, at two very different scales of consequence",
+      "id": "A077",
+      "uses": [
+        "A074",
+        "A075",
+        "A002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 7,
+      "statement": "In both cases, the technical limitation alone would have been a survivable engineering problem, but the concealment of authority made it catastrophic.",
+      "quote": "Set side by side, Cruise and Boeing cover the same two failure modes from two different industries, five years apart, at two very different scales of consequence — and both map cleanly onto the ability/integrity split that the next section is going to formalize. In both cases, a real technical limitation existed. In both cases, the technical limitation alone would have been a serious but survivable engineering problem. In both cases, what turned survivable into catastrophic was that the organization operating the system obscured, minimized, or actively concealed where its authority and its limitations actually sat",
+      "id": "A078",
+      "uses": [
+        "A074",
+        "A075",
+        "A002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Trust in an autonomous system is composed of distinguishable parts that fail independently.",
+      "quote": "If the argument so far holds, trust in an autonomous system isn’t a single quantity you either have or don’t. It’s composed of distinguishable parts, and the parts fail independently — which is",
+      "id": "A079",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "A party can be highly competent but untrustworthy if its integrity or benevolence is questioned.",
+      "quote": "Mayer et al. are explicit that these are independent",
+      "id": "A080",
+      "uses": [
+        "F102",
+        "F103",
+        "F104",
+        "F002",
+        "F003",
+        "F004",
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Cruise and Boeing demonstrate that ability failures are recoverable engineering problems, but integrity failures make incidents catastrophic.",
+      "quote": "Mayer et al. are explicit that these are independent: a party can be highly competent and still be untrustworthy if its integrity or benevolence is in question, which is exactly what Cruise and Boeing demonstrate — the ability failures in both cases were real, but recoverable engineering problems; it was the integrity failures layered on top that made both incidents catastrophic rather than merely serious.",
+      "id": "A081",
+      "uses": [
+        "F102",
+        "F103",
+        "F104",
+        "A002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The three dimensions of trust can be translated into specific requirements for an autonomous system's architecture.",
+      "quote": "Translate the three dimensions into what an autonomous system’s architecture actually has to make visible, and you get something that looks less like a values",
+      "id": "A082",
+      "uses": [
+        "F002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Architecturally, ability is a measurement layer consisting of confidence scores, calibration curves, uptime, accuracy SLAs, and monitoring dashboards.",
+      "quote": "Ability, architecturally, is a measurement layer. It’s the confidence scores, the calibration curves, the uptime and accuracy SLAs, the monitoring dashboards that make a system’s competence a checkable, ongoing fact rather than a one-time claim made at launch. This is the layer Knight’s risk/uncertainty distinction — from the first piece in this series — lives inside: ability is demonstrated precisely where a decision has been converted into a priceable, trackable statistic.",
+      "id": "A083",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Ability is demonstrated where a decision is converted into a priceable, trackable statistic.",
+      "quote": "This is the layer that ... trackable statistic.",
+      "id": "A084",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Architecturally, integrity is an audit layer consisting of immutable decision logs and explainability outputs.",
+      "quote": "Integrity, architecturally, is an audit layer. It’s the immutable decision logs, the explainability outputs, the structural guarantee that what the system actually did in production matches what it was represented as",
+      "id": "A085",
+      "uses": [
+        "F004"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "An integrity layer makes it structurally impossible to hide the gap between what a system does and what it was represented to do.",
+      "quote": "An integrity layer, built correctly, makes that gap structurally impossible to hide — because the audit trail exists independent of whoever might prefer it not to.",
+      "id": "A086",
+      "uses": [
+        "F004"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Architecturally, benevolence is a fail-safe layer consisting of kill switches, escalation paths, and human-oversight gates.",
+      "quote": "Benevolence, architecturally, is a fail-safe layer. It’s the kill switch, the escalation path, the human-oversight gate the EU AI Act’s Article 14 requires for high-risk systems — the design commitment that the system’s authority is bounded not just by what it’s capable of doing, but by what someone other than its",
+      "id": "A087",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The benevolence layer ensures a system's authority is bounded by something other than its own operator.",
+      "quote": "It’s the kill switch, the escalation path, the human-oversight gate the EU AI Act’s Article 14 requires for high-risk systems — the design commitment that the system’s authority is bounded not just by what it’s capable of doing, but by what someone other than its own operator",
+      "id": "A088",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "A written safety policy is not equivalent to an architecture that makes a specific outcome structurally necessary.",
+      "quote": "Here’s the strategic implication, and it’s the same shape of argument the first piece in this series ended on. A written safety policy that says “this system defers to a human under uncertain conditions” is not the same claim as an architecture that makes deferring the only structurally possible outcome under",
+      "id": "A089",
+      "uses": [
+        "F004"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The difference between a policy and an architecture is the difference between Cruise's paper safety culture and its actual behavior after October 2, 2023.",
+      "quote": "A written safety policy that says “this system defers to a human under uncertain conditions” is not the same claim as an architecture that makes deferring the only structurally possible outcome under those conditions — and the difference between the two is not philosophical, it’s the difference between Cruise’s internal safety culture (which existed, on paper) and Cruise’s actual behavior in the 24 hours after October 2, 2023 (which",
+      "id": "A090",
+      "uses": [
+        "F049"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The absence of MCAS from Boeing's pilot documentation was an integrity-layer failure caused by an information architecture decision.",
+      "quote": "The same is true of Boeing’s manuals: the absence of MCAS from pilot documentation was, functionally, an integrity-layer failure enacted through an information architecture decision, not a rogue individual’s mistake.",
+      "id": "A091",
+      "uses": [
+        "F075",
+        "F087",
+        "F088",
+        "F089"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "When procuring autonomous systems, one should ask for specific artifacts to verify ability, integrity, and benevolence rather than asking if a vendor is trustworthy.",
+      "quote": "So, the procurement question this ... vendor to show you an",
+      "id": "A092",
+      "uses": [
+        "F002",
+        "F003",
+        "F004",
+        "F005"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "To verify ability, a vendor should show a metric that makes system competence checkable in production.",
+      "quote": "Show me the metric that makes your system’s ability checkable in production, not just at launch.",
+      "id": "A093",
+      "uses": [
+        "F003"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "To verify integrity, a vendor should show an audit trail that makes gaps between documentation and behavior structurally visible.",
+      "quote": "Show me the audit trail that makes a gap between your documentation and your system’s actual behavior structurally visible, not something I have to take your word for.",
+      "id": "A094",
+      "uses": [
+        "F004"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "To verify benevolence, a vendor should show the specific point in the architecture where authority is bounded by something other than the system's own judgment and enforced in code.",
+      "quote": "Show me the specific point in your architecture where the system’s authority is bounded by something other than its own judgment, and show me that boundary is enforced in code, not in a policy document someone downstream could quietly stop following.",
+      "id": "A095",
+      "uses": [
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "These three questions require vendors to provide artifacts rather than relying on their intentions.",
+      "quote": "Those three questions are, respectively, the ability, integrity, and benevolence layers made concrete enough to inspect. None of them require you to trust the vendor’s intentions. All three require the vendor to show you an",
+      "id": "A096",
+      "uses": [
+        "F002",
+        "F003",
+        "F004",
+        "F005"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The Cruise and Boeing cases are not clean natural experiments because technical failures and disclosure failures cannot be perfectly isolated.",
+      "quote": "I want to be careful not to overclaim here, in the same way I tried to be careful in the first piece. The Cruise and Boeing cases are not clean natural experiments — both involved genuine technical failures alongside the disclosure failures, and it’s not possible to cleanly isolate how much of the total cost in either case is attributable to the trust breach specifically versus the underlying safety failure",
+      "id": "A097",
+      "uses": [
+        "F109"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "In both Cruise and Boeing, the technical failure alone was a serious but recoverable engineering problem.",
+      "quote": "What I think is defensible is narrower and, I’d argue, more useful: in both cases, the ability failure alone — a sensor limitation, a design flaw — was the kind of engineering problem serious companies recover from routinely.",
+      "id": "A098",
+      "uses": [
+        "A002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "The catastrophic nature of both incidents was caused by the organization actively defeating or lacking an integrity layer.",
+      "quote": "What converted a recoverable failure ... made both incidents catastrophic",
+      "id": "A099",
+      "uses": [
+        "A098"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "An autonomous system's economics depend on trust as a load-bearing input, similar to capital or compute.",
+      "quote": "That’s the thesis, restated plainly. An autonomous system’s economics depend on trust the same way they depend on capital or compute — not",
+      "id": "A100",
+      "uses": [
+        "A016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 8,
+      "statement": "Failing to build an inspectable architecture for trust does not avoid costs; it merely defers them to the balance sheet in the form of fines, groundings, or write-downs.",
+      "quote": "Skip the architecture that makes that trust inspectable, and you haven’t avoided the cost. You’ve deferred it, unpriced and unowned, onto a balance sheet that will eventually present the bill — in a write-down, in a grounding order, in a fine, or in an entire industry’s AAA survey number cut nearly in half by one company’s decision not to disclose seven",
+      "id": "A101",
+      "uses": [
+        "A016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The author is being careful not to overclaim.",
+      "quote": "I want to be careful not to overclaim here",
+      "id": "A102",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The Cruise and Boeing cases are not clean natural experiments.",
+      "quote": "The Cruise and Boeing cases are not clean natural experiments",
+      "id": "A103",
+      "uses": [
+        "F109"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "It is not possible to cleanly isolate how much of the total cost in either case is attributable to the trust breach specifically versus the underlying safety failure.",
+      "quote": "and it’s not possible to cleanly isolate how much of the total cost in either case is attributable to the trust breach specifically versus the underlying safety failure",
+      "id": "A104",
+      "uses": [
+        "F109"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The author believes a narrower argument is more useful.",
+      "quote": "What I think is defensible is narrower and, I’d argue, more useful",
+      "id": "A105",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "In both cases, the ability failure alone was an engineering problem that serious companies recover from routinely.",
+      "quote": "in both cases, the ability failure alone — a sensor limitation, a design flaw — was the kind of engineering problem serious companies recover from routinely.",
+      "id": "A106",
+      "uses": [
+        "A002"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The integrity failure layered on top of the ability failure made both incidents catastrophic rather than merely serious.",
+      "quote": "What converted a recoverable ... merely serious",
+      "id": "A107",
+      "uses": [
+        "A077"
+      ],
+      "quote_found": false,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Betrayal breaks the expectation of goodwill that made the relationship efficient, and once broken, future transactions require expensive verification.",
+      "quote": "because betrayal breaks the expectation of goodwill that made the relationship efficient to begin with, and once that expectation breaks, every future transaction reverts to needing the expensive verification trust was",
+      "id": "A108",
+      "uses": [
+        "F113"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Needing to buy back trust is evidence that you do not yet have it.",
+      "quote": "because needing to buy it back is itself evidence you don’t yet have it.",
+      "id": "A109",
+      "uses": [
+        "F114"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The thesis is that an autonomous system’s economics depend on trust like they depend on capital or compute.",
+      "quote": "That’s the thesis, restated plainly. An autonomous system’s economics depend on trust the same way they depend on capital or compute",
+      "id": "A110",
+      "uses": [
+        "A016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Trust is a load-bearing input that the entire business case assumes but rarely itemizes.",
+      "quote": "not as a value statement layered on afterward, but as a load-bearing input the entire business case assumes and rarely itemizes.",
+      "id": "A111",
+      "uses": [
+        "A110"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "Skipping the architecture that makes trust inspectable does not avoid the cost, it only defers it.",
+      "quote": "Skip the architecture that makes that trust inspectable, and you haven’t avoided the cost. You’ve deferred it",
+      "id": "A112",
+      "uses": [
+        "A016"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 9,
+      "statement": "The deferred cost will eventually appear as a write-down, grounding order, fine, or a significant drop in industry trust survey numbers.",
+      "quote": "unpriced and unowned, onto a balance sheet that will eventually present the bill — in a write-down, in a grounding order, in a fine, or in an entire industry’s AAA survey number cut nearly in half by one company’s decision not to disclose",
+      "id": "A113",
+      "uses": [
+        "A112"
+      ],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "This is the second piece in the Architecture as Strategy series.",
+      "quote": "This is the second piece in Architecture as Strategy",
+      "id": "A114",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "Design decisions inside an autonomous system are strategic decisions with dollar amounts attached.",
+      "quote": "the idea that the design decisions inside an autonomous system are strategic decisions with dollar amounts attached, whether or not anyone priced them that way at the time.",
+      "id": "A115",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "These decisions may not be priced that way at the time they are made.",
+      "quote": "the idea that the design decisions inside an autonomous system are strategic decisions with dollar amounts attached, whether or not anyone priced them that way at the time.",
+      "id": "A116",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "The first piece worked out where the boundary of autonomy must sit.",
+      "quote": "The first piece worked out where the boundary of autonomy has to sit",
+      "id": "A117",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "This piece worked out what must be built visibly and inspectably on both sides of the autonomy boundary before anyone should rely on it.",
+      "quote": "this one worked out what has to be built, visibly and inspectably, on both sides of it before anyone should be willing to rely on it.",
+      "id": "A118",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "Future pieces will test that idea against regulatory requirements, real incidents, and the limits of what evidence can support.",
+      "quote": "Future pieces will keep testing that idea against real regulatory requirements, real incidents, and the honest limits of what the evidence can actually support",
+      "id": "A119",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    },
+    {
+      "section": 10,
+      "statement": "The author's standard includes mistakes and revisions.",
+      "quote": "the same standard as always, mistakes and revisions included.",
+      "id": "A120",
+      "uses": [],
+      "quote_found": true,
+      "untraced_numbers": []
+    }
+  ],
+  "consistency": {
+    "relations": [
+      {
+        "quote": "Sixty-six percent of respondents said they already use it regularly. Only forty-six percent said they’re willing to trust it.",
+        "expression": "66 - 46",
+        "stated": 20,
+        "quote_found": true,
+        "computed": 20,
+        "matches": true
+      },
+      {
+        "quote": "That twenty-point gap is the entire subject of this piece.",
+        "expression": "66 - 46",
+        "stated": 20,
+        "quote_found": true,
+        "computed": 20,
+        "matches": true
+      },
+      {
+        "quote": "In 2022, fifteen percent of American drivers said they’d trust a fully self-driving car. In 2023 — the year a General Motors robotaxi dragged a pedestrian twenty feet down a San Francisco street before regulators pulled its operating license — that number was nine percent.",
+        "expression": "15 - 9",
+        "stated": 6,
+        "quote_found": true,
+        "computed": 6,
+        "matches": true
+      },
+      {
+        "quote": "Trust in self-driving vehicles fell by 40 percent in twelve months, for an entire industry, because of one company’s failure.",
+        "expression": "15 * 0.40",
+        "stated": 6,
+        "quote_found": true,
+        "computed": 6.0,
+        "matches": true
+      },
+      {
+        "quote": "It has since recovered to thirteen, still below where it started.",
+        "expression": "15 - 13",
+        "stated": 2,
+        "quote_found": true,
+        "computed": 2,
+        "matches": true
+      },
+      {
+        "quote": "Cruise laid off 900 employees — 24 percent of its workforce — in December, and paused robotaxi operations nationwide.",
+        "expression": "900 / 0.24",
+        "stated": 3750,
+        "quote_found": true,
+        "computed": 3750.0,
+        "matches": true
+      },
+      {
+        "quote": "Boeing entered a $2.5 billion deferred prosecution agreement with the Department of Justice in January 2021, covering a criminal fine, a $500 million victim compensation fund, and $1.77 billion owed to airline customers for the grounding.",
+        "expression": "2.5 + 0.5 + 1.77",
+        "stated": 4.77,
+        "quote_found": true,
+        "computed": 4.77,
+        "matches": true
+      },
+      {
+        "quote": "Boeing’s formal penalties ($2.5B DOJ agreement plus $0.2B SEC fine, about $2.7B) are under 14% of the estimated $20B+ total cost; market value erased and the analyst-estimated value at risk are larger still.",
+        "expression": "2.7 / 20",
+        "stated": 0.135,
+        "quote_found": true,
+        "computed": 0.135,
+        "matches": true
+      },
+      {
+        "quote": "Boeing’s stock fell as much as 13 percent — its steepest one-day drop since the day markets reopened after September 11, 2001 — in the immediate aftermath of the second crash, erasing roughly $25–28 billion in market value within days.",
+        "expression": "28 - 25",
+        "stated": 3,
+        "quote_found": true,
+        "computed": 3,
+        "matches": true
+      }
+    ],
+    "doubts": [
+      {
+        "quote": "Trust in self-driving vehicles fell by 40 percent in twelve months, for an entire industry, because of one company’s failure.",
+        "doubt": "Check if a drop from 15% to 9% constitutes a 40 percent fall.",
+        "settled": "Python checked: matches"
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "image4.png",
+      "figure": 1,
+      "caption": "Figure 1. People use AI far more than they trust it: 66% use it regularly, 46% are willing to trust it. Source: Gillespie et al. (2025), KPMG and the University of Melbourne (footnote 1).",
+      "width": 1360,
+      "height": 500,
+      "section": 1,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "People use AI far more than they trust it",
+          "Share of respondents, 47 countries, 48,000+ people (KPMG / University of Melbourne, 2025)",
+          "Already use AI regularly",
+          "66%",
+          "Willing to trust AI",
+          "46%",
+          "20-point gap",
+          "reliance without trust"
+        ],
+        "marks": [
+          {
+            "mark": "dark grey horizontal bar",
+            "where": "Already use AI regularly",
+            "meaning": "represents 66%"
+          },
+          {
+            "mark": "orange horizontal bar",
+            "where": "Willing to trust AI",
+            "meaning": "represents 46%"
+          },
+          {
+            "mark": "vertical dashed line",
+            "where": "end of orange bar",
+            "meaning": "indicates the 46% mark"
+          },
+          {
+            "mark": "vertical dashed line",
+            "where": "end of dark grey bar",
+            "meaning": "indicates the 66% mark"
+          },
+          {
+            "mark": "double-headed arrow",
+            "where": "between the two vertical dashed lines",
+            "meaning": "indicates the 20-point gap"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram shows a 20-point gap between the 66% of respondents who already use AI regularly and the 46% who are willing to trust it."
+      },
+      "numbers_not_in_facts": [
+        "47",
+        "48000"
+      ]
+    },
+    {
+      "file": "image5.png",
+      "figure": 2,
+      "caption": "Figure 2. Reliance versus trust. Failing to dispense is a disappointment; a breached expectation of goodwill is a betrayal. Sources: Baier (1986); Holton (1994) (footnotes 4 to 6).",
+      "width": 1360,
+      "height": 744,
+      "section": 2,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Reliance versus trust: the test is whether failure is betrayal",
+          "Reliance",
+          "Trust (Baier)",
+          "Example",
+          "A vending machine",
+          "A doctor you trusted with your health",
+          "What you hand over",
+          "Nothing to judge: it dispenses or it doesn't",
+          "Discretion over something you value, which you can't fully monitor",
+          "When it fails",
+          "Disappointment: a probability didn't go your way",
+          "Betrayal: an expectation of goodwill, not just competence, was violated"
+        ],
+        "marks": [
+          {
+            "mark": "grey rectangular box",
+            "where": "Reliance column",
+            "meaning": "Groups elements related to Reliance"
+          },
+          {
+            "mark": "blue rectangular box",
+            "where": "Trust (Baier) column",
+            "meaning": "Groups elements related to Trust (Baier)"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram compares Reliance and Trust (Baier) across three categories: Example, What you hand over, and When it fails."
+      },
+      "numbers_not_in_facts": []
+    },
+    {
+      "file": "image6.png",
+      "figure": 3,
+      "caption": "Figure 3. Where the goodwill question lands. The model has discretion but no intentions, so trust is extended to the organization and architecture accountable for it. This is the author’s argument (footnotes 4 and 7).",
+      "width": 1360,
+      "height": 600,
+      "section": 2,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "You don't trust the model. You trust what stands behind it.",
+          "The person or firm",
+          "accepts vulnerability",
+          "to a decision it can't",
+          "fully monitor",
+          "trust",
+          "The organization and architecture accountable for it",
+          "Where the goodwill question actually lands",
+          "The model",
+          "Has discretion, has no",
+          "intentions of its own",
+          "The people accountable:",
+          "- Who built it",
+          "- Who deployed it",
+          "- Who continues to operate it"
+        ],
+        "marks": [
+          {
+            "mark": "grey box",
+            "where": "The person or firm",
+            "meaning": "Contains the entity that accepts vulnerability"
+          },
+          {
+            "mark": "purple box",
+            "where": "The organization and architecture accountable for it",
+            "meaning": "Contains the entity and the model that are accountable"
+          },
+          {
+            "mark": "white box",
+            "where": "The model",
+            "meaning": "Represents the model within the accountable organization and architecture"
+          }
+        ],
+        "connections": [
+          {
+            "from": "The person or firm",
+            "to": "The organization and architecture accountable for it",
+            "label": "trust"
+          }
+        ],
+        "summary": "The diagram illustrates the author's argument that trust is extended to the organization and architecture accountable for a model, rather than the model itself, because the model has discretion but no intentions."
+      },
+      "numbers_not_in_facts": []
+    },
+    {
+      "file": "image7.png",
+      "figure": 4,
+      "caption": "Figure 4. Personal trust versus system trust, and what happens when system trust breaks. Source: Luhmann (1968) (footnotes 8 and 9); the failure chain is the author’s reading.",
+      "width": 1360,
+      "height": 840,
+      "section": 3,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Personal trust",
+          "In a specific, known individual, built through repeated interaction. It cannot reach beyond the people you can actually know.",
+          "System trust",
+          "In an apparatus whose workings you have never seen. A bank: regulation, deposit insurance, accountability. A robotaxi: sensors, code, escalation paths, oversight, and the organization behind them.",
+          "When system trust breaks",
+          "A public failure",
+          "The uncertainty can't be bracketed",
+          "Everyone re-verifies from scratch",
+          "Non-adoption"
+        ],
+        "marks": [
+          {
+            "mark": "grey box",
+            "where": "Personal trust",
+            "meaning": "Defines the scope of personal trust"
+          },
+          {
+            "mark": "green box",
+            "where": "System trust",
+            "meaning": "Defines the scope of system trust"
+          },
+          {
+            "mark": "grey box",
+            "where": "A public failure",
+            "meaning": "The first step in the failure chain"
+          },
+          {
+            "mark": "green box",
+            "where": "The uncertainty can't be bracketed",
+            "meaning": "The second step in the failure chain"
+          },
+          {
+            "mark": "blue box",
+            "where": "Everyone re-verifies from scratch",
+            "meaning": "The third step in the failure chain"
+          },
+          {
+            "mark": "red box",
+            "where": "Non-adoption",
+            "meaning": "The final step in the failure chain"
+          }
+        ],
+        "connections": [
+          {
+            "from": "A public failure",
+            "to": "The uncertainty can't be bracketed",
+            "label": ""
+          },
+          {
+            "from": "The uncertainty can't be bracketed",
+            "to": "Everyone re-verifies from scratch",
+            "label": ""
+          },
+          {
+            "from": "Everyone re-verifies from scratch",
+            "to": "Non-adoption",
+            "label": ""
+          }
+        ],
+        "summary": "The diagram compares personal trust and system trust and illustrates a four-step failure chain that occurs when system trust breaks."
+      },
+      "numbers_not_in_facts": []
+    },
+    {
+      "file": "image1.png",
+      "figure": 5,
+      "caption": "Figure 5. Three disciplines, one conclusion: trust is the mechanism that makes handing a system executive agency affordable. Sources: Baier (1986), Luhmann (1968), Arrow (1972, 1974), Fukuyama (1995).",
+      "width": 1360,
+      "height": 856,
+      "section": 4,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Baier, 1986",
+          "Trust as accepted vulnerability, person to person",
+          "Luhmann, 1968",
+          "Trust as reduction of complexity, person to system",
+          "Arrow / Fukuyama",
+          "Trust as a priced input to growth and scale",
+          "Same convergence as autonomy itself",
+          "A system can only be handed executive agency if the party bearing residual risk trusts it enough not to verify every decision it makes",
+          "Trust is the mechanism, not the sentiment, behind that transfer"
+        ],
+        "marks": [
+          {
+            "mark": "purple box",
+            "where": "Baier, 1986 section",
+            "meaning": "Groups the content related to Baier"
+          },
+          {
+            "mark": "green box",
+            "where": "Luhmann, 1968 section",
+            "meaning": "Groups the content related to Luhmann"
+          },
+          {
+            "mark": "orange box",
+            "where": "Arrow / Fukuyama section",
+            "meaning": "Groups the content related to Arrow / Fukuyama"
+          },
+          {
+            "mark": "grey box",
+            "where": "Same convergence as autonomy itself section",
+            "meaning": "Groups the central conclusion"
+          },
+          {
+            "mark": "purple arrow",
+            "where": "from Baier box to grey box",
+            "meaning": "Indicates a flow or connection from Baier's concept to the conclusion"
+          },
+          {
+            "mark": "green arrow",
+            "where": "from Luhmann box to grey box",
+            "meaning": "Indicates a flow or connection from Luhmann's concept to the conclusion"
+          },
+          {
+            "mark": "orange arrow",
+            "where": "from Arrow / Fukuyama box to grey box",
+            "meaning": "Indicates a flow or connection from Arrow / Fukuyama's concept to the conclusion"
+          },
+          {
+            "mark": "grey arrow",
+            "where": "from grey box to bottom text",
+            "meaning": "Indicates a flow from the central conclusion to the final statement"
+          }
+        ],
+        "connections": [
+          {
+            "from": "Baier, 1986 box",
+            "to": "Same convergence as autonomy itself box",
+            "label": ""
+          },
+          {
+            "from": "Luhmann, 1968 box",
+            "to": "Same convergence as autonomy itself box",
+            "label": ""
+          },
+          {
+            "from": "Arrow / Fukuyama box",
+            "to": "Same convergence as autonomy itself box",
+            "label": ""
+          },
+          {
+            "from": "Same convergence as autonomy itself box",
+            "to": "Trust is the mechanism, not the sentiment, behind that transfer",
+            "label": ""
+          }
+        ],
+        "summary": "The diagram shows three different perspectives on trust (Baier, Luhmann, and Arrow/Fukuyama) converging on a single conclusion regarding the relationship between trust, executive agency, and autonomy."
+      },
+      "numbers_not_in_facts": []
+    },
+    {
+      "file": "image2.png",
+      "figure": 6,
+      "caption": "Figure 6. Share of U.S. drivers who say they would trust riding in a self-driving vehicle, 2022 to 2025. Source: AAA annual autonomous vehicle surveys (footnotes 2 and 3).",
+      "width": 1360,
+      "height": 640,
+      "section": 5,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "20%",
+          "18%",
+          "16%",
+          "14%",
+          "12%",
+          "10%",
+          "8%",
+          "6%",
+          "4%",
+          "2%",
+          "0%",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "marks": [
+          {
+            "mark": "horizontal grid lines",
+            "where": "background",
+            "meaning": "represent percentage increments from 0% to 20%"
+          },
+          {
+            "mark": "orange line with circular data points",
+            "where": "chart area",
+            "meaning": "shows the share of U.S. drivers who say they would trust riding in a self-driving vehicle from 2022 to 2025"
+          },
+          {
+            "mark": "orange circular point at 2022",
+            "where": "2022 position on x-axis",
+            "meaning": "15% trust"
+          },
+          {
+            "mark": "orange circular point at 2023",
+            "where": "2023 position on x-axis",
+            "meaning": "9% trust"
+          },
+          {
+            "mark": "orange circular point at 2024",
+            "where": "2024 position on x-axis",
+            "meaning": "9% trust"
+          },
+          {
+            "mark": "orange circular point at 2025",
+            "where": "2025 position on x-axis",
+            "meaning": "13% trust"
+          },
+          {
+            "mark": "light orange shaded area",
+            "where": "below the orange line",
+            "meaning": "visual representation of the area under the trust percentage curve"
+          }
+        ],
+        "connections": [],
+        "summary": "The image is a line chart showing the share of U.S. drivers who say they would trust riding in a self-driving vehicle from 2022 to 2025."
+      },
+      "numbers_not_in_facts": [
+        "18",
+        "16",
+        "14",
+        "12",
+        "8",
+        "4",
+        "0"
+      ]
+    },
+    {
+      "file": "image8.png",
+      "figure": 7,
+      "caption": "Figure 7. Cruise, October 2023 to December 2024: an ability failure on day one, an integrity failure on day two, and consequences that compounded for fourteen months. Sources: footnotes 17 to 25.",
+      "width": 1360,
+      "height": 800,
+      "section": 6,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Cruise: one engineering failure, then a disclosure failure",
+          "Ability failure",
+          "Integrity failure",
+          "Consequence",
+          "Oct 2, 2023",
+          "Robotaxi fails to register a pinned pedestrian and drags her about 20 ft",
+          "Within 3 weeks",
+          "California suspends Cruise's operating permits",
+          "Oct 3",
+          "Briefings with the mayor's office, NHTSA and DMV omit the dragging; about 7 s of video withheld",
+          "Nov 19",
+          "CEO Kyle Vogt resigns; co-founder and 9 executives follow within weeks",
+          "Dec 2023",
+          "900 employees laid off (24% of staff); robotaxi operations paused",
+          "Nov 2024",
+          "Admits false statements to federal regulators; $500K fine, plus $112.5K to CPUC",
+          "Dec 2024",
+          "GM ends the robotaxi program after reported losses above $10B"
+        ],
+        "marks": [
+          {
+            "mark": "blue circle",
+            "where": "Ability failure legend and Oct 2, 2023 timeline point",
+            "meaning": "Indicates an ability failure"
+          },
+          {
+            "mark": "brown circle",
+            "where": "Integrity failure legend and Oct 3 timeline point",
+            "meaning": "Indicates an integrity failure"
+          },
+          {
+            "mark": "grey circle",
+            "where": "Consequence legend and all remaining timeline points",
+            "meaning": "Indicates a consequence"
+          },
+          {
+            "mark": "horizontal line",
+            "where": "Center of the diagram",
+            "meaning": "A timeline connecting the various events"
+          }
+        ],
+        "connections": [],
+        "summary": "The image is a timeline diagram illustrating the sequence of events for Cruise from October 2023 to December 2024, categorized into ability failures, integrity failures, and consequences."
+      },
+      "numbers_not_in_facts": [
+        "19",
+        "112.5"
+      ]
+    },
+    {
+      "file": "image9.png",
+      "figure": 8,
+      "caption": "Figure 8. Boeing’s formal penalties ($2.5B DOJ agreement plus $0.2B SEC fine, about $2.7B) are under 14% of the estimated $20B+ total cost; market value erased and the analyst-estimated value at risk are larger still. Sources: footnotes 34 to 39.",
+      "width": 1360,
+      "height": 720,
+      "section": 7,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Boeing: the penalties were the small number",
+          "Dollar figures cited in this piece, US$ billions (each measures something different)",
+          "Formal penalties: DOJ agreement ($2.5B) plus SEC fine ($0.2B)",
+          "$2.7B",
+          "under 14% of the $20B+ total",
+          "Estimated total cost of the crashes and grounding",
+          "$20B+",
+          "Market value erased within days of the second crash",
+          "$25 to 28B",
+          "Value analysts said was at risk after the test-pilot revelations",
+          "up to $53B"
+        ],
+        "marks": [
+          {
+            "mark": "orange bar",
+            "where": "Formal penalties section",
+            "meaning": "represents $2.7B"
+          },
+          {
+            "mark": "dark grey bar",
+            "where": "Estimated total cost section",
+            "meaning": "represents $20B+"
+          },
+          {
+            "mark": "dark grey bar",
+            "where": "Market value erased section",
+            "meaning": "represents the lower end of the $25 to 28B range"
+          },
+          {
+            "mark": "light grey bar",
+            "where": "Market value erased section",
+            "meaning": "represents the top of range"
+          },
+          {
+            "mark": "dashed outline box",
+            "where": "Value analysts section",
+            "meaning": "UBS / Credit Suisse estimate, not a realized loss"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram compares Boeing's formal penalties, estimated total costs from crashes and grounding, erased market value, and analyst-estimated value at risk using scaled bars."
+      },
+      "numbers_not_in_facts": []
+    },
+    {
+      "file": "image10.png",
+      "figure": 9,
+      "caption": "Figure 9. The cost of broken trust fell on every stakeholder group in both cases. Sources: footnotes 2 and 17 to 26 (Cruise); 27 to 40 (Boeing).",
+      "width": 1360,
+      "height": 884,
+      "section": 7,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Who paid when trust broke",
+          "Cruise (2023)",
+          "Boeing 737 MAX (2018 to 2019)",
+          "Organization",
+          "Permits pulled, leaders out",
+          "CEO, co-founder and 9 executives;",
+          "$500K + $112.5K fines",
+          "20-month grounding",
+          "DOJ agreement $2.5B; SEC fine $200M;",
+          "total cost $20B+",
+          "Customers and public",
+          "Trust fell from 15% to 9%",
+          "Industry-wide, AAA 2022 to 2023",
+          "346 people killed",
+          "$1.77B owed to airlines; $500M victim",
+          "compensation fund",
+          "Employees",
+          "900 laid off",
+          "24% of the workforce, most uninvolved",
+          "in the disclosure",
+          "Test pilot criminally charged",
+          "Mark Forkner, 2021: the first",
+          "individual charged",
+          "Shareholders",
+          "$10B+ in reported losses",
+          "GM ended the robotaxi program in late",
+          "2024",
+          "$25 to 28B erased in days",
+          "Stock down as much as 13%; analysts:",
+          "up to $53B at risk"
+        ],
+        "marks": [
+          {
+            "mark": "grey box",
+            "where": "Organization row, first column",
+            "meaning": "Category label for Organization"
+          },
+          {
+            "mark": "green box",
+            "where": "Customers and public row, first column",
+            "meaning": "Category label for Customers and public"
+          },
+          {
+            "mark": "blue box",
+            "where": "Employees row, first column",
+            "meaning": "Category label for Employees"
+          },
+          {
+            "mark": "brown box",
+            "where": "Shareholders row, first column",
+            "meaning": "Category label for Shareholders"
+          },
+          {
+            "mark": "white box with black border",
+            "where": "Cruise (2023) column",
+            "meaning": "Data cells for Cruise"
+          },
+          {
+            "mark": "white box with black border",
+            "where": "Boeing 737 MAX (2018 to 2019) column",
+            "meaning": "Data cells for Boeing"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram compares the consequences of broken trust for Cruise (2023) and the Boeing 737 MAX (2018 to 2019) across four stakeholder groups: Organization, Customers and public, Employees, and Shareholders."
+      },
+      "numbers_not_in_facts": [
+        "112.5"
+      ]
+    },
+    {
+      "file": "image11.png",
+      "figure": 10,
+      "caption": "Figure 10. The two failures mapped onto the three antecedents of trustworthiness in Mayer, Davis, and Schoorman (1995). The fail-safe column reflects the author’s reading of the cited reporting.",
+      "width": 1360,
+      "height": 744,
+      "section": 8,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Where each failure broke, layer by layer",
+          "Ability",
+          "measurement layer",
+          "Integrity",
+          "audit layer",
+          "Benevolence",
+          "fail-safe layer",
+          "Cruise",
+          "Perception did not register a person pinned under the car",
+          "About 7 s of video withheld; next-day briefings left out the dragging",
+          "No independent check once the sensor missed the person",
+          "Boeing",
+          "One angle-of-attack sensor, no redundancy, yet authority over pilot input",
+          "MCAS left out of the manuals; most pilots did not know it existed",
+          "MCAS could act repeatedly with no second signal or human confirming"
+        ],
+        "marks": [
+          {
+            "mark": "blue box",
+            "where": "Ability column",
+            "meaning": "Categorizes the measurement layer"
+          },
+          {
+            "mark": "orange box",
+            "where": "Integrity column",
+            "meaning": "Categorizes the audit layer"
+          },
+          {
+            "mark": "red box",
+            "where": "Benevolence column",
+            "meaning": "Categorizes the fail-safe layer"
+          },
+          {
+            "mark": "grey box",
+            "where": "Cruise and Boeing rows",
+            "meaning": "Categorizes the subjects of the failures"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram maps the failures of Cruise and Boeing onto three dimensions of trustworthiness: Ability (measurement layer), Integrity (audit layer), and Benevolence (fail-safe layer)."
+      },
+      "numbers_not_in_facts": []
+    },
+    {
+      "file": "image3.png",
+      "figure": 11,
+      "caption": "Figure 11. The architecture of trust: the three antecedents of trustworthiness in Mayer, Davis, and Schoorman (1995), mapped to three system layers.",
+      "width": 1360,
+      "height": 800,
+      "section": 8,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "Ability → measurement layer",
+          "Confidence scores, calibration, uptime and accuracy SLAs, checkable in production, not just at launch",
+          "Integrity → audit layer",
+          "Immutable decision logs and explainability, so documented behavior and actual behavior can't silently diverge",
+          "Benevolence → fail-safe layer",
+          "Kill switches and human-oversight gates, enforced in the execution path, not in a policy document",
+          "All three must be inspectable by the party bearing the residual risk"
+        ],
+        "marks": [
+          {
+            "mark": "blue box",
+            "where": "Ability → measurement layer",
+            "meaning": "Contains the measurement layer information"
+          },
+          {
+            "mark": "yellow box",
+            "where": "Integrity → audit layer",
+            "meaning": "Contains the audit layer information"
+          },
+          {
+            "mark": "red box",
+            "where": "Benevolence → fail-safe layer",
+            "meaning": "Contains the fail-safe layer information"
+          }
+        ],
+        "connections": [
+          {
+            "from": "blue box",
+            "to": "yellow box",
+            "label": ""
+          },
+          {
+            "from": "yellow box",
+            "to": "red box",
+            "label": ""
+          }
+        ],
+        "summary": "The diagram illustrates the architecture of trust by mapping three antecedents of trustworthiness to three system layers: measurement, audit, and fail-safe."
+      },
+      "numbers_not_in_facts": []
+    },
+    {
+      "file": "image12.png",
+      "figure": 12,
+      "caption": "Figure 12. The three procurement questions as an inspection checklist: for each layer, the artifact a vendor should be able to show.",
+      "width": 1360,
+      "height": 880,
+      "section": 8,
+      "kind": "diagram",
+      "decided_by": "model (vision)",
+      "reading": {
+        "kind": "diagram",
+        "labels": [
+          "The vendor test: three questions, three artifacts",
+          "Skip \"is it trustworthy?\" Ask each vendor to produce something you can inspect.",
+          "Ability",
+          "Measurement layer",
+          "SHOW ME",
+          "A metric that makes competence checkable in production, not just at launch",
+          "LOOK FOR",
+          "Confidence and calibration scores, uptime and accuracy SLAs, live monitoring",
+          "Integrity",
+          "Audit layer",
+          "SHOW ME",
+          "An audit trail that makes any gap between documentation and real behavior visible",
+          "LOOK FOR",
+          "Immutable decision logs and explainability outputs",
+          "Benevolence",
+          "Fail-safe layer",
+          "SHOW ME",
+          "The point where the system's authority is bounded by something other than its own judgment, enforced in code",
+          "LOOK FOR",
+          "Kill switch, escalation path, human-oversight gate (EU AI Act, Article 14)",
+          "None of this requires trusting the vendor's intentions. All of it requires an artifact."
+        ],
+        "marks": [
+          {
+            "mark": "blue border",
+            "where": "Ability box",
+            "meaning": "Groups the Ability, Measurement layer, SHOW ME, and LOOK FOR content"
+          },
+          {
+            "mark": "orange border",
+            "where": "Integrity box",
+            "meaning": "Groups the Integrity, Audit layer, SHOW ME, and LOOK FOR content"
+          },
+          {
+            "mark": "red border",
+            "where": "Benevolence box",
+            "meaning": "Groups the Benevolence, Fail-safe layer, SHOW ME, and LOOK FOR content"
+          },
+          {
+            "mark": "horizontal line",
+            "where": "Benevolence box",
+            "meaning": "Separates the Benevolence header from the SHOW ME section"
+          }
+        ],
+        "connections": [],
+        "summary": "The diagram presents a procurement checklist called 'The vendor test' consisting of three layers—Ability, Integrity, and Benevolence—each specifying what a vendor should show and what to look for as an artifact."
+      },
+      "numbers_not_in_facts": []
+    }
+  ],
+  "needs_citation_marker": [
+    {
+      "section": 3,
+      "paragraph": "baier's frame is fundamentally interpersonal - two people, a valued th",
+      "sources": [
+        8,
+        9
+      ],
+      "facts": [
+        "F015"
+      ]
+    },
+    {
+      "section": 5,
+      "paragraph": "the first piece argued, via kant, that genuine autonomy requires two t",
+      "sources": [
+        1,
+        2,
+        3,
+        15,
+        16
+      ],
+      "facts": [
+        "F038",
+        "F039",
+        "F040"
+      ]
+    }
+  ],
+  "flags": [
+    "F001: quote not found word for word in the article: check it.",
+    "F002: quote found, but not in the section it was listed under.",
+    "F003: quote found, but not in the section it was listed under.",
+    "F003: sourced only at paragraph level (sources [41]): please confirm.",
+    "F004: quote found, but not in the section it was listed under.",
+    "F004: sourced only at paragraph level (sources [41]): please confirm.",
+    "F005: quote found, but not in the section it was listed under.",
+    "F005: sourced only at paragraph level (sources [41]): please confirm.",
+    "F006: quote found, but not in the section it was listed under.",
+    "F006: sourced only at paragraph level (sources [41]): please confirm.",
+    "F007: quote found, but not in the section it was listed under.",
+    "F008: sourced only at paragraph level (sources [4]): please confirm.",
+    "F015: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F017: sourced only at paragraph level (sources [9]): please confirm.",
+    "F018: sourced only at paragraph level (sources [9]): please confirm.",
+    "F019: sourced only at paragraph level (sources [9]): please confirm.",
+    "F020: sourced only at paragraph level (sources [10, 11]): please confirm.",
+    "F027: sourced only at paragraph level (sources [12]): please confirm.",
+    "F030: sourced only at paragraph level (sources [13]): please confirm.",
+    "F034: sourced only at paragraph level (sources [14]): please confirm.",
+    "F035: sourced only at paragraph level (sources [14]): please confirm.",
+    "F038: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F039: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F040: unsourced fact: add a source, mark as own analysis, or cut.",
+    "F041: quote not found word for word in the article: check it.",
+    "F042: quote not found word for word in the article: check it.",
+    "F044: a fact with a cause-and-effect word: split into fact + analysis.",
+    "F045: quote not found word for word in the article: check it.",
+    "F046: quote not found word for word in the article: check it.",
+    "F047: quote not found word for word in the article: check it.",
+    "F048: sourced only at paragraph level (sources [2, 3, 16]): please confirm.",
+    "F049: sourced only at paragraph level (sources [17]): please confirm.",
+    "F050: sourced only at paragraph level (sources [17]): please confirm.",
+    "F051: quote not found word for word in the article: check it.",
+    "F052: quote not found word for word in the article: check it.",
+    "F053: quote not found word for word in the article: check it.",
+    "F075: sourced only at paragraph level (sources [27]): please confirm.",
+    "F089: quote not found word for word in the article: check it.",
+    "F095: quote not found word for word in the article: check it.",
+    "F096: quote not found word for word in the article: check it.",
+    "F100: quote not found word for word in the article: check it.",
+    "F101: quote not found word for word in the article: check it.",
+    "F102: sourced only at paragraph level (sources [41]): please confirm.",
+    "F103: sourced only at paragraph level (sources [41]): please confirm.",
+    "F104: sourced only at paragraph level (sources [41]): please confirm.",
+    "F105: sourced only at paragraph level (sources [41]): please confirm.",
+    "F107: quote not found word for word in the article: check it.",
+    "F107: a fact with a cause-and-effect word: split into fact + analysis.",
+    "F108: quote found, but not in the section it was listed under.",
+    "F108: a fact with a cause-and-effect word: split into fact + analysis.",
+    "F109: sourced only at paragraph level (sources [43]): please confirm.",
+    "F111: quote not found word for word in the article: check it.",
+    "F113: sourced only at paragraph level (sources [11]): please confirm.",
+    "A015: quote not found word for word in the article: check it.",
+    "A030: quote not found word for word in the article: check it.",
+    "A043: quote not found word for word in the article: check it.",
+    "A045: quote not found word for word in the article: check it.",
+    "A060: quote not found word for word in the article: check it.",
+    "A061: quote not found word for word in the article: check it.",
+    "A062: quote not found word for word in the article: check it.",
+    "A065: quote not found word for word in the article: check it.",
+    "A084: quote not found word for word in the article: check it.",
+    "A092: quote not found word for word in the article: check it.",
+    "A099: quote not found word for word in the article: check it.",
+    "A107: quote not found word for word in the article: check it.",
+    "Figure 1: the figure shows number(s) that no fact in the text states: 47, 48000. Check the figure against the text before it is redrawn.",
+    "Figure 6: the figure shows number(s) that no fact in the text states: 18, 16, 14, 12, 8, 4, 0. Check the figure against the text before it is redrawn.",
+    "Figure 7: the figure shows number(s) that no fact in the text states: 19, 112.5. Check the figure against the text before it is redrawn.",
+    "Figure 9: the figure shows number(s) that no fact in the text states: 112.5. Check the figure against the text before it is redrawn."
+  ],
+  "model_calls": {
+    "skeleton": {
+      "attempts": [
+        {
+          "seconds": 2099.6,
+          "load_s": 39.3,
+          "prompt_tokens": 10522,
+          "prompt_s": 1572.3,
+          "answer_tokens": 807,
+          "answer_s": 487.7,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-01": {
+      "attempts": [
+        {
+          "seconds": 1758.0,
+          "load_s": 0.0,
+          "prompt_tokens": 10697,
+          "prompt_s": 250.2,
+          "answer_tokens": 2539,
+          "answer_s": 1507.4,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-02": {
+      "attempts": [
+        {
+          "seconds": 1506.2,
+          "load_s": 0.0,
+          "prompt_tokens": 10700,
+          "prompt_s": 216.9,
+          "answer_tokens": 2097,
+          "answer_s": 1289.0,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-03": {
+      "attempts": [
+        {
+          "seconds": 1108.8,
+          "load_s": 0.0,
+          "prompt_tokens": 10703,
+          "prompt_s": 220.5,
+          "answer_tokens": 1460,
+          "answer_s": 887.9,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-04": {
+      "attempts": [
+        {
+          "seconds": 1741.6,
+          "load_s": 0.0,
+          "prompt_tokens": 10706,
+          "prompt_s": 220.0,
+          "answer_tokens": 2524,
+          "answer_s": 1521.2,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-05": {
+      "attempts": [
+        {
+          "seconds": 2820.9,
+          "load_s": 0.0,
+          "prompt_tokens": 10700,
+          "prompt_s": 220.4,
+          "answer_tokens": 4096,
+          "answer_s": 2600.1,
+          "done_reason": "length"
+        },
+        {
+          "seconds": 2810.8,
+          "load_s": 0.0,
+          "prompt_tokens": 10730,
+          "prompt_s": 232.6,
+          "answer_tokens": 4096,
+          "answer_s": 2577.8,
+          "done_reason": "length"
+        },
+        {
+          "seconds": 1578.1,
+          "load_s": 0.0,
+          "prompt_tokens": 10730,
+          "prompt_s": 2.8,
+          "answer_tokens": 2571,
+          "answer_s": 1574.9,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-06": {
+      "attempts": [
+        {
+          "seconds": 2048.6,
+          "load_s": 0.0,
+          "prompt_tokens": 10709,
+          "prompt_s": 265.4,
+          "answer_tokens": 2982,
+          "answer_s": 1782.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-07": {
+      "attempts": [
+        {
+          "seconds": 2190.8,
+          "load_s": 0.0,
+          "prompt_tokens": 10716,
+          "prompt_s": 226.9,
+          "answer_tokens": 3255,
+          "answer_s": 1963.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-08": {
+      "attempts": [
+        {
+          "seconds": 2286.4,
+          "load_s": 0.0,
+          "prompt_tokens": 10697,
+          "prompt_s": 219.3,
+          "answer_tokens": 3245,
+          "answer_s": 2066.6,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-09": {
+      "attempts": [
+        {
+          "seconds": 1215.3,
+          "load_s": 0.0,
+          "prompt_tokens": 10700,
+          "prompt_s": 217.8,
+          "answer_tokens": 1682,
+          "answer_s": 997.1,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "claims-10": {
+      "attempts": [
+        {
+          "seconds": 585.3,
+          "load_s": 0.0,
+          "prompt_tokens": 10698,
+          "prompt_s": 216.0,
+          "answer_tokens": 633,
+          "answer_s": 368.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "consistency": {
+      "attempts": [
+        {
+          "seconds": 578.2,
+          "load_s": 0.0,
+          "prompt_tokens": 10437,
+          "prompt_s": 159.5,
+          "answer_tokens": 752,
+          "answer_s": 418.3,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "links": {
+      "attempts": [
+        {
+          "seconds": 2115.5,
+          "load_s": 0.0,
+          "prompt_tokens": 6834,
+          "prompt_s": 1171.7,
+          "answer_tokens": 2027,
+          "answer_s": 942.4,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image4.png": {
+      "attempts": [
+        {
+          "seconds": 311.9,
+          "load_s": 0.0,
+          "prompt_tokens": 792,
+          "prompt_s": 187.0,
+          "answer_tokens": 380,
+          "answer_s": 123.9,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image5.png": {
+      "attempts": [
+        {
+          "seconds": 296.2,
+          "load_s": 0.0,
+          "prompt_tokens": 900,
+          "prompt_s": 199.1,
+          "answer_tokens": 283,
+          "answer_s": 96.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image6.png": {
+      "attempts": [
+        {
+          "seconds": 314.6,
+          "load_s": 0.0,
+          "prompt_tokens": 806,
+          "prompt_s": 187.3,
+          "answer_tokens": 376,
+          "answer_s": 126.6,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image7.png": {
+      "attempts": [
+        {
+          "seconds": 364.6,
+          "load_s": 0.0,
+          "prompt_tokens": 786,
+          "prompt_s": 183.9,
+          "answer_tokens": 549,
+          "answer_s": 180.0,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image1.png": {
+      "attempts": [
+        {
+          "seconds": 435.1,
+          "load_s": 0.0,
+          "prompt_tokens": 800,
+          "prompt_s": 185.3,
+          "answer_tokens": 750,
+          "answer_s": 249.2,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image2.png": {
+      "attempts": [
+        {
+          "seconds": 362.8,
+          "load_s": 0.0,
+          "prompt_tokens": 793,
+          "prompt_s": 182.1,
+          "answer_tokens": 524,
+          "answer_s": 179.6,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image8.png": {
+      "attempts": [
+        {
+          "seconds": 366.0,
+          "load_s": 0.0,
+          "prompt_tokens": 879,
+          "prompt_s": 191.1,
+          "answer_tokens": 502,
+          "answer_s": 174.1,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image9.png": {
+      "attempts": [
+        {
+          "seconds": 349.0,
+          "load_s": 0.0,
+          "prompt_tokens": 916,
+          "prompt_s": 201.5,
+          "answer_tokens": 431,
+          "answer_s": 146.8,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image10.png": {
+      "attempts": [
+        {
+          "seconds": 408.0,
+          "load_s": 0.0,
+          "prompt_tokens": 763,
+          "prompt_s": 176.1,
+          "answer_tokens": 693,
+          "answer_s": 231.3,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image11.png": {
+      "attempts": [
+        {
+          "seconds": 313.0,
+          "load_s": 0.0,
+          "prompt_tokens": 806,
+          "prompt_s": 182.9,
+          "answer_tokens": 391,
+          "answer_s": 129.5,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image3.png": {
+      "attempts": [
+        {
+          "seconds": 328.0,
+          "load_s": 0.0,
+          "prompt_tokens": 899,
+          "prompt_s": 194.1,
+          "answer_tokens": 398,
+          "answer_s": 133.3,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    },
+    "image-image12.png": {
+      "attempts": [
+        {
+          "seconds": 331.0,
+          "load_s": 0.0,
+          "prompt_tokens": 683,
+          "prompt_s": 162.7,
+          "answer_tokens": 504,
+          "answer_s": 167.7,
+          "done_reason": "stop"
+        }
+      ],
+      "failed": null
+    }
+  },
+  "model_seconds": 30624
+}
