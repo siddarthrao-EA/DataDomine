@@ -1,0 +1,804 @@
+{
+  "episode_id": "dd-ep03",
+  "run_id": "20261012-132230-datadomine",
+  "created": "2026-10-12T13:22:32",
+  "source_name": "The_Architecture_of_Trust.docx",
+  "source_sha256": "876e0151c021d4b53156fbbea9cf40481bc08524ded9657a7f12615b0ae276dd",
+  "words_total": 7020,
+  "words_body": 6105,
+  "token_estimate": 10179,
+  "headings": [
+    "The Architecture of Trust",
+    "Where trust starts: an accepted vulnerability",
+    "From persons to systems: Luhmann’s shift",
+    "The economic theory: trust as a priced input, not a mood",
+    "Extending the argument to autonomous systems",
+    "This has happened before. Two real failures.",
+    "Cruise, 2023 — the sensor failed and so did the disclosure.",
+    "Boeing, 2018–2019 — a system with real authority and no visible boundary.",
+    "The architecture of trust",
+    "A caveat, and the actual thesis",
+    "A note from the author.",
+    "Sources"
+  ],
+  "source_format": "superscript + numbered list",
+  "sources": [
+    {
+      "n": 1,
+      "text": "Gillespie, N., Lockey, S., Ward, T., Macdade, A., & Hassed, G. (2025). Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025. The University of Melbourne and KPMG. Surveyed 48,000+ people across 47 countries, Nov 2024–Jan 2025. kpmg.com",
+      "urls": [
+        "https://kpmg.com/xx/en/our-insights/ai-and-technology/trust-attitudes-and-use-of-ai.html"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "AAA, “Fear of Self-Driving Cars on the Rise” (March 2, 2023) — 15% trust in 2022 fell to levels reflected in the 2023 survey following the year’s autonomous-vehicle incidents. newsroom.aaa.com; “Most people are still afraid of self-driving vehicles, AAA reports” (Feb 2025), confirming 9% trust in 2023, rising to 13% in 2025. landline.media",
+      "urls": [
+        "https://newsroom.aaa.com/2023/03/aaa-fear-of-self-driving-cars-on-the-rise/",
+        "https://landline.media/most-people-are-still-afraid-of-self-driving-vehicles-aaa-reports/"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "AAA, “Fear in Self-Driving Vehicles Persists” (Feb 25, 2025). newsroom.aaa.com",
+      "urls": [
+        "https://newsroom.aaa.com/2025/02/aaa-fear-in-self-driving-vehicles-persists/"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Baier, A. (1986). “Trust and Antitrust.” Ethics, 96(2), 231–260.",
+      "urls": []
+    },
+    {
+      "n": 5,
+      "text": "Baier, A. (1991). “Trust.” The Tanner Lectures on Human Values, Princeton University, p. 113, as cited in Laitinen, A. & Mäkelä, P., “Recognition, Vulnerability and Trust,” International Journal of Philosophical Studies (2021). tandfonline.com",
+      "urls": [
+        "https://www.tandfonline.com/doi/full/10.1080/09672559.2021.1885135"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Holton, R. (1994). “Deciding to Trust, Coming to Believe.” Australasian Journal of Philosophy, 72(1), 63–76, as discussed in the Stanford Encyclopedia of Philosophy entry on Trust. plato.stanford.edu",
+      "urls": [
+        "https://plato.stanford.edu/archives/spr2006/entries/trust/notes.html"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "McKnight, D. H., Carter, M., Thatcher, J. B., & Clay, P. F. (2011). “Trust in a Specific Technology: An Investigation of Its Components and Measures.” ACM Transactions on Management Information Systems, 2(2), Article 12.",
+      "urls": []
+    },
+    {
+      "n": 8,
+      "text": "Luhmann, N. (2017 1968). Trust and Power. Wiley, “Trust as a Reduction of Complexity,” Part 1, Ch. 4.",
+      "urls": []
+    },
+    {
+      "n": 9,
+      "text": "Luhmann, N., Trust and Power, Part 1, Ch. 7, “Communications Media and System Trust”; discussed in Frontiers in Psychology, “Personal Trust and System Trust in the Sharing Economy” (2020). frontiersin.org",
+      "urls": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.581299/full"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Arrow, K. (1972). “Gifts and Exchanges.” Philosophy and Public Affairs, 1(4), 343–362, as cited in CEPR, “To trust or not to trust: The answer lies somewhere in the middle.” cepr.org",
+      "urls": [
+        "https://cepr.org/voxeu/columns/trust-or-not-trust-answer-lies-somewhere-middle"
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Arrow, K. (1974). The Limits of Organization. W.W. Norton, Ch. 1, “Rationality: Individual and Social,” p. 23.",
+      "urls": []
+    },
+    {
+      "n": 12,
+      "text": "Williamson, O. E. (1993). “Calculativeness, Trust, and Economic Organization.” Journal of Law and Economics, 36(1), 453–486.",
+      "urls": []
+    },
+    {
+      "n": 13,
+      "text": "Knack, S., & Keefer, P. (1997). “Does Social Capital Have an Economic Payoff? A Cross-Country Investigation.” The Quarterly Journal of Economics, 112(4), 1251–1288.",
+      "urls": []
+    },
+    {
+      "n": 14,
+      "text": "Fukuyama, F. (1995). Trust: The Social Virtues and the Creation of Prosperity. Free Press.",
+      "urls": []
+    },
+    {
+      "n": 15,
+      "text": "Gillespie, N. et al. (2025), op. cit. — 66% rely on AI output without evaluating accuracy; 56% report work mistakes attributable to AI use. kpmg.com",
+      "urls": [
+        "https://kpmg.com/xx/en/media/press-releases/2025/04/trust-of-ai-remains-a-critical-challenge.html"
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Arrow, K. (1974), The Limits of Organization, Ch. 1, p. 23, describing trust as an economic “externality,” as cited in Springer Nature, “On Some Economic Aspects of a Fragile Input: Trust.” link.springer.com",
+      "urls": [
+        "https://link.springer.com/chapter/10.1007/978-1-349-07357-3_22"
+      ]
+    },
+    {
+      "n": 17,
+      "text": "TechCrunch, “Cruise leaders booted following initial safety probe into robotaxi incident” (Dec 13, 2023). techcrunch.com",
+      "urls": [
+        "https://techcrunch.com/2023/12/13/cruise-leaders-booted-following-initial-safety-probe/"
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Ibid.",
+      "urls": []
+    },
+    {
+      "n": 19,
+      "text": "IoT Tech News, “Cruise is being investigated after robotaxi dragged pedestrian,” citing the Quinn Emanuel Urquhart & Sullivan third-party report. iottechnews.com",
+      "urls": [
+        "https://iottechnews.com/news/cruise-investigated-after-robotaxi-dragged-pedestrian/"
+      ]
+    },
+    {
+      "n": 20,
+      "text": "TechCrunch, “Cruise co-founder and CEO Kyle Vogt resigns” (Nov 19, 2023). techcrunch.com",
+      "urls": [
+        "https://techcrunch.com/2023/11/19/cruise-co-founder-and-ceo-kyle-vogt-resigns"
+      ]
+    },
+    {
+      "n": 21,
+      "text": "TechCrunch (Dec 13, 2023), op. cit.",
+      "urls": []
+    },
+    {
+      "n": 22,
+      "text": "The Robot Report, “Cruise lays off 900 employees, 24% of robotaxi workforce” (Dec 14, 2023). therobotreport.com",
+      "urls": [
+        "https://www.therobotreport.com/cruise-lays-off-900-employees-24-of-robotaxi-workforce/"
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Popular Science, “GM is killing Cruise robotaxis” (Dec 2024). popsci.com",
+      "urls": [
+        "https://www.popsci.com/technology/cruise-dead/"
+      ]
+    },
+    {
+      "n": 24,
+      "text": "San Francisco Standard, “Cruise admits lying to feds about dragging woman in SF” (Nov 15, 2024) — $500,000 federal fine and $112,500 CPUC settlement. sfstandard.com",
+      "urls": [
+        "https://sfstandard.com/2024/11/14/cruise-fine-investigation-dragging-robotaxi/"
+      ]
+    },
+    {
+      "n": 25,
+      "text": "California Globe, “San Francisco Cruise Robotaxi Folds Following $10 Billion In Losses.” californiaglobe.com",
+      "urls": [
+        "https://californiaglobe.com/fr/san-francisco-cruise-robotaxi-folds-following-10-billion-in-losses/"
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Forbes, Brad Templeton, “Robocar 2023 In Review: The Fall Of Cruise” (Dec 28, 2023). forbes.com",
+      "urls": [
+        "https://www.forbes.com/sites/bradtempleton/2023/12/28/robocar-2023-in-review-the-fall-of-cruise/"
+      ]
+    },
+    {
+      "n": 27,
+      "text": "Rolling Stone, “Boeing 737 Max Problems: Deadly Crashes, Whistleblowers, Faulty Parts.” rollingstone.com",
+      "urls": [
+        "https://www.rollingstone.com/culture/culture-features/boeing-737-max-disasters-timeline-1235007089/"
+      ]
+    },
+    {
+      "n": 28,
+      "text": "U.S. Department of Justice, “Boeing Charged with 737 Max Fraud Conspiracy and Agrees to Pay over $2.5 Billion” (Jan 2021). justice.gov",
+      "urls": [
+        "https://www.justice.gov/archives/opa/pr/boeing-charged-737-max-fraud-conspiracy-and-agrees-pay-over-25-billion"
+      ]
+    },
+    {
+      "n": 29,
+      "text": "Ibid.",
+      "urls": []
+    },
+    {
+      "n": 30,
+      "text": "Medium (Ish), “Boeing 737 MAX: MCAS Design Failure and Fatal Crashes (2018–2020),” citing the 20-month grounding, the longest in U.S. aviation history. medium.com",
+      "urls": [
+        "https://medium.com/@ish1442006/boeing-737-max-mcas-design-failure-and-fatal-crashes-2018-2020-af86eab7ff42"
+      ]
+    },
+    {
+      "n": 31,
+      "text": "NPR, “Boeing won’t face criminal charge over 737 Max crashes that killed hundreds of people” (Nov 7, 2025). npr.org",
+      "urls": [
+        "https://www.npr.org/2025/11/07/nx-s1-5601593/boeing-737-max-crashes"
+      ]
+    },
+    {
+      "n": 32,
+      "text": "PBS Frontline, “What Has Happened to Boeing Since the 737 Max Crashes.” pbs.org",
+      "urls": [
+        "https://www.pbs.org/wgbh/frontline/article/what-has-happened-to-boeing-since-the-737-max-crashes/"
+      ]
+    },
+    {
+      "n": 33,
+      "text": "Ibid., citing the December 2020 Senate committee report.",
+      "urls": []
+    },
+    {
+      "n": 34,
+      "text": "U.S. Department of Justice (Jan 2021), op. cit.",
+      "urls": []
+    },
+    {
+      "n": 35,
+      "text": "PBS Frontline, op. cit.",
+      "urls": []
+    },
+    {
+      "n": 36,
+      "text": "CNN Business, “Passengers in fatal Boeing 737 MAX crashes are ‘crime victims,’ US judge says” (Oct 2022) — total costs exceeding $20 billion. cnn.com",
+      "urls": [
+        "https://www.cnn.com/2022/10/22/business/boeing-737-max-crime-victims/index.html"
+      ]
+    },
+    {
+      "n": 37,
+      "text": "Time, “Boeing Stock Drops Most Since 9/11 After Second 737 Crash” (March 2019). time.com",
+      "urls": [
+        "https://time.com/5549031/boeing-737-stocks-down/"
+      ]
+    },
+    {
+      "n": 38,
+      "text": "CBS News, “Boeing’s value has sunk $28 billion since Ethiopian Air crash” (March 2019). cbsnews.com",
+      "urls": [
+        "https://www.cbsnews.com/news/boeing-stock-price-value-has-sunk-28-billion-since-ethiopian-air-crash/"
+      ]
+    },
+    {
+      "n": 39,
+      "text": "CBS News, “Boeing 737 Max crash revelations could cost shareholders $53 billion” (Oct 2019), citing UBS and Credit Suisse analyst estimates. cbsnews.com",
+      "urls": [
+        "https://www.cbsnews.com/news/boeing-stock-price-737-max-crash-revelations-may-cost-the-companys-shareholders-53-billion/"
+      ]
+    },
+    {
+      "n": 40,
+      "text": "Rolling Stone, op. cit. — Mark Forkner criminally charged, October 2021.",
+      "urls": []
+    },
+    {
+      "n": 41,
+      "text": "Mayer, R. C., Davis, J. H., & Schoorman, F. D. (1995). “An Integrative Model of Organizational Trust.” Academy of Management Review, 20(3), 709–734.",
+      "urls": []
+    },
+    {
+      "n": 42,
+      "text": "Regulation (EU) 2024/1689 (the “EU AI Act”), Article 14, “Human Oversight.” artificialintelligenceact.eu",
+      "urls": [
+        "https://artificialintelligenceact.eu/article/14/"
+      ]
+    },
+    {
+      "n": 43,
+      "text": "AAA (2023, 2025), op. cit.; industry and press commentary attributing the 2023 trust decline to the Cruise incident specifically, e.g. IoT World Today, “AAA Survey Finds Drivers Don’t Trust Self-Driving Vehicles” (March 2024): the year’s findings were unlikely to surprise, given a slew of negative headlines on self-driving transport, particularly those surrounding Cruise. iotworldtoday.com",
+      "urls": [
+        "https://www.iotworldtoday.com/transportation-logistics/aaa-survey-finds-drivers-don-t-trust-self-driving-vehicles"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "numbers": [
+        1
+      ],
+      "paragraph": 3,
+      "context": " you trust AI. Sixty-six percent of respondents said they already use it regularly. Only forty-six percent said they’re willing to trust it."
+    },
+    {
+      "numbers": [
+        2
+      ],
+      "paragraph": 7,
+      "context": " dragged a pedestrian twenty feet down a San Francisco street before regulators pulled its operating license — that number was nine percent."
+    },
+    {
+      "numbers": [
+        3
+      ],
+      "paragraph": 7,
+      "context": "re regulators pulled its operating license — that number was nine percent. It has since recovered to thirteen, still below where it started."
+    },
+    {
+      "numbers": [
+        4
+      ],
+      "paragraph": 13,
+      "context": "e asymmetric relationships — parent and child, patient and doctor, citizen and institution — where trust actually does its heaviest lifting."
+    },
+    {
+      "numbers": [
+        5
+      ],
+      "paragraph": 14,
+      "context": "ted vulnerability to another’s power to harm one,” a power she treats as inseparable from the power to look after some aspect of one’s good."
+    },
+    {
+      "numbers": [
+        6
+      ],
+      "paragraph": 16,
+      "context": " standard citation — formalized this as the defining test: trust is present wherever the failure mode is betrayal rather than mere let-down."
+    },
+    {
+      "numbers": [
+        7
+      ],
+      "paragraph": 20,
+      "context": "se Baier’s interpersonal vocabulary (goodwill, discretion, betrayal) doesn’t map cleanly onto an artifact that has no intentions of its own."
+    },
+    {
+      "numbers": [
+        8
+      ],
+      "paragraph": 25,
+      "context": "Luhmann’s central move is to define trust functionally rather than psychologically: trust is a mechanism for reducing complexity."
+    },
+    {
+      "numbers": [
+        9
+      ],
+      "paragraph": 26,
+      "context": "al accountability standing behind it. System trust is what lets modern economies function at a scale personal trust alone could never reach."
+    },
+    {
+      "numbers": [
+        10
+      ],
+      "paragraph": 33,
+      "context": "of trust within it, and much of the world’s economic backwardness can be plausibly explained by a lack of mutual confidence between parties."
+    },
+    {
+      "numbers": [
+        11
+      ],
+      "paragraph": 33,
+      "context": "straightforwardly buy, because the very act of having to purchase assurance is evidence that you don’t yet have the thing you’re purchasing."
+    },
+    {
+      "numbers": [
+        12
+      ],
+      "paragraph": 34,
+      "context": "mines how much an organization has to spend on contracting, monitoring, and enforcement to get a counterparty to do what it says it will do."
+    },
+    {
+      "numbers": [
+        13
+      ],
+      "paragraph": 35,
+      "context": " investment — while formal group membership, the version of “social capital” Robert Putnam had emphasized, shows no comparable relationship."
+    },
+    {
+      "numbers": [
+        14
+      ],
+      "paragraph": 36,
+      "context": " century’s biggest economies, precisely because strangers are willing to extend each other discretion without needing to be family to do it."
+    },
+    {
+      "numbers": [
+        1
+      ],
+      "paragraph": 45,
+      "context": "this piece takes on a sharper meaning here. Sixty-six percent of people already use AI regularly; forty-six percent are willing to trust it."
+    },
+    {
+      "numbers": [
+        15
+      ],
+      "paragraph": 45,
+      "context": " percent of respondents rely on AI output without evaluating its accuracy, and 56 percent report having made mistakes at work because of it."
+    },
+    {
+      "numbers": [
+        2,
+        3
+      ],
+      "paragraph": 46,
+      "context": "ine percent in 2023 — the year of the Cruise incident — recovering only to thirteen percent by 2025, still below where the industry started."
+    },
+    {
+      "numbers": [
+        16
+      ],
+      "paragraph": 46,
+      "context": "ontext, described trust as a species of externality — a value that gets produced or destroyed collectively, priced by no single transaction."
+    },
+    {
+      "numbers": [
+        17
+      ],
+      "paragraph": 51,
+      "context": "s perception system failed to register that a person was pinned beneath it, and as it attempted to pull over it dragged her roughly 20 feet."
+    },
+    {
+      "numbers": [
+        18
+      ],
+      "paragraph": 52,
+      "context": "e had withheld roughly seven seconds of video showing the vehicle dragging the woman, submitting reports that omitted the dragging entirely."
+    },
+    {
+      "numbers": [
+        19
+      ],
+      "paragraph": 52,
+      "context": "the vehicle had dragged the victim, and none of them disclosed it in meetings the very next day with the mayor’s office, NHTSA, and the DMV."
+    },
+    {
+      "numbers": [
+        19
+      ],
+      "paragraph": 52,
+      "context": "n’s own language described a culture of weak leadership, errors of judgment, poor coordination, and an adversarial stance toward regulators."
+    },
+    {
+      "numbers": [
+        20
+      ],
+      "paragraph": 53,
+      "context": "equences moved fast and touched every stakeholder group. California suspended Cruise’s operating permits within three weeks of the incident."
+    },
+    {
+      "numbers": [
+        20,
+        21
+      ],
+      "paragraph": 53,
+      "context": "ompany’s situation; co-founder Dan Kan and nine additional executives across legal, policy, and commercial operations departed within weeks."
+    },
+    {
+      "numbers": [
+        22,
+        23
+      ],
+      "paragraph": 53,
+      "context": "departed within weeks. Cruise laid off 900 employees — 24 percent of its workforce — in December, and paused robotaxi operations nationwide."
+    },
+    {
+      "numbers": [
+        24
+      ],
+      "paragraph": 53,
+      "context": "0,000 fine as part of a criminal resolution; a separate California Public Utilities Commission investigation settled for a further $112,500."
+    },
+    {
+      "numbers": [
+        25
+      ],
+      "paragraph": 53,
+      "context": " By late 2024, General Motors ended Cruise’s robotaxi ambitions entirely, after reported losses to the parent company exceeding $10 billion."
+    },
+    {
+      "numbers": [
+        2
+      ],
+      "paragraph": 56,
+      "context": "lf: the AAA data already cited shows trust in autonomous vehicles cratering industry-wide, not just for Cruise, in the year of the incident."
+    },
+    {
+      "numbers": [
+        26
+      ],
+      "paragraph": 56,
+      "context": "asonable to stop trusting the company’s own account of events, which is a categorically worse position than having caused an accident alone."
+    },
+    {
+      "numbers": [
+        27
+      ],
+      "paragraph": 58,
+      "context": "n that gave a piece of automated software real executive authority over the aircraft with no redundant check on the one sensor it relied on."
+    },
+    {
+      "numbers": [
+        28
+      ],
+      "paragraph": 59,
+      "context": " 2018, Lion Air Flight 610 crashed into the Java Sea after MCAS repeatedly activated based on erroneous sensor data, killing all 189 aboard."
+    },
+    {
+      "numbers": [
+        29
+      ],
+      "paragraph": 59,
+      "context": "killing all 189 aboard. On March 10, 2019, Ethiopian Airlines Flight 302 crashed under near-identical circumstances, killing all 157 aboard."
+    },
+    {
+      "numbers": [
+        30
+      ],
+      "paragraph": 59,
+      "context": "ined, the two crashes killed 346 people and triggered a 20-month worldwide grounding of the aircraft — the longest in U.S. aviation history."
+    },
+    {
+      "numbers": [
+        31
+      ],
+      "paragraph": 60,
+      "context": " top of it. Boeing had not described MCAS in the aircraft’s flight manuals, and most pilots flying the plane didn’t know the system existed."
+    },
+    {
+      "numbers": [
+        32
+      ],
+      "paragraph": 60,
+      "context": "s to MCAS from pilot training materials after realizing what disclosing it would mean for training requirements and certification timelines."
+    },
+    {
+      "numbers": [
+        33
+      ],
+      "paragraph": 60,
+      "context": "ed outcome for MCAS’s re-certification testing, and that Boeing officials had inappropriately coached test pilots during simulator sessions."
+    },
+    {
+      "numbers": [
+        34
+      ],
+      "paragraph": 61,
+      "context": "uary 2021, covering a criminal fine, a $500 million victim compensation fund, and $1.77 billion owed to airline customers for the grounding."
+    },
+    {
+      "numbers": [
+        35
+      ],
+      "paragraph": 61,
+      "context": "wed to airline customers for the grounding. It separately paid a $200 million SEC fine for misleading investors about the aircraft’s safety."
+    },
+    {
+      "numbers": [
+        36
+      ],
+      "paragraph": 61,
+      "context": " grounding — compensation, production disruption, storage, software fixes, legal settlements — have been estimated at more than $20 billion."
+    },
+    {
+      "numbers": [
+        37,
+        38
+      ],
+      "paragraph": 61,
+      "context": "pened after September 11, 2001 — in the immediate aftermath of the second crash, erasing roughly $25–28 billion in market value within days."
+    },
+    {
+      "numbers": [
+        39
+      ],
+      "paragraph": 61,
+      "context": "ntly estimated that revelations about what Boeing’s own test pilots had known could cost shareholders as much as $53 billion in total value."
+    },
+    {
+      "numbers": [
+        40
+      ],
+      "paragraph": 61,
+      "context": "r was criminally charged in 2021 for allegedly deceiving the FAA about MCAS during certification — the first individual charged in the case."
+    },
+    {
+      "numbers": [
+        41
+      ],
+      "paragraph": 69,
+      "context": "e trust literature for good reason: it breaks trustworthiness down into three independent antecedents — ability, benevolence, and integrity."
+    },
+    {
+      "numbers": [
+        42
+      ],
+      "paragraph": 75,
+      "context": "ystem’s authority is bounded not just by what it’s capable of doing, but by what someone other than its own operator can stop it from doing."
+    },
+    {
+      "numbers": [
+        43
+      ],
+      "paragraph": 85,
+      "context": "e industry’s own public statements attributing the decline to exactly that event, but I don’t have a study that isolates the counterfactual."
+    },
+    {
+      "numbers": [
+        11
+      ],
+      "paragraph": 86,
+      "context": "modity you can buy back easily once its absence has been priced in, because needing to buy it back is itself evidence you don’t yet have it."
+    }
+  ],
+  "images": [
+    {
+      "file": "image4.png",
+      "alt": "Bar chart: 66 percent of people use AI regularly but only 46 percent are willing to trust it, a 20-point gap.",
+      "block": 5,
+      "figure": 1,
+      "caption": "Figure 1. People use AI far more than they trust it: 66% use it regularly, 46% are willing to trust it. Source: Gillespie et al. (2025), KPMG and the University of Melbourne (footnote 1).",
+      "width": 1360,
+      "height": 500,
+      "bytes": 68796
+    },
+    {
+      "file": "image5.png",
+      "alt": "Table contrasting reliance on a vending machine with trusting a doctor: what you hand over and what failure means.",
+      "block": 17,
+      "figure": 2,
+      "caption": "Figure 2. Reliance versus trust. Failing to dispense is a disappointment; a breached expectation of goodwill is a betrayal. Sources: Baier (1986); Holton (1994) (footnotes 4 to 6).",
+      "width": 1360,
+      "height": 744,
+      "bytes": 140790
+    },
+    {
+      "file": "image6.png",
+      "alt": "Diagram: a person or firm extends trust to an organization and architecture, which contains the model; the goodwill question lands on the organization, not the model.",
+      "block": 21,
+      "figure": 3,
+      "caption": "Figure 3. Where the goodwill question lands. The model has discretion but no intentions, so trust is extended to the organization and architecture accountable for it. This is the author’s argument (footnotes 4 and 7).",
+      "width": 1360,
+      "height": 600,
+      "bytes": 121889
+    },
+    {
+      "file": "image7.png",
+      "alt": "Diagram contrasting personal trust with system trust, and the chain from a public failure to non-adoption.",
+      "block": 29,
+      "figure": 4,
+      "caption": "Figure 4. Personal trust versus system trust, and what happens when system trust breaks. Source: Luhmann (1968) (footnotes 8 and 9); the failure chain is the author’s reading.",
+      "width": 1360,
+      "height": 840,
+      "bytes": 193193
+    },
+    {
+      "file": "image1.png",
+      "alt": "Diagram: Baier (1986), Luhmann (1968) and Arrow / Fukuyama each converge on the idea that a system can only be handed executive agency if the party bearing residual risk trusts it enough not to verify every decision.",
+      "block": 38,
+      "figure": 5,
+      "caption": "Figure 5. Three disciplines, one conclusion: trust is the mechanism that makes handing a system executive agency affordable. Sources: Baier (1986), Luhmann (1968), Arrow (1972, 1974), Fukuyama (1995).",
+      "width": 1360,
+      "height": 856,
+      "bytes": 72110
+    },
+    {
+      "file": "image2.png",
+      "alt": "Chart: share of U.S. drivers who would trust riding in a self-driving vehicle, 15 percent in 2022, 9 in 2023, 9 in 2024, 13 in 2025.",
+      "block": 47,
+      "figure": 6,
+      "caption": "Figure 6. Share of U.S. drivers who say they would trust riding in a self-driving vehicle, 2022 to 2025. Source: AAA annual autonomous vehicle surveys (footnotes 2 and 3).",
+      "width": 1360,
+      "height": 640,
+      "bytes": 44472
+    },
+    {
+      "file": "image8.png",
+      "alt": "Timeline of the Cruise incident from October 2, 2023 to December 2024.",
+      "block": 54,
+      "figure": 7,
+      "caption": "Figure 7. Cruise, October 2023 to December 2024: an ability failure on day one, an integrity failure on day two, and consequences that compounded for fourteen months. Sources: footnotes 17 to 25.",
+      "width": 1360,
+      "height": 800,
+      "bytes": 193373
+    },
+    {
+      "file": "image9.png",
+      "alt": "Bar chart: Boeing formal penalties of about 2.7 billion dollars against an estimated total cost above 20 billion, 25 to 28 billion in market value erased, and up to 53 billion in analyst-estimated value at risk.",
+      "block": 62,
+      "figure": 8,
+      "caption": "Figure 8. Boeing’s formal penalties ($2.5B DOJ agreement plus $0.2B SEC fine, about $2.7B) are under 14% of the estimated $20B+ total cost; market value erased and the analyst-estimated value at risk are larger still. Sources: footnotes 34 to 39.",
+      "width": 1360,
+      "height": 720,
+      "bytes": 147473
+    },
+    {
+      "file": "image10.png",
+      "alt": "Grid showing what Cruise and Boeing each cost their organization, customers and public, employees, and shareholders.",
+      "block": 65,
+      "figure": 9,
+      "caption": "Figure 9. The cost of broken trust fell on every stakeholder group in both cases. Sources: footnotes 2 and 17 to 26 (Cruise); 27 to 40 (Boeing).",
+      "width": 1360,
+      "height": 884,
+      "bytes": 228811
+    },
+    {
+      "file": "image11.png",
+      "alt": "Matrix mapping the Cruise and Boeing failures onto the ability, integrity, and benevolence dimensions of trust.",
+      "block": 70,
+      "figure": 10,
+      "caption": "Figure 10. The two failures mapped onto the three antecedents of trustworthiness in Mayer, Davis, and Schoorman (1995). The fail-safe column reflects the author’s reading of the cited reporting.",
+      "width": 1360,
+      "height": 744,
+      "bytes": 178175
+    },
+    {
+      "file": "image3.png",
+      "alt": "Diagram: three stacked layers mapping ability to a measurement layer, integrity to an audit layer, and benevolence to a fail-safe layer.",
+      "block": 76,
+      "figure": 11,
+      "caption": "Figure 11. The architecture of trust: the three antecedents of trustworthiness in Mayer, Davis, and Schoorman (1995), mapped to three system layers.",
+      "width": 1360,
+      "height": 800,
+      "bytes": 60245
+    },
+    {
+      "file": "image12.png",
+      "alt": "Three-column checklist: for ability, integrity, and benevolence, what to ask a vendor to show and what artifact to look for.",
+      "block": 82,
+      "figure": 12,
+      "caption": "Figure 12. The three procurement questions as an inspection checklist: for each layer, the artifact a vendor should be able to show.",
+      "width": 1360,
+      "height": 880,
+      "bytes": 222624
+    }
+  ],
+  "figure_refs": [],
+  "warnings": [
+    {
+      "piece": "images",
+      "text": "Figure 1 (image4.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 2 (image5.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 3 (image6.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 4 (image7.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 5 (image1.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 6 (image2.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 7 (image8.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 8 (image9.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 9 (image10.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 10 (image11.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 11 (image3.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "images",
+      "text": "Figure 12 (image12.png) is 1360 px wide; full-screen use needs ≥ 1920 px."
+    },
+    {
+      "piece": "receipt",
+      "text": "Article body is 6,105 words; this channel's articles are usually 5,000–6,000."
+    }
+  ]
+}
