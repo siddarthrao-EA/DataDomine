@@ -113,6 +113,13 @@ The structure and techniques of a Johnny Harris explainer, carried into an imper
 - Blog: 800 to 1,200 words; its own source list (only the sources it uses).
 - Blog callout label: "Finding · Source" (for example "Finding · Forsgren, Humble & Kim, 2018"). The site's older em-dash label is not reused.
 
+## Numbers and units (rules ledger)
+
+- R-001: the unit follows the claim. A claim about a price or cost is shown in money, never as a share of people.
+- R-002: a number appears on screen only once the narrator has said it, in the same scene, by the end of that sentence.
+- R-003: a price is an absolute amount ($ or the local currency), not a percentage.
+- The title's numbers live in the intro card and the thumbnail only; the first scene closes on the promise in words.
+
 ## Language rules
 
 - British spelling: -ise (organise, prioritise), colour, behaviour, labour, programme (but "program" for software), judgement, centre, modelling, licence (noun) and license (verb).

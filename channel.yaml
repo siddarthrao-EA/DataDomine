@@ -17,16 +17,13 @@ script:
   max_sentence_words: 30        # longer sentences are flagged (one breath)
   section_tolerance: 0.25       # each section within 25% of its budget
 
-spinoffs:
-  posts_per_platform: 4         # idea posts per platform (the video post is extra)
-  linkedin_words: [120, 200]
-  linkedin_video_words: [60, 150]
-  linkedin_link: end            # end | first_comment
-  link_line: "The full essay: {url}"
-  x_max_chars: 280              # the post leaves room for a link inside this limit
-  hashtags: false
-  blog_words: [800, 1200]       # the plan aims for the middle (about 1,000); outside this range is flagged
-  blog_tag: Architecture
+metadata:                       # YouTube titles, tags, chapters and sources (was part of Spin-offs; Rev 8 D26)
+  titles: [3, 5]
+  title_max_chars: 99
+  tags: [8, 15]
+
+scenes:
+  approve: false                # true = the run stops after the scene list for Siddarth to approve; `factory resume <RUN_ID>` goes on
 
 voice:
   engine: kokoro                # stand-in voice; the clone replaces this later
@@ -40,6 +37,7 @@ voice:
   listen_model: small.en
   check_min_match: 0.85         # below this, a sentence is flagged as heard differently
   loudness_lufs: -16
+  listen: false                 # guide track only (Rev 8 D30): the hear-check is off; Siddarth records the real narration in Resolve
 
 assembly:
   mac_package_dir: "/Users/raakshus./Movies/Factory"   # the Resolve package is copied to <this>/<episode>/

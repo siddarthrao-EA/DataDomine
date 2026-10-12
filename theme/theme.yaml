@@ -1,16 +1,21 @@
-# DataDomine: the look of the video, Rev 7 (draft for DataDomine/theme/theme.yaml). Colour roles and sizes: docs/design/.
-# Light base with a red highlight (D8, D9). Nothing the viewer reads is smaller than min_px (D10).
+# DataDomine: the look of the video, Rev 8 (dark base; D32, 2026-10-12). The dark variant ("Nero") of the Rev 7 theme, with the red accent.
+# The light version is kept in theme-light.yaml (rename it to theme.yaml to go back). The final colours are decided after the first
+# generated video is seen. Roles are the same in both: `base` is the background, `ink` is the text.
+# Nothing the viewer reads is smaller than min_px (D10).
+
+mode: dark               # dark | light: in dark mode the base is the dark background and nothing is flipped to a dark card
 
 colours:
-  base: "#F6F4EF"        # paper: the light base
-  ink: "#111113"         # text and the default drawing colour
+  base: "#0E0E10"        # nero: the dark background
+  ink: "#F3F1EC"         # text and the default drawing colour
   accent: "#D40000"      # Rosso: the thing being discussed now (the only accent)
-  secondary: "#5A5D63"   # text 2: measure lines, source lines, captions
-  surface: "#FFFFFF"     # cards
-  line: "#D9D6CF"        # rules and borders
-  grey: "#8A8D93"        # context and inactive data
-  steel: "#4F6272"       # a second series
-  tint: "#EFEDE6"        # zone fill
+  accent_text: "#FF3B30" # the same red, brighter, for text on the dark base (contrast 5.4)
+  secondary: "#A4A7AD"   # text 2: measure lines, source lines, captions
+  surface: "#1A1A1D"     # cards
+  line: "#2E2E33"        # rules and borders
+  grey: "#6C6C76"        # context and inactive data
+  steel: "#8FA3B5"       # a second series
+  tint: "#1A1A1D"        # zone fill
 
 fonts:
   serif: IBM Plex Serif  # numbers, statements, quotations

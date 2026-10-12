@@ -21,6 +21,7 @@ max_in_a_row: 3
 min_beat_s: 2
 hold_over: 0.25
 figure_max_s: 60
+clip_max_s: 60                # a scene longer than this is built as several clips, each at most this long (Rev 8 D28)
 sources_per_card: 7
 
 templates:
